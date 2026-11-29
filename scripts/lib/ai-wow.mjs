@@ -78,6 +78,16 @@ export const plainCredit = (it, on) => {
   return it.creator.platform === on ? h : `${h.replace(/^@/, "")}(${it.creator.platform})`;
 };
 
+/** X 글자 수: 한글·한자·이모지 등은 2, 링크는 23으로 센다(X 가중치 규칙). */
+export function xLength(text) {
+  let n = 0;
+  for (const part of text.split(/(https?:\/\/\S+)/)) {
+    if (/^https?:\/\//.test(part)) { n += 23; continue; }
+    for (const ch of part) { const c = ch.codePointAt(0); n += c <= 0x10ff || (c >= 0x2000 && c <= 0x200d) || (c >= 0x2010 && c <= 0x201f) || (c >= 0x2032 && c <= 0x2037) ? 1 : 2; }
+  }
+  return n;
+}
+
 /** 유튜브·인스타·X 게시 문구. 원문 링크를 모두 단다(이 포맷의 규칙). */
 export function buildMeta(issue, { max = 7 } = {}) {
   const items = shortItems(issue, max);
@@ -103,7 +113,14 @@ export function buildMeta(issue, { max = 7 } = {}) {
     `원문 링크 전부: news.oiyo.net/ai/wow/${issue.week}`,
     "#AI #클로드코드 #바이브코딩 #AI활용 #개발자",
   ].join("\n");
-  const x = `이번 주 AI로 만든 놀라운 것 ${issue.items.length}선 (${weekLabel(issue)})\n\n${issue.items.slice(0, 3).map((it) => `· ${it.title} (${plainCredit(it, "X")})`).join("\n")}\n\n만든 사람·원문 링크 전부 👇\n${url}`;
+  const head = `이번 주 AI로 만든 놀라운 것 ${issue.items.length}선 (${weekLabel(issue)})`;
+  const tail = `만든 사람·원문 링크 전부 👇\n${url}`;
+  const picks = issue.items.slice(0, 3).map((it) => `· ${it.title} (${plainCredit(it, "X")})`);
+  let x = "";
+  for (let k = picks.length; k >= 0; k--) {
+    x = [head, picks.slice(0, k).join("\n"), tail].filter(Boolean).join("\n\n");
+    if (xLength(x) <= 280) break;
+  }
   return { week: issue.week, url, youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI", "클로드코드", "바이브코딩", "AI활용", "Claude Code"], categoryId: "28" }, instagram: { caption: caption.slice(0, 2200) }, x: { text: x } };
 }
 

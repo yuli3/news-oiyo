@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readdirSync, readFileSync } from "node:fs";
-import { buildMeta, narrationLines, shortItems, timeline, validateIssue } from "../scripts/lib/ai-wow.mjs";
+import { buildMeta, xLength, narrationLines, shortItems, timeline, validateIssue } from "../scripts/lib/ai-wow.mjs";
 
 const dir = new URL("../src/data/ai-wow/", import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
@@ -42,6 +42,9 @@ test("쇼츠는 58초 안, 설명란에 쇼츠 항목의 원문 링크와 만든
   assert.doesNotMatch(meta.youtube.description, /@\w/);
   assert.doesNotMatch(meta.instagram.caption, /@\w/);
   assert.match(meta.x.text, /@Nyxera0x/);
+  // X 는 한글을 2자로 센다: 280 넘으면 Buffer 가 거절한다(2026-11-29 첫 게시 때 실제로 거절됨)
+  assert.ok(xLength(meta.x.text) <= 280, String(xLength(meta.x.text)));
+  assert.equal(xLength("가a https://x.com/abc"), 4 + 23);
   assert.ok(meta.instagram.caption.includes(`news.oiyo.net/ai/wow/${issue.week}`));
   assert.ok(meta.x.text.includes(`https://news.oiyo.net/ai/wow/${issue.week}/`));
   assert.equal(narrationLines(issue).length, items.length + 2);
