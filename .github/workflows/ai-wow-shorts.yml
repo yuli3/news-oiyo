@@ -9,7 +9,7 @@ name: AI wow shorts
 on:
   push:
     branches: [main]
-    paths: ["src/data/ai-wow/**"]
+    paths: ["src/data/ai-wow/**", "scripts/lib/ai-wow.mjs", "scripts/render-ai-wow-short.mjs"]
   workflow_dispatch:
     inputs:
       week:

@@ -35,9 +35,13 @@ test("쇼츠는 58초 안, 설명란에 쇼츠 항목의 원문 링크와 만든
   const meta = buildMeta(issue);
   for (const it of items) {
     assert.ok(meta.youtube.description.includes(it.url), it.id);
-    assert.ok(meta.youtube.description.includes(it.creator.handle), it.id);
+    assert.ok(meta.youtube.description.includes(it.creator.handle.replace(/^@/, "")), it.id);
   }
   assert.ok(meta.youtube.title.length <= 100);
+  // 유튜브·인스타 문구에는 다른 플랫폼 계정을 @로 쓰지 않는다(엉뚱한 계정 태그 방지)
+  assert.doesNotMatch(meta.youtube.description, /@\w/);
+  assert.doesNotMatch(meta.instagram.caption, /@\w/);
+  assert.match(meta.x.text, /@Nyxera0x/);
   assert.ok(meta.instagram.caption.includes(`news.oiyo.net/ai/wow/${issue.week}`));
   assert.ok(meta.x.text.includes(`https://news.oiyo.net/ai/wow/${issue.week}/`));
   assert.equal(narrationLines(issue).length, items.length + 2);
