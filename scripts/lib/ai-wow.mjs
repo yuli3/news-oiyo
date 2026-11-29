@@ -71,13 +71,20 @@ export function shortItems(issue, max = 7) {
 /** 크레딧 한 줄: "@Nyxera0x · X" */
 export const credit = (it) => `${it.creator.handle} · ${it.creator.platform}${it.via ? ` (${it.via})` : ""}`;
 
+/** 다른 플랫폼 게시문용 크레딧. 유튜브·인스타에서 "@이름"은 그 플랫폼의 엉뚱한 계정을 가리키므로
+ *  게시 플랫폼과 만든 사람 플랫폼이 다르면 @를 떼고 "Nyxera0x(X)"처럼 쓴다. */
+export const plainCredit = (it, on) => {
+  const h = it.creator.handle;
+  return it.creator.platform === on ? h : `${h.replace(/^@/, "")}(${it.creator.platform})`;
+};
+
 /** 유튜브·인스타·X 게시 문구. 원문 링크를 모두 단다(이 포맷의 규칙). */
 export function buildMeta(issue, { max = 7 } = {}) {
   const items = shortItems(issue, max);
   const url = issueUrl(issue);
   const n = items.length;
   const title = `이번 주 AI로 만든 놀라운 것 ${n}선 (${weekLabel(issue)}) #shorts`;
-  const lines = items.map((it, i) => `${i + 1}. ${it.title}\n   만든 사람: ${credit(it)}\n   원문: ${it.url}`);
+  const lines = items.map((it, i) => `${i + 1}. ${it.title}\n   만든 사람: ${plainCredit(it, "YouTube")}${it.via ? ` · ${it.via}` : ""}\n   원문: ${it.url}`);
   const description = [
     `${weekLabel(issue)} 사람들이 AI로 처음 해 본 일 ${n}가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.`,
     "",
@@ -91,12 +98,12 @@ export function buildMeta(issue, { max = 7 } = {}) {
   const caption = [
     `이번 주 AI로 만든 놀라운 것 ${n}선 (${weekLabel(issue)})`,
     "",
-    ...items.map((it, i) => `${i + 1}. ${it.title} — ${it.creator.handle}`),
+    ...items.map((it, i) => `${i + 1}. ${it.title} — ${plainCredit(it, "Instagram")}`),
     "",
     `원문 링크 전부: news.oiyo.net/ai/wow/${issue.week}`,
     "#AI #클로드코드 #바이브코딩 #AI활용 #개발자",
   ].join("\n");
-  const x = `이번 주 AI로 만든 놀라운 것 ${issue.items.length}선 (${weekLabel(issue)})\n\n${issue.items.slice(0, 3).map((it) => `· ${it.title} (${it.creator.handle})`).join("\n")}\n\n만든 사람·원문 링크 전부 👇\n${url}`;
+  const x = `이번 주 AI로 만든 놀라운 것 ${issue.items.length}선 (${weekLabel(issue)})\n\n${issue.items.slice(0, 3).map((it) => `· ${it.title} (${plainCredit(it, "X")})`).join("\n")}\n\n만든 사람·원문 링크 전부 👇\n${url}`;
   return { week: issue.week, url, youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI", "클로드코드", "바이브코딩", "AI활용", "Claude Code"], categoryId: "28" }, instagram: { caption: caption.slice(0, 2200) }, x: { text: x } };
 }
 
