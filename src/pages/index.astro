@@ -1,7 +1,7 @@
 ---
 import data from "../data/news.json";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import TopicNav from "../components/TopicNav.astro";
+import MarketBrief from "../components/MarketBrief.astro";
 import TopicFeed from "../components/TopicFeed.astro";
 import ShowcaseWeeklyCard from "../components/ShowcaseWeeklyCard.astro";
 import { flattenFeed,visibleItems,type Day } from "../lib/feed";
@@ -13,22 +13,59 @@ const finance=feed.filter(item=>storySections(item).includes("finance"));
 const latestDay=(data.days as Day[])[0];
 const stamp=Math.max(...(latestDay?.items??[]).map(it=>Date.parse(it.fetchedAt??it.publishedAt??"")).filter(Number.isFinite));
 const kst=Number.isFinite(stamp)?new Date(stamp+9*3_600_000):undefined;
+const marketUpdated=data.generatedAt?.slice(0,16).replace("T"," ")??"";
 const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst.getUTCHours()).padStart(2,"0")}:${String(kst.getUTCMinutes()).padStart(2,"0")}`:undefined;
 ---
-<BaseLayout title="OIYO News — AI와 금융 소식을 한눈에" description="AI 모델·도구 소식과 금융 뉴스·시장 브리핑을 출처와 함께 읽어요. 관심 분야를 골라 바로 시작하세요." canonical="https://news.oiyo.net/">
+<BaseLayout title="OIYO News — AI 뉴스와 금융 뉴스, 따로 골라 읽기" description="AI 모델·도구 소식과 금융 뉴스·시장 브리핑을 분야별로 나눠 출처와 함께 읽어요. AI 또는 금융을 골라 바로 시작하세요." canonical="https://news.oiyo.net/">
   <Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"WebSite","@id":"https://news.oiyo.net/#website",name:"OIYO News",url:"https://news.oiyo.net",publisher:{"@id":"https://oiyo.net/#organization"}})} /></Fragment>
-  <div class="page-intro"><h1>AI와 금융 소식을<br />출처와 함께 읽어요.</h1><p class="lede">새 모델과 도구가 궁금하다면 AI, 시장 흐름이 궁금하다면 금융을 골라 주세요.</p>{latestDay && <p class="today-bar">{updated && <span class="stamp"><time datetime={new Date(stamp).toISOString()}>{updated}</time> 갱신</span>}<a href={`/${latestDay.date}/`}>{Number(latestDay.date.slice(5,7))}월 {Number(latestDay.date.slice(8,10))}일 소식 {visibleItems(latestDay.items).length}건</a><a href="/finance/live/"><i class="live" aria-hidden="true"></i>실시간 경제 헤드라인</a></p>}<TopicNav /></div>
-  <div class="desks">
-    <section aria-labelledby="ai-heading"><h2 id="ai-heading"><a href="/ai/">AI 뉴스</a></h2><p class="desk-intro">모델 발표와 실무 도구, 기술 변화의 맥락을 살펴봐요.</p><TopicFeed items={ai.slice(0,8)} label="최신 AI 뉴스" filters /><a class="more" href="/ai/">AI 뉴스·분석 더 보기</a></section>
-    <section aria-labelledby="finance-heading"><h2 id="finance-heading"><a href="/finance/">금융 뉴스</a></h2><p class="desk-intro">시장 브리핑과 금리·환율·기업 소식을 살펴봐요. 투자 권유는 아니에요.</p><TopicFeed items={finance.slice(0,5)} label="최근 금융 뉴스" /><a class="more" href="/finance/">금융 뉴스·시장 브리핑 보기</a></section>
+  <div class="page-intro"><h1>AI 뉴스와 금융 뉴스,<br />따로 골라 읽어요.</h1><p class="lede">읽고 싶은 분야를 고르면 그 소식만 보여 드려요. 다음에 오면 고른 쪽부터 열려요.</p>{latestDay && <p class="today-bar">{updated && <span class="stamp"><time datetime={new Date(stamp).toISOString()}>{updated}</time> 갱신</span>}<a href={`/${latestDay.date}/`}>{Number(latestDay.date.slice(5,7))}월 {Number(latestDay.date.slice(8,10))}일 소식 {visibleItems(latestDay.items).length}건</a></p>}</div>
+  {/* 2026-11-30: 첫 화면에 AI·금융 두 목록이 나란히 섞여 보였다. 한 번에 한 분야만 보이게 탭으로 나눈다. 두 패널 모두 HTML에 있어 검색엔진은 둘 다 읽는다. */}
+  <div class="desk-tabs" role="tablist" aria-label="뉴스 분야 선택">
+    <button type="button" role="tab" id="tab-ai" aria-controls="desk-ai" aria-selected="true" data-desk="ai"><strong>AI 뉴스</strong><span>모델·도구·새로운 기술</span></button>
+    <button type="button" role="tab" id="tab-finance" aria-controls="desk-finance" aria-selected="false" tabindex="-1" data-desk="finance"><strong>금융 뉴스</strong><span>시장·금리·환율·기업 실적</span></button>
   </div>
-  <ShowcaseWeeklyCard />
+  <script is:inline>(function(){try{var q=new URLSearchParams(location.search).get("desk")||location.hash.slice(1);var d=q==="finance"||q==="ai"?q:localStorage.getItem("oiyo:news-desk");if(d==="finance")document.documentElement.dataset.desk="finance";}catch(e){}})();</script>
+  <section class="desk" id="desk-ai" role="tabpanel" aria-labelledby="tab-ai">
+    <div class="desk-head"><h2><a href="/ai/">AI 뉴스</a></h2><a class="desk-all" href="/ai/">AI 섹션 전체 →</a></div>
+    <p class="desk-intro">모델 발표와 실무 도구, 기술 변화의 맥락을 살펴봐요.</p>
+    <TopicFeed items={ai.slice(0,10)} label="최신 AI 뉴스" filters />
+    <a class="more" href="/ai/">AI 뉴스·분석 더 보기</a>
+    <ShowcaseWeeklyCard />
+  </section>
+  <section class="desk" id="desk-finance" role="tabpanel" aria-labelledby="tab-finance" hidden>
+    <div class="desk-head"><h2><a href="/finance/">금융 뉴스</a></h2><a class="desk-all" href="/finance/">금융 섹션 전체 →</a></div>
+    <p class="desk-intro">시장 브리핑과 금리·환율·기업 소식을 살펴봐요. 투자 권유는 아니에요.</p>
+    <p class="live-link"><a href="/finance/live/"><i class="live" aria-hidden="true"></i>실시간 경제 헤드라인</a></p>
+    <TopicFeed items={finance.slice(0,10)} label="최근 금융 뉴스" />
+    <a class="more" href="/finance/">금융 뉴스·시장 브리핑 더 보기</a>
+    <MarketBrief market={data.market??null} updated={marketUpdated} />
+  </section>
   <p class="archive-link"><a href="/page/1/">전체 기사 목록</a> · <a href="/archive/">날짜별 전체 기사 보기</a><br />두 분야에 걸친 기사는 각각의 섹션에서 볼 수 있어요.</p>
+  <script>
+    const tabs=[...document.querySelectorAll<HTMLButtonElement>(".desk-tabs [role=tab]")];
+    const show=(desk:string,focus=false)=>{
+      tabs.forEach(tab=>{const on=tab.dataset.desk===desk;tab.setAttribute("aria-selected",String(on));tab.tabIndex=on?0:-1;const panel=document.getElementById(tab.getAttribute("aria-controls")||"");if(panel)panel.hidden=!on;if(on&&focus)tab.focus();});
+      delete document.documentElement.dataset.desk;
+    };
+    show(document.documentElement.dataset.desk==="finance"?"finance":"ai");
+    tabs.forEach((tab,i)=>{
+      tab.addEventListener("click",()=>{const desk=tab.dataset.desk||"ai";show(desk);try{localStorage.setItem("oiyo:news-desk",desk);}catch{}history.replaceState(null,"",desk==="finance"?"#finance":location.pathname+location.search.replace(/[?&]desk=[^&]*/,""));});
+      tab.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft"&&e.key!=="Home"&&e.key!=="End")return;e.preventDefault();const n=e.key==="Home"?0:e.key==="End"?tabs.length-1:(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length;tabs[n].click();tabs[n].focus();});
+    });
+  </script>
   <style>
     .page-intro{padding:24px 0 0}.page-intro h1{max-width:24ch;font-size:clamp(30px,5vw,44px);line-height:1.35;margin:0 0 12px;letter-spacing:-.03em}.page-intro .lede{max-width:60ch;margin:0;font-size:16px}
-    .today-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:14px 0 0;font-size:14px}.today-bar .stamp{color:var(--muted);margin-right:4px}.today-bar a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700}.today-bar a:hover{border-color:var(--accent);color:var(--accent)}.today-bar .live{width:7px;height:7px;border-radius:50%;background:oklch(.58 .2 27)}
-    .desks{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px}.desks section{min-width:0}.desks h2{margin:0 0 12px}.desks h2 a{color:var(--ink);text-decoration:none}.desk-intro{font-size:14px;color:var(--muted);margin:0 0 16px}
+    .today-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:14px 0 0;font-size:14px}.today-bar .stamp{color:var(--muted);margin-right:4px}.today-bar a,.live-link a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700}.today-bar a:hover,.live-link a:hover{border-color:var(--accent);color:var(--accent)}.live{width:7px;height:7px;border-radius:50%;background:oklch(.58 .2 27)}
+    .desk-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 28px}
+    .desk-tabs button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:84px;padding:14px 18px;border:1.5px solid var(--border);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+    .desk-tabs strong{font-size:22px;line-height:1.2;font-family:'Gowun Batang',Georgia,serif}.desk-tabs span{font-size:14px;color:var(--muted);line-height:1.45}
+    .desk-tabs button:hover{border-color:var(--accent)}.desk-tabs button[aria-selected=true]{border-color:var(--accent);background:var(--accent);color:#fff}.desk-tabs button[aria-selected=true] span{color:oklch(.93 .02 255)}
+    .desk-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .desk{min-width:0}.desk[hidden]{display:none}
+    /* 저장된 선택이 금융이면 스크립트 실행 전에도 금융부터 보이게 한다(깜빡임 방지). */
+    :global(html[data-desk=finance]) #desk-ai{display:none}:global(html[data-desk=finance]) #desk-finance{display:block}
+    .desk-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.desk h2{margin:0 0 8px}.desk h2 a{color:var(--ink);text-decoration:none}.desk-all{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}.desk-intro{font-size:14px;color:var(--muted);margin:0 0 16px}.live-link{margin:0 0 16px}
     .more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700;text-underline-offset:3px}.archive-link{margin-top:32px;color:var(--muted);font-size:14px}
-    @media(max-width:720px){.desks{grid-template-columns:1fr;gap:36px}.page-intro{padding:10px 0 24px}.page-intro h1{font-size:27px;line-height:1.3}.page-intro .lede{font-size:15px}}
+    @media(max-width:720px){.page-intro{padding:10px 0 0}.page-intro h1{font-size:27px;line-height:1.3}.page-intro .lede{font-size:15px}.desk-tabs{margin:18px 0 22px;gap:8px}.desk-tabs button{min-height:72px;padding:12px 14px}.desk-tabs strong{font-size:19px}.desk-tabs span{font-size:12.5px}}
   </style>
 </BaseLayout>
