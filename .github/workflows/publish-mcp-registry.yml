@@ -1,6 +1,8 @@
 # Publishes server.json (news.oiyo.net/mcp, Pages Function functions/mcp.ts) to the official MCP Registry.
 # The io.github.yuli3/* name is verified with GitHub OIDC, so no secret is needed.
 # Runs when server.json changes on main (bump "version" with SERVER_INFO in server/news-mcp.ts), or by hand.
+# 2026-11-30: remotes list only news-oiyo.pages.dev. The oiyo.net zone has free-plan Bot Fight Mode, which challenges
+# datacenter MCP clients (Glama/mcpbeat health checks failed). news.oiyo.net/mcp still serves.
 name: Publish to MCP Registry
 
 on:

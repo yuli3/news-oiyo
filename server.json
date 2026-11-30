@@ -12,12 +12,16 @@
     {
       "src": "https://news.oiyo.net/icon-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
-    { "type": "streamable-http", "url": "https://news-oiyo.pages.dev/mcp" },
-    { "type": "streamable-http", "url": "https://news.oiyo.net/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://news-oiyo.pages.dev/mcp"
+    }
   ]
 }

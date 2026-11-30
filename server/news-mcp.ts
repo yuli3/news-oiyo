@@ -7,7 +7,7 @@ import { filterWire, TAG_LABELS, type Wire } from "./econ-wire.ts";
 
 export const SITE = "https://news.oiyo.net";
 export const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"] as const;
-export const SERVER_INFO = { name: "oiyo-news", title: "OIYO News (Korean tech & market briefs)", version: "1.0.0" };
+export const SERVER_INFO = { name: "oiyo-news", title: "OIYO News (Korean tech & market briefs)", version: "1.0.1" };
 const MAX_LIMIT = 50;
 const UTM = "utm_source=mcp&utm_medium=news-mcp&utm_campaign=news-signal";
 
