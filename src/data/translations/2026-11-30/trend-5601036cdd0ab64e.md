@@ -1,6 +1,7 @@
 ---
 id: trend-5601036cdd0ab64e
 title: "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+titleKo: "구글 Antigravity ACP에서 커스텀 에이전트를 쓰면 토큰당 쿼터가 4배 든다는 버그"
 sourceUrl: https://github.com/google-antigravity/antigravity-cli/issues/1890
 summary: "Antigravity CLI 1.5.17에서 agy acp --agent로 커스텀 에이전트를 쓰면 1.5.16보다 토큰당 Gemini 쿼터가 정확히 4배 더 소모된다는 버그 리포트예요. 기본 에이전트는 두 버전에서 소모량이 같았어요."
 translationStatus: full

@@ -1,6 +1,7 @@
 ---
 id: trend-fcf4f32f5af5d226
 title: "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+titleKo: "Lovable·Replit의 인도 경쟁사 Rocket, 서비스 종료"
 sourceUrl: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down
 summary: "Lovable·Replit과 경쟁하던 인도 바이브 코딩 스타트업 Rocket이 2026년 12월 31일 문을 닫아요. CEO의 건강 문제 뒤 투자자들이 투자 라운드를 취소했고, 남은 자금이 몇 달 치뿐이었다고 해요."
 translationStatus: full
