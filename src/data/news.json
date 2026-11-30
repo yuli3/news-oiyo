@@ -35,7 +35,7 @@
      "translationStatus": "full",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "Google Antigravity ACP에서 \"custom-agent\"를 쓰면 토큰당 할당량이 4배 소모"
+     "titleKo": "구글 Antigravity ACP에서 커스텀 에이전트를 쓰면 토큰당 쿼터가 4배 든다는 버그"
     },
     {
      "id": "trend-78e74941376f2b26",
@@ -72,7 +72,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "TrojanMaxxing: 가중치 직접 수정으로 VLM 백도어를 한 번에 심기"
+     "titleKo": "TrojanMaxxing: 가중치를 직접 고쳐 한 번에 VLM 백도어를 심는 공격"
     },
     {
      "id": "trend-ead05f75f7412256",
@@ -101,7 +101,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "에이전트 사이버네틱스: 파운데이션 에이전트에 빠진 과학"
+     "titleKo": "에이전트 사이버네틱스: 파운데이션 에이전트에 빠진 과학이라는 논문"
     },
     {
      "id": "trend-217186dd6600e69f",
@@ -570,7 +570,7 @@
      "translationStatus": "full",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "AI로 무엇을 하든 데이트를 몰래 녹음하지는 마세요"
+     "titleKo": "AI로 무엇을 하든 데이트를 몰래 녹음하지는 말라"
     },
     {
      "id": "trend-fcf4f32f5af5d226",
@@ -1040,7 +1040,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "AI가 암호를 깬다는 소문 속 최고 암호학자들, 검토 그룹 꾸려"
+     "titleKo": "AI가 암호를 깼다는 소문 속 정상급 암호학자들이 검토 그룹 결성"
     },
     {
      "id": "trend-3d47163183f5528e",
@@ -1067,7 +1067,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "바이낸스 창업자 CZ, 넷플릭스 FTX 드라마 'The Altruists'는 \"터무니없는 거짓\""
+     "titleKo": "바이낸스 창업자 CZ, 넷플릭스 FTX 드라마 「The Altruists」는 \"터무니없는 거짓\""
     },
     {
      "id": "trend-9be04d29c3fa3645",
@@ -1093,7 +1093,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "pgvector: Postgres에 벡터 유사도 검색을 더하는 확장"
+     "titleKo": "pgvector: Postgres에 벡터 검색을 더하는 오픈소스 확장"
     },
     {
      "id": "trend-8fc0cffeb01d688c",
@@ -1119,7 +1119,7 @@
      "translationStatus": "partial",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "perspective: 실시간 스트리밍 데이터용 데이터 그리드·피벗·차트"
+     "titleKo": "Perspective: 실시간 스트리밍 데이터용 그리드·피벗·차트 컴포넌트"
     },
     {
      "id": "trend-fecc98aa76d9be6e",
@@ -1145,7 +1145,7 @@
      "translationStatus": "full",
      "translatedBy": "Claude",
      "translatedAt": "2026-11-30",
-     "titleKo": "Polars: Rust로 만든 빠른 DataFrame 쿼리 엔진"
+     "titleKo": "Polars: Rust로 만든 빠른 DataFrame 분석 엔진"
     }
    ],
    "ideas": []

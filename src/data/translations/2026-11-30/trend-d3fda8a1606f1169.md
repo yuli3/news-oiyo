@@ -1,7 +1,7 @@
 ---
 id: trend-d3fda8a1606f1169
 title: "Whatever you do with AI, don’t use it to secretly record your dates"
-titleKo: "AI로 무엇을 하든 데이트를 몰래 녹음하지는 마세요"
+titleKo: "AI로 무엇을 하든 데이트를 몰래 녹음하지는 말라"
 sourceUrl: https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates
 summary: "데이트를 몰래 녹음해 Granola로 받아 적고 Claude에 분석 보고서를 받은 뉴욕 헤지펀드 매니저 이야기예요. 합법이었지만 상대들은 불쾌해했고, 그는 Hinge 등 Match 계열 앱에서 차단됐어요."
 translationStatus: full
