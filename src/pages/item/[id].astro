@@ -130,9 +130,8 @@ const jsonLd = {
   <article class="detail" data-item-id={id} data-detail-status={item.detailStatus ?? "unknown"}>
     <p class="eyebrow">
       <span class="item-source" style={`--source-dot:${sourceDot}`}>{curator ? `${label}에서 화제` : repo ? "오늘의 저장소 · GitHub" : label}</span>
-      {item.domain && <> · {item.domain}</>}
+      {/* 도메인·점수는 아래 번호 출처 목록에 있다. */}
       {when && <> · {when}</>}
-      {item.score != null && <> · ▲{item.score}</>}
     </p>
     <h1>{shownTitle}</h1>
     {origTitle && <p class="orig-title">원제: {origTitle}</p>}
@@ -161,21 +160,18 @@ const jsonLd = {
           {item.translatedAt && <> · {item.translatedAt}</>}
         </p>
         <div class="translation-body" set:html={translationHtml} />
-        <p class="detail-basis">출처: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.domain || item.url}</a></p>
       </section>
     )}
 
-    <Mentions chips={mentionChips(item)} mentions={item.mentions} id="mentions" open />
+    {/* 2026-11-30 세운: 번호 출처 목록(원문·커뮤니티 배지) 하나만 출처로 보인다.
+        "출처: 도메인"·"N곳에서 언급"·원문 읽기·토론 버튼은 같은 링크를 되풀이해서 뺐다. 모든 배지는 누를 수 있다. */}
+    <div class="detail-sources">
+      <Mentions chips={mentionChips(item, { always: true })} mentions={item.mentions} id="mentions" open large />
+    </div>
 
-    <p class="detail-actions">
-      <a class="btn-primary" href={item.url} target="_blank" rel="noopener noreferrer">{repo ? "저장소 보기" : "원문 읽기"}</a>
-      {item.discussionUrl && (
-        <a class="btn-secondary" href={item.discussionUrl} target="_blank" rel="noopener noreferrer">
-          {curator ? `${label} 토론` : "토론"}{item.comments != null ? ` (+${item.comments})` : ""}
-        </a>
-      )}
-      {item.date && <a class="btn-secondary" href={`/${item.date}/`}>같은 날 모아보기</a>}
-    </p>
+    {related.length === 0 && item.date && (
+      <p class="detail-actions"><a class="btn-secondary" href={`/${item.date}/`}>같은 날 모아보기</a></p>
+    )}
 
     <ShareButtons url={pageUrl} title={shownTitle} submitUrl={item.url} />
 
@@ -242,16 +238,15 @@ const jsonLd = {
     }
     .translation-body :global(pre code) { background: none; padding: 0; }
     .detail-translation .detail-basis a { color: var(--accent); }
+    .detail-sources { margin: 0 0 20px; }
     .detail-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; }
-    .btn-primary, .btn-secondary {
+    .btn-secondary {
       display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 999px;
       font-size: 14px; font-weight: 700; text-decoration: none; box-sizing: border-box;
     }
-    .btn-primary { background: var(--ink); color: var(--bg, #fafaf7); }
-    .btn-primary:hover { background: var(--accent); }
     .btn-secondary { border: 1.5px solid var(--border); color: var(--ink); }
     .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-primary:focus-visible, .btn-secondary:focus-visible {
+    .btn-secondary:focus-visible {
       outline: 2px solid var(--accent); outline-offset: 3px;
     }
     .related { max-width: 72ch; margin: 0 0 24px; }

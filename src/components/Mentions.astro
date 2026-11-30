@@ -4,7 +4,7 @@
 // 2026-11-24: 같은 소식은 대표 기사 하나로 묶고(clusterSameStories) 나머지는 여기 배지로만 남긴다.
 // 배지마다 "뉴스·블로그·커뮤니티·기관·원문" 분류를 붙이고, 묶은 기사 제목은 펼침으로 보여 준다.
 import type { Mention, MentionChip } from "../lib/mentions";
-import { foldedStories, mentionCount } from "../lib/mentions";
+import { foldedStories } from "../lib/mentions";
 
 interface Props {
   chips: MentionChip[];
@@ -14,9 +14,10 @@ interface Props {
   id?: string;
   /** 상세 페이지처럼 묶은 기사 목록을 처음부터 펼쳐 둘지. */
   open?: boolean;
+  /** 상세 페이지: 이 목록이 유일한 출처 표시라 배지를 크게(터치 44px). */
+  large?: boolean;
 }
-const { chips, mentions, id, open = false } = Astro.props;
-const count = mentionCount(chips);
+const { chips, mentions, id, open = false, large = false } = Astro.props;
 const folded = foldedStories(mentions);
 const meta = (chip: MentionChip) => [
   chip.score != null ? `▲${chip.score}` : "",
@@ -24,10 +25,9 @@ const meta = (chip: MentionChip) => [
 ].filter(Boolean).join(" ");
 ---
 {chips.length > 0 && (
-  <div class="mentions" id={id} role="group" aria-label={folded.length ? `같은 소식 ${folded.length + 1}건, 출처 ${count}곳` : `언급 출처 ${count}곳`}>
-    <span class="mentions-count">
-      {folded.length > 0 ? <>같은 소식 <b>{folded.length + 1}</b>건 · 출처 <b>{count}</b>곳</> : <><b>{count}</b>곳에서 언급</>}
-    </span>
+  <div class:list={["mentions", { "mentions-large": large }]} id={id} role="group" aria-label={folded.length ? `출처 ${chips.length}곳, 같은 소식 ${folded.length + 1}건 묶음` : `출처 ${chips.length}곳`}>
+    {/* 2026-11-30: "N곳에서 언급"은 바로 옆 번호 목록과 같은 말이라 뺐다. 이 줄이 유일한 출처 표시다(개수는 aria-label). */}
+    <span class="mentions-count">출처</span>
     <ol class="mention-chips">
       {chips.map((chip, index) => {
         const extra = meta(chip);
@@ -69,7 +69,6 @@ const meta = (chip: MentionChip) => [
 <style>
   .mentions { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; margin:6px 0 0; font-size:12px; color:var(--muted); line-height:1.3 }
   .mentions-count { font-weight:650; white-space:nowrap }
-  .mentions-count b { color:var(--ink); font-weight:800 }
   .mention-chips { display:flex; flex-wrap:wrap; gap:6px; list-style:none; margin:0; padding:0 }
   .chip {
     display:inline-flex; align-items:center; gap:5px; min-height:28px; padding:3px 10px 3px 4px;
@@ -98,4 +97,9 @@ const meta = (chip: MentionChip) => [
   .folded li a:hover { color:var(--accent); text-decoration:underline }
   .folded-src { font-size:11px; font-weight:800; color:var(--muted); white-space:nowrap }
   @media (max-width:480px) { .chip { min-height:32px } }
+  .mentions-large { font-size:13px; gap:8px 10px }
+  .mentions-large .mentions-count { flex-basis:100%; font-size:12px; font-weight:800; letter-spacing:.04em; color:var(--accent) }
+  .mentions-large .chip { min-height:44px; padding:6px 14px 6px 6px; gap:6px }
+  .mentions-large .chip-no { min-width:22px; height:22px; font-size:11.5px }
+  .mentions-large a.chip::after { content:"↗"; font-weight:600; color:var(--muted); margin-left:2px }
 </style>

@@ -4,7 +4,7 @@ import { relativeKo } from "../lib/relative-time";
 import { isCuratorSource } from "../lib/feed";
 import SaveButton from "./SaveButton.astro";
 import Mentions from "./Mentions.astro";
-import { mentionChips, mentionCount, type Mention } from "../lib/mentions";
+import { mentionChips, type Mention } from "../lib/mentions";
 
 interface Props {
   title: string;
@@ -100,7 +100,8 @@ const origTitle = titleKo?.trim() ? title : undefined;
 // 2026-10-07: 큐레이터(HN·GeekNews·Lobsters·Reddit)는 "어디서 화제인지"만 알려 준다.
 // 제목 링크는 원문이고, 큐레이터는 토론 링크와 함께 출처 표기로만 남긴다.
 const curator = isCuratorSource(source);
-const chips = mentionChips({ src: source, sourceId, url: href, domain, score, comments, discussionUrl, mentions });
+const chips = mentionChips({ src: source, sourceId, url: href, title, domain, score, comments, discussionUrl, mentions });
+const hasSources = chips.length > 0;
 // 목록 페이지에는 앵커가 없을 수 있다 — 원문 URL로 겹치지 않는 id를 만든다.
 const urlKey = [...href].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 7).toString(36);
 const mentionsId = chips.length ? `mentions-${anchorId ?? itemId ?? urlKey}` : undefined;
@@ -110,29 +111,33 @@ const when = relativeKo(publishedAt ?? fetchedAt ?? (date ? `${date}T00:00:00Z` 
 <li data-slot="item" class="news-item" data-source={source} id={anchorId} data-url={href} data-fetched={fetchedAt ?? publishedAt}>
   <div class="item-head">
     <a data-slot="item-title" href={href} target="_blank" rel="noopener noreferrer">{shownTitle}</a>
-    {domain && <span class="item-domain">({domain})</span>}
-    {chips.length > 0 && (
-      <a class="fn-mark" href={`#${mentionsId}`} aria-label={`${mentionCount(chips)}곳에서 언급 — 출처 보기`}>{mentionCount(chips)}</a>
-    )}
+    {/* 2026-11-30: 번호 출처 목록이 있으면 그것 하나만 출처로 보인다(도메인·각주 숫자·출처 이름·점수·댓글 중복 제거). */}
+    {domain && !hasSources && <span class="item-domain">({domain})</span>}
   </div>
   {origTitle && <p class="item-orig">{origTitle}</p>}
   {!origTitle && translation?.title && <p class="item-ko" lang="ko">{translation.title}</p>}
   {summary && <p class="item-summary">{summary}</p>}
   <p data-slot="item-description" class="item-meta">
-    {curator && discussionUrl ? (
-      <a class="item-source item-curator" style={`--source-dot:${sourceColor}`} href={discussionUrl} target="_blank" rel="noopener noreferrer">{label}에서 화제</a>
+    {hasSources ? (
+      when && <span class="item-when">{when}</span>
     ) : (
-      <span class="item-source" style={`--source-dot:${sourceColor}`}>{curator ? `${label}에서 화제` : label}</span>
-    )}
-    {when && <> · {when}</>}
-    {score != null && <> · ▲{score}</>}
-    {comments != null && (
-      discussionUrl && !curator
-        ? <> · <a class="item-comments" href={discussionUrl} target="_blank" rel="noopener noreferrer">+{comments} comments</a></>
-        : <> · +{comments} comments</>
+      <>
+        {curator && discussionUrl ? (
+          <a class="item-source item-curator" style={`--source-dot:${sourceColor}`} href={discussionUrl} target="_blank" rel="noopener noreferrer">{label}에서 화제</a>
+        ) : (
+          <span class="item-source" style={`--source-dot:${sourceColor}`}>{curator ? `${label}에서 화제` : label}</span>
+        )}
+        {when && <> · {when}</>}
+        {score != null && <> · ▲{score}</>}
+        {comments != null && (
+          discussionUrl && !curator
+            ? <> · <a class="item-comments" href={discussionUrl} target="_blank" rel="noopener noreferrer">+{comments} comments</a></>
+            : <> · +{comments} comments</>
+        )}
+      </>
     )}
     {detailHref && (
-      <> · <a class="item-detail" href={detailHref}>자세히 읽기</a></>
+      <>{(!hasSources || when) && " · "}<a class="item-detail" href={detailHref}>자세히 읽기</a></>
     )}
     <SaveButton url={href} title={titleKo?.trim() || translation?.title || title} source={label} date={date} />
   </p>
@@ -169,14 +174,6 @@ const when = relativeKo(publishedAt ?? fetchedAt ?? (date ? `${date}T00:00:00Z` 
   [data-slot="item-title"]:hover { color:var(--accent) }
   [data-slot="item-title"]:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:3px }
   .item-domain { margin-left:6px; font-size:12px; color:var(--muted); font-weight:500 }
-  /* 각주 표시: 제목 끝에 언급 출처 수. 아래 배지 줄로 이동한다. */
-  .fn-mark {
-    display:inline-flex; align-items:center; justify-content:center; min-width:1.5em; height:1.5em; padding:0 .35em;
-    margin-left:6px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
-    font-size:11px; font-weight:800; text-decoration:none; vertical-align:.25em; line-height:1;
-  }
-  .fn-mark:hover { background:var(--accent); color:var(--card) }
-  .fn-mark:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
   .item-ko { margin:3px 0 0; font-size:13.5px; color:#4a4c42; line-height:1.45 }
   /* 한국어 제목 아래 원제. 검색·대조용이라 메타보다 살짝 크게만 둔다. */
   .item-orig { margin:2px 0 0; font-size:12.5px; color:var(--muted); line-height:1.4; overflow-wrap:anywhere }
