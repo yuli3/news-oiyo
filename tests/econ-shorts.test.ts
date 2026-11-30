@@ -110,3 +110,8 @@ test("videoResource: 나레이션이 있으면 합성 콘텐츠로 표시", asyn
   assert.equal(videoResource(meta).status.containsSyntheticMedia, false);
   assert.equal(videoResource({ ...meta, youtube: { ...meta.youtube, containsSyntheticMedia: true } }).status.containsSyntheticMedia, true);
 });
+
+test("speakKo: 플러스 기호와 괄호 뒤 조사", () => {
+  assert.equal(speakKo("아세안+3"), "아세안 플러스 삼");
+  assert.equal(speakKo("사무소(UNODC)와"), "사무소 유엔오디씨와");
+});
