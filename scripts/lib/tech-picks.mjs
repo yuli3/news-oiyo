@@ -1,0 +1,125 @@
+// 「OIYO 테크픽」 기술 소개 쇼츠 (2026-12-01). 한 편 = 깃허브 저장소·스킬·MCP 하나.
+// 한 편 = src/data/tech-picks/<YYYY-MM-DD>-<slug>.json. 렌더러(scripts/render-tech-pick-short.mjs)와 테스트가 이 파일 하나를 쓴다.
+//
+// 규칙(레퍼런스 채널 분석, company-brain projects/social/plans/tech-shorts-channel-2026-12-01.md):
+//  - 한 편에 하나만. 첫 장면 훅은 "누가 무엇을 얻나"로 22자 안팎(화면에 두 줄).
+//  - 별 수·라이선스·언어는 GitHub API 로 확인한 값과 확인 날짜(checkedAt)를 함께 둔다. 추측 숫자 금지.
+//  - 「솔직 한 줄」(caveat)은 필수: 한계·비용·주의점 하나. 과장 문구(미친·충격·불법·끝났다)는 막는다.
+//  - 남의 영상·이미지는 쓰지 않는다. 화면은 OIYO 글자 카드, 원문 링크는 설명란.
+
+export const SITE = "https://news.oiyo.net";
+export const CHANNEL = "OIYO 테크픽";
+export const KINDS = {
+  github: { label: "깃허브", color: "#9be38f" },
+  skill: { label: "에이전트 스킬", color: "#f5c56b" },
+  mcp: { label: "MCP", color: "#8ab4ff" },
+  tool: { label: "AI 도구", color: "#f5a3c7" },
+};
+const HYPE = /미친|충격|불법|끝났다|ㄷㄷ|역대급|무조건|치트키|사기급/;
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const https = (u) => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
+
+/** 한 편을 검사해 문제 목록을 돌려준다(빈 배열이면 통과). */
+export function validateEpisode(ep, file = "") {
+  const errs = [];
+  const at = (m) => errs.push(`${file || ep?.id || "?"}: ${m}`);
+  if (!ep || typeof ep !== "object") return [`${file}: JSON 객체가 아님`];
+  if (!/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(ep.id ?? "")) at(`id 형식(YYYY-MM-DD-slug) 아님: ${ep.id}`);
+  if (file && !file.endsWith(`${ep.id}.json`)) at("파일 이름과 id 불일치");
+  if (!DATE.test(ep.date ?? "") || !String(ep.id).startsWith(ep.date)) at("date 형식 또는 id 날짜 불일치");
+  if (!KINDS[ep.kind]) at(`kind 미등록: ${ep.kind}`);
+  const r = ep.repo || {};
+  if (!/^[\w.-]+\/[\w.-]+$/.test(r.fullName ?? "")) at("repo.fullName(owner/name) 필수");
+  if (!https(r.url) || !r.url.startsWith("https://github.com/")) at("repo.url 은 https://github.com/… 필수");
+  if (!Number.isInteger(r.stars) || r.stars < 0) at("repo.stars 는 GitHub API 로 확인한 정수");
+  if (!DATE.test(r.checkedAt ?? "")) at("repo.checkedAt(별 수 확인 날짜) 필수");
+  if (!r.nameKo?.trim()) at("repo.nameKo(이름 읽는 법, 나레이션용) 필수");
+  if (!ep.hook?.trim() || [...ep.hook].length > 30) at(`hook 은 1~30자: ${[...(ep.hook || "")].length}자`);
+  if (ep.hookEm && !ep.hook?.includes(ep.hookEm)) at("hookEm 은 hook 안의 글자여야 함");
+  if (!ep.oneLiner?.trim()) at("oneLiner 없음");
+  const steps = Array.isArray(ep.steps) ? ep.steps : [];
+  if (steps.length < 2 || steps.length > 4) at(`steps 2~4개: ${steps.length}`);
+  steps.forEach((s, i) => { if (!s?.title?.trim() || !s?.body?.trim()) at(`steps #${i + 1} title·body 필수`); });
+  if (!ep.install?.cmd?.trim()) at("install.cmd 없음");
+  if (!ep.caveat?.trim()) at("caveat(솔직 한 줄) 필수");
+  if (!Array.isArray(ep.sources) || !ep.sources.length || !ep.sources.every(https)) at("sources 는 https 하나 이상");
+  if (ep.media) at("media 금지: 남의 영상·이미지를 다시 올리지 않는다");
+  const text = [ep.hook, ep.oneLiner, ep.caveat, ...steps.flatMap((s) => [s.title, s.body])].join(" ");
+  if (HYPE.test(text)) at(`과장 문구 금지: ${text.match(HYPE)[0]}`);
+  return errs;
+}
+
+/** 별 수를 화면용으로: 330728 → "33만", 15400 → "1.5만", 980 → "980". */
+export function starsLabel(n) {
+  if (n >= 10000) {
+    const man = n / 10000;
+    return `${man >= 10 ? Math.floor(man) : Math.floor(man * 10) / 10}만`;
+  }
+  return n.toLocaleString("ko-KR");
+}
+
+export const episodeUrl = (ep) => ep.repo.url;
+
+/** 장면 길이: 훅 4 · 저장소 7 · 단계마다 7.5 · 설치 7 · 솔직 6.5 · 끝 4.5. 단계 4개여도 58초 안(나레이션이 1.1배 안팎으로 들어가는 길이). */
+export function timeline(steps, { fade = 0.5 } = {}) {
+  const durs = [4, 7, ...Array(steps).fill(7.5), 7, 6.5, 4.5];
+  const starts = [];
+  let t = 0;
+  for (const d of durs) { starts.push(Math.round(t * 100) / 100); t += d - fade; }
+  return { durs, starts, length: Math.round((t + fade) * 100) / 100, fade };
+}
+
+/** 장면별 나레이션(읽기 변환 전). 이름은 nameKo 로 읽는다. */
+export function narrationLines(ep) {
+  const name = ep.repo.nameKo;
+  return [
+    `${ep.hook}.`,
+    `${name}, 깃허브 별 ${starsLabel(ep.repo.stars)} 개. ${ep.oneLinerSay || ""}`.trim(),
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.say || `${s.title}. ${s.body}`}`),
+    ep.install.say || "설치는 명령어 한 줄입니다.",
+    `솔직히 말하면, ${ep.caveatSay || ep.caveat.split(/(?<=[.!?])\s/)[0]}`,
+    "링크는 설명란. AI 음성입니다.",
+  ];
+}
+
+/** 유튜브·인스타 게시 문구. */
+export function buildMeta(ep) {
+  const r = ep.repo;
+  const title = `${ep.hook} | ${r.fullName.split("/")[1]} #shorts`;
+  const description = [
+    `${ep.oneLiner}`,
+    "",
+    `저장소: ${r.url}`,
+    `별 ${r.stars.toLocaleString("ko-KR")}개 · ${r.license || "라이선스 표기 없음"} · ${r.language || ""} (${r.checkedAt} GitHub 기준)`,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title} — ${s.body}`),
+    "",
+    `설치: ${ep.install.cmd}`,
+    `솔직 한 줄: ${ep.caveat}`,
+    "",
+    "참고:",
+    ...ep.sources.map((u) => `- ${u}`),
+    "",
+    `${CHANNEL} · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.`,
+    "",
+    "#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+  ].join("\n");
+  const caption = [
+    ep.hook,
+    "",
+    `${r.fullName} · 별 ${starsLabel(r.stars)}`,
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title}`),
+    "",
+    `솔직 한 줄: ${ep.caveat}`,
+    `저장소: github.com/${r.fullName}`,
+    "#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩",
+  ].join("\n");
+  return {
+    id: ep.id,
+    url: r.url,
+    youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["깃허브", "GitHub", "클로드코드", "Claude Code", "AI에이전트", "오픈소스"], categoryId: "28" },
+    instagram: { caption: caption.slice(0, 2200) },
+  };
+}

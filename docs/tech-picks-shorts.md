@@ -1,0 +1,40 @@
+# 「OIYO 테크픽」 기술 소개 쇼츠 (2026-12-01)
+
+깃허브 저장소·에이전트 스킬·MCP 하나를 48초 안팎 세로 쇼츠로 소개한다. 계획·레퍼런스 분석은
+company-brain `projects/social/plans/tech-shorts-channel-2026-12-01.md`, 수익원 상태는 company-brain
+`projects/ops-dashboard/products.json`의 `techshorts` 줄.
+
+## 한 편 쓰기 (에이전트)
+
+1. 고르기: 그날 `src/data/news.json`의 「오늘의 저장소」(GitHub Trending)·AI 위클리·OIYO 자체 스킬/MCP 중
+   **클로드 코드·코덱스 쓰는 사람이 오늘 바로 깔아 볼 수 있는 것** 하나. 같은 저장소는 30일 안에 다시 안 한다.
+2. README를 직접 읽고 `src/data/tech-picks/<YYYY-MM-DD>-<slug>.json`을 쓴다(예: `2026-12-01-superpowers.json`).
+   - `hook` 30자 안: "누가 무엇을 얻나". `hookEm`은 강조할 말(훅 안 글자).
+   - `steps` 2~4개: README에 있는 것만. `say`는 소리 내어 읽을 짧은 문장(장면 7.5초).
+   - `install.cmd`: README 설치 안내 그대로.
+   - `caveat` 필수: 한계·비용·주의 하나. 과장 문구(미친·충격·불법·끝났다·ㄷㄷ·치트키…)는 검사기가 막는다.
+   - `repo.stars` 등은 대략 넣어도 된다. Actions가 렌더 직전에 GitHub API로 다시 읽어 바꾼다(`scripts/refresh-tech-pick-facts.mjs`).
+   - `repo.nameKo`: 이름 읽는 법(나레이션용).
+3. `npm test` → PR → CI 초록이면 머지. 머지되면 워크플로가 렌더한다.
+
+## 파이프라인
+
+```
+src/data/tech-picks/<id>.json  (main 에 머지)
+  → .github/workflows/tech-picks-shorts.yml
+      refresh-tech-pick-facts.mjs  (별·라이선스·언어 다시 읽기, 보관/없는 저장소면 멈춤)
+      render-tech-pick-short.mjs   (글자 카드 → Playwright → ffmpeg, music.py 배경음 + narrate.py Supertonic M1)
+  → 봇 브랜치 tech-picks-shorts: <id>.mp4·<id>.json·latest.json (최근 14편)
+  → 게시: latest.json 의 videoUrl·youtube·instagram 문구
+```
+
+장면: 훅 4초 → 저장소 카드 7 → 단계마다 7.5 → 설치 7 → 솔직 한 줄 6.5 → 끝 4.5 (단계 3개 48초, 4개 55초).
+로컬: `NODE_PATH=$(npm root -g) node scripts/render-tech-pick-short.mjs --id <id> --out /tmp/tp`.
+나레이션 모델은 `~/.cache/supertonic3`(Hugging Face). 못 받으면 배경음만으로 렌더한다.
+
+## 게시
+
+- 채널 개설·계정 가입은 세운님. 정해지기 전에는 봇 브랜치에 쌓이기만 하고 아무 데도 올라가지 않는다.
+- 첫 공개 게시는 세운님 확인 뒤. 이후 하루 1편.
+- 화면은 OIYO 글자 카드만. 남의 영상·이미지·인터뷰 클립은 쓰지 않는다(`media` 칸 금지).
+- 유튜브: 제목 `<훅> | <저장소 이름> #shorts`, categoryId 28, AI 음성이면 containsSyntheticMedia=true.

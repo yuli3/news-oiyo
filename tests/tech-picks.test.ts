@@ -1,0 +1,56 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { readdirSync, readFileSync } from "node:fs";
+import { mergeFacts } from "../scripts/refresh-tech-pick-facts.mjs";
+import { buildMeta, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
+
+const dir = new URL("../src/data/tech-picks/", import.meta.url);
+const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
+const eps = files.map((f) => ({ f, ep: JSON.parse(readFileSync(new URL(f, dir), "utf8")) }));
+
+test("테크픽 편이 하나 이상 있고 모두 규칙을 지킨다", () => {
+  assert.ok(files.length >= 1);
+  for (const { f, ep } of eps) assert.deepEqual(validateEpisode(ep, f), []);
+});
+
+test("검사기는 확인 안 한 별 수·솔직 한 줄 누락·과장 문구·남의 미디어를 막는다", () => {
+  const bad = structuredClone(eps[0].ep);
+  bad.repo.stars = "33만";
+  delete bad.repo.checkedAt;
+  bad.caveat = "";
+  bad.hook = "미친 오픈소스 등장";
+  bad.media = "https://x.com/v.mp4";
+  const errs = validateEpisode(bad).join("\n");
+  assert.match(errs, /stars/);
+  assert.match(errs, /checkedAt/);
+  assert.match(errs, /caveat/);
+  assert.match(errs, /과장 문구/);
+  assert.match(errs, /media 금지/);
+});
+
+test("별 수 표기와 길이: 단계 4개여도 58초 안, 장면 수와 나레이션 수가 같다", () => {
+  assert.equal(starsLabel(330728), "33만");
+  assert.equal(starsLabel(15400), "1.5만");
+  assert.equal(starsLabel(980), "980");
+  assert.ok(timeline(4).length <= 58, String(timeline(4).length));
+  for (const { ep } of eps) assert.equal(narrationLines(ep).length, timeline(ep.steps.length).durs.length);
+});
+
+test("설명란에 저장소 링크·확인 날짜·솔직 한 줄·참고 링크가 모두 있다", () => {
+  for (const { ep } of eps) {
+    const m = buildMeta(ep);
+    assert.ok(m.youtube.title.length <= 100);
+    for (const s of [ep.repo.url, ep.repo.checkedAt, ep.caveat, ...ep.sources]) assert.ok(m.youtube.description.includes(s), s);
+    assert.ok(m.instagram.caption.length <= 2200);
+  }
+});
+
+test("Actions 사실 갱신: API 값으로 별·라이선스·확인 날짜를 바꾸고 보관 저장소는 막는다", () => {
+  const repo = eps[0].ep.repo;
+  const m = mergeFacts(repo, { full_name: repo.fullName, stargazers_count: 12, license: { spdx_id: "NOASSERTION" }, language: null }, "2026-12-02");
+  assert.equal(m.stars, 12);
+  assert.equal(m.license, "");
+  assert.equal(m.checkedAt, "2026-12-02");
+  assert.equal(m.nameKo, repo.nameKo);
+  assert.throws(() => mergeFacts(repo, { archived: true }, "2026-12-02"), /보관/);
+});
