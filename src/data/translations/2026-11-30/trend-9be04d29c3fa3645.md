@@ -1,6 +1,7 @@
 ---
 id: trend-9be04d29c3fa3645
 title: "pgvector/pgvector"
+titleKo: "pgvector: Postgres에 벡터 유사도 검색을 더하는 확장"
 sourceUrl: https://github.com/pgvector/pgvector
 summary: "pgvector는 Postgres에 벡터 유사도 검색을 더하는 오픈소스 확장이에요. 벡터를 일반 데이터와 함께 저장하고 SQL로 정확·근사 최근접 검색을 하며, HNSW와 IVFFlat 인덱스를 지원해요."
 translationStatus: partial

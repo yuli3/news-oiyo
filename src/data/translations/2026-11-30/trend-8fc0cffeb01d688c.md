@@ -1,6 +1,7 @@
 ---
 id: trend-8fc0cffeb01d688c
 title: "perspective-dev/perspective"
+titleKo: "perspective: 실시간 스트리밍 데이터용 데이터 그리드·피벗·차트"
 sourceUrl: https://github.com/perspective-dev/perspective
 summary: "Perspective는 크고 실시간으로 바뀌는 스트리밍 데이터용 오픈소스 데이터 그리드·피벗 테이블·차트 컴포넌트예요. C++ 쿼리 엔진을 WebAssembly·Python·Rust로 빌드해 브라우저와 서버 어디서든 같은 API로 써요."
 translationStatus: partial

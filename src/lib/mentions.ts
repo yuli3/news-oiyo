@@ -90,6 +90,8 @@ export function sourceDot(label: string): string {
 
 type ItemLike = {
   src: string;
+  /** 원제. 토론 링크를 잃은 옛 언급 배지를 그 커뮤니티 검색으로 잇는 데 쓴다. */
+  title?: string;
   sourceId?: string;
   url: string;
   domain?: string;
@@ -122,12 +124,28 @@ function mergeByLabel(chips: MentionChip[]): MentionChip[] {
 }
 
 /**
+ * 2026-11-30: 옛 데이터의 GeekNews·Reddit 등 언급은 토론 링크가 유실됐다(enrichExisting 버그, 11-17).
+ * 번호 출처 목록이 유일한 출처 표시가 됐으니 모든 배지를 누를 수 있게, 그 커뮤니티에서 원문을 찾는 검색으로 잇는다.
+ */
+export function communitySearchUrl(label: string, item: Pick<ItemLike, "url" | "title">): string | undefined {
+  const q = encodeURIComponent(item.title?.trim() || item.url);
+  switch (label) {
+    case "HN": return `https://hn.algolia.com/?query=${encodeURIComponent(item.url)}&type=story`;
+    case "GeekNews": return `https://news.hada.io/search?q=${q}`;
+    case "Lobsters": return `https://lobste.rs/search?q=${q}&what=stories`;
+    case "Reddit": return `https://www.reddit.com/search/?q=${encodeURIComponent(`url:${item.url}`)}`;
+    default: return undefined;
+  }
+}
+
+/**
  * 항목 하나의 언급 칩. 언급이 하나도 없으면 빈 배열(배지 줄을 그리지 않는다).
+ * `always`(상세 페이지)면 언급이 없어도 원문·출처 칩을 만든다 — 상세에서는 이 목록이 유일한 출처 표시다.
  * 순서: 원문 → 이 항목의 출처 → 같은 링크를 다룬 출처(점수 순) → 같은 소식 다른 기사.
  */
-export function mentionChips(item: ItemLike): MentionChip[] {
+export function mentionChips(item: ItemLike, opts: { always?: boolean } = {}): MentionChip[] {
   const mentions = Array.isArray(item.mentions) ? item.mentions : [];
-  if (mentions.length === 0) return [];
+  if (mentions.length === 0 && !opts.always) return [];
   const chips: MentionChip[] = [];
   const ownLabel = shortSourceLabel(item.sourceId ?? item.src);
   if (item.domain) {
@@ -161,7 +179,16 @@ export function mentionChips(item: ItemLike): MentionChip[] {
       storyTitle: m.title, itemId: m.itemId,
     });
   }
-  return mergeByLabel(chips);
+  const merged = mergeByLabel(chips);
+  for (const chip of merged) {
+    if (!chip.href && chip.role !== "story") chip.href = communitySearchUrl(chip.label, item);
+  }
+  // 언급 없는 상세: 출처 칩이 원문 칩과 같은 곳을 가리키면 하나만 남긴다.
+  if (mentions.length === 0 && merged.length === 2 && merged[0].role === "origin" && merged[1].href === merged[0].href) {
+    merged[0] = { ...merged[0], label: `${merged[1].label} · ${merged[0].label}`, title: `원문(1차 출처): ${merged[1].label}` };
+    merged.pop();
+  }
+  return merged;
 }
 
 /** 같은 소식으로 묶여 이 기사 아래로 들어온 다른 기사(제목 있는 것). 목록의 "묶은 기사" 펼침에 쓴다. */

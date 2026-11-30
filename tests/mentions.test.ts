@@ -120,10 +120,32 @@ test("칩: 원문 → 자기 출처 → 같은 원문(점수 순) → 같은 소
   assert.deepEqual(chips.map((c) => `${c.role}:${c.label}`), ["origin:wired.com", "mention:HN", "mention:Lobsters", "mention:GeekNews", "story:AI타임스"]);
   assert.deepEqual(chips.map((c) => c.kind), ["원문", "커뮤니티", "커뮤니티", "커뮤니티", "뉴스"]);
   assert.equal(chips[2].score, 38);
-  assert.equal(chips[3].href, undefined);
+  assert.match(chips[3].href ?? "", /^https:\/\/news\.hada\.io\/search\?q=/, "링크 잃은 배지는 검색으로 (2026-11-30)");
   assert.equal(mentionCount(chips), 4);
 });
 
 test("언급이 없으면 칩도 없다", () => {
   assert.deepEqual(mentionChips({ src: "hacker-news", url: "https://ex.com", domain: "ex.com" }), []);
+});
+
+test("출처 목록: 링크를 잃은 커뮤니티 배지도 검색으로 누를 수 있다 (2026-11-30)", () => {
+  const chips = mentionChips({
+    src: "hacker-news", sourceId: "hacker-news", url: "https://arxiv.org/abs/1", title: "TrojanMaxxing", domain: "arxiv.org",
+    score: 170, comments: 64, discussionUrl: "https://news.ycombinator.com/item?id=5",
+    mentions: [{ kind: "same-link", src: "geeknews", sourceId: "geeknews" }],
+  });
+  assert.deepEqual(chips.map((c) => c.label), ["arxiv.org", "HN", "GeekNews"]);
+  assert.ok(chips.every((c) => c.href), "모든 배지가 링크");
+  assert.equal(chips[1].href, "https://news.ycombinator.com/item?id=5");
+  assert.equal(chips[2].href, "https://news.hada.io/search?q=TrojanMaxxing");
+});
+
+test("상세(always): 언급이 없어도 원문 출처를 보이고, 같은 링크면 하나로 합친다", () => {
+  assert.deepEqual(mentionChips({ src: "openai-news", url: "https://openai.com/x", domain: "openai.com" }), []);
+  const one = mentionChips({ src: "openai-news", url: "https://openai.com/x", domain: "openai.com" }, { always: true });
+  assert.equal(one.length, 1);
+  assert.equal(one[0].role, "origin");
+  assert.equal(one[0].href, "https://openai.com/x");
+  const two = mentionChips({ src: "hacker-news", url: "https://ex.com/a", domain: "ex.com", discussionUrl: "https://news.ycombinator.com/item?id=1" }, { always: true });
+  assert.deepEqual(two.map((c) => c.label), ["ex.com", "HN"]);
 });
