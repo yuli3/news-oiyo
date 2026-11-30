@@ -181,7 +181,19 @@ const family = [
   <body>
     <!-- 2026-09-28 2-11: 헤더 높이 64px·푸터 약관 링크·© 표기를 다른 네 사이트와 맞춘다. news 는 GA4 를 쓰는데 개인정보 처리방침 링크가 없었다. -->
     <!-- 2026-10-15: existing visual system, two topic desks. First viewport must explain purpose and offer AI/finance choices; no timed transition or speed claim. -->
-    <header class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
+    <header data-site-header class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
+<!-- 2026-11-30 모바일 스마트 헤더: 아래로 스크롤하면 숨고, 위로 올리면 다시 보인다. 375px 화면에서 65px(8%)를 돌려준다. -->
+<style is:inline>
+@media (max-width: 767px){[data-site-header]{transition:transform .22s ease-out}html[data-hdr-hidden] [data-site-header]{transform:translateY(-100%)}}
+@media (prefers-reduced-motion: reduce){[data-site-header]{transition:none}}
+</style>
+<script is:inline>
+(function(){var H=document.documentElement,mq=matchMedia('(max-width: 767px)'),y=scrollY,raf=0;function show(){H.removeAttribute('data-hdr-hidden')}
+function locked(){var b=document.body;return getComputedStyle(b).overflow==='hidden'||H.style.overflow==='hidden'}
+addEventListener('scroll',function(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var n=scrollY,d=n-y;if(!mq.matches||n<96){show();y=n;return}if(Math.abs(d)<8)return;if(d>0&&!locked()&&!document.querySelector('[data-site-header]:focus-within'))H.setAttribute('data-hdr-hidden','');else if(d<0)show();y=n})},{passive:true});
+document.addEventListener('focusin',function(e){if(e.target&&e.target.closest&&e.target.closest('[data-site-header]'))show()});mq.addEventListener&&mq.addEventListener('change',show)})();
+</script>
+
 {!subscriptionPage && <nav class="section-bar" aria-label="뉴스 섹션"><div class="section-bar-inner">{sections.map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}{s.href === "/saved/" && <span data-saved-count></span>}</a>)}</div></nav>}
 <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
 <aside class="drawer" id="site-drawer" role="dialog" aria-modal="true" aria-label="내비게이션 메뉴">
