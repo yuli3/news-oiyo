@@ -17,6 +17,11 @@
   <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
   <ul id="search-results" class="search-results" role="listbox" aria-label="검색 결과"></ul>
 </dialog>
+{/* 2026-11-30 UI 감사: 모바일에서 헤더가 스크롤로 숨으면 검색도 같이 사라졌다. 헤더가 숨은 동안만 하단에 검색 버튼을 띄운다. */}
+<button type="button" class="search-pill" id="search-pill" aria-label="뉴스 검색" aria-controls="search-dialog" tabindex="-1">
+  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+  검색
+</button>
 <script>
   import { hitHref, searchEntries, type SearchEntry, type SearchHit } from "../lib/search";
 
@@ -92,6 +97,9 @@
     };
 
     openBtn.addEventListener("click", open);
+    // 헤더가 transform으로 숨으면 그 안의 fixed 요소도 같이 밀려나므로 body로 옮긴다.
+    const pill = document.getElementById("search-pill");
+    if (pill) { document.body.append(pill); pill.addEventListener("click", () => { open(); track("search_pill_open"); }); }
     document.addEventListener("keydown", (e) => {
       if ((e.metaKey || e.ctrlKey) && !e.altKey && e.key.toLowerCase() === "k") { e.preventDefault(); open(); }
     });
@@ -131,4 +139,8 @@
   .search-results :global(li[aria-selected="true"] a) { background:var(--accent-soft) }
   .search-results :global(strong) { font-size:14px; line-height:1.4; overflow-wrap:anywhere }
   .search-results :global(span) { font-size:12px; color:var(--muted); line-height:1.45; overflow-wrap:anywhere }
+  .search-pill{display:none}
+  @media (max-width:767px){
+    :global(html[data-hdr-hidden]) .search-pill{display:inline-flex;position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 6rem);transform:translateX(-50%);z-index:60;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:inherit;font-weight:800;font-size:15px;box-shadow:0 6px 20px oklch(0 0 0 / .22);cursor:pointer}
+  }
 </style>

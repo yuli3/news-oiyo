@@ -13,6 +13,10 @@ const finance=feed.filter(item=>storySections(item).includes("finance"));
 const latestDay=(data.days as Day[])[0];
 const stamp=Math.max(...(latestDay?.items??[]).map(it=>Date.parse(it.fetchedAt??it.publishedAt??"")).filter(Number.isFinite));
 const kst=Number.isFinite(stamp)?new Date(stamp+9*3_600_000):undefined;
+// 2026-11-30 UI 감사(디렉터리 사이트 "이번 주 N개 추가" 패턴): 탭에 최근 7일 기사 수를 보여 준다.
+const weekStart=latestDay?Date.parse(`${latestDay.date}T00:00:00Z`)-6*86_400_000:0;
+const inWeek=(it:{date:string})=>Date.parse(`${it.date}T00:00:00Z`)>=weekStart;
+const aiWeek=ai.filter(inWeek).length, financeWeek=finance.filter(inWeek).length;
 const marketUpdated=data.generatedAt?.slice(0,16).replace("T"," ")??"";
 const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst.getUTCHours()).padStart(2,"0")}:${String(kst.getUTCMinutes()).padStart(2,"0")}`:undefined;
 ---
@@ -21,8 +25,8 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
   <div class="page-intro"><h1>AI 뉴스와 금융 뉴스,<br />따로 골라 읽어요.</h1><p class="lede">읽고 싶은 분야를 고르면 그 소식만 보여 드려요. 다음에 오면 고른 쪽부터 열려요.</p>{latestDay && <p class="today-bar">{updated && <span class="stamp"><time datetime={new Date(stamp).toISOString()}>{updated}</time> 갱신</span>}<a href={`/${latestDay.date}/`}>{Number(latestDay.date.slice(5,7))}월 {Number(latestDay.date.slice(8,10))}일 소식 {visibleItems(latestDay.items).length}건</a></p>}</div>
   {/* 2026-11-30: 첫 화면에 AI·금융 두 목록이 나란히 섞여 보였다. 한 번에 한 분야만 보이게 탭으로 나눈다. 두 패널 모두 HTML에 있어 검색엔진은 둘 다 읽는다. */}
   <div class="desk-tabs" role="tablist" aria-label="뉴스 분야 선택">
-    <button type="button" role="tab" id="tab-ai" aria-controls="desk-ai" aria-selected="true" data-desk="ai"><strong>AI 뉴스</strong><span>모델·도구·새로운 기술</span></button>
-    <button type="button" role="tab" id="tab-finance" aria-controls="desk-finance" aria-selected="false" tabindex="-1" data-desk="finance"><strong>금융 뉴스</strong><span>시장·금리·환율·기업 실적</span></button>
+    <button type="button" role="tab" id="tab-ai" aria-controls="desk-ai" aria-selected="true" data-desk="ai"><strong>AI 뉴스</strong><span>모델·도구·새로운 기술</span>{aiWeek>0&&<em class="desk-count">이번 주 {aiWeek}건</em>}</button>
+    <button type="button" role="tab" id="tab-finance" aria-controls="desk-finance" aria-selected="false" tabindex="-1" data-desk="finance"><strong>금융 뉴스</strong><span>시장·금리·환율·기업 실적</span>{financeWeek>0&&<em class="desk-count">이번 주 {financeWeek}건</em>}</button>
   </div>
   <script is:inline>(function(){try{var q=new URLSearchParams(location.search).get("desk")||location.hash.slice(1);var d=q==="finance"||q==="ai"?q:localStorage.getItem("oiyo:news-desk");if(d==="finance")document.documentElement.dataset.desk="finance";}catch(e){}})();</script>
   <section class="desk" id="desk-ai" role="tabpanel" aria-labelledby="tab-ai">
@@ -60,6 +64,7 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
     .desk-tabs button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:84px;padding:14px 18px;border:1.5px solid var(--border);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
     .desk-tabs strong{font-size:22px;line-height:1.2;font-family:'Gowun Batang',Georgia,serif}.desk-tabs span{font-size:14px;color:var(--muted);line-height:1.45}
     .desk-tabs button:hover{border-color:var(--accent)}.desk-tabs button[aria-selected=true]{border-color:var(--accent);background:var(--accent);color:#fff}.desk-tabs button[aria-selected=true] span{color:oklch(.93 .02 255)}
+    .desk-count{font-style:normal;font-size:12.5px;font-weight:800;color:var(--accent)}.desk-tabs button[aria-selected=true] .desk-count{color:#fff}
     .desk-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     .desk{min-width:0}.desk[hidden]{display:none}
     /* 저장된 선택이 금융이면 스크립트 실행 전에도 금융부터 보이게 한다(깜빡임 방지). */
