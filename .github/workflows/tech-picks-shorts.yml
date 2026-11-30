@@ -67,8 +67,26 @@ jobs:
         with:
           name: tech-pick-short
           path: ${{ runner.temp }}/out/
-      - name: Publish to tech-picks-shorts branch (last 14)
+      # 2026-12-01 세운 결정: 새 채널 「OIYO 테크픽」에 직접 업로드(무료). 경제 속보와 같은 OAuth 앱, 채널만 다른 갱신 토큰.
+      # 비밀값 YT_TECH_REFRESH_TOKEN 과 변수 YT_TECH_CHANNEL_ID 가 둘 다 있어야 올린다. 공개 범위는 변수 YT_TECH_PRIVACY(기본 private).
+      - name: Upload to YouTube (OIYO 테크픽)
+        id: upload
         if: ${{ !inputs.dry_run }}
+        env:
+          EP: ${{ steps.render.outputs.id }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_TECH_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_TECH_PRIVACY }}
+          YT_CHANNEL_ID: ${{ vars.YT_TECH_CHANNEL_ID }}
+        run: |
+          set -euo pipefail
+          PREV="$RUNNER_TEMP/prev.json"
+          if git fetch --depth=1 origin tech-picks-shorts 2>/dev/null; then git show "FETCH_HEAD:$EP.json" > "$PREV" 2>/dev/null || rm -f "$PREV"; fi
+          node scripts/upload-econ-short.mjs --require-channel --json "$RUNNER_TEMP/out/$EP.json" --video "$RUNNER_TEMP/out/$EP.mp4" --prev "$PREV"
+      # 업로드가 실패해도 영상은 브랜치에 남긴다(작업은 빨간색으로 끝나 실패가 보인다).
+      - name: Publish to tech-picks-shorts branch (last 14)
+        if: ${{ !cancelled() && !inputs.dry_run && steps.render.outcome == 'success' }}
         env:
           EP: ${{ steps.render.outputs.id }}
         run: |
