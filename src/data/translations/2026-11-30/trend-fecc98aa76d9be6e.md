@@ -1,6 +1,7 @@
 ---
 id: trend-fecc98aa76d9be6e
 title: "pola-rs/polars"
+titleKo: "Polars: Rust로 만든 빠른 DataFrame 분석 엔진"
 sourceUrl: https://github.com/pola-rs/polars
 summary: "Polars는 Rust로 만든 분석용 쿼리 엔진이에요. DataFrame API와 SQL을 섞어 쓸 수 있고, 멀티스레드·SIMD 실행, 디스크 스필, 선택적 NVIDIA GPU 가속, Apache Arrow 기반 상호운용을 지원해요."
 translationStatus: full
