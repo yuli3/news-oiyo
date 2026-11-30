@@ -55,10 +55,18 @@ jobs:
       - name: Unit tests
         run: npm test
 
+      # 2026-11-30: 이 5개 스크립트 테스트는 CI에 연결되지 않아 한 번도 돌지 않았다.
+      # check-test-wiring이 앞으로 연결 안 된 테스트 파일을 막는다.
+      - name: Test wiring (every test file runs in CI)
+        run: node scripts/check-test-wiring.mjs
+
+      - name: Collector, CLI, topic index and reactions unit tests
+        run: node --test scripts/test/collector-fetch.test.mjs scripts/test/indie-show-redirect.test.mjs scripts/test/raw-news-cli.test.mjs scripts/test/topic-index.test.mjs scripts/test/youtube-reactions.test.mjs
+
       - name: Build
         run: npm run build
       - name: Authored output regression
-        run: node --test scripts/test/cardnews-guide-html.test.mjs scripts/test/cardnews.test.mjs
+        run: node --test scripts/test/cardnews-guide-html.test.mjs scripts/test/cardnews.test.mjs scripts/test/pdf-table-guide-html.test.mjs
 
       - name: Authored AI analysis regression checks
         run: node --test scripts/test/official-price-html.test.mjs scripts/test/review-cost.test.mjs scripts/test/api-pricing-locales-html.test.mjs
