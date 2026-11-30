@@ -7,6 +7,8 @@
 // 같은 날 두 번 올리지 않는다: --prev 의 JSON(econ-shorts 브랜치의 그날 파일)에 youtube.id 가 있으면 건너뛴다.
 //
 //   node scripts/upload-econ-short.mjs --json out/2026-11-23.json --video out/2026-11-23.mp4 [--prev keep/2026-11-23.json]
+// 2026-12-01: 「OIYO 테크픽」 채널도 이 스크립트로 올린다(tech-picks-shorts.yml). 태그는 meta.youtube.tags 가 있으면 그것을 쓴다.
+//   --require-channel 을 주면 YT_CHANNEL_ID 가 비어 있을 때 올리지 않는다(경제 속보 채널에 잘못 올라가는 것 방지).
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -19,7 +21,7 @@ export function videoResource(meta, privacy = "private") {
       description: meta.youtube.description.slice(0, 4900),
       categoryId: meta.youtube.categoryId || "25",
       defaultLanguage: "ko",
-      tags: ["경제뉴스", "경제속보", "공식발표", "금리", "환율", "Shorts"],
+      tags: meta.youtube.tags?.length ? [...meta.youtube.tags, "Shorts"].slice(0, 15) : ["경제뉴스", "경제속보", "공식발표", "금리", "환율", "Shorts"],
     },
     status: {
       privacyStatus: ["private", "unlisted", "public"].includes(privacy) ? privacy : "private",
@@ -55,6 +57,10 @@ async function main() {
       writeFileSync(jsonPath, JSON.stringify({ ...meta, youtubeUpload: prev.youtubeUpload }, null, 2) + "\n");
       return;
     }
+  }
+  if (process.argv.includes("--require-channel") && !env.YT_CHANNEL_ID) {
+    console.log("YT_CHANNEL_ID 가 없어 업로드를 건너뜁니다(--require-channel).");
+    return;
   }
   const meta = JSON.parse(readFileSync(jsonPath, "utf8"));
   const access = await token();

@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-01-superpowers",
+  "date": "2026-12-01",
+  "kind": "skill",
+  "repo": {
+    "fullName": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "nameKo": "슈퍼파워스",
+    "stars": 330728,
+    "license": "MIT",
+    "language": "Shell",
+    "checkedAt": "2026-11-30"
+  },
+  "hook": "코딩 전에 먼저 질문하는 클로드 코드",
+  "hookEm": "클로드 코드",
+  "oneLiner": "코딩 에이전트에 기획, 계획, 테스트, 리뷰 순서를 스킬로 심어 주는 오픈소스예요.",
+  "oneLinerSay": "개발 순서를 심어 주는 스킬 모음입니다.",
+  "steps": [
+    {
+      "title": "바로 안 짜고 먼저 묻는다",
+      "body": "무엇을 왜 만드는지 질문하고, 읽을 만한 길이로 끊어 설계를 보여 줘요.",
+      "say": "바로 코드를 짜지 않고, 무엇을 왜 만드는지 먼저 묻고 설계를 보여 줍니다."
+    },
+    {
+      "title": "2~5분짜리 작업으로 쪼갠다",
+      "body": "승인한 설계를 파일 경로와 검증 단계가 적힌 작은 작업 목록으로 바꿔요.",
+      "say": "승인하면 이에서 오 분짜리 작은 작업으로 쪼갠 계획을 씁니다."
+    },
+    {
+      "title": "테스트 먼저, 작업마다 리뷰",
+      "body": "실패하는 테스트부터 쓰고, 작업이 끝날 때마다 서브에이전트가 검토해요.",
+      "say": "실패하는 테스트부터 쓰고, 작업마다 서브에이전트가 검토합니다."
+    }
+  ],
+  "install": {
+    "label": "클로드 코드에서",
+    "cmd": "/plugin install superpowers@claude-plugins-official",
+    "also": "코덱스 · 커서 · 제미나이 CLI 등도 지원",
+    "say": "클로드 코드에서는 플러그인 설치 한 줄이면 됩니다. 코덱스와 커서도 지원해요."
+  },
+  "caveat": "절차가 많아 토큰이 생각보다 많이 들 수 있어요. 비용이 걱정되면 리뷰를 마지막에 한 번만 하는 방식을 고르세요.",
+  "sources": [
+    "https://github.com/obra/superpowers",
+    "https://blog.fsck.com/2025/10/09/superpowers/"
+  ]
+}
