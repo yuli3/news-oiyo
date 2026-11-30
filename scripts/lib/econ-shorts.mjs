@@ -233,10 +233,12 @@ export function speakKo(text) {
     .replace(/(\d{4})\s*년/g, (_, y) => `${sino(y)}년`)
     .replace(/(\d{1,2})\s*월/g, (_, m) => MONTHS[Number(m)] || `${sino(m)}월`)
     .replace(new RegExp(`(\\d+)\\s*(${NATIVE_COUNTERS})`, "g"), (_, n, c) => `${native(Number(n))} ${c}`)
+    .replace(/([A-Za-z가-힣])\+(?=\d)/g, "$1 플러스 ")
     .replace(/(\d+)\.(\d+)/g, (_, a, b) => decimal(a, b))
     .replace(/\d+/g, (n) => sino(n))
     .replace(/\b[A-Z]{2,6}s?\b/g, (w) => [...w.replace(/s$/, "")].map((c) => LETTERS[c] || c).join(""))
-    .replace(/[#*_()[\]{}<>|/\\]/g, " ")
+    .replace(/[)\]}]/g, "")
+    .replace(/[#*_([{<>|/\\]/g, " ")
     .replace(/\s+/g, " ")
     .replace(/\s+([.,?!])/g, "$1")
     .trim();
@@ -256,13 +258,14 @@ export function narration(cards, now = new Date(), tl = timeline(cards.length)) 
       const org = c.org.split(" · ")[0].replace(/\s*\([^)]*\)/g, "");
       return hangulShare(c.headline) >= 0.3 ? `${org}. ${c.headline}.` : `${org}의 새 발표입니다.`;
     }),
-    "원문은 설명란 링크에서 확인하세요. AI 음성입니다.",
+    "원문은 설명란에 있습니다. AI 음성입니다.",
   ];
   const lead = 0.35;
   return lines.map((text, i) => ({
     text: speakKo(text),
     shown: text,
     start: Math.round((tl.starts[i] + lead) * 100) / 100,
-    max: Math.round((tl.durs[i] - lead - tl.fade - 0.25) * 100) / 100,
+    // 마지막 장면은 다음 장면과 겹치지 않으므로 끝까지 쓴다(AI 음성 고지가 잘리지 않게).
+    max: Math.round((tl.durs[i] - lead - (i === lines.length - 1 ? 0.15 : tl.fade + 0.25)) * 100) / 100,
   }));
 }
