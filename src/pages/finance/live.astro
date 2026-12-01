@@ -30,7 +30,7 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
 <BaseLayout title="실시간 경제 뉴스 헤드라인" description="금리·환율·증시·부동산·크립토 경제 헤드라인을 1분마다 모아 보여 줘요. 한국은행·Fed·재정경제부 발표와 국내외 경제지 속보를 주제별로 걸러 볼 수 있어요." canonical="https://news.oiyo.net/finance/live/" crumbs={[{ label: "금융", href: "/finance/" }, { label: "실시간 헤드라인" }]}>
   <div class="wire-page">
   <h1>실시간 경제 헤드라인</h1>
-  <p class="lede">국내외 경제지와 중앙은행·정부 발표의 헤드라인을 1분마다 모아요. 미국 물가·고용, FOMC, 한은 금통위처럼 발표 시각이 정해진 공식 지표는 발표 직후 기관 문장 그대로 '속보(공식)'로 먼저 보여 줘요. 제목을 누르면 발행처 원문으로 가요.</p>
+  <p class="lede">국내외 경제지와 중앙은행·정부 발표의 헤드라인을 1분마다 모아요. 미국 물가·고용, FOMC, 한은 금통위처럼 발표 시각이 정해진 공식 지표는 발표 직후 기관 문장 그대로 '속보(공식)'로 먼저 보여 줘요. 영어 헤드라인은 한국어 한 줄을 먼저 보이고 원제를 아래에 남겨요. 제목을 누르면 발행처 원문으로 가요.</p>
 
   <div class="wire-bar" role="status" aria-live="polite">
     <span class="dot" id="wire-dot" aria-hidden="true"></span>
@@ -58,6 +58,13 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
     ))}
   </ol>
   <p class="empty" id="wire-empty" hidden>이 조건에 맞는 헤드라인이 아직 없어요.</p>
+
+  <section class="fj" aria-labelledby="fj-title">
+    <h2 id="fj-title">FinancialJuice 실시간 헤드라인</h2>
+    <p>해외 시장 속보를 초 단위로 보고 싶다면 FinancialJuice가 공식으로 내주는 위젯을 여기서 볼 수 있어요. 위젯 안의 글은 FinancialJuice가 직접 보여 주는 영어 원문이고, 오이요가 옮기거나 저장하지 않아요. 버튼을 누를 때만 FinancialJuice 스크립트를 불러와요.</p>
+    <button type="button" id="fj-load" class="wire-btn">FinancialJuice 위젯 열기</button>
+    <div id="financialjuice-news-widget-container" class="fj-box"></div>
+  </section>
 
   <details class="sources">
     <summary>어디서 모으나요</summary>
@@ -125,7 +132,9 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
       b.textContent = "주목";
       a.append(b);
     }
-    a.append(i.title);
+    // 2026-12-01: 한국어 한 줄이 있으면 그걸 제목으로 먼저 보이고 영어 원제는 아래 작게 둔다(titleKo 규칙과 같게).
+    a.append(i.titleKo ?? i.title);
+    if (i.titleKo) a.lang = "ko";
     const meta = document.createElement("span");
     meta.className = "meta";
     meta.append(i.sourceName);
@@ -134,13 +143,13 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
       em.textContent = TAG_LABELS[t as WireTag] ?? t;
       meta.append(em);
     }
-    // 영어 원제 아래 한국어 한 줄(있을 때만). 원제·링크가 정본이고 한 줄은 읽기 보조다.
+    // 한국어 한 줄은 자동 번역 보조라 원제(정본)를 아래에 같이 남긴다.
     if (i.titleKo) {
-      const ko = document.createElement("span");
-      ko.className = "ko";
-      ko.lang = "ko";
-      ko.textContent = i.titleKo;
-      body.append(a, ko, meta);
+      const en = document.createElement("span");
+      en.className = "en";
+      en.lang = "en";
+      en.textContent = i.title;
+      body.append(a, en, meta);
     } else body.append(a, meta);
     li.append(time, body);
     return li;
@@ -219,8 +228,6 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
       if (listen.getAttribute("aria-pressed") === "true") { stopSpeak(); return; }
       const rows = (Array.from(list?.children ?? []) as HTMLElement[]).filter((li) => !li.hidden).slice(0, 10);
       const lines = rows.map((li) => {
-        const ko = li.querySelector(".ko")?.textContent?.trim();
-        if (ko) return ko;
         const a = li.querySelector("a");
         const flag = a?.querySelector(".flag")?.textContent ?? "";
         return (a?.textContent ?? "").replace(flag, "").trim();
@@ -245,6 +252,32 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
     });
     window.addEventListener("pagehide", () => speechSynthesis.cancel());
   }
+
+  // FinancialJuice 공식 위젯(widgets/get-widget.aspx 의 Headlines 임베드 코드). 약관상 그쪽 글을 우리 서버로 모으면 안 돼서
+  // 수집하지 않고, 누른 사람의 브라우저에서 FinancialJuice 가 직접 그리게 한다. 누르기 전에는 외부 스크립트를 받지 않는다.
+  const fjBtn = document.getElementById("fj-load") as HTMLButtonElement | null;
+  fjBtn?.addEventListener("click", () => {
+    fjBtn.disabled = true;
+    fjBtn.textContent = "불러오는 중…";
+    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    const js = document.createElement("script");
+    js.id = "FJ-Widgets";
+    js.src = `https://feed.financialjuice.com/widgets/widgets.js?r=${Math.floor(Math.random() * 10000)}`;
+    js.onload = () => {
+      const fj = (window as unknown as { FJWidgets?: { createWidget: new (o: Record<string, string>) => unknown } }).FJWidgets;
+      if (!fj) { fjBtn.textContent = "위젯을 불러오지 못했어요"; return; }
+      const box = document.getElementById("financialjuice-news-widget-container");
+      const width = Math.max(280, Math.min(720, box?.clientWidth ?? 500));
+      new fj.createWidget({
+        container: "financialjuice-news-widget-container", mode: dark ? "Dark" : "Light", widgetType: "NEWS",
+        width: `${width}px`, height: "600px", backColor: dark ? "1e222d" : "ffffff", fontColor: dark ? "b2b5be" : "222222",
+      });
+      fjBtn.hidden = true;
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "fj_widget_open");
+    };
+    js.onerror = () => { fjBtn.disabled = false; fjBtn.textContent = "다시 시도"; };
+    document.head.append(js);
+  });
 
   applyFilter();
   void refresh();
@@ -277,11 +310,15 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
   @keyframes wire-flash{from{background:var(--accent-soft)}to{background:transparent}}
   @media (prefers-reduced-motion:reduce){.wire-page .row.fresh{animation:none;background:var(--accent-soft)}}
   .wire-page .flag{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;background:var(--accent);color:var(--card);font-size:12px;vertical-align:2px}
-  .wire-page .ko{display:block;margin-top:2px;color:var(--muted);font-size:14px;line-height:1.45}
+  .wire-page .en{display:block;margin-top:2px;color:var(--muted);font-size:13px;line-height:1.45}
   .wire-page .flag.flash{background:var(--ink)}
   .wire-page .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;color:var(--muted);font-size:13px}
   .wire-page .meta em{font-style:normal;padding:0 6px;border:1px solid var(--border);border-radius:4px}
   .wire-page .empty{color:var(--muted)}
+  .wire-page .fj{margin-top:28px;padding-top:8px;border-top:1px solid var(--border)}
+  .wire-page .fj h2{font-size:18px;margin:12px 0 6px}
+  .wire-page .fj p{font-size:14px;color:var(--muted);margin:0 0 10px}
+  .wire-page .fj-box{max-width:100%;overflow:hidden}
   .wire-page .sources{margin-top:24px;font-size:14px;color:var(--muted)}
   .wire-page .sources summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
   .wire-page .sources li[data-state="down"]{text-decoration:line-through}

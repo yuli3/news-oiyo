@@ -2,6 +2,7 @@
 import data from "../data/news.json";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import MarketBrief from "../components/MarketBrief.astro";
+import LiveWireMini from "../components/LiveWireMini.astro";
 import TopicFeed from "../components/TopicFeed.astro";
 import ShowcaseWeeklyCard from "../components/ShowcaseWeeklyCard.astro";
 import { flattenFeed,visibleItems,type Day } from "../lib/feed";
@@ -40,6 +41,7 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
     <div class="desk-head"><h2><a href="/finance/">금융 뉴스</a></h2><a class="desk-all" href="/finance/">금융 섹션 전체 →</a></div>
     <p class="desk-intro">시장 브리핑과 금리·환율·기업 소식을 살펴봐요. 투자 권유는 아니에요.</p>
     <p class="live-link"><a href="/finance/live/"><i class="live" aria-hidden="true"></i>실시간 경제 헤드라인</a></p>
+    <LiveWireMini />
     <TopicFeed items={finance.slice(0,10)} label="최근 금융 뉴스" />
     <a class="more" href="/finance/">금융 뉴스·시장 브리핑 더 보기</a>
     <MarketBrief market={data.market??null} updated={marketUpdated} />
