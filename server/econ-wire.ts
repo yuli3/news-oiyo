@@ -29,6 +29,13 @@ export const WIRE_SOURCES: readonly WireSource[] = [
   { id: "sec", name: "U.S. SEC", url: "https://www.sec.gov/news/pressreleases.rss", primary: true, region: "US", maxAgeHours: 48 },
   { id: "cnbc-finance", name: "CNBC", url: "https://www.cnbc.com/id/10000664/device/rss/rss.html", region: "US", maxAgeHours: 24 },
   { id: "coindesk", name: "CoinDesk", url: "https://www.coindesk.com/arc/outboundfeeds/rss/", region: "GLOBAL", maxAgeHours: 24 },
+  // 2026-12-01 CHOSEUN "financial juice 나 기타 소스로 실시간 뉴스". FinancialJuice 는 약관(tos.aspx)이 서버 수집·재표시를
+  // 서면 허락 없이 금지해서 와이어에 넣지 않는다 — 공식 위젯만 /finance/live/ 에서 누를 때 띄운다.
+  // 대신 발행처가 RSS 로 내놓는 실시간 경제 속보를 더한다(제목·링크만). 연합인포맥스는 국내 금융 전문 실시간 통신.
+  { id: "einfomax", name: "연합인포맥스", url: "https://news.einfomax.co.kr/rss/allArticle.xml", region: "KR", maxAgeHours: 12 },
+  { id: "hankyung-international", name: "한국경제 국제", url: "https://www.hankyung.com/feed/international", region: "GLOBAL", maxAgeHours: 24 },
+  { id: "cnbc-top", name: "CNBC 주요 뉴스", url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", region: "US", maxAgeHours: 24 },
+  { id: "cnbc-economy", name: "CNBC 경제", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", region: "US", maxAgeHours: 36 },
   // 2026-11-21 FinancialJuice 근사: 1차 기관 발표를 직접 읽는다(1~2분 지연 = 엣지 캐시 60초 + 발행처 RSS 반영 시간).
   // 2026-11-21 Mac mini curl(OIYO UA)로 항목·최신 시각을 확인한 것만 넣었다. 제외: 금융위원회(RSS "서비스 점검 중"),
   // US Treasury(피드 주소 응답 없음, 구독은 이메일), IMF(뉴스 RSS 404, 이메일 구독만), EIA 주간 석유(RSS 가 2025-10 에서 멈춤).
@@ -179,6 +186,9 @@ export function hashId(s: string): string {
 export interface FeedResult { source: WireSource; xml: string | null }
 
 /** 피드 결과들을 하나의 와이어로 합친다. 최신순, URL·제목 중복 제거, 나이 제한, 최대 limit 건. */
+// 한 피드가 와이어를 다 차지하지 않게(2026-12-01 한경 부동산 하나가 120건 중 38건이었다) 피드당 최대 건수.
+export const PER_SOURCE_MAX = 25;
+
 export function buildWire(results: readonly FeedResult[], now = new Date(), limit = 120): Wire {
   const seenUrl = new Set<string>();
   const seenTitle = new Set<string>();
@@ -192,6 +202,7 @@ export function buildWire(results: readonly FeedResult[], now = new Date(), limi
         const age = now.getTime() - Date.parse(h.publishedAt);
         if (age > source.maxAgeHours * 3_600_000) continue;
       }
+      if (count >= PER_SOURCE_MAX) break;
       if (NOISE.test(h.title)) continue;
       const nt = normTitle(h.title);
       if (seenUrl.has(h.url) || (nt && seenTitle.has(nt))) continue;

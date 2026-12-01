@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { applyFlash, applyKoLines, buildWire, classify, collectWire, filterWire, normTitle, parseFeed, WIRE_SOURCES, type WireSource } from "../server/econ-wire.ts";
+import { applyFlash, applyKoLines, buildWire, classify, collectWire, filterWire, normTitle, parseFeed, PER_SOURCE_MAX, WIRE_SOURCES, type WireSource } from "../server/econ-wire.ts";
 import { handleRpc } from "../server/news-mcp.ts";
 
 const NOW = new Date("2026-11-14T07:00:00Z");
@@ -68,8 +68,18 @@ test("collectWire: 피드 하나가 던져도 나머지는 나간다, filterWire
   assert.equal(filterWire(wire.items, { limit: 1 }).length, 1);
 });
 
-test("WIRE_SOURCES: https 만, id 중복 없음", () => {
+test("buildWire: 한 피드는 최대 PER_SOURCE_MAX 건(다른 피드가 밀려나지 않게)", () => {
+  const many = rss(Array.from({ length: 40 }, (_, n) => [`부동산 소식 ${n}호`, `https://big.example/${n}`, "2026-11-14T06:30:00Z"] as [string, string, string]));
+  const one = rss([["코스피 마감", "https://small.example/1", "2026-11-14T05:00:00Z"]]);
+  const wire = buildWire([{ source: src("big"), xml: many }, { source: src("small"), xml: one }], NOW);
+  assert.equal(wire.items.filter((i) => i.source === "big").length, PER_SOURCE_MAX);
+  assert.equal(wire.sources[0].count, PER_SOURCE_MAX);
+  assert.equal(wire.items.filter((i) => i.source === "small").length, 1);
+});
+
+test("WIRE_SOURCES: https 만, id 중복 없음, FinancialJuice 는 수집하지 않음(약관)", () => {
   assert.ok(WIRE_SOURCES.every((s) => s.url.startsWith("https://")));
+  assert.ok(WIRE_SOURCES.every((s) => !/financialjuice/i.test(s.url)));
   assert.equal(new Set(WIRE_SOURCES.map((s) => s.id)).size, WIRE_SOURCES.length);
 });
 

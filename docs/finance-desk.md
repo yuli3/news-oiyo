@@ -50,3 +50,14 @@ FinancialJuice·오선식 "실시간에 가까운" 와이어. `/finance/live/` �
 - **가공은 규칙으로:** `server/econ-wire.ts`의 `classify()`가 제목으로 주제(금리·채권/환율/증시/크립토/부동산/원자재/지표/정책/실적)와 '주목'(속보·기준금리·FOMC·급락 등, 또는 중앙은행·정부의 금리·지표·환율 발표)을 붙여요. 같은 사건의 중복 송고는 제목 정규화로 묶어요.
 - **피드:** 위 금융 데스크 9개 + 연합뉴스 경제·마켓+(와이어 전용). 2026-11-14 미리보기 배포에서 10곳 응답, 재정경제부만 Cloudflare 엣지에서 응답 없음(국외 IP 차단 추정). 게시판·인사·표·생활 꼭지는 `NOISE`로 뺀다. 하나가 실패해도 나머지는 나가고 `sources[].ok`와 화면 하단에 표시돼요. 피드 추가는 `WIRE_SOURCES`에 https 주소만.
 - 테스트: `tests/econ-wire.test.ts`(`npm test`).
+
+## 실시간 소스 보강 (2026-12-01)
+
+세운 요청: "financial juice나 기타 소스를 통해서 실시간 뉴스가 필요".
+
+- **FinancialJuice는 수집하지 않아요.** 공개 RSS(`feed.ashx?xy=rss`)가 있지만 약관(financialjuice.com/tos.aspx)이 개인 용도 외의 수집·집계·재표시를 서면 허락 없이 금지해요. 대신 FinancialJuice가 공식으로 내주는 Headlines 위젯(widgets/get-widget.aspx)을 `/finance/live/`에서 **누를 때만** 불러와요. 글은 FinancialJuice가 방문자 브라우저에 직접 그리고, 우리는 옮기거나 저장·번역하지 않아요. `tests/econ-wire.test.ts`가 와이어에 financialjuice 주소가 들어오지 않게 막아요.
+- **추가 피드(제목·링크만):** 연합인포맥스 전체기사, 한국경제 국제, CNBC 주요 뉴스, CNBC 경제.
+- **피드당 최대 25건**(`PER_SOURCE_MAX`). 한경 부동산 하나가 120건 중 38건을 차지하던 것 때문.
+- **한국어 제목 먼저.** 와이어 행과 첫 화면은 `titleKo`(Hermes `oiyo-wire-ko`가 KV에 넣는 한 줄)를 제목으로 보이고 영어 원제를 아래에 작게 남겨요.
+- **첫 화면 금융 탭**에 실시간 헤드라인 6건(`src/components/LiveWireMini.astro`). 금융 탭이 열려 있고 브라우저 탭이 보일 때만 1분마다 `/api/wire?limit=40`을 받아요.
+- 유료 키나 계정이 필요한 실시간 소스(FinancialJuice 라이선스, 뉴스 API 유료 플랜)는 쓰지 않았어요.
