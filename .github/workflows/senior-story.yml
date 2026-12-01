@@ -1,0 +1,132 @@
+name: Senior story (사연먼저읽을게요)
+
+# 2026-12-01: 어르신용 사연 낭독 채널 「사연먼저읽을게요」에 긴 영상을 주 2편 올린다.
+# 대본·화면·낭독 스크립트: story/ (원본 기획: oiyo-company-brain projects/content-business/senior-story-channel).
+# 한 번에 한 편: story/uploads.json 순서대로, senior-story-log 브랜치 uploaded.json 에 없는 첫 편을
+# Supertonic 3 로 읽고(story/render/narrate.py), 문장마다 화면을 찍어(story/render/frames.mjs) mp4 로 합친 뒤
+# scripts/upload-econ-short.mjs 로 비공개 업로드한다.
+# 비밀값: YT_CLIENT_ID·YT_CLIENT_SECRET(경제 속보와 같은 OAuth 앱) + YT_STORY_REFRESH_TOKEN(이 채널로 허용한 토큰).
+# 채널 확인: 토큰 채널 이름이 「사연먼저읽을게요」가 아니면 올리지 않는다(YT_CHANNEL_TITLE). 변수 YT_STORY_CHANNEL_ID 를 넣으면 ID 로도 확인.
+# 변수 YT_STORY_PRIVACY(기본 private).
+# 설정 안내: docs/senior-story-youtube.md. 토큰이 없으면 렌더 없이 끝난다(dry_run 은 예외).
+
+on:
+  schedule:
+    - cron: "0 10 * * 2,5" # 화·금 19:00 KST
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "특정 편만 (예: ep003). 비우면 다음 편"
+        type: string
+        default: ""
+      dry_run:
+        description: "업로드 없이 영상만 아티팩트로"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: senior-story
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Ready to upload?
+        id: ready
+        env:
+          TOKEN: ${{ secrets.YT_STORY_REFRESH_TOKEN }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ] || [ -n "$TOKEN" ]; then echo "go=true" >> "$GITHUB_OUTPUT"
+          else echo "YT_STORY_REFRESH_TOKEN 이 없어 건너뜁니다(설정: docs/senior-story-youtube.md)."; echo "go=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v7
+        if: steps.ready.outputs.go == 'true'
+      - uses: actions/setup-node@v6
+        if: steps.ready.outputs.go == 'true'
+        with:
+          node-version: "22"
+      - name: Load upload log
+        if: steps.ready.outputs.go == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/log"
+          if git fetch --depth=1 origin senior-story-log 2>/dev/null; then
+            git --work-tree="$RUNNER_TEMP/log" checkout FETCH_HEAD -- . 2>/dev/null || true
+          fi
+          [ -f "$RUNNER_TEMP/log/uploaded.json" ] || echo '{}' > "$RUNNER_TEMP/log/uploaded.json"
+      - name: Pick episode
+        id: pick
+        if: steps.ready.outputs.go == 'true'
+        run: node story/next.mjs --log "$RUNNER_TEMP/log/uploaded.json" --out "$RUNNER_TEMP/meta.json" --episode "${{ inputs.episode }}"
+      - name: Tools (Korean font, Supertonic, Playwright Chromium)
+        if: steps.ready.outputs.go == 'true' && steps.pick.outputs.skip != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk ffmpeg >/dev/null
+          python3 -m pip install --quiet numpy soundfile supertonic==1.3.1
+          npm i --no-save --prefix "$RUNNER_TEMP/pw" playwright@1.63.0 >/dev/null
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium >/dev/null
+      - name: Cache Supertonic model
+        if: steps.ready.outputs.go == 'true' && steps.pick.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/supertonic3
+          key: supertonic3-1.3.1
+      - name: Render
+        if: steps.ready.outputs.go == 'true' && steps.pick.outputs.skip != 'true'
+        env:
+          SUPERTONIC_AUTO_DOWNLOAD: "1"
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+          ID: ${{ steps.pick.outputs.id }}
+          SCRIPT: ${{ steps.pick.outputs.script }}
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/out/$ID"
+          python3 story/render/narrate.py "$SCRIPT" --out "$OUT"
+          cp story/render/frames.mjs "$RUNNER_TEMP/pw/frames.mjs"
+          node "$RUNNER_TEMP/pw/frames.mjs" "$OUT"
+          cd "$OUT"
+          ffmpeg -loglevel error -y -f concat -safe 0 -i frames.txt -i narration.wav \
+            -vf "fps=2,format=yuv420p" -c:v libx264 -tune stillimage -c:a aac -b:a 160k -shortest "$ID.mp4"
+          ls -la "$ID.mp4" thumbnail.png
+      - name: Dry run artifact
+        if: inputs.dry_run && steps.pick.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: senior-story-${{ steps.pick.outputs.id }}
+          path: |
+            ${{ runner.temp }}/out/${{ steps.pick.outputs.id }}/${{ steps.pick.outputs.id }}.mp4
+            ${{ runner.temp }}/out/${{ steps.pick.outputs.id }}/thumbnail.png
+      - name: Upload to YouTube
+        if: ${{ !inputs.dry_run && steps.ready.outputs.go == 'true' && steps.pick.outputs.skip != 'true' }}
+        env:
+          ID: ${{ steps.pick.outputs.id }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_STORY_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_STORY_PRIVACY }}
+          YT_CHANNEL_ID: ${{ vars.YT_STORY_CHANNEL_ID }}
+          YT_CHANNEL_TITLE: 사연먼저읽을게요
+        run: |
+          OUT="$RUNNER_TEMP/out/$ID"
+          node scripts/upload-econ-short.mjs --require-channel --json "$RUNNER_TEMP/meta.json" --video "$OUT/$ID.mp4" --thumb "$OUT/thumbnail.png"
+      - name: Record upload (senior-story-log branch)
+        if: ${{ !inputs.dry_run && steps.ready.outputs.go == 'true' && steps.pick.outputs.skip != 'true' }}
+        env:
+          ID: ${{ steps.pick.outputs.id }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/log"
+          node -e 'const fs=require("fs");const m=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/meta.json","utf8"));if(!m.youtubeUpload?.id)process.exit(0);const l=JSON.parse(fs.readFileSync("uploaded.json","utf8"));l[process.env.ID]={...m.youtubeUpload,title:m.youtube.title};fs.writeFileSync("uploaded.json",JSON.stringify(l,null,2)+"\n")'
+          rm -rf .git
+          git init -q -b senior-story-log .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add uploaded.json
+          git commit -qm "senior story: $ID"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" senior-story-log
+          cat uploaded.json
