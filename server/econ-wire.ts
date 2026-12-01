@@ -131,7 +131,8 @@ function tagText(block: string, tag: string): string {
 }
 
 function cleanTitle(s: string): string {
-  return decodeEntities(s.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, 240);
+  // 연합인포맥스처럼 엔티티를 두 번 감싸 보내는 피드(&amp;quot;)가 있어 한 번 더 푼다. 화면은 textContent 로만 넣는다.
+  return decodeEntities(decodeEntities(s.replace(/<[^>]+>/g, " "))).replace(/\s+/g, " ").trim().slice(0, 240);
 }
 
 function toIso(s: string): string | null {

@@ -15,6 +15,7 @@ test("parseFeed: RSS·Atom, 엔티티, http→https, 링크 없는 항목 버림
   assert.equal(items.length, 1);
   assert.equal(items[0].title, "코스피 2% 급등 & 환율 하락");
   assert.equal(items[0].url, "https://a.example/1");
+  assert.equal(parseFeed(`<rss><item><title>톰 리 &amp;quot;S&amp;amp;P500 8,900&amp;quot;</title><link>https://b.example/1</link></item></rss>`)[0].title, '톰 리 "S&P500 8,900"');
   assert.equal(items[0].publishedAt, "2026-11-13T21:00:00.000Z");
   const atom = parseFeed(`<feed><entry><title>Fed holds rates</title><link href="https://fed.example/x"/><updated>2026-11-14T05:00:00Z</updated></entry></feed>`);
   assert.deepEqual(atom, [{ title: "Fed holds rates", url: "https://fed.example/x", publishedAt: "2026-11-14T05:00:00.000Z" }]);
