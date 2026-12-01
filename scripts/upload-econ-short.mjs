@@ -10,7 +10,7 @@
 // 2026-12-01: 「OIYO 테크픽」 채널도 이 스크립트로 올린다(tech-picks-shorts.yml). 태그는 meta.youtube.tags 가 있으면 그것을 쓴다.
 //   --require-channel 을 주면 YT_CHANNEL_ID 가 비어 있을 때 올리지 않는다(경제 속보 채널에 잘못 올라가는 것 방지).
 // 2026-12-01: 「사연먼저읽을게요」 긴 영상도 이 스크립트로 올린다(senior-story.yml). meta.youtube.shorts === false 면 "Shorts" 태그를 붙이지 않고,
-//   YT_CHANNEL_TITLE 을 주면 토큰 채널 이름(공백 무시)이 다를 때 올리지 않는다(채널 ID 를 아직 모를 때의 안전장치).
+//   YT_CHANNEL_TITLE(| 로 여러 개)을 주면 토큰 채널 이름(공백 무시)이 모두와 다를 때 올리지 않는다(채널 ID 를 아직 모를 때의 안전장치).
 //   --thumb <png> 를 주면 올린 뒤 썸네일을 바꾼다(채널 전화번호 인증 전이면 실패하지만 업로드는 그대로 둔다).
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 
@@ -76,7 +76,8 @@ async function main() {
   if (!channel) throw new Error(`채널을 찾지 못했습니다: ${JSON.stringify(ch.error || ch).slice(0, 300)}`);
   console.log(`채널: ${channel.snippet.title} (${channel.id})`);
   const norm = (t) => String(t || "").replace(/\s+/g, "");
-  if (env.YT_CHANNEL_TITLE && norm(env.YT_CHANNEL_TITLE) !== norm(channel.snippet.title)) {
+  // 여러 이름을 | 로 나눠 허용한다(채널 이름을 바꿔도 멈추지 않게).
+  if (env.YT_CHANNEL_TITLE && !env.YT_CHANNEL_TITLE.split("|").map(norm).includes(norm(channel.snippet.title))) {
     throw new Error(`토큰 채널 이름(${channel.snippet.title})이 YT_CHANNEL_TITLE(${env.YT_CHANNEL_TITLE})과 다릅니다. 올리지 않습니다.`);
   }
   if (env.YT_CHANNEL_ID && env.YT_CHANNEL_ID !== channel.id) throw new Error(`토큰 채널(${channel.id})이 YT_CHANNEL_ID(${env.YT_CHANNEL_ID})와 다릅니다. 올리지 않습니다.`);
