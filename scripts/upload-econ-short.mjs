@@ -9,6 +9,9 @@
 //   node scripts/upload-econ-short.mjs --json out/2026-11-23.json --video out/2026-11-23.mp4 [--prev keep/2026-11-23.json]
 // 2026-12-01: 「OIYO 테크픽」 채널도 이 스크립트로 올린다(tech-picks-shorts.yml). 태그는 meta.youtube.tags 가 있으면 그것을 쓴다.
 //   --require-channel 을 주면 YT_CHANNEL_ID 가 비어 있을 때 올리지 않는다(경제 속보 채널에 잘못 올라가는 것 방지).
+// 2026-12-01: 「사연먼저읽을게요」 긴 영상도 이 스크립트로 올린다(senior-story.yml). meta.youtube.shorts === false 면 "Shorts" 태그를 붙이지 않고,
+//   YT_CHANNEL_TITLE 을 주면 토큰 채널 이름(공백 무시)이 다를 때 올리지 않는다(채널 ID 를 아직 모를 때의 안전장치).
+//   --thumb <png> 를 주면 올린 뒤 썸네일을 바꾼다(채널 전화번호 인증 전이면 실패하지만 업로드는 그대로 둔다).
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -21,7 +24,9 @@ export function videoResource(meta, privacy = "private") {
       description: meta.youtube.description.slice(0, 4900),
       categoryId: meta.youtube.categoryId || "25",
       defaultLanguage: "ko",
-      tags: meta.youtube.tags?.length ? [...meta.youtube.tags, "Shorts"].slice(0, 15) : ["경제뉴스", "경제속보", "공식발표", "금리", "환율", "Shorts"],
+      tags: meta.youtube.tags?.length
+        ? [...meta.youtube.tags, ...(meta.youtube.shorts === false ? [] : ["Shorts"])].slice(0, 15)
+        : ["경제뉴스", "경제속보", "공식발표", "금리", "환율", "Shorts"],
     },
     status: {
       privacyStatus: ["private", "unlisted", "public"].includes(privacy) ? privacy : "private",
@@ -58,8 +63,8 @@ async function main() {
       return;
     }
   }
-  if (process.argv.includes("--require-channel") && !env.YT_CHANNEL_ID) {
-    console.log("YT_CHANNEL_ID 가 없어 업로드를 건너뜁니다(--require-channel).");
+  if (process.argv.includes("--require-channel") && !env.YT_CHANNEL_ID && !env.YT_CHANNEL_TITLE) {
+    console.log("YT_CHANNEL_ID·YT_CHANNEL_TITLE 이 없어 업로드를 건너뜁니다(--require-channel).");
     return;
   }
   const meta = JSON.parse(readFileSync(jsonPath, "utf8"));
@@ -70,6 +75,10 @@ async function main() {
   const channel = ch.items?.[0];
   if (!channel) throw new Error(`채널을 찾지 못했습니다: ${JSON.stringify(ch.error || ch).slice(0, 300)}`);
   console.log(`채널: ${channel.snippet.title} (${channel.id})`);
+  const norm = (t) => String(t || "").replace(/\s+/g, "");
+  if (env.YT_CHANNEL_TITLE && norm(env.YT_CHANNEL_TITLE) !== norm(channel.snippet.title)) {
+    throw new Error(`토큰 채널 이름(${channel.snippet.title})이 YT_CHANNEL_TITLE(${env.YT_CHANNEL_TITLE})과 다릅니다. 올리지 않습니다.`);
+  }
   if (env.YT_CHANNEL_ID && env.YT_CHANNEL_ID !== channel.id) throw new Error(`토큰 채널(${channel.id})이 YT_CHANNEL_ID(${env.YT_CHANNEL_ID})와 다릅니다. 올리지 않습니다.`);
 
   const size = statSync(videoPath).size;
@@ -83,6 +92,13 @@ async function main() {
   const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(size) }, body: readFileSync(videoPath) });
   const video = await put.json();
   if (!put.ok || !video.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(video).slice(0, 400)}`);
+  const thumbPath = arg("--thumb");
+  if (thumbPath && existsSync(thumbPath)) {
+    const t = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${video.id}&uploadType=media`, {
+      method: "POST", headers: { ...auth, "Content-Type": "image/png" }, body: readFileSync(thumbPath),
+    });
+    console.log(t.ok ? "썸네일 설정 완료" : `썸네일 설정 실패(업로드는 유지) ${t.status} ${(await t.text()).slice(0, 200)}`);
+  }
   const result = { id: video.id, url: `https://youtu.be/${video.id}`, channelId: channel.id, privacy: video.status?.privacyStatus, uploadedAt: new Date().toISOString() };
   writeFileSync(jsonPath, JSON.stringify({ ...meta, youtubeUpload: result }, null, 2) + "\n");
   console.log(`업로드 완료: ${result.url} (${result.privacy})`);
