@@ -1,0 +1,30 @@
+{
+  "week": "2026-W49",
+  "url": "https://news.oiyo.net/ai/wow/2026-W49/",
+  "youtube": {
+    "title": "이번 주 AI로 만든 놀라운 것 7선 (11월 23~29일) #shorts",
+    "description": "11월 23~29일 사람들이 AI로 처음 해 본 일 7가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.\n\n1. 내가 AI의 하위 에이전트가 되는 게임 「Worker 755」\n   만든 사람: gulivan(GitHub) · Hacker News Show HN\n   원문: https://github.com/gulivan/worker755\n2. 설명서도 없는 9달러 MP3 플레이어에 Rockbox 펌웨어 이식\n   만든 사람: jayd.ml(Blog) · GeekNews 소개\n   원문: https://jayd.ml/2026/11/14/rockbox-on-yp3.html\n3. AI 65종에게 같은 질문 → 인생 책 추천 100번 중 73번이 같은 책\n   만든 사람: a90.com(Blog) · GeekNews 소개\n   원문: https://a90.com/experiments/same-advice\n4. AI 모델 507개가 그린 '자전거 타는 펠리컨' 그림 도감\n   만든 사람: Folkbench(GitHub) · GeekNews Show GN\n   원문: https://github.com/Folkbench/pelican-database\n5. 가설을 세우고 검증하는 AI 스킬로 알고리즘 8.9배 가속\n   만든 사람: chszlab(GitHub) · Hacker News Show HN\n   원문: https://chszlab.github.io/AgenticAlgorithmEngineering\n6. 광주 서구 공무원 동아리가 직접 만든 AI 서비스 15종\n   만든 사람: 광주 서구청(Blog) · AI타임스 기사\n   원문: https://www.aitimes.com/news/articleView.html?idxno=217694\n7. AI 덕분에 다시 즐거워진 홈서버: 일주일 걸릴 일을 반나절에\n   만든 사람: janlukas.blog(Blog) · Hacker News\n   원문: https://janlukas.blog/posts/ai-self-hosting\n\n전체 9선과 자세한 설명: https://news.oiyo.net/ai/wow/2026-W49/\n조회수·비용·시간은 게시자 주장이에요.\n\n나레이션: AI 음성(Supertonic)\n\n#AI #클로드코드 #바이브코딩 #AI활용",
+    "tags": [
+      "AI",
+      "클로드코드",
+      "바이브코딩",
+      "AI활용",
+      "Claude Code"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "이번 주 AI로 만든 놀라운 것 7선 (11월 23~29일)\n\n1. 내가 AI의 하위 에이전트가 되는 게임 「Worker 755」 — gulivan(GitHub)\n2. 설명서도 없는 9달러 MP3 플레이어에 Rockbox 펌웨어 이식 — jayd.ml(Blog)\n3. AI 65종에게 같은 질문 → 인생 책 추천 100번 중 73번이 같은 책 — a90.com(Blog)\n4. AI 모델 507개가 그린 '자전거 타는 펠리컨' 그림 도감 — Folkbench(GitHub)\n5. 가설을 세우고 검증하는 AI 스킬로 알고리즘 8.9배 가속 — chszlab(GitHub)\n6. 광주 서구 공무원 동아리가 직접 만든 AI 서비스 15종 — 광주 서구청(Blog)\n7. AI 덕분에 다시 즐거워진 홈서버: 일주일 걸릴 일을 반나절에 — janlukas.blog(Blog)\n\n원문 링크 전부: news.oiyo.net/ai/wow/2026-W49\n#AI #클로드코드 #바이브코딩 #AI활용 #개발자"
+  },
+  "x": {
+    "text": "이번 주 AI로 만든 놀라운 것 9선 (11월 23~29일)\n\n· 내가 AI의 하위 에이전트가 되는 게임 「Worker 755」 (gulivan(GitHub))\n· 설명서도 없는 9달러 MP3 플레이어에 Rockbox 펌웨어 이식 (jayd.ml(Blog))\n\n만든 사람·원문 링크 전부 👇\nhttps://news.oiyo.net/ai/wow/2026-W49/"
+  },
+  "length": 57.7,
+  "video": "2026-W49.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "F1"
+  },
+  "videoUrl": "https://raw.githubusercontent.com/yuli3/news-oiyo/ai-wow-shorts/2026-W49.mp4"
+}
