@@ -68,7 +68,7 @@ jobs:
           name: tech-pick-short
           path: ${{ runner.temp }}/out/
       # 2026-12-01 세운 결정: 새 채널 「OIYO 테크픽」에 직접 업로드(무료). 경제 속보와 같은 OAuth 앱, 채널만 다른 갱신 토큰.
-      # 비밀값 YT_TECH_REFRESH_TOKEN 과 변수 YT_TECH_CHANNEL_ID 가 둘 다 있어야 올린다. 공개 범위는 변수 YT_TECH_PRIVACY(기본 private).
+      # 비밀값 YT_TECH_REFRESH_TOKEN 이 있고 토큰 채널 이름이 「OIYO 테크픽」이면 올린다(변수 YT_TECH_CHANNEL_ID 는 선택). 공개 범위는 변수 YT_TECH_PRIVACY(기본 private).
       - name: Upload to YouTube (OIYO 테크픽)
         id: upload
         if: ${{ !inputs.dry_run }}
@@ -79,6 +79,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_TECH_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_TECH_PRIVACY }}
           YT_CHANNEL_ID: ${{ vars.YT_TECH_CHANNEL_ID }}
+          # 채널 ID 변수가 없어도 토큰 채널 이름이 「OIYO 테크픽」일 때만 올린다(다른 채널 오업로드 방지).
+          YT_CHANNEL_TITLE: OIYO 테크픽|OIYO테크픽
         run: |
           set -euo pipefail
           PREV="$RUNNER_TEMP/prev.json"

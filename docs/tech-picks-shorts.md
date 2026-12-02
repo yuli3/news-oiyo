@@ -35,8 +35,8 @@ src/data/tech-picks/<id>.json  (main 에 머지)
 ## 게시
 
 - 12-01 세운 결정: 새 유튜브 채널 「OIYO 테크픽」에 **직접 업로드(무료)**. 경제 속보와 같은 OAuth 앱(`YT_CLIENT_ID`·`YT_CLIENT_SECRET`)을
-  쓰고, 새 채널로 로그인해 받은 갱신 토큰만 비밀값 `YT_TECH_REFRESH_TOKEN`, 채널 ID는 변수 `YT_TECH_CHANNEL_ID`. 둘 중 하나라도
-  없으면 업로드를 건너뛴다(`--require-channel`). 토큰 받는 법은 `docs/econ-shorts-youtube.md`와 같다(OAuth Playground, 계정만 새 채널).
+  쓰고, 새 채널로 로그인해 받은 갱신 토큰만 비밀값 `YT_TECH_REFRESH_TOKEN`, 채널은 토큰 채널 이름이 「OIYO 테크픽」인지로
+  확인한다(변수 `YT_TECH_CHANNEL_ID`는 선택). 이름이 다르면 올리지 않는다. 토큰 받는 법은 `docs/econ-shorts-youtube.md`와 같다(OAuth Playground, 계정만 새 채널).
 - 구글 API 심사 전에는 비공개로 올라간다. 통과하면 변수 `YT_TECH_PRIVACY=public`. 인스타그램은 나중에 붙인다.
 - 첫 공개 게시는 세운님 확인 뒤. 이후 하루 1편.
 - 화면은 OIYO 글자 카드만. 남의 영상·이미지·인터뷰 클립은 쓰지 않는다(`media` 칸 금지).
