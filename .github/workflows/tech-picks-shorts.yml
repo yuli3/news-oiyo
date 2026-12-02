@@ -9,7 +9,7 @@ name: Tech pick shorts
 on:
   push:
     branches: [main]
-    paths: ["src/data/tech-picks/**", "scripts/lib/tech-picks.mjs", "scripts/render-tech-pick-short.mjs"]
+    paths: ["src/data/tech-picks/**", "scripts/lib/tech-picks.mjs", "scripts/render-tech-pick-short.mjs", ".github/workflows/tech-picks-shorts.yml"]
   workflow_dispatch:
     inputs:
       id:
