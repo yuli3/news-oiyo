@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-01-superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "youtube": {
+    "title": "코딩 전에 먼저 질문하는 클로드 코드 | superpowers #shorts",
+    "description": "코딩 에이전트에 기획, 계획, 테스트, 리뷰 순서를 스킬로 심어 주는 오픈소스예요.\n\n저장소: https://github.com/obra/superpowers\n별 331,405개 · MIT · Shell (2026-12-02 GitHub 기준)\n\n1. 바로 안 짜고 먼저 묻는다 — 무엇을 왜 만드는지 질문하고, 읽을 만한 길이로 끊어 설계를 보여 줘요.\n2. 2~5분짜리 작업으로 쪼갠다 — 승인한 설계를 파일 경로와 검증 단계가 적힌 작은 작업 목록으로 바꿔요.\n3. 테스트 먼저, 작업마다 리뷰 — 실패하는 테스트부터 쓰고, 작업이 끝날 때마다 서브에이전트가 검토해요.\n\n설치: /plugin install superpowers@claude-plugins-official\n솔직 한 줄: 절차가 많아 토큰이 생각보다 많이 들 수 있어요. 비용이 걱정되면 리뷰를 마지막에 한 번만 하는 방식을 고르세요.\n\n참고:\n- https://github.com/obra/superpowers\n- https://blog.fsck.com/2025/10/09/superpowers/\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "코딩 전에 먼저 질문하는 클로드 코드\n\nobra/superpowers · 별 33만\n코딩 에이전트에 기획, 계획, 테스트, 리뷰 순서를 스킬로 심어 주는 오픈소스예요.\n\n1. 바로 안 짜고 먼저 묻는다\n2. 2~5분짜리 작업으로 쪼갠다\n3. 테스트 먼저, 작업마다 리뷰\n\n솔직 한 줄: 절차가 많아 토큰이 생각보다 많이 들 수 있어요. 비용이 걱정되면 리뷰를 마지막에 한 번만 하는 방식을 고르세요.\n저장소: github.com/obra/superpowers\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-01-superpowers.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "코딩 전에 먼저 질문하는 클로드 코드.",
+    "슈퍼파워스, 깃허브 별 33만 개. 개발 순서를 심어 주는 스킬 모음입니다.",
+    "1. 바로 코드를 짜지 않고, 무엇을 왜 만드는지 먼저 묻고 설계를 보여 줍니다.",
+    "2. 승인하면 이에서 오 분짜리 작은 작업으로 쪼갠 계획을 씁니다.",
+    "3. 실패하는 테스트부터 쓰고, 작업마다 서브에이전트가 검토합니다.",
+    "클로드 코드에서는 플러그인 설치 한 줄이면 됩니다. 코덱스와 커서도 지원해요.",
+    "솔직히 말하면, 절차가 많아 토큰이 생각보다 많이 들 수 있어요.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "Tttya5Segkc",
+    "url": "https://youtu.be/Tttya5Segkc",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "private",
+    "uploadedAt": "2026-12-02T23:36:23.302Z"
+  },
+  "videoUrl": "https://raw.githubusercontent.com/yuli3/news-oiyo/tech-picks-shorts/2026-12-01-superpowers.mp4"
+}
