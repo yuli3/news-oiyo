@@ -1,0 +1,169 @@
+{
+  "week": "2026-W49",
+  "title": "이번 주 AI로 만든 놀라운 것 9선",
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "published": "2026-12-02",
+  "lede": "내가 AI의 하위 에이전트가 되어 혼나는 게임, 9달러짜리 무명 MP3 플레이어에 새 펌웨어 올리기, AI 65종이 모두 같은 책을 추천한다는 실험까지. 이번 주 사람들이 AI로 처음 해 본 일 9가지를 만든 사람과 원문 링크와 함께 모았어요.",
+  "items": [
+    {
+      "id": "worker-755-subagent-game",
+      "title": "내가 AI의 하위 에이전트가 되는 게임 「Worker 755」",
+      "creator": {
+        "name": "gulivan",
+        "handle": "gulivan",
+        "platform": "GitHub",
+        "profile": "https://github.com/gulivan"
+      },
+      "url": "https://github.com/gulivan/worker755",
+      "via": "Hacker News Show HN",
+      "date": "2026-11-22",
+      "category": "game",
+      "what": "실제 LLM이 관리자 에이전트가 되고, 플레이어가 그 하위 에이전트가 되어 90초 안에 터미널 지시를 수행하는 브라우저 게임이에요.",
+      "how": "Claude·GPT·Gemini 같은 실제 모델이 작업 큐와 '하위 에이전트 만들기' 도구를 쥐고, 플레이어가 한 일을 검사해 사고 보고서와 성과 평가까지 써요.",
+      "why": "AI에게 일을 시키는 쪽이 아니라 시킴을 받는 쪽이 되어 보니, 에이전트가 일하는 방식이 몸으로 이해돼요.",
+      "claim": "Hacker News 253점(수집 시점)"
+    },
+    {
+      "id": "rockbox-9-dollar-mp3",
+      "title": "설명서도 없는 9달러 MP3 플레이어에 Rockbox 펌웨어 이식",
+      "creator": {
+        "name": "Jayden",
+        "handle": "jayd.ml",
+        "platform": "Blog",
+        "profile": "https://jayd.ml/"
+      },
+      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+      "via": "GeekNews 소개",
+      "date": "2026-11-14",
+      "category": "device",
+      "what": "정보가 전혀 없는 칩을 쓴 9달러짜리 알리익스프레스 MP3 플레이어에 오픈소스 펌웨어 Rockbox를 올려 재생과 블루투스까지 돌렸어요.",
+      "how": "작업 대부분을 Claude가 했고, 메모리 512KiB라는 제약을 맞췄어요. 이 경험을 재사용 가능한 툴킷과 스킬로 묶어 다른 기기에도 썼어요.",
+      "why": "문서 없는 싸구려 기기도 AI와 함께라면 내 마음대로 고쳐 쓸 수 있다는 걸 보여 줬어요.",
+      "claim": "같은 툴킷으로 다른 플레이어(TS47)는 4시간 만에 이식(작성자 주장)"
+    },
+    {
+      "id": "65-ais-same-advice",
+      "title": "AI 65종에게 같은 질문 → 인생 책 추천 100번 중 73번이 같은 책",
+      "creator": {
+        "name": "a90",
+        "handle": "a90.com",
+        "platform": "Blog",
+        "profile": "https://a90.com/"
+      },
+      "url": "https://a90.com/experiments/same-advice",
+      "via": "GeekNews 소개",
+      "date": "2026-11-23",
+      "category": "game",
+      "what": "AI 65종에 책·전공·투자·사업 아이디어 같은 질문을 10번씩 던져, 답이 얼마나 한쪽으로 몰리는지 인터랙티브 페이지로 보여 줬어요.",
+      "how": "인생 책은 『죽음의 수용소에서』, 전공은 컴퓨터과학, 투자처는 인덱스 펀드로 쏠렸고, 지어낸 인물의 나이는 대부분 34살이었어요.",
+      "why": "모두가 같은 AI에게 물으면 모두가 같은 조언을 듣게 된다는 점을 숫자로 보여 줘요.",
+      "claim": "책 73%·전공 90%·투자 98%·나이 34살 69%(실험 페이지 수치)"
+    },
+    {
+      "id": "pelican-database-507",
+      "title": "AI 모델 507개가 그린 '자전거 타는 펠리컨' 그림 도감",
+      "creator": {
+        "name": "Folkbench",
+        "handle": "Folkbench",
+        "platform": "GitHub",
+        "profile": "https://github.com/Folkbench"
+      },
+      "url": "https://github.com/Folkbench/pelican-database",
+      "via": "GeekNews Show GN",
+      "date": "2026-11-22",
+      "category": "game",
+      "what": "모델 507개, 제공사 68곳에게 '자전거 타는 펠리컨'을 그리게 한 결과를 SVG·PNG로 모은 오픈소스 데이터베이스예요.",
+      "how": "모델마다 정식 ID 아래 원본 SVG와 표준화한 PNG를 두고, SQLite로 바로 조회할 수 있게 묶었어요.",
+      "why": "같은 그림 한 장으로 모델마다 실력과 개성이 얼마나 다른지 한눈에 비교할 수 있어요."
+    },
+    {
+      "id": "agentic-algorithm-engineering",
+      "title": "가설을 세우고 검증하는 AI 스킬로 알고리즘 8.9배 가속",
+      "creator": {
+        "name": "하이델베르크대 알고리즘 공학 그룹",
+        "handle": "chszlab",
+        "platform": "GitHub",
+        "profile": "https://github.com/chszlab"
+      },
+      "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
+      "via": "Hacker News Show HN",
+      "date": "2026-11-23",
+      "category": "agent",
+      "what": "Claude Code·Codex가 알고리즘 엔지니어처럼 일하게 만드는 스킬로 기존 오픈소스 그래프 알고리즘들을 빠르게 만들었어요.",
+      "how": "실험 전에 반증 가능한 가설을 세우고, 바꿀 때마다 원래 출력과 같은지 확인하고, 채택한 변경은 패치 하나와 PDF 보고서로 남겨요.",
+      "why": "AI에게 '빠르게 해 줘'만 시키지 않고 과학자의 실험 절차를 지키게 하면 결과를 믿을 수 있다는 걸 보여 줬어요.",
+      "claim": "VieCut 8.9배·KaHIP 3.9배 빨라짐(제작자 주장)"
+    },
+    {
+      "id": "gwangju-seogu-15-ai-services",
+      "title": "광주 서구 공무원 동아리가 직접 만든 AI 서비스 15종",
+      "creator": {
+        "name": "광주 서구 직원 AI 학습동아리",
+        "handle": "광주 서구청",
+        "platform": "Blog"
+      },
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217694",
+      "via": "AI타임스 기사",
+      "date": "2026-11-23",
+      "category": "tool",
+      "what": "구청 직원 22명이 구내식당 시간대 예약 '서구밥상', 당직 교환, 출근버스 위치 알림, 지원금 찾기 같은 서비스 15종을 직접 만들었어요.",
+      "how": "2024년 출범한 직원 학습동아리가 AI로 업무와 생활의 불편을 하나씩 서비스로 만들었고, 서구밥상은 행정혁신 AI 경진대회 최우수작이 됐어요.",
+      "why": "개발자가 아닌 공무원들이 자기 일터의 문제를 AI로 직접 푼 한국 사례예요."
+    },
+    {
+      "id": "ai-self-hosting-fun",
+      "title": "AI 덕분에 다시 즐거워진 홈서버: 일주일 걸릴 일을 반나절에",
+      "creator": {
+        "name": "Jan-Lukas Else",
+        "handle": "janlukas.blog",
+        "platform": "Blog",
+        "profile": "https://janlukas.blog/"
+      },
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "via": "Hacker News",
+      "date": "2026-11-26",
+      "category": "tool",
+      "what": "열정이 식었던 셀프호스팅을 AI 코딩 에이전트와 다시 시작해, 늘 미루던 NixOS 홈서버와 직접 만든 부팅 이미지를 완성했어요.",
+      "how": "서버 설정을 전부 Git 저장소에 두니 에이전트가 인프라를 일반 코드 프로젝트처럼 다뤄, 배포 자동화와 개인 도구 제작이 쉬워졌어요.",
+      "why": "AI가 귀찮은 문서 읽기를 줄여 주자 취미 개발의 재미가 돌아왔다는 이야기예요.",
+      "claim": "AI 없이 최소 일주일, AI와 반나절(작성자 주장) · Hacker News 1,048점(수집 시점)"
+    },
+    {
+      "id": "ideapulse-next-step",
+      "title": "아이디어 한 줄 → 지금 해야 할 '다음 한 걸음' 하나",
+      "creator": {
+        "name": "tony176",
+        "handle": "tony176",
+        "platform": "GeekNews",
+        "profile": "https://news.hada.io/"
+      },
+      "url": "https://ideapulse-ebon.vercel.app/",
+      "via": "GeekNews Show GN",
+      "date": "2026-11-28",
+      "category": "tool",
+      "what": "아이디어를 한 줄 적고 가장 큰 고민 하나를 고르면 지금 단계에 맞는 다음 행동 하나와 물어볼 질문 5개를 주는 무료 도구예요.",
+      "how": "바이브코딩으로 여러 서비스를 만들다 '그다음'이 막막했던 경험에서 출발했고, Hacker News 창업자 고민 글 100개를 세어 고민 9가지를 정했어요.",
+      "why": "만들기는 쉬워졌지만 쓸 사람을 찾기는 여전히 어렵다는 문제를 정면으로 다룬 한국 1인 개발자의 도구예요."
+    },
+    {
+      "id": "affresco-live-apps",
+      "title": "실행 중인 앱을 AI에게 말로 고치게 하는 UI 엔진",
+      "creator": {
+        "name": "Riccardo Sottini",
+        "handle": "RiccardoSottini",
+        "platform": "GitHub",
+        "profile": "https://github.com/RiccardoSottini"
+      },
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "via": "Hacker News",
+      "date": "2026-11-28",
+      "category": "agent",
+      "what": "앱을 Clojure 방언으로 정의하고 C++·OpenGL로 그리는 엔진으로, 사람이나 AI 에이전트가 실행 중인 앱을 재시작 없이 고칠 수 있어요.",
+      "how": "변경은 앱 권한 규칙과 대조하고 필요하면 미리보기 승인을 거친 뒤 밀리초 안에 그 자리에서 반영돼요.",
+      "why": "출시하면 굳어 버리는 소프트웨어 대신, 쓰는 사람이 AI와 함께 계속 바꿔 가는 앱을 그려 보여 줘요."
+    }
+  ]
+}
