@@ -1,4 +1,4 @@
-// 사연먼저읽을게요 화면: segments.json → 문장마다 1920x1080 PNG + 썸네일 + ffmpeg concat 목록.
+// 소문난썰방 사연 화면: segments.json → 문장마다 1920x1080 PNG + 썸네일 + ffmpeg concat 목록.
 //   NODE_PATH=$(npm root -g) node frames.mjs <out/ep001>
 // 어르신 기준: 자막 72px 굵은 고딕, 진한 갈색 on 한지색(대비 12:1 이상), 한 화면 한 문장.
 import { createRequire } from 'node:module';
@@ -12,7 +12,7 @@ const data = JSON.parse(fs.readFileSync(path.join(dir, 'segments.json'), 'utf8')
 const fd = path.join(dir, 'frames');
 fs.mkdirSync(fd, { recursive: true });
 const title = data.meta.title || '';
-const series = data.meta.series || '사연먼저읽을게요';
+const series = data.meta.series || '소문난썰방';
 
 
 // 썸네일 오른쪽 소품 그림. 대본 앞머리 prop: 값으로 고른다 (없으면 그림 없음).
@@ -38,7 +38,7 @@ body{width:1920px;height:1080px;overflow:hidden;font-family:'Noto Sans KR',sans-
  background:repeating-linear-gradient(90deg,#B23A2B 0 96px,#F6EEDF 96px 192px);
  -webkit-mask:radial-gradient(48px 26px at 48px 64px,#0000 98%,#000) 0 0/96px 100%;}
 .seal{position:absolute;top:104px;left:96px;width:132px;height:132px;border:6px solid #B23A2B;border-radius:22px;
- color:#B23A2B;font:900 40px/1.05 'Noto Serif KR',serif;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-4deg)}
+ color:#B23A2B;font:900 34px/1.1 'Noto Serif KR',serif;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-4deg)}
 .chap{position:absolute;top:128px;left:262px;right:96px;font:700 46px/1.3 'Noto Serif KR',serif;color:#6B4A2F}
 .line{position:absolute;left:150px;right:150px;top:300px;bottom:190px;display:flex;align-items:center;justify-content:center;
  text-align:center;font-weight:800;font-size:76px;line-height:1.45;word-break:keep-all;letter-spacing:-0.5px}
@@ -49,7 +49,7 @@ body{width:1920px;height:1080px;overflow:hidden;font-family:'Noto Sans KR',sans-
 .book{display:none}.thumb .book{display:block;position:absolute;right:150px;top:280px;transform:rotate(6deg)}
 .thumb .line em{font-style:normal;color:#B23A2B}
 </style></head><body>
-<div class="awning"></div><div class="seal">사연<br>먼저</div>
+<div class="awning"></div><div class="seal">소문난<br>썰방</div>
 <div class="chap" id="c"></div><div class="line" id="l"></div>
 ${PROP}<div class="foot"><span>${series} · 창작 이야기</span><span>목소리: AI 음성</span></div><div class="bar" id="b"></div>
 </body></html>`;

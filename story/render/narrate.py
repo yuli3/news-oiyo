@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""사연먼저읽을게요 에피소드 낭독: 대본 md → 문장별 wav + segments.json + narration.wav.
+"""소문난썰방 사연 에피소드 낭독: 대본 md → 문장별 wav + segments.json + narration.wav.
 
   SUPERTONIC_CACHE_DIR=<supertonic-3 모델 폴더의 부모> \
   python3 narrate.py episodes/ep001-passbook.md --out out/ep001 [--voice F3] [--speed 0.92]
