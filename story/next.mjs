@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 「사연먼저읽을게요」 다음에 올릴 편 고르기 (2026-12-01, senior-story.yml).
+// 「소문난썰방」(처음 이름 사연먼저읽을게요) 다음에 올릴 편 고르기 (2026-12-01, senior-story.yml).
 //   node story/next.mjs --log <uploaded.json> --out <meta.json> [--episode ep003]
 // story/uploads.json 순서대로, log 에 youtube id 가 없는 첫 편을 고른다. 고른 편의 대본 경로와
 // upload-econ-short.mjs 가 읽는 모양({ youtube: {...} })의 meta JSON 을 만들고, GITHUB_OUTPUT 에 id·script 를 쓴다.
@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const here = dirname(fileURLToPath(import.meta.url));
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
 
-export const TAGS = ["사연", "사연낭독", "오디오북", "인생이야기", "감동사연", "사연먼저읽을게요", "창작사연", "라디오사연"];
+export const TAGS = ["사연", "사연낭독", "오디오북", "인생이야기", "감동사연", "소문난썰방", "썰방", "창작사연", "라디오사연"];
 
 export function pickNext(uploads, log, wanted) {
   if (wanted) return uploads.find((u) => u.id === wanted) || null;

@@ -1,12 +1,12 @@
-name: Senior story (사연먼저읽을게요)
+name: Senior story (소문난썰방)
 
-# 2026-12-01: 어르신용 사연 낭독 채널 「사연먼저읽을게요」에 긴 영상을 주 2편 올린다.
+# 2026-12-01: 어르신용 사연 낭독 채널(2026-12-03부터 「소문난썰방」, 처음 「사연먼저읽을게요」)에 긴 영상을 주 2편 올린다.
 # 대본·화면·낭독 스크립트: story/ (원본 기획: oiyo-company-brain projects/content-business/senior-story-channel).
 # 한 번에 한 편: story/uploads.json 순서대로, senior-story-log 브랜치 uploaded.json 에 없는 첫 편을
 # Supertonic 3 로 읽고(story/render/narrate.py), 문장마다 화면을 찍어(story/render/frames.mjs) mp4 로 합친 뒤
 # scripts/upload-econ-short.mjs 로 비공개 업로드한다.
 # 비밀값: YT_CLIENT_ID·YT_CLIENT_SECRET(경제 속보와 같은 OAuth 앱) + YT_STORY_REFRESH_TOKEN(이 채널로 허용한 토큰).
-# 채널 확인: 토큰 채널 이름이 「사연먼저읽을게요」(또는 바뀐 이름 「시간 여행 지하철」)가 아니면 올리지 않는다(YT_CHANNEL_TITLE). 변수 YT_STORY_CHANNEL_ID 를 넣으면 ID 로도 확인.
+# 채널 확인: 토큰 채널 이름이 YT_CHANNEL_TITLE 목록(소문난썰방 등)에 없으면 올리지 않는다(YT_CHANNEL_TITLE). 변수 YT_STORY_CHANNEL_ID 를 넣으면 ID 로도 확인.
 # 변수 YT_STORY_PRIVACY(기본 private).
 # 설정 안내: docs/senior-story-youtube.md. 토큰이 없으면 렌더 없이 끝난다(dry_run 은 예외).
 
@@ -110,7 +110,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_STORY_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_STORY_PRIVACY }}
           YT_CHANNEL_ID: ${{ vars.YT_STORY_CHANNEL_ID }}
-          YT_CHANNEL_TITLE: 사연먼저읽을게요|시간 여행 지하철|시간여행지하철
+          YT_CHANNEL_TITLE: 소문난썰방|사연먼저읽을게요|시간 여행 지하철
         run: |
           OUT="$RUNNER_TEMP/out/$ID"
           node scripts/upload-econ-short.mjs --require-channel --json "$RUNNER_TEMP/meta.json" --video "$OUT/$ID.mp4" --thumb "$OUT/thumbnail.png"

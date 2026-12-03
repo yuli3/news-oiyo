@@ -9,7 +9,7 @@
 //   node scripts/upload-econ-short.mjs --json out/2026-11-23.json --video out/2026-11-23.mp4 [--prev keep/2026-11-23.json]
 // 2026-12-01: 「OIYO 테크픽」 채널도 이 스크립트로 올린다(tech-picks-shorts.yml). 태그는 meta.youtube.tags 가 있으면 그것을 쓴다.
 //   --require-channel 을 주면 YT_CHANNEL_ID 가 비어 있을 때 올리지 않는다(경제 속보 채널에 잘못 올라가는 것 방지).
-// 2026-12-01: 「사연먼저읽을게요」 긴 영상도 이 스크립트로 올린다(senior-story.yml). meta.youtube.shorts === false 면 "Shorts" 태그를 붙이지 않고,
+// 2026-12-01: 사연 낭독 긴 영상(「소문난썰방」)도 이 스크립트로 올린다(senior-story.yml). meta.youtube.shorts === false 면 "Shorts" 태그를 붙이지 않고,
 //   YT_CHANNEL_TITLE(| 로 여러 개)을 주면 토큰 채널 이름(공백 무시)이 모두와 다를 때 올리지 않는다(채널 ID 를 아직 모를 때의 안전장치).
 //   --thumb <png> 를 주면 올린 뒤 썸네일을 바꾼다(채널 전화번호 인증 전이면 실패하지만 업로드는 그대로 둔다).
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
