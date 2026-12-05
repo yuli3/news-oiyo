@@ -98,6 +98,8 @@ const translationNote =
 
 const shownTitle = displayTitle(item);
 const origTitle = originalTitle(item);
+// 2026-12-06: Restrict the pilot to the cache-cost story so click counts reflect a relevant tool.
+const showCacheCostCalculator = id === "trend-c347f45549620626" && !primary;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -168,6 +170,19 @@ const jsonLd = {
     <div class="detail-sources">
       <Mentions chips={mentionChips(item, { always: true })} mentions={item.mentions} id="mentions" open large />
     </div>
+
+    {showCacheCostCalculator && (
+      <div class="detail-actions" lang="ko">
+        <a class="btn-secondary" href="/ai/pricing/#calc" data-news-tool-link>
+          캐시 적중률을 바꿔 월 API 비용 비교하기
+        </a>
+        <script is:inline>
+          document.querySelector("[data-news-tool-link]")?.addEventListener("click", () => {
+            window.gtag?.("event", "news_tool_click", { tool: "ai_api_cost_calculator" });
+          });
+        </script>
+      </div>
+    )}
 
     {related.length === 0 && item.date && (
       <p class="detail-actions"><a class="btn-secondary" href={`/${item.date}/`}>같은 날 모아보기</a></p>
