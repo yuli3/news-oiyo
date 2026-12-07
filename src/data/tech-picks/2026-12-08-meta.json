@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-08-meta",
+  "date": "2026-12-08",
+  "kind": "github",
+  "repo": {
+    "fullName": "gitkb/meta",
+    "url": "https://github.com/gitkb/meta",
+    "nameKo": "메타",
+    "stars": 0,
+    "license": "MIT",
+    "language": "Rust",
+    "checkedAt": "2026-12-08"
+  },
+  "hook": "저장소 여러 개를 하나처럼 다루는 법",
+  "hookEm": "하나처럼",
+  "oneLiner": "따로 떨어진 깃 저장소 여러 개를 모노레포처럼 한꺼번에 다루게 해 주는 Rust 명령줄 도구예요.",
+  "oneLinerSay": "여러 저장소를 한꺼번에 다루는 명령줄 도구입니다.",
+  "steps": [
+    {
+      "title": "파일 하나에 저장소를 적는다",
+      "body": ".meta.yaml 에 저장소 주소를 적어 두면 meta git clone 한 번으로 전부 받아요.",
+      "say": "설정 파일 하나에 저장소를 적어 두면, 클론 한 번으로 전부 받습니다."
+    },
+    {
+      "title": "명령 한 줄을 모든 저장소에",
+      "body": "meta git status, meta exec -- npm test 처럼 쓰고, 태그로 일부만 고를 수도 있어요.",
+      "say": "깃 상태 확인이나 테스트를 모든 저장소에서 한 번에 돌리고, 태그로 일부만 고릅니다."
+    },
+    {
+      "title": "에이전트용 스킬과 MCP",
+      "body": "meta init skills 로 클로드 코드와 코덱스에 스킬을 넣고, meta-mcp 서버도 있어요.",
+      "say": "클로드 코드와 코덱스용 스킬을 설치할 수 있고, MCP 서버도 들어 있습니다."
+    }
+  ],
+  "install": {
+    "label": "rustup 과 git 이 있는 터미널에서",
+    "cmd": "git clone https://github.com/gitkb/meta && make -C meta install",
+    "also": "Homebrew: brew install gitkb/tap/meta-cli (배포판은 main 보다 늦음)",
+    "say": "저장소를 받아 메이크 인스톨 한 줄입니다. 홈브루로도 깔 수 있어요."
+  },
+  "caveat": "권장 설치는 소스에서 직접 빌드라 Rust 도구와 C 컴파일러가 필요해요. 홈브루나 설치 스크립트로 받는 배포판은 main 보다 뒤처져 일부 명령이 빠져 있어요.",
+  "caveatSay": "권장 설치가 소스 빌드라 러스트 도구가 필요하고, 배포판은 최신보다 늦습니다.",
+  "sources": [
+    "https://github.com/gitkb/meta"
+  ]
+}
