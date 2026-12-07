@@ -11,7 +11,7 @@ import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildMeta, card, kst, narration, selectItems, timeline } from "./lib/econ-shorts.mjs";
+import { buildMeta, card, isOfficial, kst, narration, selectItems, timeline } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (name) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -22,18 +22,11 @@ const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<
 
 const UA = "Mozilla/5.0 (compatible; OIYO-News-Wire/1.0; +https://news.oiyo.net/finance/live/)";
 
-// 1) news.oiyo.net/api/wire (한국어 한 줄·속보(공식) 포함). 2) 막히면(GitHub Actions 는 Cloudflare 가 403, 2026-11-23 실측)
-// 같은 순수 로직(server/econ-wire.ts)으로 1차 기관 RSS 를 직접 읽는다.
-async function loadWire() {
-  const file = arg("--wire");
-  if (file) return JSON.parse(readFileSync(file, "utf8"));
-  try {
-    const res = await fetch(WIRE_URL, { headers: { "User-Agent": UA } });
-    if (res.ok) return await res.json();
-    console.warn(`/api/wire ${res.status} → 기관 RSS 를 직접 읽습니다`);
-  } catch (e) {
-    console.warn(`/api/wire 실패(${e.message}) → 기관 RSS 를 직접 읽습니다`);
-  }
+// 1) news.oiyo.net/api/wire (한국어 한 줄·속보(공식) 포함). 2) 막히거나(2026-11-23엔 Actions 가 Cloudflare 403)
+// 공식 발표가 3건 미만이면 같은 순수 로직(server/econ-wire.ts)으로 1차 기관 RSS 를 직접 읽어 합친다.
+// 2026-12-07: /api/wire 가 Actions 에도 열리면서 limit=120 이 언론 기사로 몇 시간 만에 차, 공식 발표가 2~3건만 남아
+// 12-04부터 매일 "3건 미만"으로 영상이 멈췄다. 그래서 모자라면 항상 기관 RSS 로 채운다.
+async function loadPrimaryFeeds() {
   const { collectWire, WIRE_SOURCES } = await import("../server/econ-wire.ts");
   const fetchFeed = async (url) => {
     const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5" }, signal: AbortSignal.timeout(15000) });
@@ -42,6 +35,30 @@ async function loadWire() {
   const wire = await collectWire(fetchFeed, WIRE_SOURCES.filter((s) => s.primary));
   console.log("기관 RSS:", wire.sources.map((s) => `${s.id}:${s.ok ? s.count : "실패"}`).join(" "));
   return wire;
+}
+
+function mergeWire(api, direct) {
+  const seen = new Set((api.items || []).map((i) => i.url));
+  const extra = (direct.items || []).filter((i) => !seen.has(i.url));
+  return { ...api, items: [...(api.items || []), ...extra] };
+}
+
+async function loadWire() {
+  const file = arg("--wire");
+  if (file) return JSON.parse(readFileSync(file, "utf8"));
+  let api = null;
+  try {
+    const res = await fetch(WIRE_URL, { headers: { "User-Agent": UA } });
+    if (res.ok) api = await res.json();
+    else console.warn(`/api/wire ${res.status} → 기관 RSS 를 직접 읽습니다`);
+  } catch (e) {
+    console.warn(`/api/wire 실패(${e.message}) → 기관 RSS 를 직접 읽습니다`);
+  }
+  if (!api) return loadPrimaryFeeds();
+  const official = (api.items || []).filter(isOfficial).length;
+  if (official >= 3) return api;
+  console.warn(`/api/wire 공식 발표 ${official}건 → 기관 RSS 로 채웁니다`);
+  return mergeWire(api, await loadPrimaryFeeds());
 }
 
 const css = `*{margin:0;box-sizing:border-box;word-break:keep-all;overflow-wrap:anywhere}
