@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-09-gguf-check",
+  "date": "2026-12-09",
+  "kind": "tool",
+  "repo": {
+    "fullName": "shoo99/gguf-check",
+    "url": "https://github.com/shoo99/gguf-check",
+    "nameKo": "지지유에프 체크",
+    "stars": 0,
+    "license": "MIT",
+    "language": "Python",
+    "checkedAt": "2026-12-09"
+  },
+  "hook": "내려받은 AI 모델, 열기 전에 점검",
+  "hookEm": "열기 전에",
+  "oneLiner": "내 PC에 받아 둔 GGUF 모델 파일을 실행하지 않고 세 가지를 확인하는 작은 Python 스크립트예요.",
+  "oneLinerSay": "받아 둔 모델 파일을 실행하지 않고 점검하는 스크립트입니다.",
+  "steps": [
+    {
+      "title": "모델 뒤에 붙은 바이트",
+      "body": "모델 데이터가 끝난 뒤는 llama.cpp, Ollama, LM Studio가 읽지 않아서 프로그램을 숨길 수 있는 자리예요.",
+      "say": "모델 데이터 뒤에 몰래 붙은 내용이 있는지 봅니다."
+    },
+    {
+      "title": "채팅 템플릿 속 명령",
+      "body": "powershell 같은 명령을 출력하게 하거나 에이전트에게 셸 도구를 부르라고 시키는 문구를 찾아요.",
+      "say": "채팅 템플릿에 명령을 실행하라는 문구가 숨어 있는지 찾습니다."
+    },
+    {
+      "title": "원본과 같은 파일인지",
+      "body": "Hugging Face 저장소가 공개한 SHA-256과 비교하고, 최근 커밋 200개까지 거슬러 찾아요.",
+      "say": "허깅페이스 원본과 같은 파일인지 해시로 비교합니다."
+    }
+  ],
+  "install": {
+    "label": "저장소를 받은 폴더에서",
+    "cmd": "pip install gguf",
+    "also": "python gguf_check.py --ollama (Ollama로 받은 모델 전부 점검)",
+    "say": "핍으로 패키지 하나를 깔고, 올라마 옵션으로 받은 모델을 전부 점검합니다."
+  },
+  "caveat": "가중치 자체에 심은 백도어는 찾지 못해요. 템플릿 검사는 단어 목록이라 단어를 쪼개면 빠져나갈 수 있고, NOT FOUND가 곧 악성이라는 뜻도 아니에요.",
+  "caveatSay": "가중치에 심은 백도어는 못 찾고, 템플릿 검사도 단어 목록이라 빠져나갈 수 있습니다.",
+  "sources": [
+    "https://github.com/shoo99/gguf-check",
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  ]
+}
