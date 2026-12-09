@@ -3,7 +3,7 @@
 // 구독자·최근 영상 조회수를 매일 읽어, 조회수 추이·잘 된 영상(아웃라이어)·제목 낱말 흐름을 낸다.
 // 목록: src/data/reference-channels.json (원장은 노션 「레퍼런스 채널」 표).
 // 공식 YouTube Data API 만 쓰고(공개 통계 읽기만), 경제 속보 업로더의 갱신 토큰(youtube.readonly)을 같이 쓴다.
-// 하루 쿼터: 채널마다 3단위 안팎(채널 1 + 업로드 목록 1 + 영상 1) → 15개 채널이면 50단위 안쪽(하루 한도 10,000).
+// 하루 쿼터: 채널마다 3단위 안팎(채널 1 + 업로드 목록 1 + 영상 1) → 31개 채널이면 100단위 안쪽(하루 한도 10,000).
 //
 //   node scripts/reference-watch.mjs --out out/reference-watch [--date 2026-12-09]
 //   결과: snapshot.json · channels.csv(오늘 한 줄씩, 기록 브랜치에 쌓아 추이로 쓴다) · videos.csv · summary.md

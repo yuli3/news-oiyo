@@ -1,20 +1,192 @@
 {
   "_note": "레퍼런스 채널 관찰 목록(유튜브만). 원장은 노션 「레퍼런스 채널」 표, 이 파일은 scripts/reference-watch.mjs 가 읽는 사본이다. 노션에 유튜브 채널을 더하면 여기에도 id 를 더한다.",
   "channels": [
-    { "id": "UCOzOcpGK6w8RM4bGnEI2e5g", "name": "AI학과 민둥이", "ours": ["OIYO 테크픽"] },
-    { "id": "UCV_-M8QUttL1AFiyVqzOd_A", "name": "AITOZ", "ours": ["OIYO 테크픽"] },
-    { "id": "UCBa5G_ESCn8Yd4vw5U-gIcg", "name": "Stanford Online", "ours": ["OIYO 테크픽"] },
-    { "id": "UCOrJinGrgoZhfX-T8_Pp8jg", "name": "AI_Dico", "ours": ["OIYO 테크픽"] },
-    { "id": "UCbVwp-YlWOo06GGYCY8VizQ", "name": "성공위키", "ours": ["OIYO 테크픽"] },
-    { "id": "UC3MSAtCmw_btet5LW8P_GiQ", "name": "SoloStack", "ours": ["OIYO 테크픽"] },
-    { "id": "UCL7sfW_eJi2iE2iv01LmRiw", "name": "AI비밀무기", "ours": ["OIYO 테크픽"] },
-    { "id": "UCxZ2AlaT0hOmxzZVbF_j_Sw", "name": "코드팩토리", "ours": ["OIYO 테크픽"] },
-    { "id": "UCGzH9GPNhe3xL7kxP5GeahQ", "name": "AI수익화초월차선", "ours": ["OIYO 테크픽"] },
-    { "id": "UC895rbZX2iXLTDfji7W4PfA", "name": "Tech Bridge", "ours": ["OIYO 테크픽"] },
-    { "id": "UCZ30aWiMw5C8mGcESlAGQbA", "name": "짐코딩", "ours": ["OIYO 테크픽"] },
-    { "id": "UCyMvGyol0PGPHegAEDaF2Og", "name": "야담야화록", "ours": ["소문난썰방"] },
-    { "id": "UC_yhQA97l-XGlNIYn74aLKw", "name": "지금야담", "ours": ["소문난썰방"] },
-    { "id": "UCxSNJZ6njR2X4wTp6JFpH4g", "name": "사연 오디오북", "ours": ["소문난썰방"] },
-    { "id": "UCm-7uu50W8LRzSYvOzBl7qA", "name": "우리들의 긴 여정", "ours": ["소문난썰방", "OIYO 유튜브 쇼츠"] }
+    { "id": "UCOzOcpGK6w8RM4bGnEI2e5g",
+      "name": "AI학과 민둥이",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCV_-M8QUttL1AFiyVqzOd_A",
+      "name": "AITOZ",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+      "name": "Stanford Online",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCOrJinGrgoZhfX-T8_Pp8jg",
+      "name": "AI_Dico",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCbVwp-YlWOo06GGYCY8VizQ",
+      "name": "성공위키",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UC3MSAtCmw_btet5LW8P_GiQ",
+      "name": "SoloStack",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCL7sfW_eJi2iE2iv01LmRiw",
+      "name": "AI비밀무기",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCxZ2AlaT0hOmxzZVbF_j_Sw",
+      "name": "코드팩토리",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCGzH9GPNhe3xL7kxP5GeahQ",
+      "name": "AI수익화초월차선",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UC895rbZX2iXLTDfji7W4PfA",
+      "name": "Tech Bridge",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCZ30aWiMw5C8mGcESlAGQbA",
+      "name": "짐코딩",
+      "ours": [
+        "OIYO 테크픽"
+      ]
+    },
+    { "id": "UCyMvGyol0PGPHegAEDaF2Og",
+      "name": "야담야화록",
+      "ours": [
+        "소문난썰방"
+      ]
+    },
+    { "id": "UC_yhQA97l-XGlNIYn74aLKw",
+      "name": "지금야담",
+      "ours": [
+        "소문난썰방"
+      ]
+    },
+    { "id": "UCxSNJZ6njR2X4wTp6JFpH4g",
+      "name": "사연 오디오북",
+      "ours": [
+        "소문난썰방"
+      ]
+    },
+    { "id": "UCm-7uu50W8LRzSYvOzBl7qA",
+      "name": "우리들의 긴 여정",
+      "ours": [
+        "소문난썰방",
+        "OIYO 유튜브 쇼츠"
+      ]
+    },
+    { "id": "UCE8v8GZhFVMV_Wn30kMJnXg",
+      "name": "이웃집 고영희씨",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UCaJkv4faBajjsDGq2YPJN0A",
+      "name": "심리학 고양이",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UCpjGx5G4prqiBP2ie_1snyw",
+      "name": "슈뢰딩거의고양이",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UCIx0dvaK5s9K4LeVfO9cplA",
+      "name": "심기불편 고영이",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UClExf-ScXuEUvskktEOz0dA",
+      "name": "동물돋보기",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UCpqi_s7UFWp_uMk-l8k-r2g",
+      "name": "Animal Show(동물극장)",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UC22go5LdQEw-iDuxFb4C0hw",
+      "name": "SBS TV동물농장x애니멀봐",
+      "ours": [
+        "집사 공감툰"
+      ]
+    },
+    { "id": "UCvpvxehqmA95v9Q5RS6B_DQ",
+      "name": "우낌표",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UClgQvJio7ylGa9kV9b7VzLQ",
+      "name": "스낵타운 SNACKTOWN",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UC5RIONX9G_2zb_x4SRJgBbQ",
+      "name": "병맛교수",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UC6xzyE_vHwy2rIch26EGZJQ",
+      "name": "첨단개그",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UCbdTPZBpZwNIDZj6OQf36NA",
+      "name": "떼우닝",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UCSn90DAxCF3yRs6mFK0-8TA",
+      "name": "ondo온도",
+      "ours": [
+        "하찮은 극장"
+      ]
+    },
+    { "id": "UCXB3QDMncTKZFsGrd11zviw",
+      "name": "반짝반짝 달님이",
+      "ours": [
+        "호기심 정거장"
+      ]
+    },
+    { "id": "UCVvke1BdYuZc7DYIAyDSQHQ",
+      "name": "토닥토닥 꼬모",
+      "ours": [
+        "호기심 정거장"
+      ]
+    },
+    { "id": "UCscjd-azZ1AqHxxrO6YDIQg",
+      "name": "베이비버스",
+      "ours": [
+        "호기심 정거장"
+      ]
+    }
   ]
 }
