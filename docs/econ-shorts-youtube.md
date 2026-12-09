@@ -29,7 +29,7 @@ https://github.com/yuli3/news-oiyo/settings/secrets/actions → New repository s
 - `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
 
 (선택) 같은 화면 Variables 탭: `YT_CHANNEL_ID` = 채널 ID(UC로 시작). 넣어 두면 다른 채널에 잘못 올라가지 않는다.
-`YT_PRIVACY`는 심사 통과 뒤 `public`으로 바꾼다(기본 private).
+`YT_PRIVACY` 기본은 public(세운 12-09). 구글 API 심사 전에는 유튜브가 비공개로 잠그므로, 그동안은 스튜디오에서 공개로 바꾼다.
 
 넣고 나서 Claude에게 "넣었어"라고만 하면 워크플로를 돌려 첫 업로드를 확인한다.
 

@@ -7,7 +7,7 @@ name: Senior story (소문난썰방)
 # scripts/upload-econ-short.mjs 로 비공개 업로드한다.
 # 비밀값: YT_CLIENT_ID·YT_CLIENT_SECRET(경제 속보와 같은 OAuth 앱) + YT_STORY_REFRESH_TOKEN(이 채널로 허용한 토큰).
 # 채널 확인: 토큰 채널 이름이 YT_CHANNEL_TITLE 목록(소문난썰방 등)에 없으면 올리지 않는다(YT_CHANNEL_TITLE). 변수 YT_STORY_CHANNEL_ID 를 넣으면 ID 로도 확인.
-# 변수 YT_STORY_PRIVACY(기본 private).
+# 변수 YT_STORY_PRIVACY(기본 public).
 # 설정 안내: docs/senior-story-youtube.md. 토큰이 없으면 렌더 없이 끝난다(dry_run 은 예외).
 
 on:

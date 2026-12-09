@@ -2,7 +2,7 @@
 // 경제 속보 쇼츠를 유튜브 「OIYO 경제 속보」 채널에 직접 올린다 (2026-11-23, YouTube Data API v3).
 // Buffer 무료 3채널을 비우지 않으려고 관리 도구 없이 올린다. 인증은 OAuth 갱신 토큰 하나:
 //   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub Actions 비밀값). 없으면 아무것도 안 하고 끝난다.
-//   YT_PRIVACY: private(기본) | unlisted | public. 구글 API 심사 전에는 무엇을 넣어도 유튜브가 비공개로 잠근다.
+//   YT_PRIVACY: public(기본, 세운 12-09 "유튜브는 전체 공개") | unlisted | private. 구글 API 심사 전에는 무엇을 넣어도 유튜브가 비공개로 잠근다.
 //   YT_CHANNEL_ID: 넣어 두면 토큰의 채널이 다를 때 올리지 않는다(다른 채널에 잘못 올라가는 것 방지).
 // 같은 날 두 번 올리지 않는다: --prev 의 JSON(econ-shorts 브랜치의 그날 파일)에 youtube.id 가 있으면 건너뛴다.
 //
@@ -86,7 +86,7 @@ async function main() {
   const init = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", {
     method: "POST",
     headers: { ...auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(size) },
-    body: JSON.stringify(videoResource(meta, env.YT_PRIVACY || "private")),
+    body: JSON.stringify(videoResource(meta, env.YT_PRIVACY || "public")),
   });
   const location = init.headers.get("location");
   if (!init.ok || !location) throw new Error(`업로드 시작 실패 ${init.status} ${(await init.text()).slice(0, 400)}`);

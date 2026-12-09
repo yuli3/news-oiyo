@@ -5,7 +5,7 @@ name: Econ shorts
 # 사람이 작업하지 않는다). Buffer 는 oiyo.net 주소를 못 가져가서 raw.githubusercontent.com 주소를 쓴다:
 #   https://raw.githubusercontent.com/yuli3/news-oiyo/econ-shorts/latest.json
 # 2026-11-23: Buffer 대신 유튜브 「OIYO 경제 속보」 채널에 직접 올린다(scripts/upload-econ-short.mjs).
-# 비밀값 YT_CLIENT_ID·YT_CLIENT_SECRET·YT_REFRESH_TOKEN 이 없으면 업로드는 건너뛴다. 공개 범위는 변수 YT_PRIVACY(기본 private),
+# 비밀값 YT_CLIENT_ID·YT_CLIENT_SECRET·YT_REFRESH_TOKEN 이 없으면 업로드는 건너뛴다. 공개 범위는 변수 YT_PRIVACY(기본 public),
 # 채널 확인은 변수 YT_CHANNEL_ID. 설정 안내: docs/econ-shorts-youtube.md
 # 2026-11-24: Supertonic 3(ONNX, CPU) 한국어 나레이션을 붙인다(scripts/econ-shorts/narrate.py). 끄려면 변수 NARRATION=off,
 # 목소리는 변수 NARRATION_VOICE(기본 F1). 수동 실행에서 dry_run 을 켜면 업로드·브랜치 게시 없이 영상·음성을 아티팩트로만 남긴다.
