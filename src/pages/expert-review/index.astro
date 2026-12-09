@@ -1,0 +1,31 @@
+---
+// 「전문가 리뷰」 연재 허브 (2026-12-10). 써 보지 않고 공개 순위표·공식 가격표만 읽고 성능·가격을 비교한다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { EPISODES } from "../../lib/expert-review";
+const title = "전문가 리뷰 — AI 성능·가격 비교";
+const description = "공개 벤치마크, 공식 가격표, 리뷰어 실사용 기록을 모아 정리하는 리뷰예요. AI 영상·텍스트·이미지·음성 모델과 IT 기기를 성능과 가격으로 나란히 놓아요. 매 편 가격 비교표가 들어가요.";
+---
+<BaseLayout title={title} description={description} canonical="https://news.oiyo.net/expert-review/" crumbs={[{ label: "AI", href: "/ai/" }, { label: "전문가 리뷰" }]}>
+  <h1>전문가 리뷰</h1>
+  <p class="lede">사람들이 가장 궁금해하는 성능과 가격을, 매 편 표 하나로 나란히 보여 드려요. 순위표·가격표·실사용 후기를 다 읽고 고르는 법까지 정리해요.</p>
+  <ul class="list">
+    {EPISODES.map((ep) => (
+      <li>
+        <a href={`/expert-review/${ep.slug}/`}><span class="kicker">{ep.categoryLabel} · {ep.publishedAt}</span><strong>{ep.title}</strong><span>{ep.description}</span></a>
+      </li>
+    ))}
+  </ul>
+  <h2>연재 약속</h2>
+  <ul class="rules">
+    <li>매 편 <strong>가격 비교표</strong>를 넣어요. 가격을 모르면 비워 두고 이유를 적어요.</li>
+    <li>모델마다 좋은 점·아쉬운 점과 상황별 견적까지 리뷰해요. 점수는 공개 순위표, 가격은 공식 가격표, 쓰는 맛은 리뷰어 실사용 기록에서 가져오고 출처와 확인 날짜를 적어요.</li>
+    <li>영상·SNS에서 도는 비교는 확인하기 전엔 사실로 쓰지 않아요. 따로 「주장 확인」 표로 맞는지 봐요.</li>
+  </ul>
+  <style>
+    .list { list-style: none; padding: 0; display: grid; gap: 8px; }
+    .list a { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
+    .list a:hover { border-color: var(--accent); }
+    .list span { font-size: 13px; color: var(--muted); }
+    .rules { padding-left: 20px; }
+  </style>
+</BaseLayout>

@@ -22,9 +22,9 @@ git add src/data/news.json && git commit -m "sync $(date +%F)" && git push
 
 `functions/`(Cloudflare Pages Functions) + D1. 켜는 법·개인정보·운영은 **[docs/community-setup.md](docs/community-setup.md)**. 꺼져 있으면 날짜 페이지는 giscus로 돌아간다. 입력·스팸 규칙은 `server/rules.ts`(`npm test`). 사용자 글은 화면에 `textContent`로만 넣는다.
 
-## 「안써봄 IT」 연재 (2026-12-10)
+## 「전문가 리뷰」 연재 (2026-12-10, 옛 이름 안써봄 IT)
 
-`/ansseobom/` = 써 보지 않고 공개 순위표·공식 가격표로 쓰는 성능·가격 리뷰. **모든 편에 가격 비교표 필수**(빌드가 막음). 형식·규칙: **[docs/ansseobom-series.md](docs/ansseobom-series.md)**.
+`/expert-review/` = 공개 순위표·공식 가격표·리뷰어 실사용 기록으로 쓰는 성능·가격 리뷰. **모든 편에 가격 비교표 필수**(빌드가 막음). 형식·규칙: **[docs/expert-review-series.md](docs/expert-review-series.md)**.
 
 ## 왜 이 능력이 repo 안에 있나
 
