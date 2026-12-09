@@ -1,0 +1,31 @@
+---
+// 「안써봄 IT」 연재 허브 (2026-12-10). 써 보지 않고 공개 순위표·공식 가격표만 읽고 성능·가격을 비교한다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { EPISODES } from "../../lib/ansseobom";
+const title = "안써봄 IT — 안 써 보고 쓰는 AI 성능·가격 리뷰";
+const description = "직접 써 보지 않았어요. 대신 공개 벤치마크와 공식 가격표를 다 읽었어요. AI 영상·텍스트·이미지·음성 모델과 IT 기기를 성능과 가격으로 나란히 놓아요. 매 편 가격 비교표가 들어가요.";
+---
+<BaseLayout title={title} description={description} canonical="https://news.oiyo.net/ansseobom/" crumbs={[{ label: "AI", href: "/ai/" }, { label: "안써봄 IT" }]}>
+  <h1>안써봄 IT</h1>
+  <p class="lede">써 보진 않았어요. 스펙과 순위표는 다 읽었어요. 사람들이 가장 궁금해하는 성능과 가격을, 매 편 표 하나로 나란히 보여 드려요.</p>
+  <ul class="list">
+    {EPISODES.map((ep) => (
+      <li>
+        <a href={`/ansseobom/${ep.slug}/`}><span class="kicker">{ep.categoryLabel} · {ep.publishedAt}</span><strong>{ep.title}</strong><span>{ep.description}</span></a>
+      </li>
+    ))}
+  </ul>
+  <h2>연재 약속</h2>
+  <ul class="rules">
+    <li>매 편 <strong>가격 비교표</strong>를 넣어요. 가격을 모르면 비워 두고 이유를 적어요.</li>
+    <li>써 본 척하지 않아요. 점수는 공개 순위표, 가격은 공식 가격표에서 가져오고 확인한 날짜를 적어요.</li>
+    <li>영상·SNS에서 도는 비교는 확인하기 전엔 사실로 쓰지 않아요. 따로 「주장 확인」 표로 맞는지 봐요.</li>
+  </ul>
+  <style>
+    .list { list-style: none; padding: 0; display: grid; gap: 8px; }
+    .list a { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
+    .list a:hover { border-color: var(--accent); }
+    .list span { font-size: 13px; color: var(--muted); }
+    .rules { padding-left: 20px; }
+  </style>
+</BaseLayout>
