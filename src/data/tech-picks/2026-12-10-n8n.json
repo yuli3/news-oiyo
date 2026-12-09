@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-10-n8n",
+  "date": "2026-12-10",
+  "kind": "github",
+  "repo": {
+    "fullName": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "nameKo": "엔에이트엔",
+    "stars": 0,
+    "license": "",
+    "language": "TypeScript",
+    "checkedAt": "2026-12-10"
+  },
+  "hook": "AI 에이전트를 화면에서 조립하는 도구",
+  "hookEm": "화면에서 조립",
+  "oneLiner": "시각적 캔버스와 직접 쓴 코드를 섞어 AI 에이전트와 자동화 워크플로를 만들고 배포하는 플랫폼이에요.",
+  "oneLinerSay": "AI 에이전트와 자동화를 화면에서 만드는 플랫폼입니다.",
+  "steps": [
+    {
+      "title": "캔버스에서 여러 단계를 잇는다",
+      "body": "분기, 도구 사용, 사람 승인 단계를 넣어 여러 단계 AI 워크플로를 설계해요.",
+      "say": "캔버스에서 분기와 도구 사용, 사람 승인까지 여러 단계를 잇습니다."
+    },
+    {
+      "title": "모델은 바꿔 끼운다",
+      "body": "OpenAI, Anthropic, Google, 오픈소스 모델에 연결하고 구조를 바꾸지 않고 갈아탈 수 있어요.",
+      "say": "오픈에이아이, 앤트로픽, 구글, 오픈소스 모델을 바꿔 끼울 수 있습니다."
+    },
+    {
+      "title": "필요하면 코드로",
+      "body": "JavaScript, Python, npm 패키지를 섞어 쓰고, 연동 1,500개와 템플릿 9,000개가 있어요.",
+      "say": "필요한 곳은 자바스크립트나 파이썬으로 쓰고, 연동 천오백 개를 그대로 씁니다."
+    }
+  ],
+  "install": {
+    "label": "Docker 가 깔린 터미널에서",
+    "cmd": "curl -fsSL https://get.n8n.io | sh",
+    "also": "편집기 주소: http://localhost:5678",
+    "say": "도커가 있으면 설치 스크립트 한 줄로 띄웁니다."
+  },
+  "caveat": "일반 오픈소스 라이선스가 아니라 Sustainable Use License 예요. 소스는 공개되고 직접 호스팅할 수 있지만 쓰는 방식에 조건이 있으니, 회사에서 쓰기 전에 라이선스를 확인하세요.",
+  "caveatSay": "일반 오픈소스 라이선스가 아니라서, 회사에서 쓰기 전에 조건을 확인하세요.",
+  "sources": [
+    "https://github.com/n8n-io/n8n",
+    "https://docs.n8n.io/n8n-community-license/"
+  ]
+}
