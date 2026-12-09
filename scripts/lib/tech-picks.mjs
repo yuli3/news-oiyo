@@ -1,4 +1,5 @@
 // 「OIYO 테크픽」 기술 소개 쇼츠 (2026-12-01). 한 편 = 깃허브 저장소·스킬·MCP 하나.
+// 2026-12-09: kind "course" = 대학이 직접 공개한 강의(스탠퍼드 온라인 등) 소개 「명강의」 코너. repo 대신 course 칸을 쓴다.
 // 한 편 = src/data/tech-picks/<YYYY-MM-DD>-<slug>.json. 렌더러(scripts/render-tech-pick-short.mjs)와 테스트가 이 파일 하나를 쓴다.
 //
 // 규칙(레퍼런스 채널 분석, company-brain projects/social/plans/tech-shorts-channel-2026-12-01.md):
@@ -14,7 +15,11 @@ export const KINDS = {
   skill: { label: "에이전트 스킬", color: "#f5c56b" },
   mcp: { label: "MCP", color: "#8ab4ff" },
   tool: { label: "AI 도구", color: "#f5a3c7" },
+  course: { label: "명강의", color: "#ff8f86" },
 };
+/** 강의 소개 편인가(repo 대신 course). */
+export const isCourse = (ep) => ep?.kind === "course";
+const PLAYLIST = /^https:\/\/www\.youtube\.com\/playlist\?list=[\w-]+$/;
 const HYPE = /미친|충격|불법|끝났다|ㄷㄷ|역대급|무조건|치트키|사기급/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const https = (u) => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
@@ -28,19 +33,32 @@ export function validateEpisode(ep, file = "") {
   if (file && !file.endsWith(`${ep.id}.json`)) at("파일 이름과 id 불일치");
   if (!DATE.test(ep.date ?? "") || !String(ep.id).startsWith(ep.date)) at("date 형식 또는 id 날짜 불일치");
   if (!KINDS[ep.kind]) at(`kind 미등록: ${ep.kind}`);
-  const r = ep.repo || {};
-  if (!/^[\w.-]+\/[\w.-]+$/.test(r.fullName ?? "")) at("repo.fullName(owner/name) 필수");
-  if (!https(r.url) || !r.url.startsWith("https://github.com/")) at("repo.url 은 https://github.com/… 필수");
-  if (!Number.isInteger(r.stars) || r.stars < 0) at("repo.stars 는 GitHub API 로 확인한 정수");
-  if (!DATE.test(r.checkedAt ?? "")) at("repo.checkedAt(별 수 확인 날짜) 필수");
-  if (!r.nameKo?.trim()) at("repo.nameKo(이름 읽는 법, 나레이션용) 필수");
+  if (isCourse(ep)) {
+    const c = ep.course || {};
+    if (ep.repo) at("강의 편에는 repo 를 두지 않는다");
+    if (!/^[A-Z]{2,5}\s?\d{2,4}[A-Z]?$/.test(c.code ?? "")) at("course.code(예: CS336) 필수");
+    if (!c.title?.trim() || !c.institution?.trim() || !c.term?.trim()) at("course.title·institution·term 필수");
+    if (!PLAYLIST.test(c.url ?? "")) at("course.url 은 원작자 채널의 https://www.youtube.com/playlist?list=… 필수");
+    if (c.site && !https(c.site)) at("course.site 는 https");
+    if (!Number.isInteger(c.lectures) || c.lectures < 1) at("course.lectures 는 재생목록에서 센 정수");
+    if (!DATE.test(c.checkedAt ?? "")) at("course.checkedAt(강의 수 확인 날짜) 필수");
+    if (!c.nameKo?.trim()) at("course.nameKo(이름 읽는 법, 나레이션용) 필수");
+    if (!ep.watch?.where?.trim()) at("watch.where(보는 곳) 필수");
+  } else {
+    const r = ep.repo || {};
+    if (!/^[\w.-]+\/[\w.-]+$/.test(r.fullName ?? "")) at("repo.fullName(owner/name) 필수");
+    if (!https(r.url) || !r.url.startsWith("https://github.com/")) at("repo.url 은 https://github.com/… 필수");
+    if (!Number.isInteger(r.stars) || r.stars < 0) at("repo.stars 는 GitHub API 로 확인한 정수");
+    if (!DATE.test(r.checkedAt ?? "")) at("repo.checkedAt(별 수 확인 날짜) 필수");
+    if (!r.nameKo?.trim()) at("repo.nameKo(이름 읽는 법, 나레이션용) 필수");
+    if (!ep.install?.cmd?.trim()) at("install.cmd 없음");
+  }
   if (!ep.hook?.trim() || [...ep.hook].length > 30) at(`hook 은 1~30자: ${[...(ep.hook || "")].length}자`);
   if (ep.hookEm && !ep.hook?.includes(ep.hookEm)) at("hookEm 은 hook 안의 글자여야 함");
   if (!ep.oneLiner?.trim()) at("oneLiner 없음");
   const steps = Array.isArray(ep.steps) ? ep.steps : [];
   if (steps.length < 2 || steps.length > 4) at(`steps 2~4개: ${steps.length}`);
   steps.forEach((s, i) => { if (!s?.title?.trim() || !s?.body?.trim()) at(`steps #${i + 1} title·body 필수`); });
-  if (!ep.install?.cmd?.trim()) at("install.cmd 없음");
   if (!ep.caveat?.trim()) at("caveat(솔직 한 줄) 필수");
   if (!Array.isArray(ep.sources) || !ep.sources.length || !ep.sources.every(https)) at("sources 는 https 하나 이상");
   if (ep.media) at("media 금지: 남의 영상·이미지를 다시 올리지 않는다");
@@ -58,7 +76,7 @@ export function starsLabel(n) {
   return n.toLocaleString("ko-KR");
 }
 
-export const episodeUrl = (ep) => ep.repo.url;
+export const episodeUrl = (ep) => (isCourse(ep) ? ep.course.url : ep.repo.url);
 
 /** 장면 길이: 훅 4 · 저장소 7 · 단계마다 7.5 · 설치 7 · 솔직 6.5 · 끝 4.5. 단계 4개여도 58초 안(나레이션이 1.1배 안팎으로 들어가는 길이). */
 export function timeline(steps, { fade = 0.5 } = {}) {
@@ -71,6 +89,17 @@ export function timeline(steps, { fade = 0.5 } = {}) {
 
 /** 장면별 나레이션(읽기 변환 전). 이름은 nameKo 로 읽는다. */
 export function narrationLines(ep) {
+  if (isCourse(ep)) {
+    const c = ep.course;
+    return [
+      `${ep.hook}.`,
+      `${c.nameKo}, ${c.institution} 공개 강의 ${c.lectures}편. ${ep.oneLinerSay || ""}`.trim(),
+      ...ep.steps.map((s, i) => `${i + 1}. ${s.say || `${s.title}. ${s.body}`}`),
+      ep.watch.say || "강의는 유튜브 재생목록에서 무료로 볼 수 있습니다.",
+      `솔직히 말하면, ${ep.caveatSay || ep.caveat.split(/(?<=[.!?])\s/)[0]}`,
+      "링크는 설명란. AI 음성입니다.",
+    ];
+  }
   const name = ep.repo.nameKo;
   return [
     `${ep.hook}.`,
@@ -84,6 +113,7 @@ export function narrationLines(ep) {
 
 /** 유튜브·인스타 게시 문구. */
 export function buildMeta(ep) {
+  if (isCourse(ep)) return buildCourseMeta(ep);
   const r = ep.repo;
   const title = `${ep.hook} | ${r.fullName.split("/")[1]} #shorts`;
   const description = [
@@ -120,6 +150,50 @@ export function buildMeta(ep) {
     id: ep.id,
     url: r.url,
     youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["깃허브", "GitHub", "클로드코드", "Claude Code", "AI에이전트", "오픈소스"], categoryId: "28" },
+    instagram: { caption: caption.slice(0, 2200) },
+  };
+}
+
+/** 강의 편 게시 문구. 강의 영상은 쓰지 않고 원본 재생목록 링크만 건다. */
+function buildCourseMeta(ep) {
+  const c = ep.course;
+  const title = `${ep.hook} | ${c.institution.split(" ")[0]} ${c.code} #shorts`;
+  const description = [
+    ep.oneLiner,
+    "",
+    `강의 재생목록(원본): ${c.url}`,
+    `${c.institution} · ${c.code} ${c.title} · ${c.term} · 강의 ${c.lectures}편 (${c.checkedAt} 기준)`,
+    ...(c.instructors?.length ? [`강의: ${c.instructors.join(", ")}`] : []),
+    ...(c.site ? [`수업 사이트: ${c.site}`] : []),
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title} — ${s.body}`),
+    "",
+    `보는 곳: ${ep.watch.where}`,
+    `솔직 한 줄: ${ep.caveat}`,
+    "",
+    "참고:",
+    ...ep.sources.map((u) => `- ${u}`),
+    "",
+    `${CHANNEL} 「명강의」 · 대학이 직접 공개한 강의를 60초로 소개해요. 강의 영상은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.`,
+    "",
+    "#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝",
+  ].join("\n");
+  const caption = [
+    ep.hook,
+    "",
+    `${c.institution} ${c.code} · 강의 ${c.lectures}편 · 무료`,
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title}`),
+    "",
+    `솔직 한 줄: ${ep.caveat}`,
+    `보는 곳: ${ep.watch.where}`,
+    "#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝 #대학강의",
+  ].join("\n");
+  return {
+    id: ep.id,
+    url: c.url,
+    youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["스탠퍼드", "Stanford", "무료강의", c.code, "AI공부", "명강의"], categoryId: "27" },
     instagram: { caption: caption.slice(0, 2200) },
   };
 }

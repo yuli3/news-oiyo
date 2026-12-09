@@ -10,7 +10,7 @@ import { appendFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } f
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildMeta, CHANNEL, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
+import { buildMeta, CHANNEL, isCourse, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
 import { speakKo } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -78,7 +78,47 @@ const hookHtml = (s, em) => {
 /** 명령어는 @·공백·/ 뒤에서만 줄을 바꾼다. */
 const cmdHtml = (s) => esc(s).replace(/(@|\s|\/)/g, "$1<wbr>");
 
+/** 「명강의」 편: 훅 → 강의 카드 → 배울 점 2~4 → 보는 곳 → 솔직 한 줄 → 끝. 강의 영상·화면은 쓰지 않는다. */
+function courseScenes(ep) {
+  const k = KINDS.course;
+  const c = ep.course;
+  const n = ep.steps.length;
+  const school = c.institution.split(" ")[0];
+  const top = (right) => `<div class=top><span class=brand>${esc(CHANNEL)}</span><span class=chip>${esc(right)}</span></div>`;
+  const out = [];
+  out.push(page(k.color, `${top(k.label)}
+<div class="c center"><div class=hook style="font-size:${[...ep.hook].length > 18 ? 104 : 118}px">${hookHtml(ep.hook, ep.hookEm)}</div>
+<div class=pill>▶ 강의 ${c.lectures}편 · ${esc(school)} ${esc(c.code)}</div></div>
+<div class=foot><span>링크는 설명란</span><span>60초</span></div>`));
+  out.push(page(k.color, `${top("오늘의 강의")}
+<div class=c><div class=card><div class=repo><span>${esc(school)} </span>${esc(c.code)}</div>
+<div class=desc style="font-size:46px;opacity:.8">${esc(c.title)}</div>
+<div class=desc>${esc(ep.oneLiner)}</div>
+<div class=facts><b class=star>강의 ${c.lectures}편</b><b>${esc(c.term)}</b><b>무료</b></div>
+${c.instructors?.length ? `<div class=asof style="opacity:.8">${esc(c.instructors.join(" · "))}</div>` : ""}
+<div class=asof>${esc(c.checkedAt)} 유튜브 재생목록 기준</div></div></div>
+<div class=foot><span>${esc(c.institution)} 공식 채널</span></div>`));
+  ep.steps.forEach((s, i) => {
+    out.push(page(k.color, `${top(`배울 점 ${i + 1} / ${n}`)}<div class=bar><i style="width:${((i + 1) / n) * 100}%"></i></div>
+<div class=c><div class=no>${i + 1}</div><h1>${esc(s.title)}</h1><div class=body>${esc(s.body)}</div></div>
+<div class=foot><span>${esc(c.code)}</span></div>`));
+  });
+  out.push(page(k.color, `${top("보는 곳")}
+<div class=c><div class=label>${esc(ep.watch.label || "유튜브에서 무료로")}</div>
+<div class=term><div class=tb><i></i><i></i><i></i></div><pre><b>▶</b> ${esc(ep.watch.where)}</pre></div>
+${ep.watch.also ? `<div class=also>${esc(ep.watch.also)}</div>` : ""}</div>
+<div class=foot><span>원본 링크는 설명란</span></div>`));
+  out.push(page("#ffd36b", `${top("주의")}
+<div class=c><div class=honest>솔직 한 줄</div><div class=cav>${esc(ep.caveat)}</div></div>
+<div class=foot><span>${esc(c.code)}</span></div>`));
+  out.push(page(k.color, `<div class="c center"><div class=sub>재생목록 링크는<br>설명란에</div>
+<div class=big>대학 명강의,<br>60초 미리보기</div><div class=pill>${esc(CHANNEL)} · 명강의</div>
+<div class=note>강의 영상은 쓰지 않았어요. 화면은 OIYO가 만든 글자 카드예요.<br>강의 수는 ${esc(c.checkedAt)} 기준이에요.</div></div>`));
+  return out;
+}
+
 function scenes(ep) {
+  if (isCourse(ep)) return courseScenes(ep);
   const k = KINDS[ep.kind];
   const r = ep.repo;
   const [owner, name] = r.fullName.split("/");

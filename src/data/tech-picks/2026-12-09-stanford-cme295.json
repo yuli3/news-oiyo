@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-09-stanford-cme295",
+  "date": "2026-12-09",
+  "kind": "course",
+  "course": {
+    "code": "CME295",
+    "title": "Transformers and Large Language Models",
+    "institution": "Stanford Online",
+    "term": "Autumn 2026",
+    "lectures": 8,
+    "instructors": [
+      "Afshine Amidi",
+      "Shervine Amidi"
+    ],
+    "url": "https://www.youtube.com/playlist?list=PLakGfbKCei80",
+    "site": "https://cme295.stanford.edu",
+    "nameKo": "스탠퍼드 씨엠이 이구오",
+    "checkedAt": "2026-12-09"
+  },
+  "hook": "트랜스포머부터 에이전트까지 대학 강의",
+  "hookEm": "에이전트까지",
+  "oneLiner": "트랜스포머 원리에서 LLM 학습·강화학습·에이전트·평가까지, 지금 쓰는 AI의 뼈대를 짚는 이번 학기 수업이에요.",
+  "oneLinerSay": "트랜스포머에서 에이전트까지 지금 쓰는 AI의 뼈대를 짚는 수업입니다.",
+  "steps": [
+    {
+      "title": "트랜스포머와 LLM",
+      "body": "첫 두 강의에서 트랜스포머 구조와 대형 언어 모델이 무엇인지 정리해요.",
+      "say": "트랜스포머와 대형 언어 모델을 정리합니다."
+    },
+    {
+      "title": "학습과 강화학습",
+      "body": "LLM을 어떻게 학습시키는지, 강화학습으로 어떻게 다듬는지 두 강의로 나눠 설명해요.",
+      "say": "학습과 강화학습으로 모델을 다듬는 법을 봅니다."
+    },
+    {
+      "title": "시스템과 에이전트",
+      "body": "LLM을 돌리는 시스템과 AI 에이전트를 다뤄요. 에이전트 강의는 조회 80만 회를 넘었어요.",
+      "say": "엘엘엠 시스템과 에이전트를 다룹니다."
+    },
+    {
+      "title": "평가와 확산 LLM",
+      "body": "모델을 어떻게 평가하는지, 글을 한꺼번에 생성하는 확산 LLM까지 최근 강의로 올라왔어요.",
+      "say": "평가와 확산 엘엘엠까지 최근 강의로 올라왔습니다."
+    }
+  ],
+  "watch": {
+    "label": "유튜브에서 무료로",
+    "where": "youtube.com/@stanfordonline\n재생목록 CME295 Autumn 2026",
+    "also": "수업 자료는 cme295.stanford.edu",
+    "say": "강의는 스탠퍼드 온라인 유튜브 재생목록에서 무료로 볼 수 있습니다."
+  },
+  "caveat": "학기 중이라 강의가 더 올라올 수 있어요. 한 편이 1시간 40분이 넘는 영어 수업이라 자막과 배속이 필요해요.",
+  "caveatSay": "학기 중이라 강의가 더 올라올 수 있고, 한 편이 한 시간 사십 분 넘는 영어 수업입니다.",
+  "sources": [
+    "https://www.youtube.com/playlist?list=PLakGfbKCei80",
+    "https://cme295.stanford.edu",
+    "https://www.youtube.com/@stanfordonline"
+  ]
+}

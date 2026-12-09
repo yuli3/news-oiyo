@@ -23,6 +23,7 @@ async function main() {
   const file = arg("--id") ? `${arg("--id")}.json` : files.at(-1);
   const path = join(dir, file);
   const ep = JSON.parse(readFileSync(path, "utf8"));
+  if (!ep.repo) { console.log(`${ep.id}: 저장소 편이 아님(${ep.kind}), 사실 갱신 건너뜀`); return; }
   const headers = { Accept: "application/vnd.github+json", "User-Agent": "oiyo-tech-picks" };
   if (process.env.GH_TOKEN) headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
   const res = await fetch(`https://api.github.com/repos/${ep.repo.fullName}`, { headers });
