@@ -4,14 +4,14 @@ import { readFileSync } from "node:fs";
 import { analyzeChannel, durationSec, median, renderSummary, titleTrends, toCsv } from "../scripts/reference-watch.mjs";
 
 const NOW = Date.parse("2026-12-09T00:00:00Z");
-const day = (n) => new Date(NOW - n * 86400e3).toISOString();
-const v = (id, views, ago, duration = "PT8M", title = id) => ({ id, title, views, publishedAt: day(ago), duration, likes: 0, comments: 0 });
+const day = (n: number) => new Date(NOW - n * 86400e3).toISOString();
+const v = (id: string, views: number, ago: number, duration = "PT8M", title = id) => ({ id, title, views, publishedAt: day(ago), duration, likes: 0, comments: 0 });
 
 test("관찰 목록: 유튜브 채널 ID 형식, 겹침 없음", () => {
   const { channels } = JSON.parse(readFileSync(new URL("../src/data/reference-channels.json", import.meta.url), "utf8"));
   assert.ok(channels.length >= 2);
-  for (const c of channels) assert.match(c.id, /^UC[\w-]{22}$/, c.name);
-  assert.equal(new Set(channels.map((c) => c.id)).size, channels.length);
+  for (const c of channels as { id: string; name: string }[]) assert.match(c.id, /^UC[\w-]{22}$/, c.name);
+  assert.equal(new Set(channels.map((c: { id: string }) => c.id)).size, channels.length);
 });
 
 test("길이·중앙값", () => {
@@ -23,7 +23,7 @@ test("길이·중앙값", () => {
 
 test("잘 된 영상은 같은 형식(쇼츠/긴 영상) 중앙값의 3배 이상, 하루 안 된 영상은 판단하지 않는다", () => {
   const a = analyzeChannel([v("a", 1000, 3), v("b", 1200, 5), v("c", 900, 7), v("d", 5000, 9), v("s1", 50000, 2, "PT40S"), v("s2", 40000, 4, "PT50S"), v("new", 90000, 0.2)], NOW);
-  const by = Object.fromEntries(a.videos.map((x) => [x.id, x]));
+  const by = Object.fromEntries(a.videos.map((x: { id: string }) => [x.id, x]));
   assert.equal(a.medianLong, 1100);
   assert.equal(by.d.outlier, true);
   assert.equal(by.a.outlier, false);
