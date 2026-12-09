@@ -1,0 +1,60 @@
+name: Reference channel watch
+
+# 2026-12-09: 레퍼런스 채널(src/data/reference-channels.json)의 구독자·최근 20편 조회수를 매일 읽어(scripts/reference-watch.mjs)
+# 봇 전용 브랜치 reference-watch 에 쌓는다. 사람이 작업하지 않는 브랜치다.
+#   latest/  : 오늘 snapshot.json · channels.csv · videos.csv · summary.md
+#   history/channels.csv : 날마다 채널 한 줄씩 덧붙인다(구독자·조회 추이). 구글 시트·노션 갱신은 마케팅팀 아침 작업이 이 파일을 읽는다.
+# 공식 YouTube Data API 로 공개 통계만 읽는다. 비밀값은 경제 속보 업로더와 같다(youtube.readonly).
+
+on:
+  schedule:
+    - cron: "11 20 * * *" # 05:11 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reference-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: Read reference channels
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node scripts/reference-watch.mjs --out "$RUNNER_TEMP/out"
+      - name: Publish to reference-watch branch
+        run: |
+          set -euo pipefail
+          test -f "$RUNNER_TEMP/out/channels.csv" || { echo "결과 없음(비밀값 없음)"; exit 0; }
+          KEEP="$RUNNER_TEMP/keep"
+          mkdir -p "$KEEP"
+          if git fetch --depth=1 origin reference-watch 2>/dev/null; then
+            git --work-tree="$KEEP" checkout FETCH_HEAD -- . 2>/dev/null || true
+          fi
+          mkdir -p "$KEEP/latest" "$KEEP/history"
+          cp "$RUNNER_TEMP"/out/* "$KEEP/latest/"
+          H="$KEEP/history/channels.csv"
+          DATE=$(sed -n 2p "$RUNNER_TEMP/out/channels.csv" | cut -d, -f1)
+          if [ ! -f "$H" ]; then head -1 "$RUNNER_TEMP/out/channels.csv" > "$H"; fi
+          # 같은 날 다시 돌리면 그날 줄을 바꾼다.
+          grep -v "^$DATE," "$H" > "$H.tmp" || true
+          tail -n +2 "$RUNNER_TEMP/out/channels.csv" >> "$H.tmp"
+          mv "$H.tmp" "$H"
+          cd "$KEEP"
+          git init -q -b reference-watch .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "reference watch $DATE"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" reference-watch
