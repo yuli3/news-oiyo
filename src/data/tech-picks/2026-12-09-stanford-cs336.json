@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-09-stanford-cs336",
+  "date": "2026-12-09",
+  "kind": "course",
+  "course": {
+    "code": "CS336",
+    "title": "Language Modeling from Scratch",
+    "institution": "Stanford Online",
+    "term": "Spring 2026",
+    "lectures": 18,
+    "instructors": [
+      "Percy Liang",
+      "Tatsunori Hashimoto"
+    ],
+    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "site": "https://cs336.stanford.edu",
+    "nameKo": "스탠퍼드 씨에스 삼삼육",
+    "checkedAt": "2026-12-09"
+  },
+  "hook": "LLM을 처음부터 만드는 스탠퍼드 수업",
+  "hookEm": "처음부터",
+  "oneLiner": "토크나이저부터 학습·추론·사후학습까지, 언어 모델 한 개를 직접 만들며 배우는 대학원 수업이에요.",
+  "oneLinerSay": "언어 모델을 처음부터 직접 만들며 배우는 대학원 수업입니다.",
+  "steps": [
+    {
+      "title": "토크나이저와 구조",
+      "body": "글자를 숫자로 바꾸는 토큰화부터 트랜스포머 구조, 어텐션 대안까지 첫 네 강의에서 다뤄요.",
+      "say": "토큰화와 트랜스포머 구조부터 시작합니다."
+    },
+    {
+      "title": "GPU와 병렬 학습",
+      "body": "GPU·TPU, Triton 커널, 여러 장비에 나눠 학습하는 병렬화를 네 강의에 걸쳐 설명해요.",
+      "say": "GPU와 커널, 병렬 학습을 네 강의에 걸쳐 다룹니다."
+    },
+    {
+      "title": "스케일링 법칙과 추론",
+      "body": "모델을 얼마나 키울지 정하는 스케일링 법칙, 빠른 추론, 평가 방법을 배워요.",
+      "say": "스케일링 법칙과 추론, 평가를 배웁니다."
+    },
+    {
+      "title": "데이터와 사후학습",
+      "body": "학습 데이터 고르기, 미드·사후학습, 검증 가능한 보상 강화학습(RLVR)과 정렬까지 이어져요.",
+      "say": "데이터와 사후학습, 강화학습 정렬까지 이어집니다."
+    }
+  ],
+  "watch": {
+    "label": "유튜브에서 무료로",
+    "where": "youtube.com/@stanfordonline\n재생목록 CS336 Spring 2026",
+    "also": "슬라이드·과제는 cs336.stanford.edu",
+    "say": "강의는 스탠퍼드 온라인 유튜브 재생목록에서 무료로 볼 수 있습니다."
+  },
+  "caveat": "강의마다 80분 안팎인 영어 수업이에요. 과제를 따라 하려면 PyTorch로 코드를 짜 본 경험이 있어야 해요.",
+  "caveatSay": "한 편에 80분 안팎인 영어 수업이고, 과제는 파이토치 경험이 필요합니다.",
+  "sources": [
+    "https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "https://cs336.stanford.edu",
+    "https://www.youtube.com/@stanfordonline"
+  ]
+}

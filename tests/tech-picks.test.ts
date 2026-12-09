@@ -2,11 +2,11 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { mergeFacts } from "../scripts/refresh-tech-pick-facts.mjs";
-import { buildMeta, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
+import { buildMeta, episodeUrl, isCourse, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
 
 const dir = new URL("../src/data/tech-picks/", import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
-const eps = files.map((f) => ({ f, ep: JSON.parse(readFileSync(new URL(f, dir), "utf8")) }));
+const eps = files.sort().map((f) => ({ f, ep: JSON.parse(readFileSync(new URL(f, dir), "utf8")) }));
 
 test("테크픽 편이 하나 이상 있고 모두 규칙을 지킨다", () => {
   assert.ok(files.length >= 1);
@@ -40,7 +40,8 @@ test("설명란에 저장소 링크·확인 날짜·솔직 한 줄·참고 링�
   for (const { ep } of eps) {
     const m = buildMeta(ep);
     assert.ok(m.youtube.title.length <= 100);
-    for (const s of [ep.repo.url, ep.repo.checkedAt, ep.caveat, ...ep.sources]) assert.ok(m.youtube.description.includes(s), s);
+    const facts = isCourse(ep) ? [ep.course.url, ep.course.checkedAt, String(ep.course.lectures)] : [ep.repo.url, ep.repo.checkedAt];
+    for (const s of [...facts, ep.caveat, ...ep.sources]) assert.ok(m.youtube.description.includes(s), s);
     assert.ok(m.instagram.caption.length <= 2200);
   }
 });
@@ -53,4 +54,25 @@ test("Actions 사실 갱신: API 값으로 별·라이선스·확인 날짜를 �
   assert.equal(m.checkedAt, "2026-12-02");
   assert.equal(m.nameKo, repo.nameKo);
   assert.throws(() => mergeFacts(repo, { archived: true }, "2026-12-02"), /보관/);
+});
+
+test("「명강의」 편: 원작자 재생목록 링크·센 강의 수·보는 곳이 있어야 하고, 저장소 편 규칙(별·설치)은 묻지 않는다", () => {
+  const courses = eps.filter(({ ep }) => isCourse(ep));
+  assert.ok(courses.length >= 1);
+  for (const { ep } of courses) {
+    assert.equal(episodeUrl(ep), ep.course.url);
+    assert.equal(buildMeta(ep).youtube.categoryId, "27");
+    assert.match(narrationLines(ep)[1], /공개 강의 \d+편/);
+  }
+  const bad = structuredClone(courses[0].ep);
+  bad.course.url = "https://www.youtube.com/watch?v=abc";
+  bad.course.lectures = "18편";
+  delete bad.watch;
+  bad.repo = { fullName: "a/b" };
+  const errs = validateEpisode(bad).join("\n");
+  assert.match(errs, /playlist/);
+  assert.match(errs, /lectures/);
+  assert.match(errs, /watch/);
+  assert.match(errs, /repo 를 두지/);
+  assert.doesNotMatch(errs, /stars|install/);
 });
