@@ -30,6 +30,8 @@ export interface Episode {
   priceTable: PriceRow[];
   findings: { title: string; body: string }[];
   claimChecks: { claim: string; verdict: string; note: string }[];
+  scenesIntro?: string;
+  scenes?: { title: string; body: string }[];
   limits: string[];
   next?: string;
 }

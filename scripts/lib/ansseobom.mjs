@@ -4,8 +4,9 @@
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 export const MIN_PRICE_ROWS = 3;
-// 써 본 척 금지: 체험을 뜻하는 표현.
-export const BANNED_PHRASES = ["써 봤더니", "써봤더니", "써보니", "써 보니", "직접 테스트", "사용해 보니", "돌려 보니", "돌려보니"];
+// 2026-12-10 세운: "안 써 보고 리뷰하지만 써 본 것처럼 해야죠" → 「써 봤다 치고」 상상 체험 장면(scenes)은 허용.
+// 막는 것은 실제로 시험했다는 거짓 주장뿐이다(숫자는 출처, 장면은 상상이라고 표시).
+export const BANNED_PHRASES = ["직접 테스트", "직접 돌려", "실제로 써 보", "실제로 써보", "실측", "테스트해 보니", "테스트해보니"];
 
 /** 규칙 위반 목록을 돌려준다(빈 배열이면 통과). */
 export function validateEpisode(ep, where = `ansseobom/${ep?.slug}`) {
@@ -20,9 +21,11 @@ export function validateEpisode(ep, where = `ansseobom/${ep?.slug}`) {
   for (const s of ep.sources ?? []) {
     if (!/^https:\/\//.test(s.url ?? "") || !DATE.test(s.checkedAt ?? "")) errs.push(`${where}: 출처 ${s.id}에 https URL·확인일 필요`);
   }
-  const text = [ep.title, ep.lede, ...(ep.findings ?? []).flatMap((f) => [f.title, f.body])].join("\n");
+  for (const sc of ep.scenes ?? []) if (!sc.title?.trim() || !sc.body?.trim()) errs.push(`${where}: 상상 장면에 제목·본문 필요`);
+  if ((ep.scenes ?? []).length && !ep.scenesIntro?.trim()) errs.push(`${where}: 상상 장면이 있으면 scenesIntro(상상이라는 안내) 필요`);
+  const text = [ep.title, ep.lede, ep.scenesIntro, ...(ep.findings ?? []).flatMap((f) => [f.title, f.body]), ...(ep.scenes ?? []).flatMap((sc) => [sc.title, sc.body])].join("\n");
   const hit = BANNED_PHRASES.find((w) => text.includes(w));
-  if (hit) errs.push(`${where}: '${hit}' — 안써봄 연재는 체험한 척하지 않는다`);
+  if (hit) errs.push(`${where}: '${hit}' — 실제로 시험한 척하지 않는다(상상 장면은 OK)`);
   return errs;
 }
 

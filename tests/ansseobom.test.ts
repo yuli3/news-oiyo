@@ -17,7 +17,16 @@ test("검사기는 가격표가 없거나 써 본 척하면 막는다", () => {
   bad.lede = "직접 테스트해 보니 좋았어요";
   const errs = validateEpisode(bad).join("\n");
   assert.match(errs, /가격 비교표/);
-  assert.match(errs, /체험한 척/);
+  assert.match(errs, /시험한 척/);
+});
+
+test("써 봤다 치고 쓰는 상상 장면은 허용, 안내 문구는 필수", () => {
+  const ok = structuredClone(eps[0]);
+  ok.scenes = [{ title: "금요일 저녁", body: "써 봤다 치고 광고를 뽑아 보니 영수증이 길어요" }];
+  ok.scenesIntro = "장면은 상상이에요";
+  assert.deepEqual(validateEpisode(ok), []);
+  delete ok.scenesIntro;
+  assert.match(validateEpisode(ok).join("\n"), /scenesIntro/);
 });
 
 test("8초 한 컷 환산", () => {

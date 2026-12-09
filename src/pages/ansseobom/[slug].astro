@@ -69,6 +69,14 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
   <h2>읽어 보니 보이는 것</h2>
   {ep.findings.map((f) => (<section class="finding"><h3>{f.title}</h3><p>{f.body}</p></section>))}
 
+  {ep.scenes?.length ? (
+    <>
+      <h2 id="scenes">써 봤다 치고: 상황극 {ep.scenes.length}장면</h2>
+      <p class="sub">{ep.scenesIntro}</p>
+      {ep.scenes.map((sc) => (<section class="scene"><p class="badge">상상 체험</p><h3>{sc.title}</h3><p>{sc.body}</p></section>))}
+    </>
+  ) : null}
+
   <h2 id="claims">비교 영상 속 주장, 맞을까요?</h2>
   <div class="table-scroll" tabindex="0" role="region" aria-label="주장 확인표">
     <table>
@@ -93,6 +101,9 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
     .price td { white-space: nowrap; }
     .cell-note { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
     .sub { font-size: 13px; color: var(--muted); }
+    .scene { padding: 12px 14px; margin: 10px 0; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
+    .scene h3 { margin: 2px 0 6px; }
+    .badge { display: inline-block; margin: 0; font-size: 12px; color: var(--muted); }
     .finding h3 { margin-bottom: 4px; }
     .sources li { margin-bottom: 6px; }
   </style>
