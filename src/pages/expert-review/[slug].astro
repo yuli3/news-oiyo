@@ -1,0 +1,130 @@
+---
+// 「전문가 리뷰」 한 편. 데이터 src/data/expert-review/<slug>.json. 가격 비교표는 연재 규칙이라 빠지면 빌드가 실패한다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { EPISODES, usd, per8s, type Episode } from "../../lib/expert-review";
+
+export function getStaticPaths() {
+  return EPISODES.map((ep) => ({ params: { slug: ep.slug }, props: { ep } }));
+}
+const { ep } = Astro.props as { ep: Episode };
+const canonical = `https://news.oiyo.net/expert-review/${ep.slug}/`;
+const src = Object.fromEntries(ep.sources.map((s) => [s.id, s]));
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: ep.title,
+  description: ep.description,
+  inLanguage: "ko",
+  datePublished: ep.publishedAt,
+  dateModified: ep.checkedAt,
+  author: { "@type": "Organization", name: "OIYO 편집부", url: "https://news.oiyo.net/" },
+  publisher: { "@type": "Organization", name: "OIYO News", url: "https://news.oiyo.net/" },
+  mainEntityOfPage: canonical,
+  citation: ep.sources.map((s) => s.url),
+};
+const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.range}위)` : "—");
+---
+<BaseLayout title={ep.title} description={ep.description} canonical={canonical} type="article" publishedTime={ep.publishedAt} crumbs={[{ label: "AI", href: "/ai/" }, { label: "전문가 리뷰", href: "/expert-review/" }, { label: ep.categoryLabel }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <p class="kicker">전문가 리뷰 · {ep.categoryLabel} · <time datetime={ep.publishedAt}>{ep.publishedAt}</time></p>
+  <h1>{ep.title}</h1>
+  <p class="sub">점수는 공개 순위표, 가격은 공식 가격표, 장단점은 리뷰어 실사용 기록 · 숫자 확인 {ep.checkedAt} · <a href="#sources">출처</a></p>
+  <p class="lede">{ep.lede}</p>
+
+  <h2 id="price-table">성능·가격 한눈에 보기</h2>
+  <p class="sub">{ep.priceBasis}</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="성능·가격 비교표">
+    <table class="price">
+      <caption>AI 영상 모델 {ep.priceTable.length}종 성능·가격 (★ = 비교 영상에 나온 모델)</caption>
+      <thead>
+        <tr>
+          <th scope="col">모델</th>
+          <th scope="col"><a href={src["aa-t2v"]?.url}>AA 텍스트→영상</a></th>
+          <th scope="col"><a href={src["aa-i2v"]?.url}>AA 이미지→영상</a></th>
+          <th scope="col"><a href={src["lmarena-t2v"]?.url}>LMArena</a></th>
+          <th scope="col">API 1분</th>
+          <th scope="col">8초 한 컷</th>
+          <th scope="col">LMArena 1편 비용</th>
+          <th scope="col">출시</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ep.priceTable.map((r) => (
+          <tr>
+            <th scope="row">{r.inVideo ? "★ " : ""}{r.model}{r.note && <span class="cell-note">{r.note}</span>}</th>
+            <td>{score(r.t2v)}</td>
+            <td>{score(r.i2v)}</td>
+            <td>{r.lmarena ? r.lmarena.score : "—"}</td>
+            <td>{r.usdPerMin != null ? usd(r.usdPerMin) : r.priceText}</td>
+            <td>{r.usdPerMin != null ? per8s(r.usdPerMin) : "—"}</td>
+            <td>{r.lmarena ? usd(r.lmarena.usdPerVideo) : "—"}</td>
+            <td>{r.released}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="sub">점수는 높을수록 좋아요. 괄호 안 순위가 겹치면(예: 1-4위) 통계적으로 같은 등급이에요. "—"는 그 순위표에 없거나 공개되지 않은 값이에요.</p>
+
+  <h2>읽어 보니 보이는 것</h2>
+  {ep.findings.map((f) => (<section class="finding"><h3>{f.title}</h3><p>{f.body}</p></section>))}
+
+  {ep.modelReviews?.length ? (
+    <>
+      <h2 id="reviews">모델별 써 보면 이래요</h2>
+      {ep.modelReviews.map((m) => (
+        <section class="review">
+          <h3>{m.model}</h3>
+          <p class="verdict">{m.verdict}</p>
+          <div class="pros-cons">
+            <div><p class="pc-label">좋은 점</p><ul>{m.good.map((g) => <li>{g}</li>)}</ul></div>
+            <div><p class="pc-label">아쉬운 점</p><ul>{m.bad.map((b) => <li>{b}</li>)}</ul></div>
+          </div>
+          <p class="cell-note">참고: {m.refs.map((r, i) => (<>{i > 0 && " · "}<a href={src[r]?.url} rel="noopener">{src[r]?.name}</a></>))}</p>
+        </section>
+      ))}
+    </>
+  ) : null}
+
+  {ep.scenes?.length ? (
+    <>
+      <h2 id="scenes">이럴 땐 얼마? 상황별 견적</h2>
+      <p class="sub">{ep.scenesIntro}</p>
+      {ep.scenes.map((sc) => (<section class="scene"><h3>{sc.title}</h3><p>{sc.body}</p></section>))}
+    </>
+  ) : null}
+
+  <h2 id="claims">비교 영상 속 주장, 맞을까요?</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="주장 확인표">
+    <table>
+      <thead><tr><th scope="col">영상 속 주장</th><th scope="col">판정</th><th scope="col">근거</th></tr></thead>
+      <tbody>{ep.claimChecks.map((c) => (<tr><th scope="row">{c.claim}</th><td><strong>{c.verdict}</strong></td><td>{c.note}</td></tr>))}</tbody>
+    </table>
+  </div>
+
+  <h2>이 글의 한계</h2>
+  <ul>{ep.limits.map((l) => <li>{l}</li>)}</ul>
+
+  <h2 id="sources">출처</h2>
+  <ol class="sources">{ep.sources.map((s) => (<li><a href={s.url} rel="noopener">{s.name}</a> · 확인 {s.checkedAt}{s.note && <span class="cell-note">{s.note}</span>}</li>))}</ol>
+  {ep.next && <p class="sub">{ep.next} <a href="/expert-review/">연재 목록 보기</a></p>}
+
+  <style>
+    .notice { padding: 12px 14px; border: 1px solid var(--accent); border-radius: 12px; background: var(--card); }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; min-width: 720px; font-size: 14px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    caption { text-align: left; font-weight: 700; padding: 6px 0; }
+    .price td { white-space: nowrap; }
+    .cell-note { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .sub { font-size: 13px; color: var(--muted); }
+    .scene { padding: 12px 14px; margin: 10px 0; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
+    .scene h3 { margin: 2px 0 6px; }
+    .review { margin: 14px 0 22px; }
+    .verdict { font-weight: 700; }
+    .pros-cons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 16px; }
+    .pc-label { margin: 0; font-size: 13px; font-weight: 700; color: var(--accent); }
+    .finding h3 { margin-bottom: 4px; }
+    .sources li { margin-bottom: 6px; }
+  </style>
+</BaseLayout>
