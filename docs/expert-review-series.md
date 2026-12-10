@@ -40,4 +40,18 @@
 
 ## 쇼츠
 
-마케팅팀 「전문가 리뷰」 채널(키트: 프로젝트 파일 marketing-channels-2026-12-07/an-sseobom-it/)과 잇는다. 한 편당 쇼츠는 가격 비교표의 상위 5행을 카드로 보여 주고 화면 아래에 출처·확인일을 둔다. 렌더러는 company-brain pet-webtoon/ansseobom-shorts.mjs(마케팅팀, PR #292).
+새 채널을 만들지 않고 **OIYO 테크픽** 채널에 올린다(show.oiyo.net에도 소개). 한 편당 쇼츠는 가격 비교표 상위 5행과 모델별 한 줄 평을 카드로 보여 주고, 화면 아래에 출처와 확인일을 둔다. 렌더러는 company-brain pet-webtoon/expert-review-shorts.mjs(마케팅팀, PR #293)이고, JSON 경로만 바꾸면 된다.
+
+## 담당과 워크플로 (2026-12-10 세운: "테크픽이나 show에 올리기. 담당자와 워크플로우 만들기")
+
+| 단계 | 담당 | 할 일 | 끝난 표시 |
+|---|---|---|---|
+| 1. 주제 | 뉴스팀 편집장(빨간펜) | 분야는 영상 → 텍스트 LLM → 이미지 → 음성 → IT 기기 순서로 돈다. 큰 모델이 나오면 특별편으로 끼워 넣는다 | Notion 작품 대장 「전문가 리뷰」 행의 `다음 할 일` |
+| 2. 숫자 | 뉴스팀 | 순위표(AA·LMArena)는 Mac Chrome get_page_text로 원문을 읽고, 가격은 공식 가격표에서 가져온다 | JSON `priceTable`·`sources`·`checkedAt` |
+| 3. 쓰는 맛 | 뉴스팀 | 독립 리뷰어 기록을 3곳 이상 읽는다. 판매사 글이면 note에 적는다 | `modelReviews`·`scenes`·`claimChecks` |
+| 4. 공개 | 뉴스팀 | `npm test`와 `npm run build` → PR → CI 녹색이면 병합. auto mode가 막으면 세운 카드 | news.oiyo.net/expert-review/<slug>/ |
+| 5. 쇼츠 | 마케팅팀 CMO(퍼뜨리기 반장) | 병합 알림을 받으면 expert-review-shorts.mjs로 렌더링 → 테크픽 업로드 → show.oiyo.net 소개 | Notion 채널별 배포 대장 행 |
+| 6. 갱신 | 뉴스팀 | 한 달 뒤 순위·가격을 다시 읽고 `checkedAt`을 올린다. 크게 바뀌면 본문에 업데이트 한 줄을 넣는다 | JSON `checkedAt` |
+
+- 뉴스팀은 병합하면 마케팅팀 스레드에 JSON 경로와 URL을 꼭 알린다. 알리지 않으면 쇼츠가 안 만들어진다.
+- 쇼츠 화면에도 "우리가 직접 테스트했다"는 문구는 쓰지 않는다.
