@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-08-meta",
+  "url": "https://github.com/gitkb/meta",
+  "youtube": {
+    "title": "저장소 여러 개를 하나처럼 다루는 법 | meta #shorts",
+    "description": "따로 떨어진 깃 저장소 여러 개를 모노레포처럼 한꺼번에 다루게 해 주는 Rust 명령줄 도구예요.\n\n저장소: https://github.com/gitkb/meta\n별 2,258개 · MIT · Rust (2026-12-07 GitHub 기준)\n\n1. 파일 하나에 저장소를 적는다 — .meta.yaml 에 저장소 주소를 적어 두면 meta git clone 한 번으로 전부 받아요.\n2. 명령 한 줄을 모든 저장소에 — meta git status, meta exec -- npm test 처럼 쓰고, 태그로 일부만 고를 수도 있어요.\n3. 에이전트용 스킬과 MCP — meta init skills 로 클로드 코드와 코덱스에 스킬을 넣고, meta-mcp 서버도 있어요.\n\n설치: git clone https://github.com/gitkb/meta && make -C meta install\n솔직 한 줄: 권장 설치는 소스에서 직접 빌드라 Rust 도구와 C 컴파일러가 필요해요. 홈브루나 설치 스크립트로 받는 배포판은 main 보다 뒤처져 일부 명령이 빠져 있어요.\n\n참고:\n- https://github.com/gitkb/meta\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "저장소 여러 개를 하나처럼 다루는 법\n\ngitkb/meta · 별 2,258\n따로 떨어진 깃 저장소 여러 개를 모노레포처럼 한꺼번에 다루게 해 주는 Rust 명령줄 도구예요.\n\n1. 파일 하나에 저장소를 적는다\n2. 명령 한 줄을 모든 저장소에\n3. 에이전트용 스킬과 MCP\n\n솔직 한 줄: 권장 설치는 소스에서 직접 빌드라 Rust 도구와 C 컴파일러가 필요해요. 홈브루나 설치 스크립트로 받는 배포판은 main 보다 뒤처져 일부 명령이 빠져 있어요.\n저장소: github.com/gitkb/meta\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-08-meta.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "저장소 여러 개를 하나처럼 다루는 법.",
+    "메타, 깃허브 별 2,258 개. 여러 저장소를 한꺼번에 다루는 명령줄 도구입니다.",
+    "1. 설정 파일 하나에 저장소를 적어 두면, 클론 한 번으로 전부 받습니다.",
+    "2. 깃 상태 확인이나 테스트를 모든 저장소에서 한 번에 돌리고, 태그로 일부만 고릅니다.",
+    "3. 클로드 코드와 코덱스용 스킬을 설치할 수 있고, MCP 서버도 들어 있습니다.",
+    "저장소를 받아 메이크 인스톨 한 줄입니다. 홈브루로도 깔 수 있어요.",
+    "솔직히 말하면, 권장 설치가 소스 빌드라 러스트 도구가 필요하고, 배포판은 최신보다 늦습니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "YYzwHwjPmpE",
+    "url": "https://youtu.be/YYzwHwjPmpE",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "private",
+    "uploadedAt": "2026-12-07T23:10:56.787Z"
+  }
+}
