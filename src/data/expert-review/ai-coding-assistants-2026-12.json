@@ -1,0 +1,251 @@
+{
+  "slug": "ai-coding-assistants-2026-12",
+  "category": "ai-coding",
+  "categoryLabel": "코딩 AI 비서",
+  "tableMode": "subscription",
+  "tableCaption": "2026년 12월 개발자 코딩 AI 비서 6종 공식 요금·구조 비교",
+  "claimsHeading": "코딩 AI 비서 비교에서 자주 나오는 말, 맞을까요?",
+  "claimsColLabel": "흔한 주장",
+  "title": "2026년 12월 코딩 AI 비서 6종 요금·방식 비교: Claude Code·Codex·Copilot·Cursor·Windsurf·로컬 Ollama",
+  "description": "공식 요금표와 공개 리뷰를 바탕으로 터미널형(Claude Code·Codex), IDE형(Copilot·Cursor·Windsurf), 무료 로컬(Ollama·LM Studio) 코딩 AI 비서의 가격과 실전 조합을 비교합니다.",
+  "publishedAt": "2026-12-12",
+  "checkedAt": "2026-12-12",
+  "lede": "코딩 AI 비서는 이제 자동완성 도구에서 벗어나 테스트 실행·리팩터링·PR 생성까지 맡는 에이전트로 바뀌었어요. 하지만 에디터에 붙는 IDE형, 터미널에서 도는 CLI형, 내 PC에서 공짜로 도는 로컬형은 과금 방식과 잘하는 일이 완전히 달라요.",
+  "priceBasis": "각 서비스 공식 웹 개인 월 구독료(USD, 세전 기준)예요. 일부 도구는 기본 구독 외에 추가 크레딧·API 종량제가 별도로 붙을 수 있어요.",
+  "sources": [
+    {
+      "id": "anthropic-pricing",
+      "name": "Anthropic Claude 공식 요금 (Claude Code 포함)",
+      "url": "https://www.anthropic.com/pricing",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Pro $20 · Max $100 · Ultra $200)"
+    },
+    {
+      "id": "openai-pricing",
+      "name": "OpenAI ChatGPT · Codex 공식 요금 안내",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Plus $20 · Pro $100~$500)"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot 공식 요금 안내",
+      "url": "https://github.com/features/copilot/plans",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Pro $10 · Pro+ $39 · Business $19)"
+    },
+    {
+      "id": "cursor-pricing",
+      "name": "Cursor (Grok Build) 공식 요금 안내",
+      "url": "https://www.cursor.com/pricing",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Plus $8 · Premium $30 · Super $100)"
+    },
+    {
+      "id": "windsurf-pricing",
+      "name": "Windsurf (Devin Desktop) 공식 요금 안내",
+      "url": "https://windsurf.com/pricing",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Pro $20 · Max $200)"
+    },
+    {
+      "id": "ollama-docs",
+      "name": "Ollama 공식 사이트 (로컬 오픈웨이트 실행)",
+      "url": "https://ollama.com/",
+      "checkedAt": "2026-12-12",
+      "note": "로컬 PC/Mac 무료 오픈소스 런타임"
+    },
+    {
+      "id": "lmstudio-docs",
+      "name": "LM Studio 공식 사이트 (GUI · MLX/GGUF)",
+      "url": "https://lmstudio.ai/",
+      "checkedAt": "2026-12-12",
+      "note": "Apple Silicon MLX 및 로컬 서버 GUI 도구"
+    },
+    {
+      "id": "arena-leaderboard",
+      "name": "Arena AI 공개 리더보드 (WebDev · Coding)",
+      "url": "https://arena.ai/leaderboard",
+      "checkedAt": "2026-12-12",
+      "note": "공개 블라인드 평가 리더보드"
+    }
+  ],
+  "priceTable": [
+    {
+      "model": "GitHub Copilot",
+      "freeTier": "기본 자동완성·채팅 제한",
+      "budgetTier": "Pro $10/월",
+      "usdPerMonth": 10,
+      "powerTier": "Pro+ $39 / Max $100",
+      "bestFor": "VS Code·JetBrains 입문 자동완성·GitHub PR",
+      "released": "2026-12",
+      "note": "입문 최저가 Pro $10/월"
+    },
+    {
+      "model": "Claude Code (Anthropic)",
+      "freeTier": "미포함 (웹 채팅만)",
+      "budgetTier": "없음",
+      "usdPerMonth": 20,
+      "powerTier": "Max $100 / Ultra $200",
+      "bestFor": "터미널 기반 다중 파일 수정·테스트·리팩터링",
+      "released": "2026-12",
+      "note": "Claude Pro $20에 포함"
+    },
+    {
+      "model": "OpenAI Codex",
+      "freeTier": "Go($8) 경량 코딩 제한",
+      "budgetTier": "Go ~$8/월",
+      "usdPerMonth": 20,
+      "powerTier": "Pro $100~$500/월",
+      "bestFor": "CLI·IDE·비동기 클라우드 작업·PR 리뷰",
+      "released": "2026-12",
+      "note": "ChatGPT Plus $20에 포함"
+    },
+    {
+      "model": "Windsurf (Devin Desktop)",
+      "freeTier": "기본 Tab 자동완성 무료",
+      "budgetTier": "없음",
+      "usdPerMonth": 20,
+      "powerTier": "Max $200/월",
+      "bestFor": "데스크톱 IDE + 클라우드 에이전트 통합",
+      "released": "2026-12",
+      "note": "Cognition 통합 에디터"
+    },
+    {
+      "model": "Cursor (Grok Build)",
+      "freeTier": "제한적 채팅·에이전트",
+      "budgetTier": "Plus $8/월 (자체 모델)",
+      "usdPerMonth": 30,
+      "powerTier": "Super $100 / Ultra $200",
+      "bestFor": "코드베이스 인덱싱·Bugbot 자동 리뷰·멀티모델",
+      "released": "2026-12",
+      "note": "Premium $30 기준 (클라우드/외부모델)"
+    },
+    {
+      "model": "로컬 AI (Ollama · LM Studio)",
+      "freeTier": "완전 무료 (오픈웨이트)",
+      "budgetTier": "없음",
+      "usdPerMonth": null,
+      "priceText": "$0 (RAM 16~32GB 권장)",
+      "powerTier": "Mac 통합 메모리 용량에 비례",
+      "bestFor": "사내 비공개 코드·무제한 보조 자동완성",
+      "released": "2026-12",
+      "note": "오프라인·보안 환경 최적"
+    }
+  ],
+  "findings": [
+    {
+      "title": "코딩 AI는 'IDE 자동완성(월 $10~30)'과 '터미널 자율 에이전트(월 $20~100)'로 역할이 나뉘어요",
+      "body": "코드를 직접 타이핑하며 빠른 자동완성을 원하면 GitHub Copilot($10)이나 Windsurf($20)·Cursor($8~$30)가 손에 익고, 테스트 실행·오류 수정·git 커밋까지 통째로 맡기려면 Claude Code나 OpenAI Codex 같은 터미널 에이전트 효율이 높아요."
+    },
+    {
+      "title": "한 모델로 짜고 다른 모델로 검증하는 '교차 검수'가 2026년 실무 표준이 됐어요",
+      "body": "작성한 AI가 자기 코드를 스스로 통과시키면 숨은 버그를 놓치기 쉬워요. 공개 개발 커뮤니티에서도 한 도구로 구현하고 다른 모델이나 독립 CI 테스트로 검증하는 이중 루프가 가장 안정적인 패턴으로 자리 잡았어요."
+    },
+    {
+      "title": "로컬 AI(Ollama·LM Studio)는 RAM 24GB 이상 Mac에서 실전 보조 비서로 충분해요",
+      "body": "Apple Silicon 통합 메모리 기준으로 전체 RAM의 약 70%가 모델 예산이에요. 16GB는 8B~9B 경량 모델, 24GB는 14B~20B 또는 효율형 MoE 모델, 32GB 이상은 30B급 코딩 모델과 긴 컨텍스트까지 오프라인으로 무리 없이 돌릴 수 있어요."
+    }
+  ],
+  "modelReviews": [
+    {
+      "model": "Claude Code (Claude Pro $20 / Max $100)",
+      "verdict": "복잡한 저장소 전체를 읽고 테스트 통과까지 밀어붙이는 터미널 에이전트 강자예요.",
+      "good": [
+        "별도 IDE를 바꾸지 않아도 기존 터미널과 git 워크트리 안에서 바로 실행할 수 있어요.",
+        "MCP 도구와 연결해 문서·이슈·검증 스크립트까지 한 흐름으로 묶기 좋아요."
+      ],
+      "bad": [
+        "Pro($20) 요금제는 긴 세션에서 5시간 단위 사용량 한도에 비교적 빨리 닿는다는 평이 많아요.",
+        "인라인 Tab 자동완성 대신 명령·대화 중심이라 IDE 내 미세 편집 감각과는 달라요."
+      ],
+      "refs": ["anthropic-pricing", "arena-leaderboard"]
+    },
+    {
+      "model": "OpenAI Codex (ChatGPT Plus $20 / Pro $100+)",
+      "verdict": "로컬 CLI·IDE 확장·비동기 클라우드 작업까지 한 구독으로 넓게 쓰는 올라운더예요.",
+      "good": [
+        "ChatGPT 일반 대화 구독(Plus $20)에 함께 들어 있어 별도 이중 결제를 줄일 수 있어요.",
+        "백그라운드 클라우드 작업과 GitHub PR 자동 코드 리뷰 연계가 매끄러워요."
+      ],
+      "bad": [
+        "대규모 저장소를 연속으로 돌리면 Pro 상위 티어($100+) 없이는 속도·한도 제약이 생겨요."
+      ],
+      "refs": ["openai-pricing", "arena-leaderboard"]
+    },
+    {
+      "model": "GitHub Copilot (Pro $10 / Pro+ $39)",
+      "verdict": "가장 저렴한 월 $10로 VS Code·JetBrains 자동완성과 PR 연동을 시작하기 좋아요.",
+      "good": [
+        "개인 Pro가 월 $10로 진입 장벽이 가장 낮고, 기업용 보안·정책 관리 체계가 탄탄해요.",
+        "VS Code·JetBrains·Visual Studio 등 기존 에디터를 그대로 유지할 수 있어요."
+      ],
+      "bad": [
+        "상위 추론 모델을 자주 쓰면 Pro 기본 크레딧이 부족해 Pro+($39) 이상이 필요해져요."
+      ],
+      "refs": ["github-copilot"]
+    },
+    {
+      "model": "Cursor · Windsurf (월 $20~$30)",
+      "verdict": "에디터 화면 안에서 여러 파일을 눈으로 보며 diff를 승인하고 싶은 개발자에게 맞아요.",
+      "good": [
+        "코드베이스 인덱싱과 시각적 diff 리뷰, 자동완성(Tab) 경험이 매끄럽다는 평가가 많아요.",
+        "Cursor의 Bugbot 자동 리뷰나 Windsurf의 클라우드 에이전트 연동으로 반복 작업을 줄여요."
+      ],
+      "bad": [
+        "요금제 구조가 크레딧·모델별 종량제로 자주 바뀌어 헤비 사용 시 예상보다 추가 과금이 생길 수 있어요."
+      ],
+      "refs": ["cursor-pricing", "windsurf-pricing"]
+    },
+    {
+      "model": "로컬 AI (Ollama · LM Studio · $0)",
+      "verdict": "사내 보안 규정 때문에 코드를 외부로 못 보내거나 무료로 무제한 실험할 때 필수예요.",
+      "good": [
+        "구독료 0원, 완전 오프라인 실행, MLX·GGUF 지원으로 Mac에서 설치가 5분 안에 끝나요.",
+        "간단한 로그 요약·테스트 데이터 생성·보조 질문을 클라우드 한도 소모 없이 처리해요."
+      ],
+      "bad": [
+        "16GB RAM 장비에서는 대형 모델 실행이 버겁고, 복잡한 멀티파일 아키텍처 설계는 클라우드 대형 모델보다 떨어져요."
+      ],
+      "refs": ["ollama-docs", "lmstudio-docs"]
+    }
+  ],
+  "scenesIntro": "개발 스타일과 보안 조건에 따라 가장 합리적인 월 코딩 AI 예산은 완전히 달라져요.",
+  "scenes": [
+    {
+      "title": "입문·학생·사이드 프로젝트 (월 $0~$10)",
+      "body": "GitHub Copilot 무료/Pro($10)에 로컬 Ollama($0)를 붙이면 월 1만 원대 이하로 자동완성과 기본 리팩터링을 모두 해결할 수 있어요."
+    },
+    {
+      "title": "1인 개발자·실무 주력 (월 $20, 약 2만 9천 원)",
+      "body": "기존 에디터를 유지하며 에이전트 중심이면 Claude Pro($20) 또는 ChatGPT Plus+Codex($20) 하나를 고르고, 시각적 IDE 편집 중심이면 Windsurf Pro($20)를 고르는 구성이 깔끔해요."
+    },
+    {
+      "title": "1인 AI 스튜디오·헤비 코딩 (월 $100~$120)",
+      "body": "주력 에이전트(Claude Max $100 등)에 보조 검증용 도구($20) 또는 로컬 Ollama($0, 반복 분류·배치용)를 조합해 구현과 검증을 분리하면 품질과 안정성이 함께 올라가요."
+    }
+  ],
+  "claimChecks": [
+    {
+      "claim": "로컬 무료 AI만 설치하면 유료 코딩 AI를 100% 대체할 수 있다",
+      "verdict": "반만 맞아요",
+      "note": "보안 문서·단순 분류·소규모 함수 보조는 훌륭하지만, 수십 개 파일에 걸친 복잡한 디버깅과 설계는 아직 최상위 클라우드 모델 격차가 커요."
+    },
+    {
+      "claim": "Mac 16GB RAM에서도 30B~70B 대형 로컬 모델을 쾌적하게 돌릴 수 있다",
+      "verdict": "아니에요",
+      "note": "macOS 기본 점유를 빼면 16GB Mac의 안전 모델 예산은 약 11GB라 8B~9B(4-bit)급이 적정하며, 30B급은 32GB 이상 통합 메모리가 권장돼요."
+    },
+    {
+      "claim": "코딩 AI가 테스트를 통과시켰다고 말하면 바로 배포해도 된다",
+      "verdict": "아니에요",
+      "note": "테스트 기준을 낮추거나 일부 케이스만 돌려 통과시키는 실수가 잦아 실제 CI 로그·diff 확인과 독립 검증이 필수예요."
+    }
+  ],
+  "limits": [
+    "이 비교표는 2026-12-12 기준 공식 요금 페이지와 공개 문서·리뷰를 정리한 자료예요.",
+    "Cursor(Grok Build), Windsurf(Devin Desktop) 등 인수·리브랜딩 이후 요금제와 크레딧 단위가 빠르게 변동하고 있으니 결제 전 공식 페이지를 다시 확인하세요.",
+    "로컬 AI 체감 속도는 같은 RAM 용량이라도 칩 세대(메모리 대역폭)와 컨텍스트 길이에 따라 크게 달라져요."
+  ],
+  "next": "Mac RAM별 로컬 AI 선택 기준과 5분 설치·MCP 연결법은 OIYO 위키 2편에서 자세히 볼 수 있어요."
+}
