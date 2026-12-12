@@ -34,37 +34,67 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
   <h2 id="price-table">성능·가격 한눈에 보기</h2>
   <p class="sub">{ep.priceBasis}</p>
   <div class="table-scroll" tabindex="0" role="region" aria-label="성능·가격 비교표">
-    <table class="price">
-      <caption>AI 영상 모델 {ep.priceTable.length}종 성능·가격 (★ = 비교 영상에 나온 모델)</caption>
-      <thead>
-        <tr>
-          <th scope="col">모델</th>
-          <th scope="col"><a href={src["aa-t2v"]?.url}>AA 텍스트→영상</a></th>
-          <th scope="col"><a href={src["aa-i2v"]?.url}>AA 이미지→영상</a></th>
-          <th scope="col"><a href={src["lmarena-t2v"]?.url}>LMArena</a></th>
-          <th scope="col">API 1분</th>
-          <th scope="col">8초 한 컷</th>
-          <th scope="col">LMArena 1편 비용</th>
-          <th scope="col">출시</th>
-        </tr>
-      </thead>
-      <tbody>
-        {ep.priceTable.map((r) => (
+    {ep.tableMode === "subscription" ? (
+      <table class="price">
+        <caption>{ep.tableCaption ?? `${ep.categoryLabel} ${ep.priceTable.length}종 요금·특징 비교`}</caption>
+        <thead>
           <tr>
-            <th scope="row">{r.inVideo ? "★ " : ""}{r.model}{r.note && <span class="cell-note">{r.note}</span>}</th>
-            <td>{score(r.t2v)}</td>
-            <td>{score(r.i2v)}</td>
-            <td>{r.lmarena ? r.lmarena.score : "—"}</td>
-            <td>{r.usdPerMin != null ? usd(r.usdPerMin) : r.priceText}</td>
-            <td>{r.usdPerMin != null ? per8s(r.usdPerMin) : "—"}</td>
-            <td>{r.lmarena ? usd(r.lmarena.usdPerVideo) : "—"}</td>
-            <td>{r.released}</td>
+            <th scope="col">서비스</th>
+            <th scope="col">무료 플랜</th>
+            <th scope="col">저가 입문형</th>
+            <th scope="col">표준 유료 (월)</th>
+            <th scope="col">헤비·상위 플랜</th>
+            <th scope="col">가장 잘하는 일</th>
+            <th scope="col">기준</th>
           </tr>
-        ))}
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          {ep.priceTable.map((r) => (
+            <tr>
+              <th scope="row">{r.model}{r.note && <span class="cell-note">{r.note}</span>}</th>
+              <td>{r.freeTier ?? "—"}</td>
+              <td>{r.budgetTier ?? "없음"}</td>
+              <td>{r.usdPerMonth != null ? `${usd(r.usdPerMonth)}/월` : r.priceText}</td>
+              <td>{r.powerTier ?? "—"}</td>
+              <td>{r.bestFor ?? "—"}</td>
+              <td>{r.released}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : (
+      <table class="price">
+        <caption>{ep.tableCaption ?? `AI 영상 모델 ${ep.priceTable.length}종 성능·가격 (★ = 비교 영상에 나온 모델)`}</caption>
+        <thead>
+          <tr>
+            <th scope="col">모델</th>
+            <th scope="col"><a href={src["aa-t2v"]?.url}>AA 텍스트→영상</a></th>
+            <th scope="col"><a href={src["aa-i2v"]?.url}>AA 이미지→영상</a></th>
+            <th scope="col"><a href={src["lmarena-t2v"]?.url}>LMArena</a></th>
+            <th scope="col">API 1분</th>
+            <th scope="col">8초 한 컷</th>
+            <th scope="col">LMArena 1편 비용</th>
+            <th scope="col">출시</th>
+          </tr>
+        </thead>
+        <tbody>
+          {ep.priceTable.map((r) => (
+            <tr>
+              <th scope="row">{r.inVideo ? "★ " : ""}{r.model}{r.note && <span class="cell-note">{r.note}</span>}</th>
+              <td>{score(r.t2v ?? null)}</td>
+              <td>{score(r.i2v ?? null)}</td>
+              <td>{r.lmarena ? r.lmarena.score : "—"}</td>
+              <td>{r.usdPerMin != null ? usd(r.usdPerMin) : r.priceText}</td>
+              <td>{r.usdPerMin != null ? per8s(r.usdPerMin) : "—"}</td>
+              <td>{r.lmarena ? usd(r.lmarena.usdPerVideo) : "—"}</td>
+              <td>{r.released}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )}
   </div>
-  <p class="sub">점수는 높을수록 좋아요. 괄호 안 순위가 겹치면(예: 1-4위) 통계적으로 같은 등급이에요. "—"는 그 순위표에 없거나 공개되지 않은 값이에요.</p>
+  <p class="sub">{ep.tableMode === "subscription" ? "요금은 공식 웹 결제 기준(USD)이며, 한국 원화·앱스토어 결제 시 환율과 부가세·수수료에 따라 달라질 수 있어요." : "점수는 높을수록 좋아요. 괄호 안 순위가 겹치면(예: 1-4위) 통계적으로 같은 등급이에요. \"—\"는 그 순위표에 없거나 공개되지 않은 값이에요."}</p>
 
   <h2>읽어 보니 보이는 것</h2>
   {ep.findings.map((f) => (<section class="finding"><h3>{f.title}</h3><p>{f.body}</p></section>))}
@@ -94,10 +124,10 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
     </>
   ) : null}
 
-  <h2 id="claims">비교 영상 속 주장, 맞을까요?</h2>
+  <h2 id="claims">{ep.claimsHeading ?? "비교 영상 속 주장, 맞을까요?"}</h2>
   <div class="table-scroll" tabindex="0" role="region" aria-label="주장 확인표">
     <table>
-      <thead><tr><th scope="col">영상 속 주장</th><th scope="col">판정</th><th scope="col">근거</th></tr></thead>
+      <thead><tr><th scope="col">{ep.claimsColLabel ?? "영상 속 주장"}</th><th scope="col">판정</th><th scope="col">근거</th></tr></thead>
       <tbody>{ep.claimChecks.map((c) => (<tr><th scope="row">{c.claim}</th><td><strong>{c.verdict}</strong></td><td>{c.note}</td></tr>))}</tbody>
     </table>
   </div>

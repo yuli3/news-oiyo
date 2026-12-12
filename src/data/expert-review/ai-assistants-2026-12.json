@@ -1,0 +1,254 @@
+{
+  "slug": "ai-assistants-2026-12",
+  "category": "ai-assistant",
+  "categoryLabel": "AI 비서",
+  "tableMode": "subscription",
+  "tableCaption": "2026년 12월 주요 AI 비서 6종 공식 요금·특화 분야 비교",
+  "claimsHeading": "AI 비서 비교에서 자주 나오는 말, 맞을까요?",
+  "claimsColLabel": "흔한 주장",
+  "title": "2026년 12월 AI 비서 6종 요금·강점 비교: 챗GPT·클로드·제미나이·퍼플렉시티·커서·로컬 AI",
+  "description": "공식 요금표와 Arena 공개 리더보드, 실사용 리뷰 기록을 바탕으로 챗GPT·클로드·제미나이·퍼플렉시티·커서·로컬 AI의 월 구독료, 강점, 상황별 조합 견적을 한눈에 비교합니다.",
+  "publishedAt": "2026-12-12",
+  "checkedAt": "2026-12-12",
+  "lede": "표준 유료 AI 비서는 대부분 월 20달러(원화 약 2만 9천 원대)에 모여 있지만, 막상 매일 쓰면 잘하는 일이 완전히 달라요. 공식 요금표와 공개 순위표, 먼저 오래 써 본 리뷰어 기록을 모아 내 일에 맞는 한두 개만 고르는 기준을 정리했어요.",
+  "priceBasis": "각 서비스 공식 웹 개인 월 구독료(USD, 세전 기준)예요. 앱스토어 결제나 국내 부가세·환율에 따라 최종 원화 청구액은 달라질 수 있고, API 종량제 단가와는 분리해 비교해요.",
+  "sources": [
+    {
+      "id": "openai-pricing",
+      "name": "OpenAI ChatGPT 공식 요금 안내",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Go · Plus · Pro)"
+    },
+    {
+      "id": "anthropic-pricing",
+      "name": "Anthropic Claude 공식 요금 안내",
+      "url": "https://www.anthropic.com/pricing",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Pro · Max · Team)"
+    },
+    {
+      "id": "google-one-ai",
+      "name": "Google One AI 요금제 공식 안내",
+      "url": "https://one.google.com/about/google-ai-plans/",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (AI Plus · AI Pro · AI Ultra 및 저장공간 포함)"
+    },
+    {
+      "id": "perplexity-pro",
+      "name": "Perplexity 공식 요금 안내",
+      "url": "https://www.perplexity.ai/pro",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Free · Pro · Max)"
+    },
+    {
+      "id": "cursor-pricing",
+      "name": "Cursor 공식 요금 안내",
+      "url": "https://www.cursor.com/pricing",
+      "checkedAt": "2026-12-12",
+      "note": "판매사 공식 요금표 (Hobby · Pro · Ultra)"
+    },
+    {
+      "id": "arena-leaderboard",
+      "name": "Arena AI 공개 리더보드 (arena.ai/leaderboard)",
+      "url": "https://arena.ai/leaderboard",
+      "checkedAt": "2026-12-12",
+      "note": "전 세계 사용자 블라인드 투표 기반 공개 순위표"
+    },
+    {
+      "id": "ollama-docs",
+      "name": "Ollama 공식 문서 (로컬 오픈웨이트 실행)",
+      "url": "https://ollama.com/",
+      "checkedAt": "2026-12-12",
+      "note": "로컬 PC/Mac 무료 실행 도구 공식 사이트"
+    },
+    {
+      "id": "oiyo-wiki-guide",
+      "name": "OIYO 위키 AI 비서 선택 기준 가이드",
+      "url": "https://wiki.oiyo.net/ko/ai-assistant-guide-ch1/",
+      "checkedAt": "2026-12-12",
+      "note": "4대 유형과 5가지 선택 축 개념 정리"
+    }
+  ],
+  "priceTable": [
+    {
+      "model": "ChatGPT (OpenAI)",
+      "freeTier": "기본 대화·제한적 도구",
+      "budgetTier": "Go (약 $8~$13/월)",
+      "usdPerMonth": 20,
+      "powerTier": "Pro ($100~$200+/월)",
+      "bestFor": "음성·이미지·데이터 분석 만능 올라운더",
+      "released": "2026-12",
+      "note": "Plus 기준 $20/월"
+    },
+    {
+      "model": "Claude (Anthropic)",
+      "freeTier": "기본 대화·문서 요약",
+      "budgetTier": "없음",
+      "usdPerMonth": 20,
+      "powerTier": "Max $100 / Ultra $200",
+      "bestFor": "자연스러운 한국어 글쓰기·긴 문서·코딩",
+      "released": "2026-12",
+      "note": "Pro 기준 $20/월 (연간 $17)"
+    },
+    {
+      "model": "Gemini (Google)",
+      "freeTier": "Flash 중심 기본 제공",
+      "budgetTier": "AI Plus (약 $4.99/월)",
+      "usdPerMonth": 19.99,
+      "powerTier": "AI Ultra ($99.99~$199.99)",
+      "bestFor": "지메일·드라이브 연동·초장문·저장공간",
+      "released": "2026-12",
+      "note": "AI Pro 기준 $19.99/월"
+    },
+    {
+      "model": "Perplexity",
+      "freeTier": "기본 출처 검색",
+      "budgetTier": "없음",
+      "usdPerMonth": 20,
+      "powerTier": "Max ($200/월)",
+      "bestFor": "실시간 웹 리서치·인라인 출처 팩트체크",
+      "released": "2026-12",
+      "note": "Pro 기준 $20/월 (연간 $17)"
+    },
+    {
+      "model": "Cursor",
+      "freeTier": "Hobby 무료 체험",
+      "budgetTier": "없음",
+      "usdPerMonth": 20,
+      "powerTier": "Ultra ($200/월)",
+      "bestFor": "코드베이스 전체 편집·멀티모델 IDE",
+      "released": "2026-12",
+      "note": "개발자 전용 에디터"
+    },
+    {
+      "model": "로컬 AI (Ollama 등)",
+      "freeTier": "완전 무료 (오픈웨이트)",
+      "budgetTier": "없음",
+      "usdPerMonth": null,
+      "priceText": "$0 (전기·장비만)",
+      "powerTier": "RAM·GPU 사양에 비례",
+      "bestFor": "민감 문서 오프라인 처리·무제한 분류",
+      "released": "2026-12",
+      "note": "인터넷 없이 실행 가능"
+    }
+  ],
+  "findings": [
+    {
+      "title": "표준 유료는 모두 월 $20로 같고, 차이는 '저가 입문형'과 '생태계'에서 갈려요",
+      "body": "ChatGPT Plus, Claude Pro, Gemini AI Pro, Perplexity Pro, Cursor Pro가 전부 월 20달러 안팎으로 맞춰졌어요. 대신 예산이 부담스러운 입문자는 Google AI Plus(월 약 5달러)나 ChatGPT Go(약 8~13달러)로 낮춰 들어갈 수 있고, 클라우드 용량이 필요한 사람은 Google One 저장공간이 묶인 Gemini의 체감 단가가 크게 낮아져요."
+    },
+    {
+      "title": "한 개만 고른다면 '글·코드=클로드, 범용=챗GPT, 구글업무=제미나이, 조사=퍼플렉시티'예요",
+      "body": "공개 순위표(Arena AI)와 리뷰어 사용기를 교차해 보면 단일 승자는 없어요. 긴 한국어 기획서·코드 리뷰에서는 클로드 만족도가 높고, 음성 대화·이미지·엑셀 처리를 한 창에서 끝내려면 챗GPT가 편하며, 지메일·구글 시트 안에서 바로 부르려면 제미나이가 압도적으로 빠릅니다."
+    },
+    {
+      "title": "무작정 3~4개 구독하지 말고 '검색 무료 + 작업 유료 1개' 조합이 가장 경제적이에요",
+      "body": "한국 사용자 패턴을 보면 유료 1개(월 약 2만 9천 원)에 다른 서비스의 무료 티어를 보조로 붙이는 구성이 가성비가 가장 높아요. 예를 들어 Perplexity 무료로 출처를 찾고 Claude나 ChatGPT 유료로 초안과 구조를 다듬는 식이에요."
+    }
+  ],
+  "modelReviews": [
+    {
+      "model": "ChatGPT (Plus $20/월)",
+      "verdict": "뭘 골라야 할지 모르겠다면 가장 실패가 적은 만능 첫 번째 비서예요.",
+      "good": [
+        "음성 대화, 이미지 생성, 엑셀·파일 분석, 맞춤형 GPTs까지 한 앱에 모두 들어 있어요.",
+        "저가 입문형(Go)부터 헤비 Pro까지 단계가 촘촘해 사용량에 맞춰 바꾸기 쉬워요."
+      ],
+      "bad": [
+        "긴 한국어 문서를 다듬을 때 문장이 다소 설명조로 길어지는 경향이 있다는 평이 많아요.",
+        "최상위 Pro 요금제 가격 부담이 커서 헤비 유저는 한도 관리가 필요해요."
+      ],
+      "refs": ["openai-pricing", "arena-leaderboard"]
+    },
+    {
+      "model": "Claude (Pro $20/월 · Max $100/월)",
+      "verdict": "한국어 문장 감각과 긴 문서·코드 작업에서 가장 신뢰도가 높은 작업용 비서예요.",
+      "good": [
+        "프로젝트 폴더에 참고 문서를 넣어 두고 일관된 톤으로 보고서·기획서를 쓰기 좋아요.",
+        "Claude Code와 MCP 연동 덕분에 개발·자동화 작업에서 반복 수고가 크게 줄어요."
+      ],
+      "bad": [
+        "월 1만 원대 저가 입문 플랜이 없고, 대화 길이가 길어지면 사용량 한도에 빨리 닿아요.",
+        "자체 이미지·영상 생성 기능은 챗GPT·제미나이보다 약해요."
+      ],
+      "refs": ["anthropic-pricing", "arena-leaderboard"]
+    },
+    {
+      "model": "Gemini (AI Pro $19.99/월)",
+      "verdict": "지메일·구글 문서·드라이브를 매일 쓰는 사람에게 체감 가성비가 가장 좋아요.",
+      "good": [
+        "100만 토큰급 긴 컨텍스트와 대용량 구글 클라우드 저장공간이 함께 묶여 있어요.",
+        "월 약 5달러대 저가형(AI Plus)으로 시작해 부담 없이 워크스페이스 연동을 써 볼 수 있어요."
+      ],
+      "bad": [
+        "구글 앱을 거의 쓰지 않는 사용자에게는 생태계 통합 장점이 절반으로 줄어들어요.",
+        "복잡한 조건이 많은 글쓰기에서는 모델 버전에 따라 지시 준수 편차가 보고돼요."
+      ],
+      "refs": ["google-one-ai", "arena-leaderboard"]
+    },
+    {
+      "model": "Perplexity (Pro $20/월)",
+      "verdict": "대화형 비서라기보다 출처를 바로 붙여 주는 'AI 리서치 전용 검색기'예요.",
+      "good": [
+        "문장마다 웹 출처 번호가 달려 팩트체크와 뉴스·논문 조사 시간이 크게 줄어요.",
+        "Pro에서 여러 회사의 최신 모델을 골라 검색 답변에 붙일 수 있어요."
+      ],
+      "bad": [
+        "긴 소설·기획서 집필이나 복잡한 코딩 편집기 역할에는 적합하지 않아요.",
+        "검색 결과가 얕은 블로그 글을 인용할 때가 있어 원문 링크 확인이 꼭 필요해요."
+      ],
+      "refs": ["perplexity-pro"]
+    },
+    {
+      "model": "로컬 AI (Ollama · $0)",
+      "verdict": "사내 기밀·개인 재무·대량 반복 분류처럼 외부 전송을 피해야 할 때 빛나요.",
+      "good": [
+        "구독료가 0원이고 인터넷을 끊은 상태에서도 민감 문서를 안전하게 처리할 수 있어요.",
+        "정형화된 태그 분류·요약 루틴을 매일 수백 번 돌려도 추가 API 요금이 나오지 않아요."
+      ],
+      "bad": [
+        "최신 클라우드 대형 모델보다 복잡한 추론 품질이 낮고, RAM·GPU 사양을 많이 타요."
+      ],
+      "refs": ["ollama-docs"]
+    }
+  ],
+  "scenesIntro": "비슷한 월 $20 요금이라도 내 업무 조합에 따라 매달 나가는 돈이 3배 넘게 차이 나요.",
+  "scenes": [
+    {
+      "title": "입문·가벼운 생활 질문 (월 $0~$5)",
+      "body": "ChatGPT 무료 + Perplexity 무료로 시작하고, 구글 드라이브 용량까지 필요하면 Google AI Plus(월 약 $4.99)만 붙이면 일상 검색·요약의 80%를 해결할 수 있어요."
+    },
+    {
+      "title": "직장인 문서·리서치 표준 조합 (월 $20, 약 2만 9천 원)",
+      "body": "주력 1개만 결제해요. 보고서·메일 작성 비중이 높으면 Claude Pro($20), 구글 문서·시트 중심이면 Gemini AI Pro($19.99), 이것저것 골고루 쓰면 ChatGPT Plus($20)에 Perplexity 무료를 보조로 둡니다."
+    },
+    {
+      "title": "개발자·1인 제작자 실무 조합 (월 $40~$100)",
+      "body": "코드베이스 편집(Cursor Pro $20 또는 Claude Pro/Max)에 로컬 Ollama($0)를 붙여 반복 분류·요약을 무료로 빼면, 불필요한 중복 구독 없이 작업 속도를 크게 끌어올릴 수 있어요."
+    }
+  ],
+  "claimChecks": [
+    {
+      "claim": "유료 AI 비서는 하나만 결제하면 모든 작업에서 1등이다",
+      "verdict": "지금은 아니에요",
+      "note": "Arena AI 공개 리더보드에서도 텍스트 추론, 웹 개발, 검색, 멀티모달 영역별 선두 모델이 서로 다르게 나타나요."
+    },
+    {
+      "claim": "앱스토어에서 결제하나 웹사이트에서 결제하나 가격이 같다",
+      "verdict": "반만 맞아요",
+      "note": "일부 앱은 인앱 결제 수수료와 환율 정책 때문에 공식 웹 직접 결제보다 원화 청구액이 더 높게 나올 수 있어 결제 전 비교가 필요해요."
+    },
+    {
+      "claim": "AI 비서에 세금·법률 숫자를 물으면 그대로 신고해도 된다",
+      "verdict": "아니에요",
+      "note": "AI 답변은 요약·정리용이며 연도별 세법 개정 숫자를 틀릴 수 있어요. 국세청·법제처 원문이나 tools.oiyo.net 계산기로 교차 확인해야 해요."
+    }
+  ],
+  "limits": [
+    "이 비교표는 2026-12-12 기준 각 사 공식 요금 안내와 공개 리더보드·리뷰어 기록을 바탕으로 작성했어요.",
+    "환율·부가세·프로모션 및 각 사의 월별 한도 정책은 예고 없이 바뀔 수 있어요.",
+    "실제 선택 전에는 본인 업무 파일 1~2개로 각 서비스의 무료 티어를 먼저 비교해 보는 것이 가장 정확해요."
+  ],
+  "next": "각 AI 비서의 작동 구조와 5가지 선택 기준을 더 깊이 보려면 OIYO 위키 가이드를 함께 읽어 보세요."
+}

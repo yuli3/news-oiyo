@@ -7,10 +7,15 @@ export interface Source { id: string; name: string; url: string; checkedAt: stri
 export interface Score { elo: number; range: string }
 export interface PriceRow {
   model: string;
-  t2v: Score | null;
-  i2v: Score | null;
-  lmarena: { score: number; usdPerVideo: number } | null;
-  usdPerMin: number | null;
+  t2v?: Score | null;
+  i2v?: Score | null;
+  lmarena?: { score: number; usdPerVideo: number } | null;
+  usdPerMin?: number | null;
+  usdPerMonth?: number | null;
+  freeTier?: string;
+  budgetTier?: string;
+  powerTier?: string;
+  bestFor?: string;
   priceText?: string;
   released: string;
   inVideo?: boolean;
@@ -20,6 +25,10 @@ export interface Episode {
   slug: string;
   category: string;
   categoryLabel: string;
+  tableMode?: "video" | "subscription";
+  tableCaption?: string;
+  claimsHeading?: string;
+  claimsColLabel?: string;
   title: string;
   description: string;
   publishedAt: string;

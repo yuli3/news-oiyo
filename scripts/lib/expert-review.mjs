@@ -14,9 +14,13 @@ export function validateEpisode(ep, where = `expert-review/${ep?.slug}`) {
   if (!DATE.test(ep.publishedAt ?? "") || !DATE.test(ep.checkedAt ?? "")) errs.push(`${where}: publishedAt/checkedAt는 YYYY-MM-DD`);
   if (!ep.priceBasis?.trim()) errs.push(`${where}: 가격 기준(priceBasis) 설명이 없음`);
   const rows = Array.isArray(ep.priceTable) ? ep.priceTable : [];
-  const priced = rows.filter((r) => typeof r.usdPerMin === "number" || typeof r.lmarena?.usdPerVideo === "number");
+  const hasPrice = (r) =>
+    typeof r.usdPerMin === "number" ||
+    typeof r.usdPerMonth === "number" ||
+    typeof r.lmarena?.usdPerVideo === "number";
+  const priced = rows.filter(hasPrice);
   if (priced.length < MIN_PRICE_ROWS) errs.push(`${where}: 가격 비교표에 가격 있는 행이 ${MIN_PRICE_ROWS}개 이상 필요(연재 규칙)`);
-  for (const r of rows) if (r.usdPerMin == null && !r.priceText) errs.push(`${where}: ${r.model} 가격이 비면 priceText로 이유를 적기`);
+  for (const r of rows) if (!hasPrice(r) && !r.priceText) errs.push(`${where}: ${r.model} 가격이 비면 priceText로 이유를 적기`);
   if (!ep.sources?.length) errs.push(`${where}: 출처가 없음`);
   for (const s of ep.sources ?? []) {
     if (!/^https:\/\//.test(s.url ?? "") || !DATE.test(s.checkedAt ?? "")) errs.push(`${where}: 출처 ${s.id}에 https URL·확인일 필요`);
