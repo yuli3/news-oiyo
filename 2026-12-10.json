@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "youtube": {
+    "title": "12월 10일 경제 공식 발표 3건 · 확대 거시경제금융회의 개최 #Shorts",
+    "description": "12월 10일(목) 경제 공식 발표 3건\n\n• [재정경제부] 확대 거시경제금융회의 개최\n  https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200\n• [일본은행(BOJ)] 11월 실패 건수 기본 통계 (Basic Figures on Fails (Nov.))\n  https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf\n• [유럽중앙은행(ECB)] 프랭크 엘더슨: 밀라노 파이낸자와 인터뷰 (Frank Elderson: Interview with Milano Finanza)\n  https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html\n\n실시간 경제 속보: https://news.oiyo.net/finance/live/\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\n나레이션: AI 음성(Supertonic)\n\n#경제뉴스 #경제속보 #공식발표 #금리 #환율 #Shorts",
+    "categoryId": "25",
+    "isAiGenerated": false,
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "12월 10일 경제 공식 발표 3건 📊\n\n• [재정경제부] 확대 거시경제금융회의 개최\n• [일본은행(BOJ)] 11월 실패 건수 기본 통계\n• [유럽중앙은행(ECB)] 프랭크 엘더슨: 밀라노 파이낸자와 인터뷰\n\n👉 실시간 속보: 프로필 링크 → news.oiyo.net/finance/live\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\n#경제뉴스 #경제속보 #공식발표 #OIYO"
+  },
+  "link": "https://news.oiyo.net/finance/live/",
+  "length": 42.5,
+  "video": "2026-12-10.mp4",
+  "items": [
+    {
+      "org": "재정경제부",
+      "when": "12/10(목) 19:45",
+      "headline": "확대 거시경제금융회의 개최",
+      "original": null,
+      "tags": [],
+      "flash": false,
+      "host": "mofe.go.kr",
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200"
+    },
+    {
+      "org": "일본은행(BOJ)",
+      "when": "12/10(목) 16:30",
+      "headline": "11월 실패 건수 기본 통계",
+      "original": "Basic Figures on Fails (Nov.)",
+      "tags": [],
+      "flash": false,
+      "host": "boj.or.jp",
+      "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf"
+    },
+    {
+      "org": "유럽중앙은행(ECB)",
+      "when": "12/10(목) 16:00",
+      "headline": "프랭크 엘더슨: 밀라노 파이낸자와 인터뷰",
+      "original": "Frank Elderson: Interview with Milano Finanza",
+      "tags": [],
+      "flash": false,
+      "host": "ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+    }
+  ],
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "F1",
+    "lines": [
+      {
+        "text": "경제 공식 발표 삼건입니다.",
+        "shown": "경제 공식 발표 3건입니다.",
+        "start": 0.35,
+        "max": 2.4,
+        "room": 2.4,
+        "spoken": 2.37,
+        "speed": 1.17,
+        "cut": false
+      },
+      {
+        "text": "재정경제부. 확대 거시경제금융회의 개최.",
+        "shown": "재정경제부. 확대 거시경제금융회의 개최.",
+        "start": 3.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 4.11,
+        "speed": 1.05,
+        "cut": false
+      },
+      {
+        "text": "일본은행. 십일월 실패 건수 기본 통계.",
+        "shown": "일본은행. 11월 실패 건수 기본 통계.",
+        "start": 14.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 3.83,
+        "speed": 1.05,
+        "cut": false
+      },
+      {
+        "text": "유럽중앙은행. 프랭크 엘더슨: 밀라노 파이낸자와 인터뷰.",
+        "shown": "유럽중앙은행. 프랭크 엘더슨: 밀라노 파이낸자와 인터뷰.",
+        "start": 26.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 5.5,
+        "speed": 1.05,
+        "cut": false
+      },
+      {
+        "text": "원문은 설명란에 있습니다. 에이아이 음성입니다.",
+        "shown": "원문은 설명란에 있습니다. AI 음성입니다.",
+        "start": 37.85,
+        "max": 4.5,
+        "room": 4.5,
+        "spoken": 4.5,
+        "speed": 1.05,
+        "cut": false
+      }
+    ]
+  },
+  "youtubeUpload": {
+    "id": "BYLUregyE5M",
+    "url": "https://youtu.be/BYLUregyE5M",
+    "channelId": "UCjaNOdol7qDNX_Hpxm5TaWg",
+    "privacy": "public",
+    "uploadedAt": "2026-12-10T11:22:27.739Z"
+  }
+}
