@@ -150,6 +150,10 @@ const family = [
       </script>
     )}
     <title>{fullTitle}</title>
+    <script is:inline>
+      // 2026-12-12 UX-03: 저장된 큰 글씨 설정을 첫 페인트 전에 복원해 깜빡임(CLS)을 막는다.
+      try{if(localStorage.getItem('oiyo:text-scale')==='large')document.documentElement.dataset.textScale='large';}catch(e){}
+    </script>
     <slot name="head" />
     <style is:global>
       /* 지면을 흰색에서 내리고 색상을 황록(106.5)에서 녹색(≈125)으로 옮긴다.
@@ -176,12 +180,21 @@ const family = [
       /* Long consent/contact notices must wrap inside narrow footer tracks (2026-10-15 mobile regression). */
       .footer-group{min-width:0;overflow-wrap:anywhere}
       .mail-cta{margin:36px 0 8px;padding:16px 18px;border:1px solid var(--border);border-radius:12px;background:var(--accent-soft);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.mail-cta div{display:grid;gap:4px;min-width:0;flex:1 1 280px}.mail-cta strong{font-size:16px;line-height:1.35}.mail-cta span{color:var(--muted);font-size:13px}.mail-cta-btn{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.mail-cta-btn:hover{text-decoration:none;filter:brightness(1.08)}
+      /* 2026-12-12 UX-03: 본문 바로가기(키보드·스크린리더)와 큰 글씨 토글(어르신·모바일 가독성). */
+      .skip-link{position:absolute;left:16px;top:-120px;z-index:80;padding:10px 14px;border-radius:8px;border:2px solid var(--accent);background:var(--card);color:var(--ink);font-size:14px;font-weight:800;text-decoration:none}.skip-link:focus{top:10px}
+      .text-scale-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 10px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted);font:inherit;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap}.text-scale-btn:hover{color:var(--accent);border-color:var(--accent)}.text-scale-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.text-scale-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+      @media(max-width:900px){.text-scale-btn{padding:0 8px;border:none;background:none;color:var(--ink)}.text-scale-btn[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}}
+      @media(max-width:440px){.header-inner{gap:6px;padding:0 12px}.lang-note{display:none}}
+      html[data-text-scale="large"]{font-size:118.75%}
+      html[data-text-scale="large"] body{font-size:18px;line-height:1.72}
+      html[data-text-scale="large"] .shell p,html[data-text-scale="large"] .shell li,html[data-text-scale="large"] .shell td,html[data-text-scale="large"] .shell th,html[data-text-scale="large"] .lede,html[data-text-scale="large"] .sub{font-size:1.05rem;line-height:1.75}
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">본문 바로가기</a>
     <!-- 2026-09-28 2-11: 헤더 높이 64px·푸터 약관 링크·© 표기를 다른 네 사이트와 맞춘다. news 는 GA4 를 쓰는데 개인정보 처리방침 링크가 없었다. -->
     <!-- 2026-10-15: existing visual system, two topic desks. First viewport must explain purpose and offer AI/finance choices; no timed transition or speed claim. -->
-    <header data-site-header class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
+    <header data-site-header class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><button type="button" class="text-scale-btn" data-text-scale-toggle aria-pressed="false" aria-label="큰 글씨 켜기" title="큰 글씨 켜기/끄기">가+</button><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
 <!-- 2026-11-30 모바일 스마트 헤더: 아래로 스크롤하면 숨고, 위로 올리면 다시 보인다. 375px 화면에서 65px(8%)를 돌려준다. -->
 <style is:inline>
 @media (max-width: 767px){[data-site-header]{transition:transform .22s ease-out}html[data-hdr-hidden] [data-site-header]{transform:translateY(-100%)}}
@@ -223,13 +236,34 @@ document.addEventListener('focusin',function(e){if(e.target&&e.target.closest&&e
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
+<script is:inline>
+(function(){
+  var btn=document.querySelector('[data-text-scale-toggle]');
+  if(!btn)return;
+  var H=document.documentElement;
+  function sync(){
+    var on=H.dataset.textScale==='large';
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.setAttribute('aria-label',on?'큰 글씨 끄기':'큰 글씨 켜기');
+    btn.textContent=on?'가-':'가+';
+  }
+  sync();
+  btn.addEventListener('click',function(){
+    var next=H.dataset.textScale!=='large';
+    if(next)H.dataset.textScale='large'; else delete H.dataset.textScale;
+    try{if(next)localStorage.setItem('oiyo:text-scale','large'); else localStorage.removeItem('oiyo:text-scale');}catch(e){}
+    sync();
+    if(window.gtag)window.gtag('event','text_scale_toggle',{scale:next?'large':'default'});
+  });
+})();
+</script>
 <script>
   // 2026-10-20 세운 결정: 커뮤니티·로그인 링크는 늘 보인다(켜기 전엔 각 화면이 '준비 중'을 안내). 로그인했으면 닉네임으로 바꾼다. 첫 화면 뒤에 묻는다.
   import { revealCommunityLinks } from "../lib/community";
   const later = (window as unknown as { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500));
   later(revealCommunityLinks);
 </script>
-    <main class="shell">
+    <main class="shell" id="main-content">
       {crumbs.length > 0 && <nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a>{crumbs.map((crumb) => crumb.href ? <a href={crumb.href}>{crumb.label}</a> : <span aria-current="page">{crumb.label}</span>)}</nav>}
       <slot />
       {showMailCta && <aside class="mail-cta" aria-label="뉴스 메일 구독"><div><strong>세계 AI 거장들의 생각, 매주 가장 빠르게 받아 보세요</strong><span>지난 7일의 AI 핵심을 한국어로 골라 매주 한 통에 담아 보내요. 무료예요.</span></div><a class="mail-cta-btn" href="/subscribe/">무료로 매주 받아 보기</a></aside>}
