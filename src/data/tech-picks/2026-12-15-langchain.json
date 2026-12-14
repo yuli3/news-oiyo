@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-15-langchain",
+  "date": "2026-12-15",
+  "kind": "github",
+  "repo": {
+    "fullName": "langchain-ai/langchain",
+    "url": "https://github.com/langchain-ai/langchain",
+    "nameKo": "랭체인",
+    "stars": 0,
+    "license": "MIT",
+    "language": "Python",
+    "checkedAt": "2026-12-15"
+  },
+  "hook": "모델을 갈아 끼우며 AI 앱을 만드는 틀",
+  "hookEm": "모델을 갈아 끼우며",
+  "oneLiner": "에이전트와 LLM 앱을 만드는 프레임워크예요. 모델, 임베딩, 벡터 저장소를 표준 인터페이스로 묶어 부품처럼 이어 붙여요.",
+  "oneLinerSay": "에이전트와 엘엘엠 앱을 부품처럼 이어 붙여 만드는 프레임워크입니다.",
+  "steps": [
+    {
+      "title": "모델을 한 줄로 부른다",
+      "body": "init_chat_model 에 \"회사:모델\" 이름을 넣고 invoke 로 질문해요. 이름만 바꾸면 다른 모델로 갈아탈 수 있어요.",
+      "say": "모델 이름을 넣어 한 줄로 부르고, 이름만 바꾸면 다른 모델로 갈아탑니다."
+    },
+    {
+      "title": "데이터와 도구를 잇는다",
+      "body": "모델 제공사, 도구, 벡터 저장소, 검색기 연동 모음으로 LLM 을 여러 데이터 원본과 안팎 시스템에 연결해요.",
+      "say": "연동 모음으로 모델을 내 데이터와 도구에 연결합니다."
+    },
+    {
+      "title": "복잡해지면 옆 도구로",
+      "body": "에이전트 흐름을 세밀하게 다루려면 LangGraph, 계획·하위 에이전트·파일 사용이 들어 있는 상위 패키지는 Deep Agents 를 안내해요.",
+      "say": "흐름이 복잡해지면 랭그래프나 딥 에이전츠로 넘어가라고 안내합니다."
+    }
+  ],
+  "install": {
+    "label": "파이썬 프로젝트 폴더에서 (uv)",
+    "cmd": "uv add langchain",
+    "also": "JS/TS 는 LangChain.js 저장소",
+    "say": "파이썬 프로젝트에서 유브이 한 줄로 추가합니다."
+  },
+  "caveat": "프레임워크만 무료예요. 모델 호출 비용은 각 모델 회사에 따로 내고 API 키도 직접 준비해야 해요. 평가·관측·배포는 별도 제품인 LangSmith 로 안내하니 요금을 따로 확인하세요.",
+  "caveatSay": "프레임워크만 무료이고, 모델 사용료와 에이피아이 키는 따로 준비해야 합니다.",
+  "sources": [
+    "https://github.com/langchain-ai/langchain",
+    "https://docs.langchain.com/oss/python/langchain/overview"
+  ]
+}
