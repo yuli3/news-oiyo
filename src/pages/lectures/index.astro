@@ -5,11 +5,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import data from "../../data/lectures.json";
 import news from "../../data/news.json";
 import { displayTitle, lectureDate, lengthKo, newLectures, playlistUrl, watchUrl } from "../../../scripts/lib/lectures.mjs";
+type Course = (typeof data.courses)[number];
+type Hit = { course: Course; lecture: Course["lectures"][number] };
+const recent = (days: number): Hit[] => newLectures(data as never, today, days) as Hit[];
 const today = (news.days as { date: string }[])[0]?.date ?? data.checkedAt;
-let fresh = newLectures(data as never, today, 7);
+let fresh = recent(7);
 const freshLabel = fresh.length ? "이번 주 새로 올라온 강의" : "최근 올라온 강의";
-if (!fresh.length) fresh = newLectures(data as never, today, 3650).slice(0, 3);
-const freshIds = new Set(newLectures(data as never, today, 7).map((x) => x.lecture.id));
+if (!fresh.length) fresh = recent(3650).slice(0, 3);
+const freshIds = new Set(recent(7).map((x) => x.lecture.id));
 const total = data.courses.reduce((n, c) => n + c.lectures.length, 0);
 const fmt = (d: string) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8, 10))}일`;
 ---
