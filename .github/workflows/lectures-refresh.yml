@@ -1,0 +1,44 @@
+name: Lectures refresh
+
+# 2026-12-14: 대학 공개 강의 목록(src/data/lectures.json)을 매주 갱신한다(세운 결정: 해설 없이 링크만).
+# 새 강의가 있으면 그 JSON 한 파일만 main 에 커밋한다. 푸시하면 Cloudflare Pages 가 배포한다.
+# 읽기는 공식 YouTube Data API(공개 정보), 비밀값은 레퍼런스 채널 관찰과 같다.
+
+on:
+  schedule:
+    - cron: "23 21 * * 0" # 월 06:23 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lectures-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: Read playlists
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node scripts/refresh-lectures.mjs
+      - name: Commit if new lectures
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- src/data/lectures.json; then echo "변경 없음"; exit 0; fi
+          # 확인일만 바뀐 주는 커밋하지 않는다(배포를 아낀다).
+          if [ "$(git diff -U0 -- src/data/lectures.json | grep -c '^[+-] ')" -le 2 ]; then echo "확인일만 바뀜"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/lectures.json
+          git commit -m "lectures: 새 공개 강의 반영 $(date -u +%F)"
+          git push
