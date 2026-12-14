@@ -4,7 +4,6 @@ title: "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택"
 sourceUrl: https://www.aitimes.com/news/articleView.html?idxno=218393
 summary: "SK텔레콤의 초개인화 AI 추천 논문 '큐어(CURE)'와 '듀엘렉(DuELRec)'이 각각 뉴립스 2026과 CIKM 2026에 채택됐어요. 내부 적용에서 큐어는 클릭률·구매 전환율을 50% 이상, 듀엘렉은 T월드 등에서 클릭률을 약 48% 높였다고 해요."
 translationStatus: full
-sourceShort: true
 translatedBy: "Hermes 초안 + Claude 검수"
 translatedAt: 2026-12-14
 ---
