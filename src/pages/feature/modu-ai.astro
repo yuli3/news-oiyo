@@ -1,0 +1,139 @@
+---
+// 2026-12-14 세운: "모두의 AI는 뉴스에 삽입. editorial 잡지 느낌으로." 12-15 출시 대비 해설 기사(한국어 단독).
+// 사실은 출시 전 보도 기준이며 본문에 그렇게 밝힌다. 출시일 공식 안내(시작 방법·무료 한도)로 다시 확인해 고친다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const published = "2026-12-14";
+const services = [
+  { name: "에이닷올", maker: "SK텔레콤", where: "전화·문자", how: "앱 설치 없이 전화를 걸거나 문자를 보내 물어요. 전화로 일을 대신 처리하는 기능이 대표 기능으로 소개됐어요.", fit: "앱이 어렵고 전화가 편한 분" },
+  { name: "톡톡박사", maker: "카카오", where: "카카오톡", how: "채널을 친구로 추가하고 채팅하듯 물어요. 신청 절차까지 안내받는 방식으로 설계됐어요.", fit: "카톡을 매일 쓰는 분" },
+  { name: "이음큐브", maker: "KT", where: "TV·휴대폰", how: "리모컨으로 TV에서 쓰고 휴대폰으로 이어 써요. 부동산·쇼핑 같은 생활 정보를 앞세웠어요.", fit: "낮에 TV를 켜 두는 분" },
+];
+const sources = [
+  ["패트론타임스", "KTX 예매, 말로 한다… 전 국민 무료 AI '모두의 AI' 15일 출시", "2026-12-04", "https://www.patrontimes.co.kr/news/576224"],
+  ["바이라인네트워크", "전국민 AI 서비스 '모두의 AI' 15일 출시…\"KTX 예매도 이용 가능\"", "2026-12", "https://byline.network/2026/12/2-504/"],
+  ["조선일보", "모두의 AI 출시 일정 보도", "2026-12-02", "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/"],
+];
+const title = "전화로, 카톡으로, TV로 — '모두의 AI' 셋 중 무엇을 쓸까";
+const description = "12월 15일 나오는 무료 공공 AI '모두의 AI'. 에이닷올·톡톡박사·이음큐브 세 서비스를 쓰는 화면으로 나눠 읽고, KTX 예매 같은 공공 연계가 어디까지 왔는지, 개인 AI 비서와 무엇이 다른지 정리했어요.";
+---
+<BaseLayout title={title} description={description} type="article" publishedTime={published} crumbs={[{ label: "에디토리얼" }, { label: "모두의 AI" }]}>
+  <article class="mag">
+    <header class="mag-head">
+      <p class="kicker">EDITORIAL · 생활 속 AI</p>
+      <h1>{title}</h1>
+      <p class="dek">이름은 하나, 서비스는 셋. 평소 가장 오래 들여다보는 화면이 답이에요.</p>
+      <p class="byline">OIYO 편집부 · <time datetime={published}>2026년 12월 14일</time> · 출시 전 보도 기준</p>
+    </header>
+
+    <div class="mag-body">
+      <p class="drop">정부가 추진한 무료 AI 서비스 '모두의 AI'가 12월 15일 문을 엽니다. 과학기술정보통신부가 이끌고 SK텔레콤·카카오·KT 세 컨소시엄이 국내 AI 모델로 만들었어요. 그런데 막상 쓰려고 하면 첫 질문이 생겨요. <strong>그래서 어디로 들어가면 되지?</strong> 모두의 AI는 앱 하나가 아니라, 들어가는 문이 서로 다른 서비스 세 개이기 때문이에요.</p>
+
+      <p>보도에 따르면 셋 다 이용료가 없어요. 고르는 기준은 성능보다 <em>습관</em>에 가깝습니다. 전화가 편한 사람, 카톡이 편한 사람, TV 앞이 편한 사람. 각자의 자리로 AI가 찾아오는 구조예요.</p>
+
+      <h2>세 개의 문</h2>
+      <div class="doors">
+        {services.map((s) => (
+          <section class="door">
+            <p class="door-where">{s.where}</p>
+            <h3>{s.name}</h3>
+            <p class="door-maker">{s.maker}</p>
+            <p>{s.how}</p>
+            <p class="door-fit">이런 분께 · {s.fit}</p>
+          </section>
+        ))}
+      </div>
+
+      <blockquote class="pull"><p>"셋 다 무료라서 하나만 고를 필요도 없어요. 같은 질문을 두 곳에 해 보고, 더 알아듣기 쉬운 쪽을 남기세요."</p></blockquote>
+
+      <h2>부모님께 권한다면</h2>
+      <p>가장 쉬운 방법은 그분이 하루에 가장 오래 쓰는 화면을 떠올리는 거예요. 휴대폰 앱 설치부터 어려워하신다면 전화로 쓰는 <strong>에이닷올</strong>, 가족 단톡방은 잘 쓰신다면 카카오톡의 <strong>톡톡박사</strong>, 낮에 TV를 켜 두신다면 리모컨으로 쓰는 <strong>이음큐브</strong>. 새 습관을 만들게 하기보다 이미 있는 습관 위에 얹는 쪽이 오래갑니다.</p>
+
+      <h2>말로 하는 KTX 예매, 첫날부터 될까</h2>
+      <p>가장 큰 관심은 기차표예요. 코레일이 예매 기능을 외부에 열고 세 서비스가 연결하는 방식인데, 보도에 따르면 출시에 맞춰 선보이는 것이 <em>목표</em>예요. 첫날부터 모든 노선과 기능이 열린다고 확정된 것은 아니에요.</p>
+      <p>그 뒤로는 27개 기관의 공공 과제 46개가 차례로 붙어요. 올해 31개, 내년에 15개를 선보이고, 연계가 다 끝나는 시점은 내년 말쯤으로 보도됐어요. 올해 대표로 꼽힌 것은 AI 건강관리, AI 국세 상담, 특허 정보 안내, 실종자 예측, 전자증명서 100여 종 발급이에요.</p>
+
+      <aside class="factbox" aria-label="숫자로 보는 모두의 AI">
+        <p class="factbox-title">숫자로 보는 모두의 AI</p>
+        <dl>
+          <div><dt>3</dt><dd>서비스 수 (SKT·카카오·KT)</dd></div>
+          <div><dt>0원</dt><dd>이용료 (보도 기준)</dd></div>
+          <div><dt>46</dt><dd>공공 과제 (27개 기관)</dd></div>
+          <div><dt>약 90%</dt><dd>해외 유료 AI 대비 성능 (정부 보고)</dd></div>
+        </dl>
+      </aside>
+
+      <p>성능은 정부가 12월 1일 국무회의에서 해외 유료 AI의 약 90% 수준이라고 보고했어요. 여러 단계를 따져 보는 추론 능력은 아직 차이가 있다고 함께 설명했고요. 일상 질문과 안내에는 충분하지만, 복잡한 판단을 통째로 맡길 단계는 아니라는 뜻이에요.</p>
+
+      <h2>개인 AI 비서와는 무엇이 다른가</h2>
+      <p>요즘은 메일·일정·문서를 연결해 일을 맡기는 개인 AI 비서(예: Meta Muse, 피클 같은 서비스)도 많아요. 둘은 역할이 다릅니다. <strong>민원·예매·생활 정보를 쉽게 묻는 곳은 모두의 AI, 내 업무를 맡기는 곳은 개인 비서</strong>예요.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="모두의 AI와 개인 AI 비서 비교">
+        <table>
+          <thead><tr><th scope="col">비교</th><th scope="col">모두의 AI 3종</th><th scope="col">개인 AI 비서</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">목적</th><td>누구나 묻고 공공·생활 서비스 이용</td><td>내 메일·일정·문서 일 대신 처리</td></tr>
+            <tr><th scope="row">쓰는 곳</th><td>전화·카톡·TV</td><td>앱·웹, 내 계정 연결</td></tr>
+            <tr><th scope="row">비용</th><td>무료 (보도 기준)</td><td>무료 한도 + 유료 요금제가 많음</td></tr>
+            <tr><th scope="row">조심할 점</th><td>연계 기능이 차례로 열림</td><td>보내기·결제 전 승인 설정 확인</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>쓰기 전에 기억할 세 가지</h2>
+      <ol class="rules">
+        <li>AI 답은 틀릴 수 있어요. 세금·법·돈이 걸린 답은 해당 기관 안내로 한 번 더 확인하세요.</li>
+        <li>주민등록번호·계좌 비밀번호는 꼭 필요한 공식 절차가 아니면 입력하지 마세요.</li>
+        <li>세금·노동·행정 문제를 상담 전에 정리하고 싶다면 <a href="https://tools.oiyo.net/ko/">오이요 도구 모음</a>의 무료 계산기와 길잡이도 함께 쓸 수 있어요.</li>
+      </ol>
+
+      <p class="note">이 글은 출시 전 보도를 바탕으로 썼어요. 시작 방법과 무료 한도는 출시일 공식 안내가 나오면 확인해 고칠게요.</p>
+
+      <section class="sources" aria-labelledby="src-title">
+        <h2 id="src-title">출처</h2>
+        <ul>
+          {sources.map(([outlet, headline, date, url]) => (
+            <li>{outlet}, 「{headline}」({date}) — <a href={url} rel="noopener">{url}</a></li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .mag{max-width:720px;margin:0 auto;padding:8px 4px 40px}
+    .mag-head{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:28px}
+    .kicker{font-size:.78rem;letter-spacing:.14em;font-weight:700;color:var(--accent);margin:0 0 10px}
+    .mag h1{font-size:clamp(1.9rem,6vw,2.9rem);line-height:1.25;margin:0 0 14px;letter-spacing:-.01em}
+    .dek{font-family:'Gowun Batang',Georgia,serif;font-size:1.2rem;line-height:1.6;color:var(--muted);margin:0 0 14px}
+    .byline{font-size:.85rem;color:var(--muted);margin:0}
+    .mag-body{font-size:1.06rem;line-height:1.9}
+    .mag-body p{margin:0 0 1.2em}
+    .mag-body h2{font-size:1.45rem;margin:2.2em 0 .7em;padding-top:14px;border-top:1px solid var(--border)}
+    .drop::first-letter{font-family:'Gowun Batang',Georgia,serif;float:left;font-size:3.6em;line-height:.9;padding:6px 10px 0 0;color:var(--accent)}
+    .doors{display:grid;gap:14px;grid-template-columns:1fr}
+    @media(min-width:640px){.doors{grid-template-columns:repeat(3,1fr)}}
+    .door{background:var(--card);border:1px solid var(--border);border-top:4px solid var(--accent);border-radius:6px;padding:16px}
+    .door h3{font-family:'Gowun Batang',Georgia,serif;font-size:1.35rem;margin:2px 0}
+    .door p{font-size:.95rem;line-height:1.7;margin:0 0 .6em}
+    .door-where{font-size:.75rem!important;letter-spacing:.12em;font-weight:700;color:var(--accent)}
+    .door-maker{color:var(--muted)}
+    .door-fit{font-weight:700;margin:0!important}
+    .pull{margin:36px 0;padding:8px 0 8px 22px;border-left:4px solid var(--accent)}
+    .pull p{font-family:'Gowun Batang',Georgia,serif;font-size:1.35rem;line-height:1.6;margin:0}
+    .factbox{background:var(--accent-soft);border-radius:8px;padding:18px;margin:28px 0}
+    .factbox-title{font-weight:700;margin:0 0 10px!important}
+    .factbox dl{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0}
+    @media(min-width:640px){.factbox dl{grid-template-columns:repeat(4,1fr)}}
+    .factbox dt{font-family:'Gowun Batang',Georgia,serif;font-size:1.7rem;color:var(--accent);line-height:1.2}
+    .factbox dd{margin:0;font-size:.85rem;color:var(--ink)}
+    .table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:8px;margin:18px 0}
+    .table-wrap table{border-collapse:collapse;width:100%;font-size:.93rem}
+    .table-wrap th,.table-wrap td{text-align:left;padding:12px;border-bottom:1px solid var(--border);vertical-align:top}
+    .table-wrap thead th{background:var(--accent-soft)}
+    .rules li{margin-bottom:.6em}
+    .note{font-size:.9rem;color:var(--muted);border-top:1px dashed var(--border);padding-top:12px}
+    .sources{font-size:.85rem;color:var(--muted)}
+    .sources ul{padding-left:18px}
+    .sources a{overflow-wrap:anywhere}
+  </style>
+</BaseLayout>
