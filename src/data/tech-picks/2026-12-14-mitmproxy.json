@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-14-mitmproxy",
+  "date": "2026-12-14",
+  "kind": "github",
+  "repo": {
+    "fullName": "mitmproxy/mitmproxy",
+    "url": "https://github.com/mitmproxy/mitmproxy",
+    "nameKo": "엠아이티엠 프록시",
+    "stars": 0,
+    "license": "MIT",
+    "language": "Python",
+    "checkedAt": "2026-12-14"
+  },
+  "hook": "앱이 주고받는 요청을 들여다보는 도구",
+  "hookEm": "요청을 들여다보는",
+  "oneLiner": "HTTP/1, HTTP/2, 웹소켓 트래픽을 중간에서 가로채 보여 주는 프록시예요. SSL/TLS 도 다루고, 화면이 세 가지로 나와요.",
+  "oneLinerSay": "내 프로그램이 주고받는 웹 요청을 중간에서 보여 주는 프록시입니다.",
+  "steps": [
+    {
+      "title": "터미널 화면으로 본다",
+      "body": "mitmproxy 는 콘솔 인터페이스로 요청과 응답을 하나씩 살펴보는 대화형 도구예요.",
+      "say": "엠아이티엠 프록시는 터미널에서 요청과 응답을 하나씩 살펴봅니다."
+    },
+    {
+      "title": "명령줄로 흘려 받는다",
+      "body": "mitmdump 는 명령줄 버전이에요. README 는 HTTP 용 tcpdump 라고 소개해요.",
+      "say": "엠아이티엠 덤프는 명령줄 버전이라 스크립트에 넣기 좋습니다."
+    },
+    {
+      "title": "브라우저 화면으로 본다",
+      "body": "mitmweb 은 같은 기능을 웹 화면으로 보여 줘요. 설치하면 세 명령이 함께 들어와요.",
+      "say": "엠아이티엠 웹은 같은 내용을 브라우저 화면으로 보여 줍니다."
+    }
+  ],
+  "install": {
+    "label": "macOS 터미널에서 (Homebrew)",
+    "cmd": "brew install --cask mitmproxy",
+    "also": "파이썬 쪽: uv tool install mitmproxy",
+    "say": "맥에서는 홈브루 한 줄로 설치합니다."
+  },
+  "caveat": "리눅스 배포판 저장소의 패키지는 프로젝트가 관리하지 않아 최신판보다 늦을 수 있어요. 공식 문서는 mitmproxy.org 의 실행 파일을 권해요. 그리고 내 기기, 내 트래픽을 살펴보는 데에만 쓰세요.",
+  "caveatSay": "리눅스 배포판 패키지는 최신판보다 늦을 수 있고, 내 기기의 내 트래픽에만 쓰세요.",
+  "sources": [
+    "https://github.com/mitmproxy/mitmproxy",
+    "https://docs.mitmproxy.org/stable/overview-installation"
+  ]
+}
