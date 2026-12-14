@@ -1,0 +1,25 @@
+---
+// 2026-12-14: AI 탭 「이번 주 명강의」 카드. 해설 없이 한 줄 소개와 원본 링크만 둔다.
+import data from "../data/lectures.json";
+import { displayTitle, lengthKo, watchUrl, weeklyPick } from "../../scripts/lib/lectures.mjs";
+interface Props { date: string }
+const { date } = Astro.props;
+const pick = weeklyPick(data as never, date);
+---
+{pick && (
+  <section class="lecture-card" aria-labelledby="lecture-card-title">
+    <p class="meta"><span class="tag">{pick.fresh ? "새 강의" : "이번 주 명강의"}</span>Stanford · 무료 · 영어(한국어 자동자막)</p>
+    <h2 id="lecture-card-title"><a href={watchUrl(pick.lecture.id)} target="_blank" rel="noopener">{displayTitle(pick.lecture)}</a></h2>
+    {pick.line && <p class="line">{pick.line}</p>}
+    <p class="sub">{pick.course.code} {pick.course.titleKo} · {lengthKo(pick.lecture.sec)} · {pick.course.levelNote ?? pick.course.level}</p>
+    <p class="actions"><a class="go" href={watchUrl(pick.lecture.id)} target="_blank" rel="noopener">유튜브에서 보기 ↗</a><a class="all" href="/lectures/">강의 전체 목록</a></p>
+  </section>
+)}
+<style>
+  .lecture-card{margin:28px 0 8px;padding:16px 18px;border:1.5px solid oklch(.45 .15 25);border-radius:14px;background:color-mix(in oklch,oklch(.45 .15 25) 5%,var(--card))}
+  .meta{margin:0;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:oklch(.45 .15 25);border-radius:6px;padding:2px 8px}
+  h2{margin:8px 0 4px;font-size:18px;line-height:1.4;border:none;padding:0}h2 a{color:var(--ink);text-decoration:none}h2 a:hover{text-decoration:underline}
+  .line{margin:0 0 4px;font-size:14.5px}.sub{margin:0;font-size:13px;color:var(--muted)}
+  .actions{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0}.actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:14px}.go{color:oklch(.45 .15 25)}.all{color:var(--muted)}
+</style>

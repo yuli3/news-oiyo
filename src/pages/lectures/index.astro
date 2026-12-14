@@ -1,0 +1,68 @@
+---
+// 2026-12-14: 대학 공개 강의 목록. 한국어 제목만 붙이고 누르면 유튜브 원본으로 간다(해설 없음).
+// 새 강의는 .github/workflows/lectures-refresh.yml 이 매주 재생목록을 읽어 붙인다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import data from "../../data/lectures.json";
+import news from "../../data/news.json";
+import { displayTitle, lectureDate, lengthKo, newLectures, playlistUrl, watchUrl } from "../../../scripts/lib/lectures.mjs";
+const today = (news.days as { date: string }[])[0]?.date ?? data.checkedAt;
+let fresh = newLectures(data as never, today, 7);
+const freshLabel = fresh.length ? "이번 주 새로 올라온 강의" : "최근 올라온 강의";
+if (!fresh.length) fresh = newLectures(data as never, today, 3650).slice(0, 3);
+const freshIds = new Set(newLectures(data as never, today, 7).map((x) => x.lecture.id));
+const total = data.courses.reduce((n, c) => n + c.lectures.length, 0);
+const fmt = (d: string) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8, 10))}일`;
+---
+<BaseLayout title="대학 공개 강의 — 스탠퍼드 AI 강의 무료로 보기 | OIYO News" description={`스탠퍼드대가 유튜브에 무료로 공개한 AI·머신러닝 정규 강의 ${data.courses.length}과목 ${total}편을 한국어 제목으로 모았어요. 누르면 원본 강의로 바로 가요.`} canonical="https://news.oiyo.net/lectures/" crumbs={[{ label: "대학 공개 강의" }]}>
+  <div class="intro">
+    <h1>대학 공개 강의</h1>
+    <p>스탠퍼드대가 유튜브에 무료로 공개한 정규 수업을 모았어요. 제목만 한국어로 옮겼고, 누르면 Stanford Online 공식 채널의 원본 강의로 가요. 강의는 영어이며 유튜브 자막 설정에서 한국어 자동 번역을 켤 수 있어요.</p>
+    <p class="stamp">{data.courses.length}과목 · {total}편 · 목록 확인 {fmt(data.checkedAt)}</p>
+  </div>
+
+  <section aria-labelledby="fresh-h">
+    <h2 id="fresh-h">{freshLabel}</h2>
+    <ul class="rows">
+      {fresh.map(({ course, lecture }) => (
+        <li><a href={watchUrl(lecture.id)} target="_blank" rel="noopener"><span class="t">{displayTitle(lecture)}{freshIds.has(lecture.id) && <em class="new">NEW</em>}</span><span class="m">{course.code} · {lengthKo(lecture.sec)} · {fmt(lectureDate(lecture))}</span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section aria-labelledby="courses-h">
+    <h2 id="courses-h">과목별</h2>
+    {data.courses.map((course) => (
+      <details class="course" id={course.id}>
+        <summary><span class="ct"><strong>{course.titleKo}</strong><span class="ce">{course.code} {course.titleEn}</span></span><span class="cm"><em class={`lv lv-${course.level}`}>{course.level}</em>{course.lectures.length}편</span></summary>
+        <p class="cinfo">{course.term}{course.instructors && ` · ${course.instructors}`}{course.levelNote && ` · ${course.levelNote}`} · <a href={playlistUrl(course.playlist)} target="_blank" rel="noopener">유튜브 재생목록 ↗</a>{course.site && <> · <a href={course.site} target="_blank" rel="noopener">수업 홈페이지 ↗</a></>}</p>
+        <ol class="rows">
+          {course.lectures.map((lecture) => (
+            <li><a href={watchUrl(lecture.id)} target="_blank" rel="noopener"><span class="t">{displayTitle(lecture)}{freshIds.has(lecture.id) && <em class="new">NEW</em>}</span><span class="m">{lengthKo(lecture.sec)}</span></a></li>
+          ))}
+        </ol>
+      </details>
+    ))}
+  </section>
+
+  <p class="note">출처: {data.source}. 영상 저작권은 Stanford University에 있어요. OIYO는 스탠퍼드대와 관계가 없고, 영상을 다시 올리거나 내용을 옮기지 않아요.</p>
+</BaseLayout>
+<style>
+  .intro h1{margin:16px 0 8px}.intro p{max-width:62ch;margin:0 0 8px}.stamp{font-size:13px;color:var(--muted)}
+  section{margin-top:28px}h2{font-size:20px}
+  .rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+  .rows li{border-bottom:1px solid var(--border)}
+  .rows a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 2px;color:var(--ink);text-decoration:none}
+  .rows a:hover .t{color:var(--accent);text-decoration:underline}
+  .t{font-size:15px;line-height:1.45}.m{font-size:12.5px;color:var(--muted);white-space:nowrap}
+  .new{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:oklch(.55 .15 150);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+  ol.rows{counter-reset:n}ol.rows li{counter-increment:n}ol.rows .t::before{content:counter(n) ". ";color:var(--muted)}
+  .course{border:1px solid var(--border);border-radius:12px;margin:10px 0;background:var(--card)}
+  .course summary{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;padding:10px 14px;cursor:pointer;list-style:none}
+  .course summary::-webkit-details-marker{display:none}
+  .ct{display:flex;flex-direction:column}.ct strong{font-size:16px}.ce{font-size:12.5px;color:var(--muted)}
+  .cm{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);white-space:nowrap}
+  .lv{font-style:normal;font-size:11.5px;font-weight:800;border:1px solid var(--border);border-radius:6px;padding:1px 6px;color:var(--ink)}
+  .course[open] summary{border-bottom:1px solid var(--border)}.course .rows{border-top:0;padding:0 14px}.course .rows li:last-child{border-bottom:0}
+  .cinfo{font-size:13px;color:var(--muted);margin:10px 14px 4px}
+  .note{margin-top:28px;font-size:13px;color:var(--muted)}
+</style>

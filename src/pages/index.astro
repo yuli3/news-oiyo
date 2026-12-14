@@ -5,6 +5,7 @@ import MarketBrief from "../components/MarketBrief.astro";
 import LiveWireMini from "../components/LiveWireMini.astro";
 import TopicFeed from "../components/TopicFeed.astro";
 import ShowcaseWeeklyCard from "../components/ShowcaseWeeklyCard.astro";
+import LectureCard from "../components/LectureCard.astro";
 import { flattenFeed,visibleItems,type Day } from "../lib/feed";
 import { storySections } from "../../scripts/lib/story-scope.mjs";
 const feed=flattenFeed(data.days as Day[]);
@@ -35,6 +36,7 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
     <p class="desk-intro">모델 발표와 실무 도구, 기술 변화의 맥락을 살펴봐요.</p>
     <TopicFeed items={ai.slice(0,10)} label="최신 AI 뉴스" filters />
     <a class="more" href="/ai/">AI 뉴스·분석 더 보기</a>
+    {latestDay && <LectureCard date={latestDay.date} />}
     <ShowcaseWeeklyCard />
   </section>
   <section class="desk" id="desk-finance" role="tabpanel" aria-labelledby="tab-finance" hidden>

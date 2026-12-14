@@ -1,0 +1,939 @@
+{
+ "source": "Stanford Online 공식 유튜브 채널 (youtube.com/@stanfordonline)",
+ "checkedAt": "2026-12-14",
+ "featured": [
+  {
+   "id": "I7zvCSGMkoc",
+   "line": "AI 챗봇이 글을 만드는 원리부터 환각까지, 코딩 없이 듣는 첫 강의."
+  },
+  {
+   "id": "aDHf1r6ZZRA",
+   "line": "앤드루 응이 직접 말하는 AI 에이전트 만들기의 요령."
+  },
+  {
+   "id": "Qhf1mp74tbk",
+   "line": "AI를 새로 온 유능한 동료처럼 대하는 질문법."
+  },
+  {
+   "id": "ho00IesajkY",
+   "line": "AI가 메일·일정까지 다루게 될 때 무엇을 조심해야 하나."
+  },
+  {
+   "id": "114i2Kz-LZA",
+   "line": "ChatGPT·Claude가 모두 쓰는 트랜스포머 구조를 처음부터."
+  },
+  {
+   "id": "l07K2cdLofM",
+   "line": "AI 한 번 쓰는 데 드는 돈·전기·물, 실제 사용 기록으로 읽기."
+  },
+  {
+   "id": "kx6314HoVPI",
+   "line": "코딩 에이전트가 코드를 고치는 과정을 연구자가 직접 설명."
+  },
+  {
+   "id": "RMt6D0oxBDg",
+   "line": "AI에 기대면서도 내 실력을 지키는 공부법."
+  },
+  {
+   "id": "JuoVZkPBiKk",
+   "line": "언어 모델을 직접 만드는 수업의 첫 시간, AI 회사들이 무엇에 돈을 쓰는지."
+  },
+  {
+   "id": "QCv-HMzsJ9U",
+   "line": "AI 학습 데이터와 저작권, 창작자가 알아야 할 쟁점."
+  },
+  {
+   "id": "DATnpGoGhM8",
+   "line": "스탠퍼드 대표 머신러닝 수업의 37분짜리 첫 시간."
+  },
+  {
+   "id": "s6JVGzABKho",
+   "line": "AI 프로젝트를 고르고 굴리는 전략, 딥러닝 수업의 실전 편."
+  }
+ ],
+ "courses": [
+  {
+   "id": "cs193t",
+   "code": "CS193T",
+   "titleKo": "AI와 함께 생각하기",
+   "titleEn": "Thinking with AI",
+   "term": "2026 가을",
+   "level": "입문",
+   "levelNote": "코딩 몰라도 됨",
+   "instructors": "Cynthia Bailey",
+   "playlist": "PLDrJO3v_iAZY",
+   "site": "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/",
+   "lectures": [
+    {
+     "id": "I7zvCSGMkoc",
+     "title": "How AI Chatbots Work: LLMs, Tokens & Hallucination | CS193T Lecture 1 with Cynthia Bailey",
+     "titleKo": "AI 챗봇은 어떻게 말을 만들까: LLM·토큰·환각",
+     "sec": 4362,
+     "publishedAt": "2026-11-09",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Qhf1mp74tbk",
+     "title": "How to Prompt AI Well: Trust, Evidence & Context Rot | CS193T Lecture 2 with Cynthia Bailey",
+     "titleKo": "AI에게 잘 묻는 법: 신뢰·근거·길어진 대화의 함정",
+     "sec": 4577,
+     "publishedAt": "2026-11-10",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "8Ok6ZYILp2Q",
+     "title": "AI Memory, RAG & Prompt Injection Explained | CS193T Lecture 3 with Cynthia Bailey",
+     "titleKo": "AI의 기억, 검색(RAG), 프롬프트 주입",
+     "sec": 3800,
+     "publishedAt": "2026-11-11",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "PeRJkvzIEts",
+     "title": "Using AI in Research | CS193T Guest Panel with Mark Algee-Hewitt, Megan Ma & Markus Covert",
+     "titleKo": "연구에 AI 쓰기 (영문학·법학·생명공학 패널)",
+     "sec": 4282,
+     "publishedAt": "2026-11-12",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "ho00IesajkY",
+     "title": "How AI Agents Work: Connectors, MCP & Agent Safety | CS193T Lecture 5 with Cynthia Bailey",
+     "titleKo": "AI 에이전트는 어떻게 일하나: 연결 도구·MCP·안전",
+     "sec": 3533,
+     "publishedAt": "2026-11-16",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "0Uk4uLjuEeY",
+     "title": "Vibe Coding, AI Risk & AI Evaluation | CS193T Lecture 6 with Cynthia Bailey",
+     "titleKo": "바이브 코딩, AI 위험과 평가",
+     "sec": 4168,
+     "publishedAt": "2026-11-17",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "l07K2cdLofM",
+     "title": "AI Costs: Tokens, Energy, Model Choice & API Keys | CS193T Lecture 7 with Cynthia Bailey",
+     "titleKo": "AI 비용: 토큰·전기·모델 고르기·API 키",
+     "sec": 2940,
+     "publishedAt": "2026-11-18",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "RMt6D0oxBDg",
+     "title": "Staying Sharp: How to Use AI for Learning | CS193T Lecture 8 with Cynthia Bailey",
+     "titleKo": "AI로 공부하면서 머리 녹슬지 않게 하기",
+     "sec": 3617,
+     "publishedAt": "2026-12-09",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "QCv-HMzsJ9U",
+     "title": "AI & Copyright: Training Data, Fair Use & Creators | CS193T Lecture 9 with Cynthia Bailey",
+     "titleKo": "AI와 저작권: 학습 데이터·공정 이용·창작자",
+     "sec": 4663,
+     "publishedAt": "2026-12-10",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cs329z",
+   "code": "CS329Z",
+   "titleKo": "AI 에이전트 만들기",
+   "titleEn": "Engineering AI Agents",
+   "term": "2026 가을",
+   "level": "중급",
+   "levelNote": "개발 경험이 있으면 좋음",
+   "instructors": "Diyi Yang, John Yang, Michael Ryan",
+   "playlist": "PLPRcF5HR02_U",
+   "lectures": [
+    {
+     "id": "DGI4vucR71w",
+     "title": "What Are AI Agents? Agentic Systems Explained | CS329Z Lecture 1 with Diyi Yang",
+     "titleKo": "AI 에이전트란 무엇인가",
+     "sec": 4176,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Vr1NzH8bT44",
+     "title": "LLMs for Agent Builders: Context Engineering | CS329Z Lecture 2 with Michael Ryan",
+     "titleKo": "에이전트 만드는 사람을 위한 LLM: 컨텍스트 엔지니어링",
+     "sec": 4673,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "psLc-46GqY0",
+     "title": "RAG Explained: From BM25 to Agentic RAG | CS329Z Lecture 3 with Diyi Yang",
+     "titleKo": "RAG 설명: BM25부터 에이전트형 RAG까지",
+     "sec": 4591,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "s0S38lz6O7M",
+     "title": "How AI Agents Use Tools: Function Calling & MCP | CS329Z Lecture 4 with Diyi Yang",
+     "titleKo": "AI 에이전트의 도구 사용: 함수 호출과 MCP",
+     "sec": 4756,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "q0Q-Hy8TTps",
+     "title": "DSPy vs. LangGraph: AI Agent Frameworks Explained | CS329Z Lecture 5 with Michael Ryan",
+     "titleKo": "DSPy와 LangGraph: 에이전트 프레임워크 비교",
+     "sec": 4634,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "JC_pLC5EX_w",
+     "title": "AI Agent Design Patterns: ReAct, CodeAct & More | CS329Z Lecture 6 with Michael Ryan",
+     "titleKo": "에이전트 설계 패턴: ReAct·CodeAct 등",
+     "sec": 4611,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "qh5tP6PBZ6U",
+     "title": "How AI Agent Memory Works: MemGPT & Memory Types | CS329Z Lecture 7 with Michael Ryan",
+     "titleKo": "에이전트의 기억: MemGPT와 기억의 종류",
+     "sec": 4735,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "TlX_ft_PQIM",
+     "title": "Multi-Agent Systems: When More Agents Help or Hurt | CS329Z Lecture 8 with Michael Ryan",
+     "titleKo": "멀티 에이전트: 여럿이 도움이 될 때와 아닐 때",
+     "sec": 4736,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "e_m99aR7_3Q",
+     "title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) | CS329Z Lecture 9 with Michael Ryan",
+     "titleKo": "에이전트 최적화: 프롬프트냐 가중치냐 (GEPA·GRPO)",
+     "sec": 4834,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "7GW-9ug2nvw",
+     "title": "Terminal-Bench: Evaluating AI Agents | CS329Z Guest Lecture with Alex Shaw & Ryan Marten",
+     "titleKo": "Terminal-Bench로 에이전트 평가하기 (특강)",
+     "sec": 4404,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "HbgZFwWj4vY",
+     "title": "What Data Do AI Agents Need? | CS329Z Lecture 10 with John Yang",
+     "titleKo": "AI 에이전트에게 필요한 데이터",
+     "sec": 5078,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "y2cwbmOy12U",
+     "title": "Better Data for AI Agents: Data Selection & Quality | CS329Z Lecture 11 with John Yang",
+     "titleKo": "에이전트를 위한 더 좋은 데이터: 선별과 품질",
+     "sec": 4498,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "_iVIugwpiUI",
+     "title": "How to Evaluate AI Agents: Benchmark Design | CS329Z Lecture 12 with John Yang",
+     "titleKo": "에이전트 평가 기준(벤치마크) 설계",
+     "sec": 4871,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "aDHf1r6ZZRA",
+     "title": "Andrew Ng on Building AI Agents | CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
+     "titleKo": "앤드루 응이 말하는 AI 에이전트 만들기 (대담)",
+     "sec": 4251,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "J61-q-mk9y0",
+     "title": "LLM-as-a-Judge: How to Grade AI Agents | CS329Z Lecture 13 with John Yang",
+     "titleKo": "AI가 AI를 채점하기(LLM-as-a-Judge)",
+     "sec": 4802,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "svGRZtwuUs4",
+     "title": "AI Agent Safety: Prompt Injection & Guardrails | CS329Z Lecture 14 with Diyi Yang",
+     "titleKo": "에이전트 안전: 프롬프트 주입과 가드레일",
+     "sec": 4630,
+     "publishedAt": "2026-12-01",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "kx6314HoVPI",
+     "title": "How Coding Agents Work: SWE-agent & Claude Code | CS329Z Lecture 15 with John Yang",
+     "titleKo": "코딩 에이전트는 어떻게 일하나: SWE-agent와 Claude Code",
+     "sec": 4951,
+     "publishedAt": "2026-12-03",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "qGPH0rxoBwE",
+     "title": "Proactive AI Agents: When Should AI Act on Its Own? | CS329Z Lecture 16 with Diyi Yang",
+     "titleKo": "먼저 나서는 AI 에이전트: 언제 스스로 움직여야 하나",
+     "sec": 3730,
+     "publishedAt": "2026-12-04",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cme295",
+   "code": "CME295",
+   "titleKo": "트랜스포머와 대규모 언어 모델",
+   "titleEn": "Transformers & Large Language Models",
+   "term": "2026 가을",
+   "level": "중급",
+   "levelNote": "행렬·확률 조금",
+   "instructors": "Afshine Amidi, Shervine Amidi",
+   "playlist": "PLakGfbKCei80",
+   "site": "https://cme295.stanford.edu/syllabus/",
+   "lectures": [
+    {
+     "id": "114i2Kz-LZA",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers",
+     "titleKo": "트랜스포머",
+     "sec": 6268,
+     "publishedAt": "2026-09-28",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "GaIeu3npx04",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 2 - Large Language Models",
+     "titleKo": "대규모 언어 모델",
+     "sec": 6195,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "S3bCDcJhz4s",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 3 - LLM training",
+     "titleKo": "LLM 학습",
+     "sec": 6272,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "3Vaj0Oka_t4",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 4 - Reinforcement Learning with LLMs",
+     "titleKo": "LLM과 강화학습",
+     "sec": 6207,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "25KIyaeI_Fg",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 5 - LLM Systems",
+     "titleKo": "LLM 시스템",
+     "sec": 6421,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "nU2a2lm6vDE",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 6 - AI Agents",
+     "titleKo": "AI 에이전트",
+     "sec": 6044,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "uoSynlTDyMs",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation",
+     "titleKo": "LLM 평가",
+     "sec": 6300,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "rkByitBwAQo",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 8 - Diffusion LLMs",
+     "titleKo": "확산 방식 LLM",
+     "sec": 6487,
+     "publishedAt": "2026-12-01",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "gx4J9WvG1cY",
+     "title": "CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics",
+     "titleKo": "최신 흐름 정리",
+     "sec": 6313,
+     "publishedAt": "2026-12-10",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cs229",
+   "code": "CS229",
+   "titleKo": "머신러닝",
+   "titleEn": "Machine Learning",
+   "term": "2026 봄",
+   "level": "전공",
+   "levelNote": "미적분·선형대수·확률",
+   "instructors": "Chris Ré, Tengyu Ma",
+   "playlist": "PLaqpC4kq8Gpw",
+   "site": "https://cs229.stanford.edu/",
+   "lectures": [
+    {
+     "id": "DATnpGoGhM8",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 1: Introduction",
+     "titleKo": "수업 소개",
+     "sec": 2219,
+     "publishedAt": "2026-07-29",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "cmNIMjPYdgM",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 2: Supervised Learning Setup",
+     "titleKo": "지도학습의 틀",
+     "sec": 4690,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "uJF_gL3jhxI",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 3: Weighted Least Squares",
+     "titleKo": "가중 최소제곱",
+     "sec": 3734,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "8gVi4Rk21Eg",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 4: Exponential Family, GLMs Classification",
+     "titleKo": "지수족·일반화 선형모형·분류",
+     "sec": 4452,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "zRdE8A4UZes",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 5: Gaussian Discriminant Analysis",
+     "titleKo": "가우시안 판별분석",
+     "sec": 4898,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "llnEgyyuYkQ",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 6: Dataset Split, ML Advice",
+     "titleKo": "데이터 나누기와 실전 조언",
+     "sec": 4707,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "fRM41w9jzQo",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 7: Neural Networks 1 (Architecture)",
+     "titleKo": "신경망 1: 구조",
+     "sec": 4828,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "ne2ngVAoMG8",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 8: Neural Networks 2 (Backprop)",
+     "titleKo": "신경망 2: 역전파",
+     "sec": 3733,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "bSmIGBCoffA",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 9: K-Means and GMM (non-EM)",
+     "titleKo": "K-평균과 가우시안 혼합",
+     "sec": 4590,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "sUS-eTa0l6s",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 10: GMM (EM), PCA",
+     "titleKo": "가우시안 혼합(EM)과 주성분분석",
+     "sec": 4806,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "dqUMCzWjZSI",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 11: Diffusion Models",
+     "titleKo": "확산 모델",
+     "sec": 4951,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "_kREM2UAiJ8",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 12: Representation Learning",
+     "titleKo": "표현 학습",
+     "sec": 4557,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "lNTajqxxOn4",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 13: LLMs, Next-Word Prediction Loss",
+     "titleKo": "LLM과 다음 단어 예측",
+     "sec": 3642,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "pwQ0l4hFCVI",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 14: Transformers, In-Context Learning",
+     "titleKo": "트랜스포머와 문맥 내 학습",
+     "sec": 4652,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "hHC-SF3utxg",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 16: Basic Concept in RL, Policy Gradient",
+     "titleKo": "강화학습 기초와 정책 경사",
+     "sec": 4399,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "xveNBYVTrqw",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 18: GMM (EM), PCA",
+     "titleKo": "가우시안 혼합(EM)과 주성분분석 (18강)",
+     "sec": 4585,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "J7CossjMvEg",
+     "title": "CS229 Machine Learning | Spring 2026 | Lecture 20: GMM (EM), PCA",
+     "titleKo": "가우시안 혼합(EM)과 주성분분석 (20강)",
+     "sec": 4736,
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cs336",
+   "code": "CS336",
+   "titleKo": "언어 모델 직접 만들기",
+   "titleEn": "Language Modeling from Scratch",
+   "term": "2026 봄",
+   "level": "대학원",
+   "levelNote": "파이썬·PyTorch 필요",
+   "instructors": "Percy Liang, Tatsunori Hashimoto",
+   "playlist": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+   "site": "https://cs336.stanford.edu/",
+   "lectures": [
+    {
+     "id": "JuoVZkPBiKk",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization",
+     "titleKo": "개요와 토큰화",
+     "sec": 4762,
+     "publishedAt": "2026-04-14",
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "kuYAsz7zspQ",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)",
+     "titleKo": "PyTorch (einops)",
+     "sec": 4645,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "lVynu4bo1rY",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 3: Architectures",
+     "titleKo": "모델 구조",
+     "sec": 5354,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "cKSwj_qZ8Jg",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives",
+     "titleKo": "어텐션의 대안들",
+     "sec": 5181,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "izZba4UA7iY",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 5: GPUs, TPUs",
+     "titleKo": "GPU와 TPU",
+     "sec": 4719,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "xnDHaNUvHBg",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 6: Kernels, Triton, XLA",
+     "titleKo": "커널·Triton·XLA",
+     "sec": 5201,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "SzpOcwdIL0Y",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism",
+     "titleKo": "병렬화 1",
+     "sec": 4863,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "6-cXp-aOmdg",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 8: Parallelism",
+     "titleKo": "병렬화 2",
+     "sec": 4811,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Q15rhEWZPQ4",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws",
+     "titleKo": "스케일링 법칙 1",
+     "sec": 4677,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "EfM546A79aM",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference",
+     "titleKo": "추론(서비스) 비용",
+     "sec": 5130,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "vTfEyOyzV9E",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws",
+     "titleKo": "스케일링 법칙 2",
+     "sec": 4624,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "JpAxdTWQJxM",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation",
+     "titleKo": "평가",
+     "sec": 4714,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "-qm0ln33G24",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)",
+     "titleKo": "데이터: 출처와 데이터셋",
+     "sec": 4922,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "5sxHosTLPF8",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data",
+     "titleKo": "데이터: 거르기와 정제",
+     "sec": 5086,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "2oH6PWPrYFo",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 15: Mid/Post-Training",
+     "titleKo": "중간·사후 학습",
+     "sec": 4795,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "dIFAi87Ws4E",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 16: Post-Training - RLVR",
+     "titleKo": "사후 학습: 검증 가능한 보상 강화학습",
+     "sec": 4551,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "26FtD08ZpOU",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality",
+     "titleKo": "정렬과 멀티모달",
+     "sec": 4660,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "9EEm4iMAF5s",
+     "title": "CS336 Language Modeling from Scratch | Spring 2026 | Guest Lecture: Dan Fu",
+     "titleKo": "특강: Dan Fu",
+     "sec": 4301,
+     "publishedAt": "2026-06-05",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cme296",
+   "code": "CME296",
+   "titleKo": "확산 모델과 대형 비전 모델",
+   "titleEn": "Diffusion & Large Vision Models",
+   "term": "2026 봄",
+   "level": "중급",
+   "levelNote": "그림 생성 AI의 원리",
+   "instructors": "Afshine Amidi, Shervine Amidi",
+   "playlist": "PLoROMvodv4rNdy8rt2rZ4T2xM0OjADnfu",
+   "lectures": [
+    {
+     "id": "tr-CUpw--ck",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 1 - Diffusion",
+     "titleKo": "확산 모델",
+     "sec": 6386,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "_WaR2fjZpEQ",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 2 - Score matching",
+     "titleKo": "스코어 매칭",
+     "sec": 6528,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "agN3AlfGFrk",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 3 - Flow matching",
+     "titleKo": "플로 매칭",
+     "sec": 6454,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "WUUq6TVAu8U",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 4 - Latent Space & Guidance",
+     "titleKo": "잠재 공간과 가이던스",
+     "sec": 6058,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "HpFdSlMeXzQ",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 5 - Architectures",
+     "titleKo": "모델 구조",
+     "sec": 6386,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "IvXTl3yj-4Y",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 6 - Model Training",
+     "titleKo": "모델 학습",
+     "sec": 6058,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "iNaRBp4T57Q",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 7 - Evaluation",
+     "titleKo": "평가",
+     "sec": 6072,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "oyLUvz9nR6E",
+     "title": "CME296 Diffusion & Large Vision Models | Spring 2026 | Lecture 8 - Trending Topics",
+     "titleKo": "최신 흐름 정리",
+     "sec": 6574,
+     "publishedAt": "2026-06-01",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cs221",
+   "code": "CS221",
+   "titleKo": "인공지능 원리와 기법",
+   "titleEn": "Artificial Intelligence: Principles and Techniques",
+   "term": "2025 가을",
+   "level": "전공",
+   "levelNote": "AI 전체 지도",
+   "playlist": "PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN",
+   "lectures": [
+    {
+     "id": "yaLEGZuIIgE",
+     "title": "CS221 | Autumn 2025 | Lecture 1: Course Overview and AI Foundations",
+     "titleKo": "수업 개요와 AI의 기초",
+     "sec": 3987,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "ypZJaTqrNdk",
+     "title": "CS221 | Autumn 2025 | Lecture 2: Learning I",
+     "titleKo": "학습 1",
+     "sec": 4351,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Mbe5ICIUw5Q",
+     "title": "CS221 | Autumn 2025 | Lecture 3: Learning II",
+     "titleKo": "학습 2",
+     "sec": 4368,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "89NND-Ca0yY",
+     "title": "CS221 | Autumn 2025 | Lecture 4: Learning III",
+     "titleKo": "학습 3",
+     "sec": 4306,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "fPESauMaJYA",
+     "title": "CS221 | Autumn 2025 | Lecture 5: Search I",
+     "titleKo": "탐색 1",
+     "sec": 4904,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "4Iu4KPVbnAY",
+     "title": "CS221 | Autumn 2025 | Lecture 6: Search II",
+     "titleKo": "탐색 2",
+     "sec": 4792,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "2ZtF1j3n6XE",
+     "title": "CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes",
+     "titleKo": "마르코프 결정 과정",
+     "sec": 4820,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "34Hk2v2kwg4",
+     "title": "CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning",
+     "titleKo": "강화학습",
+     "sec": 4696,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "lOMNskWVeD8",
+     "title": "CS221 | Autumn 2025 | Lecture 9: Policy Gradient",
+     "titleKo": "정책 경사",
+     "sec": 4442,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "SMOD_GiRzb8",
+     "title": "CS221 | Autumn 2025 | Lecture 10: Games I",
+     "titleKo": "게임 1",
+     "sec": 4405,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "9CKRoKFdS5Y",
+     "title": "CS221 | Autumn 2025 | Lecture 11: Games II",
+     "titleKo": "게임 2",
+     "sec": 4428,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "ec2rCf4iIqU",
+     "title": "CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I",
+     "titleKo": "베이즈 네트워크 1",
+     "sec": 4656,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Dk7Kqqehzjk",
+     "title": "CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling",
+     "titleKo": "베이즈 네트워크와 깁스 샘플링",
+     "sec": 4554,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "4d9V6Sxa6gU",
+     "title": "CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning",
+     "titleKo": "베이즈 네트워크와 학습",
+     "sec": 4831,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Q7V13XriJEc",
+     "title": "CS221 | Autumn 2025 | Lecture 15: Logic I",
+     "titleKo": "논리 1",
+     "sec": 4406,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "x9Mbqu06OVo",
+     "title": "CS221 | Autumn 2025 | Lecture 16: Logic II",
+     "titleKo": "논리 2",
+     "sec": 4547,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "3orP3u2-jcg",
+     "title": "CS221 | Autumn 2025 | Lecture 17: Language Models",
+     "titleKo": "언어 모델",
+     "sec": 4786,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "071zJXhvNfM",
+     "title": "CS221 | Autumn 2025 | Lecture 18: AI & Society",
+     "titleKo": "AI와 사회",
+     "sec": 4330,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "lPx5PF1ttkc",
+     "title": "CS221 | Autumn 2025 | Lecture 19: AI Supply Chains",
+     "titleKo": "AI 공급망",
+     "sec": 4476,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "5u5I5jvWR5k",
+     "title": "CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion",
+     "titleKo": "대담과 마무리",
+     "sec": 3529,
+     "publishedAt": "2026-03-09",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cs230",
+   "code": "CS230",
+   "titleKo": "딥러닝",
+   "titleEn": "Deep Learning",
+   "term": "2025 가을",
+   "level": "중급",
+   "levelNote": "프로젝트·진로 이야기 포함",
+   "playlist": "PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+   "lectures": [
+    {
+     "id": "_NLHFoVNlbg",
+     "title": "CS230 | Autumn 2025 | Lecture 1: Introduction to Deep Learning",
+     "titleKo": "딥러닝 입문",
+     "sec": 3617,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "DNCn1BpCAUY",
+     "title": "CS230 | Autumn 2025 | Lecture 2: Supervised, Self-Supervised, & Weakly Supervised Learning",
+     "titleKo": "지도·자기지도·약지도 학습",
+     "sec": 5988,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "MGqQuQEUXhk",
+     "title": "CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project",
+     "titleKo": "딥러닝 프로젝트 한 바퀴",
+     "sec": 4025,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "aWlRtOlacYM",
+     "title": "CS230 | Autumn 2025 | Lecture 4: Adversarial Robustness and Generative Models",
+     "titleKo": "적대적 견고성과 생성 모델",
+     "sec": 6437,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "4E27qlfYw0A",
+     "title": "CS230 | Autumn 2025 | Lecture 5: Deep Reinforcement Learning",
+     "titleKo": "심층 강화학습",
+     "sec": 6301,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "s6JVGzABKho",
+     "title": "CS230 | Autumn 2025 | Lecture 6: AI Project Strategy",
+     "titleKo": "AI 프로젝트 전략",
+     "sec": 4518,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "k1njvbBmfsw",
+     "title": "CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG",
+     "titleKo": "에이전트·프롬프트·RAG",
+     "sec": 6594,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "AuZoDsNmG_s",
+     "title": "CS230 | Autumn 2025 | Lecture 9: Career Advice in AI",
+     "titleKo": "AI 분야 진로 조언",
+     "sec": 6309,
+     "addedAt": "2026-12-01"
+    },
+    {
+     "id": "Ozb1AR_F5MU",
+     "title": "CS230 | Autumn 2025 | Lecture 10: What's Going On Inside My Model?",
+     "titleKo": "내 모델 속에서 무슨 일이 일어나나",
+     "sec": 6414,
+     "publishedAt": "2025-12-15",
+     "addedAt": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}
