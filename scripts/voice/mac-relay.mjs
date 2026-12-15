@@ -68,6 +68,7 @@ function shortKind(kind) {
     try { run("node", [r.script, "--plan-only", plan, ...r.extra()]); } catch (e) { console.warn(`${kind}: 계획 실패 ${e.message.split("\n")[0]}`); return null; }
     return existsSync(plan) ? JSON.parse(readFileSync(plan, "utf8")) : null;
   };
+  if (kind === "econ" && existsSync(join(relay, "econ", `${kstDay()}.items.json`))) { console.log("econ: 오늘 목소리는 이미 만들었습니다."); return null; }
   let p = planOnce();
   if (p && r.refresh) p = r.refresh(p, planOnce);
   if (!p) { console.log(`${kind}: 오늘은 만들 영상이 없습니다.`); return null; }
@@ -79,6 +80,7 @@ function shortKind(kind) {
   const rep = JSON.parse(sh(py, [join(root, "scripts/econ-shorts/narrate.py"), seg, wav, String(p.length)]).split("\n").pop());
   toM4a(wav, dst);
   writeFileSync(join(relay, kind, `${p.key}.json`), JSON.stringify({ ...made(), kind, id: p.id, key: p.key, voice: rep.voice, segments: rep.segments, lines: p.lines.map((l) => l.shown || l.text) }, null, 2) + "\n");
+  if (kind === "econ" && p.items) writeFileSync(join(relay, "econ", `${p.id}.items.json`), JSON.stringify(p.items, null, 2) + "\n");
   console.log(`${kind}: ${p.id} 목소리 만듦 (${p.key})`);
   return p;
 }
@@ -114,8 +116,10 @@ function storyOne() {
 function prune(kind) {
   const d = join(relay, kind);
   if (!existsSync(d)) return;
-  const files = readdirSync(d).filter((f) => f.endsWith(".m4a")).map((f) => ({ f, t: statSync(join(d, f)).mtimeMs })).sort((a, b) => b.t - a.t);
+  const files = readdirSync(d).filter((f) => f.endsWith(".m4a")).map((f) => { let t = 0; try { t = Date.parse(JSON.parse(readFileSync(join(d, f.replace(/\.m4a$/, ".json")), "utf8")).made) || 0; } catch { t = statSync(join(d, f)).mtimeMs; } return { f, t }; }).sort((a, b) => b.t - a.t);
   for (const { f } of files.slice(KEEP)) { rmSync(join(d, f)); rmSync(join(d, f.replace(/\.m4a$/, ".json")), { force: true }); }
+  const items = readdirSync(d).filter((f) => f.endsWith(".items.json")).sort().reverse();
+  for (const f of items.slice(KEEP)) rmSync(join(d, f));
 }
 
 function publish(note) {

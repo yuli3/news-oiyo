@@ -11,7 +11,7 @@ import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { markVoice, prepareVoice } from "./lib/voice-relay.mjs";
+import { markVoice, prepareVoice, relayEconItems } from "./lib/voice-relay.mjs";
 import { buildMeta, card, isOfficial, kst, narration, selectItems, timeline } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -114,8 +114,9 @@ ${c.tags.length ? `<div class=tags>${c.tags.map((t) => `<b>${esc(t)}</b>`).join(
 async function main() {
   const now = arg("--now") ? new Date(arg("--now")) : new Date();
   const outDir = resolve(arg("--out") || join(root, "reports/econ-shorts"));
-  const wire = await loadWire();
-  const items = selectItems(wire, { now });
+  // 맥이 목소리를 만들 때 쓴 발표 목록이 있으면 그대로 쓴다(그 사이 새 발표가 들어와도 목소리와 화면이 어긋나지 않게).
+  const kept = process.argv.includes("--plan-only") ? null : await relayEconItems(now);
+  const items = kept || selectItems(await loadWire(), { now });
   const setOut = (k, v) => process.env.GITHUB_OUTPUT && appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
   if (!items.length) {
     console.log("공식 발표가 3건 미만이라 오늘은 영상을 만들지 않습니다.");
@@ -131,7 +132,7 @@ async function main() {
 
   // 나레이션(Qwen3-TTS, 맥이 voice-relay 브랜치에 미리 만든 것). 없으면 배경음만으로 만든다.
   const lines = narration(cards, now, tl);
-  const voice = await prepareVoice({ kind: "econ", id: meta.date, lines, length: tl.length, tmp });
+  const voice = await prepareVoice({ kind: "econ", id: meta.date, lines, length: tl.length, tmp, extra: { items } });
   markVoice(meta, voice);
 
   const { chromium } = createRequire(import.meta.url)("playwright");

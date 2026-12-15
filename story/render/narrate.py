@@ -17,13 +17,23 @@ from pathlib import Path
 
 import sys
 
+import wave
+
 import numpy as np
-import soundfile as sf
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts/voice"))
 
 GAP = 0.55  # 문장 사이 쉼(초). 어르신 청취 기준으로 넉넉히.
 CHAPTER_GAP = 1.6  # 장이 바뀔 때 쉼.
+
+
+def write_wav(path: str, w: np.ndarray, sr: int) -> None:
+    """16비트 모노 wav (soundfile 없이, Qwen venv 에 추가 설치가 필요 없게)."""
+    with wave.open(path, "wb") as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(sr)
+        f.writeframes((np.clip(w, -1, 1) * 32767).astype("<i2").tobytes())
 
 
 def parse(md: str) -> tuple[dict, list[dict]]:
@@ -79,7 +89,7 @@ def main() -> int:
         if sr != tts.sample_rate:
             sr = tts.sample_rate
         p = wd / f"{i:03d}.wav"
-        sf.write(str(p), w, sr)
+        write_wav(str(p), w, sr)
         pad = np.zeros(int(sr * GAP), dtype=np.float32)
         audio += [w, pad]
         d = len(w) / sr + GAP
@@ -88,7 +98,7 @@ def main() -> int:
         print(f"{i:03d} {d:5.1f}s {s['text'][:30]}", flush=True)
     audio.append(np.zeros(int(sr * 2.0), dtype=np.float32))
     t += 2.0
-    sf.write(str(args.out / "narration.wav"), np.concatenate(audio), sr)
+    write_wav(str(args.out / "narration.wav"), np.concatenate(audio), sr)
     (args.out / "segments.json").write_text(
         json.dumps({"meta": meta, "engine": "qwen3-tts-customvoice", "voice": voice, "speed": args.speed, "total_sec": round(t, 2), "segments": segs},
                    ensure_ascii=False, indent=1),
