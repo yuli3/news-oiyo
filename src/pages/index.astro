@@ -4,7 +4,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import MarketBrief from "../components/MarketBrief.astro";
 import LiveWireMini from "../components/LiveWireMini.astro";
 import TopicFeed from "../components/TopicFeed.astro";
-import ShowcaseWeeklyCard from "../components/ShowcaseWeeklyCard.astro";
 import LectureCard from "../components/LectureCard.astro";
 import { flattenFeed,visibleItems,type Day } from "../lib/feed";
 import { storySections } from "../../scripts/lib/story-scope.mjs";
@@ -37,7 +36,7 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
     <TopicFeed items={ai.slice(0,10)} label="최신 AI 뉴스" filters />
     <a class="more" href="/ai/">AI 뉴스·분석 더 보기</a>
     {latestDay && <LectureCard date={latestDay.date} />}
-    <ShowcaseWeeklyCard />
+    {/* 2026-12-15: W43 이후 7주째 갱신 없는 인디 쇼케이스 카드를 내렸다. 1월 12일 숫자 보고 다시 판단. 되살리려면 ShowcaseWeeklyCard import + 이 자리. */}
   </section>
   <section class="desk" id="desk-finance" role="tabpanel" aria-labelledby="tab-finance" hidden>
     <div class="desk-head"><h2><a href="/finance/">금융 뉴스</a></h2><a class="desk-all" href="/finance/">금융 섹션 전체 →</a></div>
