@@ -142,7 +142,9 @@ const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
 export function buildMeta(cards, now = new Date()) {
   const day = kst(now.toISOString());
   const top = cards[0];
-  const title = clip(`${day.md} 경제 공식 발표 ${cards.length}건 · ${top.headline}`, 88) + " #Shorts";
+  // 12-15 소셜 점검: 쇼츠 피드에서는 제목 앞 몇 글자만 보인다. 날짜·건수 틀이 매일 같으면
+  // 반복 양산물처럼 보이므로(유튜브 2026-07 정책), 그날 가장 큰 발표를 앞에 두고 날짜는 뒤로 보낸다.
+  const title = clip(`${top.headline} | ${day.md} 경제 발표 ${cards.length}건`, 88) + " #Shorts";
   const lines = cards.map((c) => `• [${c.org}] ${c.headline}${c.original ? ` (${c.original})` : ""}\n  ${c.url}`);
   const disclaimer = "중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.";
   const tags = "#경제뉴스 #경제속보 #공식발표 #금리 #환율 #Shorts";
