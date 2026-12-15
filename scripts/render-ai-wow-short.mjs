@@ -5,6 +5,7 @@
 //
 //   node scripts/render-ai-wow-short.mjs [--week 2026-W48] [--out reports/ai-wow-shorts]
 //   (Playwright 가 repo 에 없으면 NODE_PATH=$(npm root -g))
+import { markVoice, prepareVoice } from "./lib/voice-relay.mjs";
 import { execFileSync } from "node:child_process";
 import { appendFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -93,6 +94,15 @@ async function main() {
   mkdirSync(outDir, { recursive: true });
   const setOut = (k, v) => process.env.GITHUB_OUTPUT && appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
 
+  const lead = 0.35;
+  const lines = narrationLines(issue).map((text, i) => ({
+    text: speakKo(text), shown: text,
+    start: Math.round((tl.starts[i] + lead) * 100) / 100,
+    max: Math.round((tl.durs[i] - lead - tl.fade - 0.25) * 100) / 100,
+  }));
+  const voice = await prepareVoice({ kind: "ai-wow", id: issue.week, lines, length: tl.length, tmp });
+  markVoice(meta, voice);
+
   const { chromium } = createRequire(import.meta.url)("playwright");
   const browser = await chromium.launch();
   const pngs = [];
@@ -113,29 +123,6 @@ async function main() {
   const seed = Number(issue.week.replace(/\D/g, ""));
   execFileSync("python3", [join(root, "scripts/econ-shorts/music.py"), wav, String(tl.length), tl.starts.slice(1).map(String).join(","), String(seed)]);
 
-  let voice = null;
-  const lead = 0.35;
-  const lines = narrationLines(issue).map((text, i) => ({
-    text: speakKo(text), shown: text,
-    start: Math.round((tl.starts[i] + lead) * 100) / 100,
-    max: Math.round((tl.durs[i] - lead - tl.fade - 0.25) * 100) / 100,
-  }));
-  if ((process.env.NARRATION || "supertonic") !== "off") {
-    const segFile = join(tmp, "narration.json");
-    const vwav = join(tmp, "voice.wav");
-    writeFileSync(segFile, JSON.stringify(lines, null, 2));
-    try {
-      const rep = execFileSync("python3", [join(root, "scripts/econ-shorts/narrate.py"), segFile, vwav, String(tl.length), process.env.NARRATION_VOICE || "F1"], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
-      voice = { wav: vwav, ...JSON.parse(rep.trim().split("\n").pop()) };
-    } catch (e) {
-      console.warn("나레이션을 만들지 못해 배경음만 씁니다:", e.message?.split("\n")[0]);
-    }
-  }
-  if (voice) {
-    meta.youtube.containsSyntheticMedia = true;
-    meta.youtube.description = meta.youtube.description.replace("\n\n#", "\n\n나레이션: AI 음성(Supertonic)\n\n#");
-  }
-
   const fps = 30;
   const zoom = (i, d) => `[${i}:v]scale=${Math.round(W * 1.5)}:${Math.round(H * 1.5)},zoompan=z='min(zoom+0.0004,1.04)':d=${Math.round(d * fps)}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${W}x${H}:fps=${fps},setsar=1,format=yuv420p[v${i}]`;
   const parts = tl.durs.map((d, i) => zoom(i, d));
@@ -155,7 +142,7 @@ async function main() {
     "-map", "[v]", "-map", "[a]",
     "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-r", String(fps), "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "96k", "-t", String(tl.length), "-movflags", "+faststart", mp4]);
-  writeFileSync(join(outDir, `${issue.week}.json`), JSON.stringify({ ...meta, length: tl.length, video: `${issue.week}.mp4`, narration: voice ? { engine: "supertonic-3", voice: voice.voice } : null }, null, 2) + "\n");
+  writeFileSync(join(outDir, `${issue.week}.json`), JSON.stringify({ ...meta, length: tl.length, video: `${issue.week}.mp4`, narration: voice ? { engine: voice.engine, voice: voice.voice, key: voice.key } : null }, null, 2) + "\n");
   console.log(mp4);
   setOut("week", issue.week);
 }

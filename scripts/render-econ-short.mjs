@@ -11,6 +11,7 @@ import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { markVoice, prepareVoice } from "./lib/voice-relay.mjs";
 import { buildMeta, card, isOfficial, kst, narration, selectItems, timeline } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -88,7 +89,7 @@ const accent = (c) => (c.org.startsWith("미국") ? "#8ab4ff" : /유럽|일본|�
 const hsize = (s) => (s.length <= 22 ? 92 : s.length <= 40 ? 78 : s.length <= 60 ? 66 : 56);
 const page = (body) => `<!doctype html><meta charset=utf-8><style>${css}</style>${body}`;
 
-function scenes(cards, now) {
+function scenes(cards, now, voiced = false) {
   const d = kst(now.toISOString());
   const orgs = [...new Set(cards.map((c) => c.org.split(" · ")[0]))];
   const out = [page(`<div class=top><span class=brand>OIYO 경제 속보</span><span class=count>공식 발표만</span></div>
@@ -102,7 +103,7 @@ function scenes(cards, now) {
 ${c.flash ? `<div class=flash>● 속보(공식)</div>` : ""}<div class=org>${esc(c.org)}</div><div class=when>${esc(c.when)} (한국시간)</div>
 <h1 style="font-size:${hsize(c.headline)}px">${esc(c.headline)}</h1>${c.original ? `<div class=orig>${esc(c.original)}</div>` : ""}
 ${c.tags.length ? `<div class=tags>${c.tags.map((t) => `<b>${esc(t)}</b>`).join("")}</div>` : ""}</div>
-<div class=foot><span>원문 · ${esc(c.host)}</span><span>제목만 옮김</span></div>`));
+<div class=foot><span>원문 · ${esc(c.host)}</span><span>제목만 옮김${voiced ? " · AI 낭독" : ""}</span></div>`));
   });
   out.push(page(`<div class="c center"><div class=sub>발표가 나오는 대로<br>실시간으로</div>
 <div class=big style="font-size:104px">경제 속보<br>모아 보기</div><div class=url>news.oiyo.net/finance/live</div>
@@ -128,12 +129,17 @@ async function main() {
   mkdirSync(tmp, { recursive: true });
   mkdirSync(outDir, { recursive: true });
 
+  // 나레이션(Qwen3-TTS, 맥이 voice-relay 브랜치에 미리 만든 것). 없으면 배경음만으로 만든다.
+  const lines = narration(cards, now, tl);
+  const voice = await prepareVoice({ kind: "econ", id: meta.date, lines, length: tl.length, tmp });
+  markVoice(meta, voice);
+
   const { chromium } = createRequire(import.meta.url)("playwright");
   const browser = await chromium.launch();
   const pngs = [];
   try {
     const p = await browser.newPage({ viewport: { width: W, height: H } });
-    for (const [i, html] of scenes(cards, now).entries()) {
+    for (const [i, html] of scenes(cards, now, Boolean(voice)).entries()) {
       const f = join(tmp, `s${i}.html`);
       writeFileSync(f, html);
       await p.goto("file://" + f);
@@ -147,26 +153,6 @@ async function main() {
   const wav = join(tmp, "music.wav");
   const seed = Number(meta.date.replaceAll("-", ""));
   execFileSync("python3", [join(root, "scripts/econ-shorts/music.py"), wav, String(tl.length), tl.starts.slice(1).map(String).join(","), String(seed)]);
-
-  // 나레이션(Supertonic 3). NARRATION=off 이면 끈다. 실패해도 배경음만으로 영상은 만든다.
-  let voice = null;
-  const lines = narration(cards, now, tl);
-  if ((process.env.NARRATION || "supertonic") !== "off") {
-    const segFile = join(tmp, "narration.json");
-    const vwav = join(tmp, "voice.wav");
-    writeFileSync(segFile, JSON.stringify(lines, null, 2));
-    try {
-      const rep = execFileSync("python3", [join(root, "scripts/econ-shorts/narrate.py"), segFile, vwav, String(tl.length), process.env.NARRATION_VOICE || "F1"], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
-      voice = { wav: vwav, ...JSON.parse(rep.trim().split("\n").pop()) };
-      console.log(`나레이션: ${voice.voice}, 장면 ${voice.segments.length}개`);
-    } catch (e) {
-      console.warn("나레이션을 만들지 못해 배경음만 씁니다:", e.message?.split("\n")[0]);
-    }
-  }
-  if (voice) {
-    meta.youtube.containsSyntheticMedia = true;
-    meta.youtube.description = meta.youtube.description.replace("\n\n#", "\n\n나레이션: AI 음성(Supertonic)\n\n#");
-  }
 
   const fps = 30;
   const zoom = (i, d) => `[${i}:v]scale=${Math.round(W * 1.5)}:${Math.round(H * 1.5)},zoompan=z='min(zoom+0.0004,1.04)':d=${Math.round(d * fps)}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${W}x${H}:fps=${fps},setsar=1,format=yuv420p[v${i}]`;
@@ -187,7 +173,7 @@ async function main() {
     "-map", "[v]", "-map", "[a]",
     "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-r", String(fps), "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "96k", "-t", String(tl.length), "-movflags", "+faststart", mp4]);
-  writeFileSync(join(outDir, `${meta.date}.json`), JSON.stringify({ ...meta, length: tl.length, video: `${meta.date}.mp4`, items: cards, narration: voice ? { engine: "supertonic-3", voice: voice.voice, lines: lines.map((l, i) => ({ ...l, ...voice.segments[i] })) } : null }, null, 2) + "\n");
+  writeFileSync(join(outDir, `${meta.date}.json`), JSON.stringify({ ...meta, length: tl.length, video: `${meta.date}.mp4`, items: cards, narration: voice ? { engine: voice.engine, voice: voice.voice, key: voice.key, lines: lines.map((l, i) => ({ ...l, ...(voice.segments[i] || {}) })) } : null }, null, 2) + "\n");
   console.log(mp4);
   setOut("date", meta.date);
 }

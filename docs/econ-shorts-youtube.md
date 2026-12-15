@@ -49,7 +49,7 @@ https://support.google.com/youtube/contact/yt_api_form → "YouTube API Services
 
 ## 나레이션 (2026-11-24)
 
-- 엔진: Supertonic 3 (PyPI `supertonic==1.3.1`, ONNX CPU, 가중치 OpenRAIL-M). Actions 에서 모델(약 385 MB)을 받아 캐시한다.
+- 엔진: Qwen3-TTS 1.7B CustomVoice 8bit · Sohee (맥 MLX, 2026-12-15부터. Supertonic 은 쓰지 않음). 맥 Hermes 가 08:05 KST 에 `scripts/voice/mac-relay.mjs` 로 voice-relay 브랜치에 만들고, Actions(08:30)는 같은 문장 해시로 받아 쓴다(`scripts/lib/voice-relay.mjs`). 없으면 배경음만.
 - 읽을 문장은 `scripts/lib/econ-shorts.mjs` 의 `narration()` 이 화면 문구에서 만든다. 숫자·%·날짜·약어는 `speakKo()` 가 미리 한국어로 바꾼다(2.50% → "이 점 오 퍼센트", FOMC → "에프오엠씨").
 - 배경음은 0.32 배로 낮추고 음성을 얹는다. 나레이션이 실패하면 배경음만으로 영상을 만든다.
 - 나레이션이 들어간 영상은 유튜브 "합성 콘텐츠" 표시를 켜고 설명·끝 장면 음성에 AI 음성임을 밝힌다.

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """소문난썰방 사연 에피소드 낭독: 대본 md → 문장별 wav + segments.json + narration.wav.
 
-  SUPERTONIC_CACHE_DIR=<supertonic-3 모델 폴더의 부모> \
-  python3 narrate.py episodes/ep001-passbook.md --out out/ep001 [--voice F3] [--speed 0.92]
+  <qwen venv python> narrate.py episodes/ep001-passbook.md --out out/ep001 [--speed 1.0]
 
 대본 규칙: front matter(--- ... ---) 다음, "# " 줄 = 장 제목(화면만), 빈 줄·<!-- --> 무시, 나머지 한 줄 = 한 문장 묶음.
-모델은 기본으로 내려받지 않는다(SUPERTONIC_AUTO_DOWNLOAD=1 이면 내려받음). Mac: ~/coding/research/voice-lab-2026-11-24/models/supertonic.
+2026-12-15: Supertonic 대신 Qwen3-TTS CustomVoice · Sohee(맥 전용, scripts/voice/qwen_tts.py).
+맥이 미리 읽어 voice-relay 브랜치(story/<편>/<대본 해시>/)에 올리고, senior-story.yml 은 그걸 받아 쓴다.
 """
 from __future__ import annotations
 
@@ -15,8 +15,12 @@ import os
 import re
 from pathlib import Path
 
+import sys
+
 import numpy as np
 import soundfile as sf
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts/voice"))
 
 GAP = 0.55  # 문장 사이 쉼(초). 어르신 청취 기준으로 넉넉히.
 CHAPTER_GAP = 1.6  # 장이 바뀔 때 쉼.
@@ -50,19 +54,15 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("script", type=Path)
     ap.add_argument("--out", type=Path, required=True)
-    ap.add_argument("--voice", default="")
-    ap.add_argument("--speed", type=float, default=0.92)
-    ap.add_argument("--steps", type=int, default=8)
+    ap.add_argument("--speed", type=float, default=1.0)
     args = ap.parse_args()
 
-    from supertonic import TTS
+    from qwen_tts import STORY, Qwen, tempo
 
     meta, segs = parse(args.script.read_text(encoding="utf-8"))
-    voice = args.voice or (meta.get("voice", "F3").split()[1] if meta.get("voice", "").startswith("supertonic") else "F3")
-    # GitHub Actions(news-oiyo senior-story.yml)는 SUPERTONIC_AUTO_DOWNLOAD=1 로 모델을 내려받아 캐시한다.
-    tts = TTS(model="supertonic-3", auto_download=os.environ.get("SUPERTONIC_AUTO_DOWNLOAD") == "1")
-    style = tts.get_voice_style(voice)
-    sr = tts.sample_rate if hasattr(tts, "sample_rate") else 44100
+    tts = Qwen(STORY)
+    voice = tts.speaker
+    sr = tts.sample_rate
     wd = args.out / "wav"
     wd.mkdir(parents=True, exist_ok=True)
 
@@ -75,8 +75,9 @@ def main() -> int:
             s.update(start=round(t, 3), dur=round(gap, 3))
             t += gap
             continue
-        wav, _ = tts.synthesize(s["text"], voice_style=style, lang="ko", total_steps=args.steps, speed=args.speed)
-        w = np.asarray(wav, dtype=np.float32).reshape(-1)
+        w = tempo(tts.say(s["text"]), tts.sample_rate, args.speed)
+        if sr != tts.sample_rate:
+            sr = tts.sample_rate
         p = wd / f"{i:03d}.wav"
         sf.write(str(p), w, sr)
         pad = np.zeros(int(sr * GAP), dtype=np.float32)
@@ -89,7 +90,7 @@ def main() -> int:
     t += 2.0
     sf.write(str(args.out / "narration.wav"), np.concatenate(audio), sr)
     (args.out / "segments.json").write_text(
-        json.dumps({"meta": meta, "voice": voice, "speed": args.speed, "total_sec": round(t, 2), "segments": segs},
+        json.dumps({"meta": meta, "engine": "qwen3-tts-customvoice", "voice": voice, "speed": args.speed, "total_sec": round(t, 2), "segments": segs},
                    ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
