@@ -28,11 +28,11 @@ const argv = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.
  * 나레이션 wav 를 준비한다. 돌려주는 값: { wav, engine, voice, segments } 또는 null.
  * --plan-only 가 있으면 계획만 쓰고 프로세스를 끝낸다(렌더 전에 부를 것).
  */
-export async function prepareVoice({ kind, id, lines, length, tmp }) {
+export async function prepareVoice({ kind, id, lines, length, tmp, extra = {} }) {
   const key = voiceKey(lines, length);
   const plan = argv("--plan-only");
   if (plan) {
-    writeFileSync(plan, JSON.stringify({ kind, id, key, length, lines }, null, 2) + "\n");
+    writeFileSync(plan, JSON.stringify({ kind, id, key, length, lines, ...extra }, null, 2) + "\n");
     console.log(`계획: ${kind}/${key} (${lines.length}줄)`);
     process.exit(0);
   }
@@ -56,6 +56,21 @@ export async function prepareVoice({ kind, id, lines, length, tmp }) {
     console.warn(`맥이 만든 목소리가 아직 없어 배경음만 씁니다: ${e.message}`);
     return null;
   }
+}
+
+export const kstDate = (d) => new Date(d.getTime() + 9 * 3600_000).toISOString().slice(0, 10);
+
+/** 경제 속보: 맥이 그날 목소리를 만들 때 고른 발표 목록(voice-relay/econ/<날짜>.items.json). 없으면 null. */
+export async function relayEconItems(now) {
+  if ((process.env.NARRATION || "") === "off") return null;
+  try {
+    const r = await fetch(`${RELAY_RAW}/econ/${kstDate(now)}.items.json`);
+    if (!r.ok) return null;
+    const items = await r.json();
+    if (!Array.isArray(items) || !items.length) return null;
+    console.log(`맥이 고른 발표 ${items.length}건을 씁니다.`);
+    return items;
+  } catch { return null; }
 }
 
 /** 설명란 한 줄과 메타 표시. */
