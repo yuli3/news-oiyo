@@ -28,8 +28,20 @@ export const econNow = (day = kstDay()) => `${day}T07:50:00+09:00`;
 const RENDER = {
   econ: { script: "scripts/render-econ-short.mjs", extra: () => ["--now", econNow()] },
   "ai-wow": { script: "scripts/render-ai-wow-short.mjs", extra: () => [], workflow: "ai-wow-shorts.yml", input: "week" },
-  "tech-picks": { script: "scripts/render-tech-pick-short.mjs", extra: () => [], workflow: "tech-picks-shorts.yml", input: "id" },
+  "tech-picks": { script: "scripts/render-tech-pick-short.mjs", extra: () => [], workflow: "tech-picks-shorts.yml", input: "id", refresh: refreshTechPick },
 };
+
+// 테크픽 Actions 는 렌더 전에 별·라이선스를 갱신한다(refresh-tech-pick-facts). 맥도 같은 사실로 계획해야 해시가 맞는다.
+// 갱신한 데이터 파일은 계획만 뽑고 되돌린다(이 clone 은 매번 origin/main 으로 맞춘다).
+function refreshTechPick(p, planOnce) {
+  let token = process.env.GH_TOKEN || "";
+  try { token ||= sh("gh", ["auth", "token"]); } catch { /* 토큰 없이도 공개 API 는 된다 */ }
+  try {
+    run("node", ["scripts/refresh-tech-pick-facts.mjs", "--id", p.id], { env: { ...process.env, GH_TOKEN: token } });
+    return planOnce();
+  } catch (e) { console.warn(`tech-picks: 사실 갱신 실패 ${e.message.split("\n")[0]}`); return null; }
+  finally { try { run("git", ["checkout", "-q", "--", "src/data/tech-picks"]); } catch { /* 바뀐 게 없음 */ } }
+}
 
 function loadRelay() {
   rmSync(relay, { recursive: true, force: true });
@@ -51,9 +63,14 @@ function made() { return { made: new Date().toISOString(), engine: "qwen3-tts-cu
 function shortKind(kind) {
   const r = RENDER[kind];
   const plan = join(work, `${kind}.plan.json`);
-  try { run("node", [r.script, "--plan-only", plan, ...r.extra()]); } catch (e) { console.warn(`${kind}: 계획 실패 ${e.message.split("\n")[0]}`); return null; }
-  if (!existsSync(plan)) { console.log(`${kind}: 오늘은 만들 영상이 없습니다.`); return null; }
-  const p = JSON.parse(readFileSync(plan, "utf8"));
+  const planOnce = () => {
+    rmSync(plan, { force: true });
+    try { run("node", [r.script, "--plan-only", plan, ...r.extra()]); } catch (e) { console.warn(`${kind}: 계획 실패 ${e.message.split("\n")[0]}`); return null; }
+    return existsSync(plan) ? JSON.parse(readFileSync(plan, "utf8")) : null;
+  };
+  let p = planOnce();
+  if (p && r.refresh) p = r.refresh(p, planOnce);
+  if (!p) { console.log(`${kind}: 오늘은 만들 영상이 없습니다.`); return null; }
   const dst = join(relay, kind, `${p.key}.m4a`);
   if (existsSync(dst)) { console.log(`${kind}: ${p.id} 이미 있음 (${p.key})`); return null; }
   const seg = join(work, `${kind}.lines.json`);
