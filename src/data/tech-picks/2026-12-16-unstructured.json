@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-16-unstructured",
+  "date": "2026-12-16",
+  "kind": "github",
+  "repo": {
+    "fullName": "Unstructured-IO/unstructured",
+    "url": "https://github.com/Unstructured-IO/unstructured",
+    "nameKo": "언스트럭처드",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "checkedAt": "2026-12-16"
+  },
+  "hook": "PDF·워드를 AI 가 읽을 조각으로",
+  "hookEm": "AI 가 읽을 조각으로",
+  "oneLiner": "PDF, HTML, 워드 문서, 이미지를 읽어 LLM 에 넣기 좋은 요소 단위로 나눠 주는 오픈소스 전처리 라이브러리예요.",
+  "oneLinerSay": "피디에프와 워드 문서를 AI에 넣기 좋은 조각으로 나눠 주는 라이브러리입니다.",
+  "steps": [
+    {
+      "title": "함수 하나로 파일을 나눈다",
+      "body": "partition(filename=...) 에 파일 경로를 주면 문서가 요소 목록으로 돌아와요. PDF 전용 partition_pdf 같은 함수도 있어요.",
+      "say": "파티션 함수에 파일 경로를 주면 문서가 요소 목록으로 돌아옵니다."
+    },
+    {
+      "title": "필요한 문서 종류만 깐다",
+      "body": "텍스트·HTML·XML·JSON·이메일은 기본 설치로 되고, 워드나 PPT 는 unstructured[docx,pptx] 처럼 골라서 더해요.",
+      "say": "기본 설치로 텍스트와 이메일을 읽고, 워드나 피피티는 골라서 더합니다."
+    },
+    {
+      "title": "설치가 번거로우면 도커로",
+      "body": "x86_64 와 애플 실리콘용 이미지를 올려 둬서 docker pull 로 받아 컨테이너 안에서 바로 써 볼 수 있어요.",
+      "say": "설치가 번거로우면 도커 이미지를 받아 바로 써 볼 수 있습니다."
+    }
+  ],
+  "install": {
+    "label": "파이썬 환경에서",
+    "cmd": "pip install \"unstructured[all-docs]\"",
+    "also": "가볍게: pip install unstructured",
+    "say": "핍 한 줄로 설치합니다."
+  },
+  "caveat": "PDF 와 이미지는 poppler, tesseract, 오피스 문서는 libreoffice 같은 시스템 프로그램을 따로 깔아야 해요. README 스스로 오픈소스판은 표 내용 정확도 0.426, 글 정확도 0.715 라고 밝히고 유료 API 를 권하니, 표가 많은 문서는 결과를 직접 확인하세요.",
+  "caveatSay": "피디에프는 시스템 프로그램을 따로 깔아야 하고, 표가 많은 문서는 결과를 직접 확인하세요.",
+  "sources": [
+    "https://github.com/Unstructured-IO/unstructured",
+    "https://docs.unstructured.io/open-source/core-functionality/partitioning"
+  ]
+}
