@@ -23,14 +23,14 @@ company-brain `projects/social/plans/tech-shorts-channel-2026-12-01.md`, 수익�
 src/data/tech-picks/<id>.json  (main 에 머지)
   → .github/workflows/tech-picks-shorts.yml
       refresh-tech-pick-facts.mjs  (별·라이선스·언어 다시 읽기, 보관/없는 저장소면 멈춤)
-      render-tech-pick-short.mjs   (글자 카드 → Playwright → ffmpeg, music.py 배경음 + narrate.py Supertonic M1)
+      render-tech-pick-short.mjs   (글자 카드 → Playwright → ffmpeg, music.py 배경음 + 맥이 만든 Qwen3-TTS 나레이션(voice-relay))
   → 봇 브랜치 tech-picks-shorts: <id>.mp4·<id>.json·latest.json (최근 14편)
   → 게시: latest.json 의 videoUrl·youtube·instagram 문구
 ```
 
 장면: 훅 4초 → 저장소 카드 7 → 단계마다 7.5 → 설치 7 → 솔직 한 줄 6.5 → 끝 4.5 (단계 3개 48초, 4개 55초).
 로컬: `NODE_PATH=$(npm root -g) node scripts/render-tech-pick-short.mjs --id <id> --out /tmp/tp`.
-나레이션 모델은 `~/.cache/supertonic3`(Hugging Face). 못 받으면 배경음만으로 렌더한다.
+나레이션은 맥 Qwen3-TTS(CustomVoice Sohee)가 `scripts/voice/mac-relay.mjs` 로 voice-relay 브랜치에 먼저 만들고, 새로 만들면 이 워크플로를 다시 돌린다. 없으면 배경음만으로 렌더한다.
 
 ## 게시
 
