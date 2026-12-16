@@ -1,0 +1,150 @@
+{
+  "week": "2026-W51",
+  "title": "이번 주 AI로 만든 놀라운 것 8선",
+  "range": {
+    "from": "2026-12-07",
+    "to": "2026-12-13"
+  },
+  "published": "2026-12-16",
+  "lede": "낡은 AI 스피커에 말을 걸어 고향 마을 전체를 3D 게임으로 옮긴 사람, AI 에이전트들에게 보름 동안 비디오 코덱을 짜게 한 사람, 클로드와 함께 20년 된 앰프를 에어플레이 앰프로 되살린 사람까지. 이번 주 사람들이 AI로 처음 해 본 일 8가지를 만든 사람과 원문 링크와 함께 모았어요.",
+  "items": [
+    {
+      "id": "echo-dot-hometown-open-world",
+      "title": "낡은 AI 스피커에 말을 걸어 고향 마을을 144km² 3D 게임으로",
+      "creator": {
+        "name": "Bartosz Kotrys",
+        "handle": "Bartosz Kotrys",
+        "platform": "Blog"
+      },
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+      "via": "Hacker News",
+      "date": "2026-12-10",
+      "category": "game",
+      "what": "폴란드 국경 온천 마을 쿠도바즈드루이를 브라우저 3D 오픈 월드로 만들었어요. 길·건물·공원은 물론 체코 쪽 비행장까지 들어 있고, 걷고 자전거 타고 차를 몰고 글라이더로 날 수 있어요.",
+      "how": "서랍 속 Echo Dot에 'Alexa, Jarvis 열어 줘'라고 말하면 집의 Mac Studio로 요청이 가고, 작업 관리 도구가 실제 코딩을 Codex에 맡겨요. 오픈스트리트맵 지도와 라이다 지형 데이터를 Three.js로 엮었어요.",
+      "why": "키보드 대신 목소리로 지시해서, 퇴근 뒤 3주 짬 시간에 마을 하나를 통째로 게임으로 옮길 수 있다는 걸 보여 줘요.",
+      "claim": "첫 주 약 1,000명 플레이, Codex Pro 한 달 100달러 미만(API 요금 환산 2주 2,791달러·토큰 75억 개, 작성자 주장)"
+    },
+    {
+      "id": "nanocodec-ai-agents",
+      "title": "AI 에이전트들에게 보름 동안 비디오 코덱을 짜게 했어요",
+      "creator": {
+        "name": "cribbinsb",
+        "handle": "cribbinsb",
+        "platform": "GitHub",
+        "profile": "https://github.com/cribbinsb"
+      },
+      "url": "https://github.com/cribbinsb/nanocodec",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-12",
+      "category": "tool",
+      "what": "H.264·HEVC·AV1·VP9 같은 영상 압축 방식을 직접 구현한 실험용 코덱 「nanocodec」이에요. 브라우저에서 내 영상이나 웹캠으로 바로 돌려 볼 수 있어요.",
+      "how": "사람은 목표만 정하고 방향을 잡았고, 코드·테스트·성능 비교 도구는 Claude를 중심으로 Codex·Gemini 에이전트가 15일 동안 썼어요. 사람이 한 줄씩 검토하지 않았다고 솔직히 밝혔어요.",
+      "why": "수십 년 전문가들이 다듬어 온 영상 압축 분야에도 AI 에이전트가 오래 혼자 달려 의미 있는 결과를 낼 수 있는지 시험한 사례예요.",
+      "claim": "같은 화질에서 x264(medium)보다 카메라 영상 92개 기준 14.4% 적은 용량(작성자 측정)"
+    },
+    {
+      "id": "denon-airplay-amp-claude",
+      "title": "클로드와 함께 20년 된 앰프를 에어플레이 앰프로 되살렸어요",
+      "creator": {
+        "name": "scosman",
+        "handle": "scosman",
+        "platform": "GitHub",
+        "profile": "https://github.com/scosman"
+      },
+      "url": "https://github.com/scosman/resistance-is-futile",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-08",
+      "category": "device",
+      "what": "2007년 Denon 리시버를 휴대폰에서 에어플레이로 소리를 보내고, 턴테이블을 켜면 알아서 포노 입력으로 바뀌는 집 오디오로 바꿨어요.",
+      "how": "Claude가 서비스 매뉴얼을 읽고 모델을 정하는 저항 하나와 비어 있는 시리얼 단자를 찾아냈어요. 사람은 납땜만 하고, 제어 프로그램과 테스트용 가짜 앰프, 집 서버 배포는 Claude가 맡았어요.",
+      "why": "버리기 아까운 옛 가전도 AI와 함께 설명서를 읽으면 요즘 기능을 붙여 다시 쓸 수 있어요.",
+      "claim": "총비용 25달러, 볼륨 반응 약 40ms(작성자 주장)"
+    },
+    {
+      "id": "playtime-bench-ai-games",
+      "title": "AI 6종이 만든 게임을 사람들이 몇 시간 했는지로 순위를 매겼어요",
+      "creator": {
+        "name": "sebazooka",
+        "handle": "sebazooka",
+        "platform": "HN"
+      },
+      "url": "https://arcay.ai/season-1/week-1",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-08",
+      "category": "game",
+      "what": "OpenAI·Anthropic·Google의 최신 모델 6개에게 같은 설명으로 게임 여섯 장르를 한 번에 만들게 하고, 실제 사람들이 얼마나 오래 놀았는지로 모델 순위를 매기는 「Playtime Bench」예요.",
+      "how": "사람은 중간에 손대지 않고 모델이 한 번에 만든 게임을 그대로 공개해요. 점수 대신 '놀이 시간'을 재서, 재미있는 게임을 누가 만드는지 봐요.",
+      "why": "코딩 시험 점수가 아니라 '사람이 계속 하고 싶은가'로 AI를 비교한 새로운 잣대예요.",
+      "claim": "첫 주 132명 참여, Claude Opus 5.5가 총 9시간으로 1위, 가장 많이 한 게임 제작비 2.40달러(운영자 주장)"
+    },
+    {
+      "id": "geb-video-essay-astra",
+      "title": "프롬프트 한 줄로 『괴델, 에셔, 바흐』 영상 강의와 실험 놀이터까지",
+      "creator": {
+        "name": "Signal & Noise (Synthia Cipher)",
+        "handle": "Signal & Noise",
+        "platform": "Blog"
+      },
+      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-12",
+      "category": "video",
+      "what": "호프스태터의 책 『괴델, 에셔, 바흐』를 설명하는 6분 22초짜리 영상 에세이와, 직접 만져 보는 실험 여섯 개짜리 웹 안내서를 AI가 혼자 만들었어요.",
+      "how": "GPT-6.3 Astra가 격리된 작업 공간에서 Node와 FFmpeg로 화면 11,460장을 그리고, 내레이션 목소리를 고르고, 배경 음악까지 코드로 지었어요. 스스로 화면 43장을 확인하고 세 브라우저에서 시험했어요. 같은 주제로 Gemini 결과물과 나란히 비교해요.",
+      "why": "어려운 책 한 권을 영상과 체험 자료로 바꾸는 일을, 편집 없이 AI 한 번 실행으로 해냈어요.",
+      "claim": "비용 10.12달러, 38분 9초 걸림(작성자 주장)"
+    },
+    {
+      "id": "skiva-kids-retro-console",
+      "title": "미니 LP를 얹으면 게임이 켜지는 아이들용 레트로 게임기",
+      "creator": {
+        "name": "Simon Edwardsson",
+        "handle": "simedw",
+        "platform": "Blog",
+        "profile": "https://simedw.com/"
+      },
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-10",
+      "category": "device",
+      "what": "게임마다 NFC가 든 3D 프린트 미니 LP를 만들고, 아이가 자기 캐릭터 토큰을 대면 하루 놀이 시간과 저장 기록이 따로 불러와지는 라즈베리파이 게임기예요.",
+      "how": "Gemini로 CAD 모델을 돌려 보는 3D 화면을 만들어 디자인을 다듬었고, 출력 전에 GPT-6.2 Astra가 포트 여유·걸쇠 위치 같은 기구 문제를 잡아냈어요. 부모는 휴대폰에서 보너스 시간을 줄 수 있어요.",
+      "why": "하드웨어를 처음 만드는 부모도 AI를 설계 검토자로 두고 가족만의 기기를 만들 수 있어요.",
+      "claim": "부품비 약 208파운드(작성자 주장)"
+    },
+    {
+      "id": "read-on-me-library",
+      "title": "읽고 싶은 책 목록을 붙여넣으면 동네 도서관에서 빌릴 책을 골라 줘요",
+      "creator": {
+        "name": "eun4005",
+        "handle": "eun4005",
+        "platform": "GeekNews"
+      },
+      "url": "https://read-on-me-beta.pages.dev/",
+      "via": "GeekNews Show GN",
+      "date": "2026-12-09",
+      "category": "tool",
+      "what": "메모장에 쌓아 둔 책 제목을 붙여넣고 도서관을 고르면 대출 가능·대출 중·소장 없음을 한 번에 보여 주고, 빌릴 수 있게 되면 아침에 알려 주는 한국 무료 웹앱이에요.",
+      "how": "도서관 정보나루 공개 API로 대출 상태를 확인해요. AI 사서 '갈피'는 공공도서관 소장 도서와 사서 추천 목록 안에서만 후보를 찾고, AI는 순위와 이유만 붙여서 없는 책을 지어내지 못하게 했어요.",
+      "why": "도서관 사이트를 한 권씩 검색하던 수고를 덜고, AI가 책을 지어내는 문제를 설계로 막았어요."
+    },
+    {
+      "id": "no-slop-ui-skill",
+      "title": "코딩 에이전트가 만든 '어딘가 AI 같은' 화면을 고쳐 주는 디자인 스킬",
+      "creator": {
+        "name": "Leo Stehlik",
+        "handle": "LeoStehlik",
+        "platform": "GitHub",
+        "profile": "https://github.com/LeoStehlik"
+      },
+      "url": "https://no-slop-ui.dev/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-13",
+      "category": "agent",
+      "what": "Claude Code·Codex 같은 코딩 에이전트에게 매번 반복해서 요구하던 화면 수정 요령을 하나로 묶은 무료(MIT) 스킬이에요. 같은 앱 화면의 적용 전후를 나란히 보여 줘요.",
+      "how": "상태 옆에 담당자를 붙이기, 필터 유지하기, 휴대폰 화면 쓸 만하게 만들기 같은 규칙을 스킬 파일에 담아 npx 명령 한 줄로 설치해요. 첫 초안에도, 이미 있는 화면에도 쓸 수 있어요.",
+      "why": "AI가 만든 화면 특유의 어색함을 사람 손이 아니라 에이전트 규칙으로 미리 막아요."
+    }
+  ]
+}
