@@ -176,6 +176,16 @@ async function check(queue) {
     const want = acct.channelId || acct.titles;
     console.log(`${name}: ${ch?.snippet?.title} (${ch?.id}) 기대 ${want} → ${ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").includes(ch.snippet.title)) ? "맞음" : "다름"}`);
   }
+  // 인스타: 토큰이 어느 그래프 주소에서 통하는지(인스타 로그인 토큰 / 비즈니스용 Facebook 로그인 토큰) 확인한다.
+  const hosts = [env.IG_GRAPH_BASE, "https://graph.instagram.com/v23.0", "https://graph.facebook.com/v23.0"].filter(Boolean);
+  for (const [name, acct] of Object.entries(queue.accounts.instagram || {})) {
+    const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
+    if (!tok || !id) { console.log(`인스타 ${name}: ${acct.prefix}_TOKEN/ID 없음`); continue; }
+    for (const h of [...new Set(hosts)]) {
+      const r = await (await fetch(`${h}/${id}?${new URLSearchParams({ fields: "username", access_token: tok })}`)).json().catch(() => ({}));
+      console.log(`인스타 ${name} @ ${h}: ${r.username ? `통함 (@${r.username})` : `안 됨 (${r.error?.message?.slice(0, 120) || "응답 없음"})`}`);
+    }
+  }
 }
 
 async function main() {

@@ -63,6 +63,7 @@ jobs:
           IG_OIYO_ID: ${{ secrets.IG_OIYO_ID }}
           IG_GIUN_TOKEN: ${{ secrets.IG_GIUN_TOKEN }}
           IG_GIUN_ID: ${{ secrets.IG_GIUN_ID }}
+          IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
         run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json" ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save state
         if: ${{ always() && !inputs.dry_run && steps.t.outputs.target != 'check' }}
