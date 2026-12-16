@@ -1,0 +1,28 @@
+# 소셜 직접 배포 (유튜브·인스타, 2026-12-16)
+
+세운 12-16: 「유튜브·인스타는 직접 올리고, 로컬 저장소는 빨리 비우고 싶다」. Buffer 무료 채널당 예약 10개 상한을 벗어난다.
+
+## 흐름
+1. 제작 스레드: 영상을 공개 주소(GitHub raw 등)에 올리고 `social/direct-queue.json`에 항목 추가 → 맥 로컬 파일은 바로 지워도 된다.
+2. 유튜브: `social-direct.yml`이 대기열이 바뀔 때·매일 10:10 KST에 아직 안 올린 항목을 올리고 `publishAt`(그날 19:00 KST)을 건다. 유튜브가 그 시각에 공개. 하루 최대 3편(할당량 1편 1,600, 경제 속보·테크픽과 10,000 공유).
+3. 인스타: API에 예약이 없다. 맥 Hermes가 매일 19:00 KST에 `gh workflow run social-direct.yml -R yuli3/news-oiyo -f target=instagram` → 그 시각이 지난 항목을 계정마다 하나 게시(영상은 `video_url` 공개 주소). 19:20 KST cron은 대비용(늦게 돌 수 있음).
+4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
+
+## 항목
+`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
+`youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
+
+## 비밀값 (Settings → Secrets → Actions)
+| 이름 | 무엇 | 받는 법 |
+|---|---|---|
+| `YT_OIYO_REFRESH_TOKEN` | OIYO 채널 | `docs/senior-story-youtube.md` 2번(OAuth Playground)과 같다. 채널 고르는 화면에서 「OIYO」 |
+| `YT_JIPSA_REFRESH_TOKEN` | 집사 공감툰 UCjhM7iAyQ1EZLyl4_gze_cw | 같음, 「집사 공감툰」 |
+| `YT_GIUN_REFRESH_TOKEN` | 오늘의 기운 OIYO UC_TQYo5AkOXnzH1Kh5HAsbg | 같음, 「오늘의 기운 OIYO」 |
+| `IG_OIYO_TOKEN`·`IG_OIYO_ID` | oiyo_net 릴스 | Meta 개발자 앱(유형 비즈니스) → Instagram API with Instagram Login → 계정 추가 → 장기 토큰(60일, 아래 갱신) · IG 사용자 ID |
+| `IG_GIUN_TOKEN`·`IG_GIUN_ID` | oneul.giun | 같음 |
+
+토큰 채널 이름·ID가 대기열 `accounts`와 다르면 멈춘다(엉뚱한 채널 방지). 비밀값이 없는 계정은 로그만 남기고 건너뛴다.
+인스타 장기 토큰은 60일 만료 → 50일마다 `GET graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token` (Hermes 월 1회 작업에 둔다).
+
+## 손으로
+Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬 확인: `node scripts/social-direct.mjs youtube --dry-run --max 40 --state /tmp/s.json`.

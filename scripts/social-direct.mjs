@@ -1,0 +1,185 @@
+#!/usr/bin/env node
+// 소셜 직접 배포 (2026-12-16, 세운 「유튜브·인스타 직접 올리고 로컬은 빨리 비우자」).
+// Buffer(무료 채널당 예약 10개) 대신 영상을 각 플랫폼에 직접 넣는다. 영상은 GitHub raw 같은 공개 주소에만 있으면 되고
+// 맥에는 파일을 남기지 않는다. 대기열: social/direct-queue.json, 기록: social-direct-log 브랜치 state.json(두 번 올리지 않음).
+//
+//   node scripts/social-direct.mjs youtube   --queue social/direct-queue.json --state state.json [--dry-run] [--max 3]
+//     → 아직 안 올린 유튜브 항목을 내려받아 올리고 공개 시각(publishAt = 그날 19:00 KST)을 건다. 유튜브가 그 시각에 공개한다.
+//       이미 지난 날짜면 바로 공개로 올린다. 업로드 1건 = 할당량 1,600(하루 10,000을 경제 속보·테크픽과 나눠 씀) → --max 기본 3.
+//   node scripts/social-direct.mjs instagram --queue social/direct-queue.json --state state.json [--dry-run]
+//     → 인스타 API에는 예약이 없다. 그날 게시 시각이 지난 항목을 계정마다 한 번에 하나씩 릴스로 게시한다.
+//       19:00 KST에 맥 Hermes가 `gh workflow run social-direct.yml -f target=instagram`으로 부른다(Actions cron은 몇 시간 늦음).
+// 비밀값(계정마다 접두어, 대기열 accounts 참고): <P>_REFRESH_TOKEN(유튜브, YT_CLIENT_ID·YT_CLIENT_SECRET 공용), <P>_TOKEN·<P>_ID(인스타).
+// 비밀값이 없는 계정은 건너뛴다(조용히 실패하지 않고 로그에 남김).
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+
+const env = process.env;
+const KST = "+09:00";
+
+export function kstNow(d = new Date()) {
+  const k = new Date(d.getTime() + 9 * 3600e3);
+  return { date: k.toISOString().slice(0, 10), time: k.toISOString().slice(11, 16) };
+}
+
+export function withUtm(url, source, medium, campaign, content) {
+  if (!url) return "";
+  const u = new URL(url);
+  u.searchParams.set("utm_source", source);
+  u.searchParams.set("utm_medium", medium);
+  u.searchParams.set("utm_campaign", campaign || "cal_2027_jan");
+  u.searchParams.set("utm_content", content);
+  return u.toString();
+}
+
+const linkOf = (item) => item.url || `https://oiyo.net/ko/${item.slug}/`;
+
+export function youtubeMeta(item) {
+  const link = withUtm(linkOf(item), "youtube", item.youtube?.longform ? "longform" : "shorts", item.utm_campaign, item.slug);
+  const short = !item.youtube?.longform;
+  const description = item.youtube?.description
+    || [item.text, link, `${item.tags || ""}${short ? " #shorts" : ""}`.trim()].filter(Boolean).join("\n\n");
+  const title = item.youtube?.title || `${item.title}${short ? " #Shorts" : ""}`;
+  return {
+    youtube: {
+      title, description, shorts: short, categoryId: item.youtube?.categoryId || "27",
+      tags: (item.tags || "").split(/\s+/).filter(Boolean).map((t) => t.replace(/^#/, "")).slice(0, 12),
+      containsSyntheticMedia: item.youtube?.containsSyntheticMedia === true,
+    },
+  };
+}
+
+export function instagramCaption(item) {
+  if (item.instagram?.caption) return item.instagram.caption;
+  const link = withUtm(linkOf(item), "instagram", "reels", item.utm_campaign, item.slug).replace(/^https:\/\//, "");
+  return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
+}
+
+// 유튜브 resource. 미래 시각이면 private + publishAt(유튜브 규칙), 지났으면 바로 public.
+export function youtubeResource(item, now = new Date()) {
+  const m = youtubeMeta(item).youtube;
+  const at = new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`);
+  const future = at.getTime() > now.getTime() + 15 * 60e3;
+  return {
+    snippet: { title: m.title.slice(0, 100), description: m.description.slice(0, 4900), categoryId: m.categoryId, defaultLanguage: "ko",
+      tags: [...m.tags, ...(m.shorts ? ["Shorts"] : [])].slice(0, 15) },
+    status: { privacyStatus: future ? "private" : "public", ...(future ? { publishAt: at.toISOString() } : {}),
+      selfDeclaredMadeForKids: false, containsSyntheticMedia: m.containsSyntheticMedia, embeddable: true },
+  };
+}
+
+const key = (item, platform) => `${item.slug}@${item[platform === "youtube" ? "ytChannel" : "igAccount"] || "oiyo"}`;
+
+// 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없음.
+export function pendingYoutube(queue, state) {
+  return queue.items
+    .filter((i) => i.dates?.youtube && !state.youtube?.[key(i, "youtube")])
+    .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
+}
+
+// 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
+export function dueInstagram(queue, state, now = new Date()) {
+  const { date, time } = kstNow(now);
+  const due = queue.items
+    .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
+    .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && (i.time || "19:00") <= time))
+    .sort((a, b) => a.dates.instagram.localeCompare(b.dates.instagram));
+  const seen = new Set();
+  return due.filter((i) => { const a = i.igAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; });
+}
+
+async function ytToken(prefix) {
+  const refresh = env[`${prefix}_REFRESH_TOKEN`];
+  if (!refresh || !env.YT_CLIENT_ID || !env.YT_CLIENT_SECRET) return null;
+  const res = await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: refresh, grant_type: "refresh_token" }) });
+  const j = await res.json();
+  if (!res.ok || !j.access_token) throw new Error(`${prefix} 토큰 갱신 실패 ${res.status} ${j.error || ""}`);
+  return j.access_token;
+}
+
+async function youtube(queue, state, { dry, max }) {
+  state.youtube ||= {};
+  const tokens = {};
+  let done = 0;
+  for (const item of pendingYoutube(queue, state)) {
+    if (done >= max) break;
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    if (!acct) { console.log(`건너뜀 ${item.slug}: 모르는 유튜브 채널 ${item.ytChannel}`); continue; }
+    const res = youtubeResource(item);
+    if (dry) { console.log(`[dry] ${key(item, "youtube")} ${res.status.privacyStatus} ${res.status.publishAt || "now"} ${res.snippet.title}`); done++; continue; }
+    if (!(acct.prefix in tokens)) {
+      tokens[acct.prefix] = await ytToken(acct.prefix);
+      if (!tokens[acct.prefix]) console.log(`${acct.prefix}_REFRESH_TOKEN 이 없어 ${item.ytChannel || "oiyo"} 채널은 건너뜁니다.`);
+      else {
+        const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${tokens[acct.prefix]}` } })).json()).items?.[0];
+        const norm = (t) => String(t || "").replace(/\s+/g, "");
+        const ok = ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").map(norm).includes(norm(ch.snippet.title)));
+        if (!ok) throw new Error(`${acct.prefix} 토큰 채널(${ch?.snippet?.title} ${ch?.id})이 기대(${acct.channelId || acct.titles})와 달라 멈춥니다.`);
+        console.log(`채널 확인: ${ch.snippet.title} (${ch.id})`);
+      }
+    }
+    const access = tokens[acct.prefix];
+    if (!access) continue;
+    const vid = await fetch(item.video);
+    if (!vid.ok) { console.log(`건너뜀 ${item.slug}: 영상 주소 ${vid.status} (${item.video})`); continue; }
+    const body = Buffer.from(await vid.arrayBuffer());
+    const auth = { Authorization: `Bearer ${access}` };
+    const init = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", { method: "POST",
+      headers: { ...auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(body.length) },
+      body: JSON.stringify(res) });
+    const location = init.headers.get("location");
+    if (!init.ok || !location) throw new Error(`업로드 시작 실패 ${init.status} ${(await init.text()).slice(0, 300)}`);
+    const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(body.length) }, body });
+    const v = await put.json();
+    if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
+    state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString() };
+    console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${item.time || "19:00"} KST` : "바로 공개"})`);
+    done++;
+  }
+  if (!done) console.log("유튜브: 올릴 항목 없음");
+}
+
+async function instagram(queue, state, { dry }) {
+  state.instagram ||= {};
+  const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
+  for (const item of dueInstagram(queue, state)) {
+    const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
+    const tok = acct && env[`${acct.prefix}_TOKEN`], id = acct && env[`${acct.prefix}_ID`];
+    const video = item.reelVideo || item.video;
+    if (dry) { console.log(`[dry] ${key(item, "instagram")} ${video}\n${instagramCaption(item)}`); continue; }
+    if (!tok || !id) { console.log(`${acct?.prefix || item.igAccount} 인스타 비밀값이 없어 건너뜁니다.`); continue; }
+    const head = await fetch(video, { method: "HEAD" });
+    if (!head.ok) { console.log(`건너뜀 ${item.slug}: 영상 주소 ${head.status}`); continue; }
+    const q = (o) => new URLSearchParams({ ...o, access_token: tok });
+    const c = await (await fetch(`${base}/${id}/media`, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption: instagramCaption(item), share_to_feed: "true" }) })).json();
+    if (!c.id) throw new Error(`릴스 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
+    let status = "";
+    for (let n = 0; n < 40 && status !== "FINISHED"; n++) {
+      await new Promise((r) => setTimeout(r, 15000));
+      status = (await (await fetch(`${base}/${c.id}?${q({ fields: "status_code" })}`)).json()).status_code;
+      if (status === "ERROR" || status === "EXPIRED") throw new Error(`릴스 처리 ${status} ${item.slug}`);
+    }
+    if (status !== "FINISHED") throw new Error(`릴스 처리 10분 초과 ${item.slug}`);
+    const p = await (await fetch(`${base}/${id}/media_publish`, { method: "POST", body: q({ creation_id: c.id }) })).json();
+    if (!p.id) throw new Error(`릴스 게시 실패 ${JSON.stringify(p).slice(0, 300)}`);
+    state.instagram[key(item, "instagram")] = { id: p.id, at: new Date().toISOString() };
+    console.log(`게시 ${key(item, "instagram")} → media ${p.id}`);
+  }
+}
+
+async function main() {
+  const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
+  const target = process.argv[2];
+  const queuePath = arg("--queue", "social/direct-queue.json"), statePath = arg("--state", "state.json");
+  const queue = JSON.parse(readFileSync(queuePath, "utf8"));
+  const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
+  const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
+  try {
+    if (target === "youtube" || target === "all") await youtube(queue, state, opts);
+    if (target === "instagram" || target === "all") await instagram(queue, state, opts);
+  } finally {
+    if (!opts.dry) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n"); // 중간에 실패해도 올린 것까지는 남긴다
+  }
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e.message || e); process.exit(1); });

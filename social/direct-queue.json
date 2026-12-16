@@ -1,0 +1,509 @@
+{
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md",
+ "accounts": {
+  "youtube": {
+   "oiyo": {
+    "prefix": "YT_OIYO",
+    "titles": "OIYO|오이요"
+   },
+   "jipsa": {
+    "prefix": "YT_JIPSA",
+    "channelId": "UCjhM7iAyQ1EZLyl4_gze_cw",
+    "titles": "집사 공감툰"
+   },
+   "giun": {
+    "prefix": "YT_GIUN",
+    "channelId": "UC_TQYo5AkOXnzH1Kh5HAsbg",
+    "titles": "오늘의 기운 OIYO|오늘의 기운"
+   }
+  },
+  "instagram": {
+   "oiyo": {
+    "prefix": "IG_OIYO",
+    "handle": "oiyo_net"
+   },
+   "giun": {
+    "prefix": "IG_GIUN",
+    "handle": "oneul.giun"
+   }
+  }
+ },
+ "items": [
+  {
+   "slug": "cotton-1426",
+   "title": "1426년 한양이라면 내 월급은 면포 몇 필?",
+   "text": "1426년 한양이라면 내 월급은 면포 몇 필일까? 면포·쌀·저화·동전으로 바꾸고 세종실록 속 말값·포상금과 견줘 봐요.",
+   "tags": "#타임슬립 #조선 #세종",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/cotton-1426.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/cotton-1426.mp4",
+   "dates": {
+    "instagram": "2027-01-09"
+   }
+  },
+  {
+   "slug": "calendar-2027",
+   "title": "2027년 빨간 날, 대체공휴일까지 한 번에",
+   "text": "2027년 설 연휴는 2월 6~9일, 추석은 9월 14~16일, 대체공휴일은 6일이에요. 음력·24절기·손 없는 날까지 월별 달력으로 보고 인쇄하세요.",
+   "tags": "#2027달력 #공휴일 #대체공휴일",
+   "url": "https://oiyo.net/ko/calendar-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/calendar-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/calendar-2027.mp4",
+   "dates": {
+    "instagram": "2026-12-25"
+   }
+  },
+  {
+   "slug": "sticker-when-06-newyear",
+   "title": "이 이모티콘 언제 써요? #6 새해 가족 단톡 편",
+   "text": "이 이모티콘 언제 써요? #6 새해 가족 단톡 편\n\n이 스티커는 이럴 때 써요. 새해 인사는 말보다 한 장.\n\n나온 스티커: 하찮은 새해 인사 (오이·두부·돌, 2027 양띠 「메」)\nLINE: https://line.me/S/sticker/38574446\nOGQ마켓은 심사 중이에요.\n\n그림: OIYO가 코드로 그린 낙서 캐릭터. 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#새해인사 #신년인사 #가족단톡 #세뱃돈 #작심삼일 #이모티콘 #스티커 #하찮은친구들",
+   "url": "https://line.me/S/sticker/38574446",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-06-newyear.mp4",
+   "dates": {
+    "instagram": "2026-12-26"
+   },
+   "source": "12-15 코디네이터(세운 1분기 추천 2번 새해 이모티콘 노출). 12-31 전에 꼭 나가야 해서 맨 앞. oiyo-astro #178 머지 뒤에만 예약(그 전엔 raw 주소 404 → 건너뛰고 다음). 약 10.5초 IG 전용, 캡션 링크는 프로필 링크용. 마케팅팀 스레드 cmsg_01CcwSx2tCLPL11B9nxbWcW69PFZnnBHXtFsdbeNdeqX7m."
+  },
+  {
+   "slug": "joseon-time",
+   "title": "지금 이 시각, 조선 시각으로는?",
+   "text": "지금 몇 시인지 한양 해시계 기준 조선 시각으로 바꿔 봐요. 12시·각·밤의 경점까지.",
+   "tags": "#타임슬립 #조선 #시간",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/joseon-time.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/joseon-time.mp4",
+   "dates": {
+    "youtube": "2026-12-26",
+    "instagram": "2027-01-11"
+   }
+  },
+  {
+   "slug": "new-year-2027",
+   "title": "2027 붉은 양의 해, 내 신년운세는?",
+   "text": "2027 정미년 신년운세를 한곳에 모았어요. 생일 하나로 띠·별자리·개인년을 보고 토정비결·신년 사주로 이어 가요.",
+   "tags": "#신년운세 #2027 #정미년",
+   "url": "https://oiyo.net/ko/new-year-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/new-year-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/new-year-2027.mp4",
+   "dates": {
+    "instagram": "2026-12-27"
+   }
+  },
+  {
+   "slug": "hanyang-fire-1426",
+   "title": "1426 한양 대화재, 내가 대책을 낸다면?",
+   "text": "1426년 2월 15일 한양 대화재로 돌아가 불 대책 5가지를 골라 보세요. 세종 조정이 실제로 정한 대책과 맞춰 봐요.",
+   "tags": "#타임슬립 #조선 #세종",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/hanyang-fire-1426.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/hanyang-fire-1426.mp4",
+   "dates": {
+    "youtube": "2026-12-27",
+    "instagram": "2027-01-14"
+   }
+  },
+  {
+   "slug": "sticker-when-04-morning",
+   "title": "이 이모티콘 언제 써요? #4 동기 단톡 아침 편",
+   "text": "이 이모티콘 언제 써요? #4 동기 단톡 아침 편\n\n이 스티커는 이럴 때 써요. 정석 귀여움은 어느 단톡에서나 통해요.\n\n나온 스티커: 보리·콩이 하루 인사\n하루 인사 LINE: https://line.me/S/sticker/38440087\nOGQ마켓은 심사 중이에요\nLINE판 「Bori & Kongi: Everyday Hello」는 글자 없는 그림이에요.\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#입사동기 #아침인사 #단톡방 #이모티콘 #스티커 #보리콩이 #하루인사",
+   "url": "https://line.me/S/sticker/38440087",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-04-morning.mp4",
+   "dates": {
+    "instagram": "2026-12-28"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "snowman-stack",
+   "title": "넘어지지 않는 눈사람을 쌓을 수 있을까?",
+   "text": "썰매에서 눈덩이를 떨궈 눈사람을 쌓아요. 닿으면 달라붙고, 기울면 와르르. 바람과 얼음 연못까지 20단계.",
+   "tags": "#눈사람 #물리게임 #무료게임",
+   "url": "https://game.oiyo.net/ko/snowman-stack/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/snowman-stack.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/snowman-stack.mp4",
+   "dates": {
+    "youtube": "2026-12-28",
+    "instagram": "2027-01-02"
+   }
+  },
+  {
+   "slug": "quiz-reincarnation-1",
+   "title": "지금 다시 태어나면 가장 확률 높은 나라는?",
+   "text": "지금 다시 태어나면 가장 확률 높은 나라는?\n\n정답: 인도 (17.5%)\n신생아 6명 중 1명은 인도에서 태어나요. 중국은 6.7%\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
+   "tags": "#환생 #퀴즈 #세계인구 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-1.mp4",
+   "dates": {
+    "instagram": "2026-12-29"
+   },
+   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+  },
+  {
+   "slug": "future-2626",
+   "title": "600년 뒤 박물관에 내 스마트폰이 걸린다면?",
+   "text": "지금 내 스마트폰·이어폰·텀블러가 2626년 박물관 유물이 된다면? 미래 학자가 쓴 엉뚱한 유물 설명을 받아 봐요.",
+   "tags": "#타임슬립 #미래 #박물관",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/future-2626.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/future-2626.mp4",
+   "dates": {
+    "youtube": "2026-12-29",
+    "instagram": "2027-01-17"
+   }
+  },
+  {
+   "slug": "sticker-when-05-night",
+   "title": "이 이모티콘 언제 써요? #5 연인 하루 끝 편",
+   "text": "이 이모티콘 언제 써요? #5 연인 하루 끝 편\n\n이 스티커는 이럴 때 써요. 하루의 끝은 「잘 자」 한 장.\n\n나온 스티커: 보리·콩이 하루 인사\n하루 인사 LINE: https://line.me/S/sticker/38440087\nOGQ마켓은 심사 중이에요\nLINE판 「Bori & Kongi: Everyday Hello」는 글자 없는 그림이에요.\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#연인 #커플 #잘자 #이모티콘 #스티커 #보리콩이 #하루인사",
+   "url": "https://line.me/S/sticker/38440087",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-05-night.mp4",
+   "dates": {
+    "instagram": "2026-12-30"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "sillok-name-hanja",
+   "title": "내 이름 한자, 세종실록에 몇 번?",
+   "text": "내 이름 한자가 1426년 세종실록에 몇 번 나오는지, 2,950자 가운데 몇 위인지 찾아봐요.",
+   "tags": "#타임슬립 #실록 #이름",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sillok-name-hanja.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sillok-name-hanja.mp4",
+   "dates": {
+    "youtube": "2026-12-30",
+    "instagram": "2027-01-21"
+   }
+  },
+  {
+   "slug": "one-minute-tool-minwage2027",
+   "title": "2027 최저시급 10,700원, 주휴수당 붙이면 한 달 얼마? (오이요 1분 도구 #11)",
+   "text": "1월 1일부터 최저시급이 10,700원으로 올라요. 주휴수당까지 붙이면 한 달에 얼마일까? 내 시급으로 1분이면 확인해요. 1월 첫 월급명세서, 시급부터 맞는지 봐요.\n\n주휴수당 계산기(가입 없이 무료)",
+   "tags": "#최저시급 #2027최저임금 #주휴수당 #알바 #오이요",
+   "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/minwage2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/minwage2027.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "tojeong-2027",
+   "title": "2027 정미년, 토정비결로 보는 올해 신수",
+   "text": "음력·양력 생일 하나로 2027년 토정비결 괘를 뽑고, 한 해의 바탕·사람과 일·맺는 법을 읽어요. 괘가 나온 계산도 그대로 보여 줘요. 재미로 보는 새해 풀이예요.",
+   "tags": "#토정비결 #2027 #정미년 #신년운세",
+   "url": "https://oiyo.net/ko/tojeong-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/tojeong-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/tojeong-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "night-sky-1426",
+   "title": "1426년 내 생일 밤 한양 하늘",
+   "text": "1426년(세종 8) 내 생일 밤, 한양 하늘에는 어떤 달이 떠 있었고 행성은 어디 있었을까요?",
+   "tags": "#타임슬립 #천문 #세종",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/night-sky-1426.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/night-sky-1426.mp4",
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-23"
+   }
+  },
+  {
+   "slug": "sticker-vs-01-monday",
+   "title": "밤티 vs 정석 #1 월요일 출근 편",
+   "text": "밤티 vs 정석 #1 월요일 출근 편\n\n같은 메시지, 다른 답장. 당신은 정석파? 밤티파? 댓글로 알려 주세요.\n\n나온 스티커: 정석: 보리·콩이 하루 인사 / 밤티: 밤티 보리·콩이: 대충 답장\n하루 인사 LINE: https://line.me/S/sticker/38440087\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\nLINE판 「Bori & Kongi: Everyday Hello」는 글자 없는 그림이에요.\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#월요일 #출근 #퇴근 #이모티콘 #스티커 #보리콩이 #밤티",
+   "url": "https://line.me/S/sticker/38440087",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/vs-01-monday.mp4",
+   "dates": {
+    "instagram": "2027-01-03"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "gyeonggongjang",
+   "title": "조선 서울 관청 장인이라면 나는?",
+   "text": "1485년 『경국대전』 서울 관청 장인(경공장)이라면 나는 무엇을 만들었을까? 생일로 뽑아 봐요.",
+   "tags": "#타임슬립 #조선 #장인",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/gyeonggongjang.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/gyeonggongjang.mp4",
+   "dates": {
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-24"
+   }
+  },
+  {
+   "slug": "quiz-reincarnation-2",
+   "title": "한국에서 다시 태어날 확률은?",
+   "text": "한국에서 다시 태어날 확률은?\n\n정답: 549명 중 1명 (0.18%)\n217개 나라 중 81위예요. 한 해 신생아 약 24만 명\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
+   "tags": "#환생 #퀴즈 #세계인구 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-2.mp4",
+   "dates": {
+    "instagram": "2027-01-04"
+   },
+   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+  },
+  {
+   "slug": "son-eomneun-nal-2027",
+   "title": "2027년 이사, 손 없는 날 주말은 며칠?",
+   "text": "2027년 손 없는 날은 68일, 그중 토·일요일은 17일이에요. 월별 손 없는 날과 날짜별 손 방향을 확인하세요.",
+   "tags": "#손없는날 #이사 #2027",
+   "url": "https://oiyo.net/ko/son-eomneun-nal-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/son-eomneun-nal-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/son-eomneun-nal-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-06"
+   }
+  },
+  {
+   "slug": "one-minute-tool-taxseason",
+   "title": "사장님, 1~3월 세금 마감 내 건 언제? (오이요 1분 도구 #12)",
+   "text": "부가세 2기 확정 1월 25일, 사업장현황신고 2월 10일, 법인세 3월 31일. 내 상황(근로자·사업주·개인사업자·법인)을 고르면 할 일을 기한 순서로 보여 줘요. 마감 하나 놓치면 가산세, 달력에 먼저 적어요.\n\n세무 시즌 점검표(가입 없이 무료)",
+   "tags": "#부가세 #종합소득세 #사업자 #세금신고 #오이요",
+   "url": "https://tools.oiyo.net/ko/tax-season-checklist-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "sejong-birthdays",
+   "title": "세종 32년, 해마다 내 생일에 생긴 일",
+   "text": "세종 재위 32년 동안 해마다 내 생일에 『세종실록』에 무엇이 적혔는지 펼쳐 봐요.",
+   "tags": "#타임슬립 #실록 #생일",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sejong-birthdays.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sejong-birthdays.mp4",
+   "dates": {
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-25"
+   }
+  },
+  {
+   "slug": "sticker-vs-02-goodnight",
+   "title": "밤티 vs 정석 #2 연인 잘 자 편",
+   "text": "밤티 vs 정석 #2 연인 잘 자 편\n\n같은 메시지, 다른 답장. 당신은 정석파? 밤티파? 댓글로 알려 주세요.\n\n나온 스티커: 정석: 보리·콩이 하루 인사 / 밤티: 밤티 보리·콩이: 대충 답장\n하루 인사 LINE: https://line.me/S/sticker/38440087\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\nLINE판 「Bori & Kongi: Everyday Hello」는 글자 없는 그림이에요.\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#연인 #커플 #잘자 #이모티콘 #스티커 #보리콩이 #밤티",
+   "url": "https://line.me/S/sticker/38440087",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/vs-02-goodnight.mp4",
+   "dates": {
+    "instagram": "2027-01-07"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "silla-golpum",
+   "title": "1300년 전 신라에서 나는 어느 골품?",
+   "text": "신라 골품제로 내 신분과 관등을 뽑아요. 진골·6두품·5두품·4두품의 승진 상한은 실제 제도 그대로예요. 재미로 보는 역사 고증 놀이예요.",
+   "tags": "#타임슬립 #신라 #역사",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/silla-golpum.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/silla-golpum.mp4",
+   "dates": {
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-26"
+   }
+  },
+  {
+   "slug": "quiz-reincarnation-3",
+   "title": "다시 태어나면 아프리카일 확률은?",
+   "text": "다시 태어나면 아프리카일 확률은?\n\n정답: 약 35% (35.2%)\n아시아 49.4%, 유럽은 4.7%뿐이에요\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
+   "tags": "#환생 #퀴즈 #세계인구 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-3.mp4",
+   "dates": {
+    "instagram": "2027-01-08"
+   },
+   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+  },
+  {
+   "slug": "parallel-lives",
+   "title": "타임슬립 속 내 평행 인생 연표",
+   "text": "신라부터 오늘까지, 타임슬립 시리즈에서 뽑은 내 결과를 연표 한 장에 모아 봐요.",
+   "tags": "#타임슬립 #역사 #연표",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/parallel-lives.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/parallel-lives.mp4",
+   "dates": {
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-27"
+   }
+  },
+  {
+   "slug": "sticker-when-01-boss",
+   "title": "이 이모티콘 언제 써요? #1 팀장님 단톡 편",
+   "text": "이 이모티콘 언제 써요? #1 팀장님 단톡 편\n\n이 스티커는 이럴 때 써요. 진심은 두 번째 스티커에 있어요.\n\n나온 스티커: 밤티 보리·콩이: 대충 답장\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#직장인 #회식 #단톡방 #이모티콘 #스티커 #보리콩이 #밤티",
+   "url": "https://line.me/S/sticker/38452190",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-01-boss.mp4",
+   "dates": {
+    "instagram": "2027-01-10"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "one-minute-tool-vatchoice",
+   "title": "간이과세 vs 일반과세, 부가세 덜 내는 쪽은? (오이요 1분 도구 #13)",
+   "text": "1월 25일 부가세 신고 전에, 간이과세와 일반과세 중 어느 쪽이 덜 내는지 매출·매입·업종으로 비교해 봐요. 매출 4,800만·1억 400만 원이 갈림길이에요. 인테리어·장비 매입이 크면 일반이 유리할 때가 많아요.\n\n일반 vs 간이과세 계산기(가입 없이 무료, 추정)",
+   "tags": "#부가세 #간이과세 #일반과세 #창업 #자영업",
+   "url": "https://tools.oiyo.net/ko/general-vs-simplified-vat-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatchoice.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatchoice.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-12"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "quiz-reincarnation-4",
+   "title": "2050년, 신생아가 두 번째로 많은 나라는?",
+   "text": "2050년, 신생아가 두 번째로 많은 나라는?\n\n정답: 나이지리아 (6.1%)\n1위는 여전히 인도. 중국은 5.6%로 4위 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
+   "tags": "#환생 #퀴즈 #세계인구 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-4.mp4",
+   "dates": {
+    "instagram": "2027-01-13"
+   },
+   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+  },
+  {
+   "slug": "sticker-when-02-friend",
+   "title": "이 이모티콘 언제 써요? #2 찐친 위로 편",
+   "text": "이 이모티콘 언제 써요? #2 찐친 위로 편\n\n이 스티커는 이럴 때 써요. 찐친한테는 대충이 예의.\n\n나온 스티커: 밤티 보리·콩이: 대충 답장\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#찐친 #소개팅 #친구 #이모티콘 #스티커 #보리콩이 #밤티",
+   "url": "https://line.me/S/sticker/38452190",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-02-friend.mp4",
+   "dates": {
+    "instagram": "2027-01-15"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "one-minute-tool-hidependent",
+   "title": "부모님 건강보험, 내 밑으로 계속 올릴 수 있을까? (오이요 1분 도구 #14)",
+   "text": "부모님 건강보험 피부양자, 연 소득 2천만 원과 재산세 과세표준이 기준선이에요. 관계·동거부터 소득·재산까지 한 번에 점검해요. 연금이 오르면 기준선을 넘을 수 있어요, 해마다 확인해요.\n\n건강보험 피부양자 점검(가입 없이 무료, 일반 정보)",
+   "tags": "#건강보험 #피부양자 #부모님 #건보료 #오이요",
+   "url": "https://tools.oiyo.net/ko/health-insurance-dependent-checker/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/hidependent.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/hidependent.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-16",
+    "instagram": "2027-01-16"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "quiz-reincarnation-5",
+   "title": "1950년보다 지금 한국 아기는 몇 명?",
+   "text": "1950년보다 지금 한국 아기는 몇 명?\n\n정답: 3분의 1쯤 (78만 → 24만)\n한 해 신생아가 1950년의 31%예요. 2050년엔 약 21만 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
+   "tags": "#환생 #퀴즈 #세계인구 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-5.mp4",
+   "dates": {
+    "instagram": "2027-01-18"
+   },
+   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+  },
+  {
+   "slug": "jeolgi-daehan-2027",
+   "title": "2027 대한은 1월 20일, 왜 소한이 더 추울까?",
+   "text": "대한은 태양 황경 300°, 24절기의 마지막이에요. 그런데 한반도에서 가장 추운 때는 소한 무렵. \"대한이 소한 집에 가서 얼어 죽는다\"는 속담이 그래서 나왔어요.",
+   "tags": "#대한 #24절기 #절기 #겨울",
+   "url": "https://oiyo.net/ko/jeolgi/daehan/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/jeolgi-daehan-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/jeolgi-daehan-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-19",
+    "instagram": "2027-01-19"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "sticker-when-03-mom",
+   "title": "이 이모티콘 언제 써요? #3 엄마 가족방 편",
+   "text": "이 이모티콘 언제 써요? #3 엄마 가족방 편\n\n이 스티커는 이럴 때 써요. 사랑은 입금 순서대로.\n\n나온 스티커: 밤티 보리·콩이: 대충 답장\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
+   "tags": "#가족방 #엄마 #용돈 #이모티콘 #스티커 #보리콩이 #밤티",
+   "url": "https://line.me/S/sticker/38452190",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-03-mom.mp4",
+   "dates": {
+    "instagram": "2027-01-20"
+   },
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+  },
+  {
+   "slug": "birthday-calendars",
+   "title": "내 생일, 다른 달력에선 며칠?",
+   "text": "내 생일은 다른 달력에선 며칠일까? 음력, 이슬람력, 히브리력, 프랑스 혁명력까지 한 번에 바꿔 봐요.",
+   "tags": "#타임슬립 #달력 #생일",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/birthday-calendars.mp4",
+   "dates": {
+    "instagram": "2027-01-22"
+   }
+  },
+  {
+   "slug": "sebaetdon-2027",
+   "title": "2027 설 세뱃돈, 신권 몇 장 바꿀까?",
+   "text": "2027년 설날은 2월 7일(일), 연휴는 2월 6일~9일이에요. 봉투별 세뱃돈 합계와 바꿀 신권 장수, 덕담까지 한 번에.",
+   "tags": "#세뱃돈 #설날 #2027",
+   "url": "https://oiyo.net/ko/sebaetdon-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/sebaetdon-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sebaetdon-2027.mp4",
+   "dates": {
+    "instagram": "2027-02-01"
+   }
+  },
+  {
+   "slug": "yut-nori",
+   "title": "설날 윷놀이, 전설의 할머니를 이길 수 있을까?",
+   "text": "옆집 꼬마부터 전설의 할머니까지 AI 10단계, 한 폰으로 가족과 둘이서도. 빽도·업기·잡기·지름길까지 진짜 윷판 규칙.",
+   "tags": "#윷놀이 #설날 #보드게임",
+   "url": "https://game.oiyo.net/ko/yut-nori/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/yut-nori.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/yut-nori.mp4",
+   "dates": {
+    "youtube": "2027-02-03",
+    "instagram": "2027-02-03"
+   }
+  },
+  {
+   "slug": "jeolgi-usu-2027",
+   "title": "2027 우수는 2월 19일, 비가 많이 올까?",
+   "text": "우수는 태양 황경 330°, 입춘 다음 절기예요. 비가 많이 오는 때가 아니라, 내리던 눈이 비로 바뀌는 때라는 뜻이에요.",
+   "tags": "#우수 #24절기 #절기 #봄",
+   "url": "https://oiyo.net/ko/jeolgi/usu/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/jeolgi-usu-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/jeolgi-usu-2027.mp4",
+   "dates": {
+    "youtube": "2027-02-18",
+    "instagram": "2027-02-18"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "daeboreum-2027",
+   "title": "2027 정월대보름은 2월 21일, 부럼 뭐 깨물까?",
+   "text": "2027 정월대보름은 2월 21일(일), 음력 1월 15일이에요. 부럼·오곡밥·귀밝이술·더위팔기 풍습을 보고, 부럼 하나·소원 하나로 보름달 카드를 만들어 봐요.",
+   "tags": "#정월대보름 #부럼 #오곡밥 #세시풍속",
+   "url": "https://oiyo.net/ko/daeboreum-2027/",
+   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/daeboreum-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/daeboreum-2027.mp4",
+   "dates": {
+    "youtube": "2027-02-20",
+    "instagram": "2027-02-20"
+   },
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+  }
+ ]
+}

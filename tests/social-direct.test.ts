@@ -1,0 +1,41 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const load = () => import("../scripts/social-direct.mjs");
+const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" } };
+
+test("유튜브: 미래 날짜는 private + 그날 19:00 KST publishAt, 지난 날짜는 바로 public", async () => {
+  const { youtubeResource } = await load();
+  const r = youtubeResource(item, new Date("2026-12-16T00:00:00Z"));
+  assert.equal(r.status.privacyStatus, "private");
+  assert.equal(r.status.publishAt, "2027-01-05T10:00:00.000Z");
+  assert.ok(r.snippet.tags.includes("Shorts"));
+  const late = youtubeResource(item, new Date("2027-01-06T00:00:00Z"));
+  assert.equal(late.status.privacyStatus, "public");
+  assert.equal(late.status.publishAt, undefined);
+});
+
+test("인스타: 게시 시각 전엔 안 올리고, 계정마다 하나씩, 이미 올린 건 건너뜀", async () => {
+  const { dueInstagram } = await load();
+  const q = { items: [item, { ...item, slug: "y", dates: { instagram: "2027-01-04" } }, { ...item, slug: "z", igAccount: "giun" }] };
+  assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T09:00:00Z")).map((i: any) => i.slug), ["y"]);
+  assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["y", "z"]);
+  assert.deepEqual(dueInstagram(q, { instagram: { "y@oiyo": { id: "1" } } }, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["x", "z"]);
+});
+
+test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 둘 없음", () => {
+  const q = JSON.parse(readFileSync(new URL("../social/direct-queue.json", import.meta.url), "utf8"));
+  const seen = new Set();
+  for (const i of q.items) {
+    assert.ok(i.slug && i.dates && (i.video || i.reelVideo)?.startsWith("https://"), i.slug);
+    if (i.dates.youtube) assert.ok(i.video?.startsWith("https://"), `유튜브는 video 필요 ${i.slug}`);
+    if (i.dates.youtube) assert.ok(q.accounts.youtube[i.ytChannel || "oiyo"], i.slug);
+    if (i.dates.instagram) assert.ok(q.accounts.instagram[i.igAccount || "oiyo"], i.slug);
+    for (const [p, d] of Object.entries(i.dates)) {
+      const k = `${p}:${p === "youtube" ? i.ytChannel || "oiyo" : i.igAccount || "oiyo"}:${d}:${i.time || "19:00"}`;
+      assert.ok(!seen.has(k), `겹침 ${k}`);
+      seen.add(k);
+    }
+  }
+});
