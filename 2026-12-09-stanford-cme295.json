@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-09-stanford-cme295",
+  "url": "https://www.youtube.com/playlist?list=PLakGfbKCei80",
+  "youtube": {
+    "title": "트랜스포머부터 에이전트까지 대학 강의 | Stanford CME295 #shorts",
+    "description": "트랜스포머 원리에서 LLM 학습·강화학습·에이전트·평가까지, 지금 쓰는 AI의 뼈대를 짚는 이번 학기 수업이에요.\n\n강의 재생목록(원본): https://www.youtube.com/playlist?list=PLakGfbKCei80\nStanford Online · CME295 Transformers and Large Language Models · Autumn 2026 · 강의 8편 (2026-12-09 기준)\n강의: Afshine Amidi, Shervine Amidi\n수업 사이트: https://cme295.stanford.edu\n\n1. 트랜스포머와 LLM — 첫 두 강의에서 트랜스포머 구조와 대형 언어 모델이 무엇인지 정리해요.\n2. 학습과 강화학습 — LLM을 어떻게 학습시키는지, 강화학습으로 어떻게 다듬는지 두 강의로 나눠 설명해요.\n3. 시스템과 에이전트 — LLM을 돌리는 시스템과 AI 에이전트를 다뤄요. 에이전트 강의는 조회 80만 회를 넘었어요.\n4. 평가와 확산 LLM — 모델을 어떻게 평가하는지, 글을 한꺼번에 생성하는 확산 LLM까지 최근 강의로 올라왔어요.\n\n보는 곳: youtube.com/@stanfordonline\n재생목록 CME295 Autumn 2026\n솔직 한 줄: 학기 중이라 강의가 더 올라올 수 있어요. 한 편이 1시간 40분이 넘는 영어 수업이라 자막과 배속이 필요해요.\n\n참고:\n- https://www.youtube.com/playlist?list=PLakGfbKCei80\n- https://cme295.stanford.edu\n- https://www.youtube.com/@stanfordonline\n\nOIYO 테크픽 「명강의」 · 대학이 직접 공개한 강의를 60초로 소개해요. 강의 영상은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝",
+    "tags": [
+      "스탠퍼드",
+      "Stanford",
+      "무료강의",
+      "CME295",
+      "AI공부",
+      "명강의"
+    ],
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "트랜스포머부터 에이전트까지 대학 강의\n\nStanford Online CME295 · 강의 8편 · 무료\n트랜스포머 원리에서 LLM 학습·강화학습·에이전트·평가까지, 지금 쓰는 AI의 뼈대를 짚는 이번 학기 수업이에요.\n\n1. 트랜스포머와 LLM\n2. 학습과 강화학습\n3. 시스템과 에이전트\n4. 평가와 확산 LLM\n\n솔직 한 줄: 학기 중이라 강의가 더 올라올 수 있어요. 한 편이 1시간 40분이 넘는 영어 수업이라 자막과 배속이 필요해요.\n보는 곳: youtube.com/@stanfordonline\n재생목록 CME295 Autumn 2026\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝 #대학강의"
+  },
+  "length": 55,
+  "video": "2026-12-09-stanford-cme295.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "트랜스포머부터 에이전트까지 대학 강의.",
+    "스탠퍼드 씨엠이 이구오, Stanford Online 공개 강의 8편. 트랜스포머에서 에이전트까지 지금 쓰는 AI의 뼈대를 짚는 수업입니다.",
+    "1. 트랜스포머와 대형 언어 모델을 정리합니다.",
+    "2. 학습과 강화학습으로 모델을 다듬는 법을 봅니다.",
+    "3. 엘엘엠 시스템과 에이전트를 다룹니다.",
+    "4. 평가와 확산 엘엘엠까지 최근 강의로 올라왔습니다.",
+    "강의는 스탠퍼드 온라인 유튜브 재생목록에서 무료로 볼 수 있습니다.",
+    "솔직히 말하면, 학기 중이라 강의가 더 올라올 수 있고, 한 편이 한 시간 사십 분 넘는 영어 수업입니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "M_c8RIBLTZw",
+    "url": "https://youtu.be/M_c8RIBLTZw",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-09T14:37:31.480Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-07-kotag-guard",
+  "url": "https://github.com/haven-jeon/kotag-guard",
+  "youtube": {
+    "title": "고객 이름만 가리고 AI에 보내는 법 | kotag-guard #shorts",
+    "description": "프롬프트가 밖의 AI로 나가기 전에 내 컴퓨터에서 한국어 개인정보를 찾아 가려 주는 오픈소스 프록시예요.\n\n저장소: https://github.com/haven-jeon/kotag-guard\n별 2개 · Apache-2.0 · Python (2026-12-06 GitHub 기준)\n\n1. 위인은 두고 고객만 가린다 — 같은 이순신이라도 장군 이야기는 그대로 보내고, 고객 이름이면 가명으로 바꿔요.\n2. 번호는 규칙으로 먼저 잡는다 — 주민번호, 카드, 전화, 계좌, API 키는 정규식과 체크섬으로 1밀리초 안에 찾아요.\n3. 답변에서는 원래 이름으로 — AI가 가명으로 답해도 스트리밍 중에 원래 이름과 번호로 되돌려 보여 줘요.\n\n설치: pip install -e \".[ml]\"\n솔직 한 줄: GPU 없이 CPU로 돌리면 한 문장에 0.5초쯤 걸려요. 정확도 수치는 만든 사람이 잰 값이고 빠뜨리는 경우도 있으니, 실제 고객 데이터에 쓰기 전에 직접 시험해 보세요.\n\n참고:\n- https://github.com/haven-jeon/kotag-guard\n- https://huggingface.co/gogamza/kotag-guard-0.8b\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "고객 이름만 가리고 AI에 보내는 법\n\nhaven-jeon/kotag-guard · 별 2\n프롬프트가 밖의 AI로 나가기 전에 내 컴퓨터에서 한국어 개인정보를 찾아 가려 주는 오픈소스 프록시예요.\n\n1. 위인은 두고 고객만 가린다\n2. 번호는 규칙으로 먼저 잡는다\n3. 답변에서는 원래 이름으로\n\n솔직 한 줄: GPU 없이 CPU로 돌리면 한 문장에 0.5초쯤 걸려요. 정확도 수치는 만든 사람이 잰 값이고 빠뜨리는 경우도 있으니, 실제 고객 데이터에 쓰기 전에 직접 시험해 보세요.\n저장소: github.com/haven-jeon/kotag-guard\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-07-kotag-guard.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "고객 이름만 가리고 AI에 보내는 법.",
+    "코태그 가드, 깃허브 별 2 개. 개인정보를 내 컴퓨터에서 먼저 가려 주는 프록시입니다.",
+    "1. 같은 이순신이라도 장군은 그대로 두고, 고객 이름일 때만 가명으로 바꿉니다.",
+    "2. 주민번호와 카드, 전화, 계좌, API 키는 규칙으로 먼저 잡습니다.",
+    "3. AI가 가명으로 답해도, 화면에는 원래 이름으로 되돌려 보여 줍니다.",
+    "저장소를 받아 핍 설치 한 줄, 그리고 서브 명령으로 띄우면 됩니다.",
+    "솔직히 말하면, CPU로는 한 문장에 영 점 오 초쯤 걸리고, 빠뜨리는 경우도 있으니 먼저 시험해 보세요.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "jcsj7ARUkA8",
+    "url": "https://youtu.be/jcsj7ARUkA8",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "private",
+    "uploadedAt": "2026-12-06T21:13:14.239Z"
+  }
+}
