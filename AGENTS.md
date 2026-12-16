@@ -139,3 +139,6 @@ npm run audit:details  # 상세 페이지 = 한국어 요약 있는 항목
 - **규칙**: 항목마다 만든 사람(handle·플랫폼)과 원문 https 링크 필수. 원작 영상·이미지·스크린샷은 다시 올리지 않는다(`media` 필드는 검사가 막는다). 조회수·비용·시간은 `claim` 칸에만, 화면에 "주장"으로 표시. 원문을 직접 못 열었으면 모음 기사를 `via`로 밝힌다. 기기 잠금 해제·몰카 탐지처럼 법적 회색지대는 싣지 않는다. 빼 달라는 요청(support@oiyo.net)은 바로 뺀다.
 - 쇼츠: 새 호가 main 에 들어오면 `.github/workflows/ai-wow-shorts.yml`이 앞 7개를 글자 카드 58초 쇼츠로 렌더(`scripts/render-ai-wow-short.mjs`, 경제 쇼츠의 music.py·narrate.py 공용) → 봇 브랜치 `ai-wow-shorts`의 `latest.json`(videoUrl·유튜브/인스타/X 문구). 게시는 Buffer(유튜브 「OIYO」 쇼츠·인스타 릴스·X)로 큐레이션 세션이 한다. 경제 속보 채널에는 올리지 않는다.
 - 주간 절차(수요일): 지난 월~일 X·Reddit·HN·GeekNews·유튜브에서 "AI로 처음 해 본 것" 8~10개 → 새 JSON → `npm test` → PR·merge → 워크플로 성공 확인 → Buffer 게시.
+
+## 소셜 직접 배포 (2026-12-16)
+- 유튜브(OIYO·집사 공감툰·오늘의 기운)·인스타(oiyo_net·oneul.giun) 숏폼은 Buffer 대신 `social/direct-queue.json` → `.github/workflows/social-direct.yml`(`scripts/social-direct.mjs`)이 직접 올린다. 유튜브는 publishAt 예약, 인스타는 맥 Hermes가 19:00 KST에 워크플로를 부른다. 설정·비밀값: **[docs/social-direct.md](docs/social-direct.md)**. 규칙 원본: company-brain `projects/social/publishing-runbook.md`.
