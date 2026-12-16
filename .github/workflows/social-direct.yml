@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "youtube | instagram | all"
+        description: "youtube | instagram | all | check(토큰 채널 확인만)"
         default: youtube
       dry_run:
         type: boolean
@@ -65,7 +65,7 @@ jobs:
           IG_GIUN_ID: ${{ secrets.IG_GIUN_ID }}
         run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json" ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save state
-        if: ${{ always() && !inputs.dry_run }}
+        if: ${{ always() && !inputs.dry_run && steps.t.outputs.target != 'check' }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/log"

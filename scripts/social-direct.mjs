@@ -167,6 +167,17 @@ async function instagram(queue, state, { dry }) {
   }
 }
 
+// 토큰마다 어느 채널인지 확인만 한다(아무것도 올리지 않음). 토큰 값은 찍지 않는다.
+async function check(queue) {
+  for (const [name, acct] of Object.entries(queue.accounts.youtube)) {
+    const access = await ytToken(acct.prefix).catch((e) => { console.log(`${name}: ${e.message}`); return null; });
+    if (!access) { console.log(`${name}: ${acct.prefix}_REFRESH_TOKEN 없음 또는 실패`); continue; }
+    const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${access}` } })).json()).items?.[0];
+    const want = acct.channelId || acct.titles;
+    console.log(`${name}: ${ch?.snippet?.title} (${ch?.id}) 기대 ${want} → ${ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").includes(ch.snippet.title)) ? "맞음" : "다름"}`);
+  }
+}
+
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
   const target = process.argv[2];
@@ -175,6 +186,7 @@ async function main() {
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
   const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
   try {
+    if (target === "check") return await check(queue);
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);
   } finally {
