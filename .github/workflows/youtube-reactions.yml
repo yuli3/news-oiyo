@@ -3,6 +3,8 @@ name: YouTube reactions
 # 2026-11-24: 매일 아침 유튜브 두 채널(「OIYO 경제 속보」, 집사 공감툰)의 새 댓글·최근 영상 통계를 읽어
 # 작업 요약(Job summary)과 로그에 남긴다(scripts/youtube-reactions.mjs). 읽기만 한다.
 # 매일 아침 반응 요약(프로젝트 스레드 「메일·소셜 반응 확인 자동화」, 08:47 KST)이 이 실행의 로그를 읽는다.
+# 2026-12-17: 결과 JSON 을 youtube-reactions 브랜치(latest.json + 날짜별 최근 35일)에도 올린다.
+#   주간 성적표(company-brain scripts/weekly-scorecard.py)가 raw.githubusercontent.com 으로 읽는다.
 # 비밀값은 경제 속보 업로더와 같다(YT_CLIENT_ID·YT_CLIENT_SECRET·YT_REFRESH_TOKEN). 지켜볼 채널을 바꾸려면 변수 YT_WATCH_CHANNELS.
 
 on:
@@ -11,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   read:
@@ -29,6 +31,28 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_WATCH_CHANNELS: ${{ vars.YT_WATCH_CHANNELS }}
         run: node scripts/youtube-reactions.mjs --out "$RUNNER_TEMP/out/youtube-reactions.json"
+      - name: Publish to youtube-reactions branch
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          F="$RUNNER_TEMP/out/youtube-reactions.json"
+          [ -s "$F" ] || { echo "결과 파일 없음, 건너뜀"; exit 0; }
+          KEEP="$RUNNER_TEMP/keep"
+          mkdir -p "$KEEP"
+          if git fetch --depth=1 origin youtube-reactions 2>/dev/null; then
+            git --work-tree="$KEEP" checkout FETCH_HEAD -- . 2>/dev/null || true
+          fi
+          DAY=$(TZ=Asia/Seoul date +%F)
+          cp "$F" "$KEEP/latest.json"
+          cp "$F" "$KEEP/$DAY.json"
+          cd "$KEEP"
+          ls 20??-??-??.json | sort -r | tail -n +36 | xargs -r rm -f
+          git init -q -b youtube-reactions .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "youtube reactions $DAY (최근 35일)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" youtube-reactions
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
