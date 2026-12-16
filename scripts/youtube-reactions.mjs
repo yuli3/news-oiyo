@@ -3,7 +3,8 @@
 // 경제 속보 업로더와 같은 OAuth 갱신 토큰(youtube.readonly 포함)을 쓴다. 공개 댓글·통계만 읽고 아무것도 쓰지 않는다.
 //   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN: 없으면 아무것도 안 하고 끝난다.
 //   YT_WATCH_CHANNELS: 쉼표로 구분한 채널 ID. 토큰 채널(「OIYO 경제 속보」)은 항상 포함된다.
-//     기본값은 집사 공감툰 채널(UCjhM7iAyQ1EZLyl4_gze_cw).
+//     기본값은 우리 유튜브 채널 8곳(아래 DEFAULT_CHANNELS, company-brain projects/ops-dashboard/channels.json 기준).
+//   RECENT_VIDEOS: 채널마다 읽을 최근 영상 수 (기본 15, 최대 50). 주간 성적표(company-brain scripts/weekly-scorecard.py)가 쓴다.
 //   SINCE_HOURS: 이 시간 안에 달리거나 고쳐진 댓글만 (기본 26).
 // 결과: --out 경로에 JSON, 표준 출력과 GITHUB_STEP_SUMMARY 에 사람이 읽는 요약.
 //
@@ -12,7 +13,17 @@ import { appendFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const API = "https://www.googleapis.com/youtube/v3";
-const DEFAULT_CHANNELS = ["UCjhM7iAyQ1EZLyl4_gze_cw"];
+// 2026-12-17: 주간 성적표가 모든 채널의 영상별 조회를 보도록 8곳 전부(집사 공감툰만 보던 것을 넓힘).
+const DEFAULT_CHANNELS = [
+  "UCPce2JW_e3dJlsPinikQB8Q", // OIYO
+  "UCjhM7iAyQ1EZLyl4_gze_cw", // 집사 공감툰
+  "UC_TQYo5AkOXnzH1Kh5HAsbg", // 오늘의 기운
+  "UCjaNOdol7qDNX_Hpxm5TaWg", // OIYO 경제 속보
+  "UCz77aCh3DXiF0vFjHo6kwMw", // OIYO 테크픽
+  "UC6ffqCoruSt5USTQFtDCwyQ", // 소문난썰방
+  "UCW7Z3OOiTmx_90vI1kdMTWQ", // 호기심 정거장
+  "UC9CAYnHUxhhz4YhUloc3cug", // 하찮은 극장
+];
 
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
 
@@ -47,7 +58,7 @@ export function renderSummary(report) {
     for (const c of ch.comments) lines.push(`  - [${c.at}] ${c.author}: ${c.text} (좋아요 ${c.likes}, 답글 ${c.replies}) https://youtu.be/${c.videoId}`);
     if (ch.recentVideos.length) {
       lines.push("- 최근 영상");
-      for (const v of ch.recentVideos) lines.push(`  - ${v.publishedAt.slice(0, 10)} ${v.title} · ${v.privacy} · 조회 ${v.views} · 좋아요 ${v.likes} · 댓글 ${v.comments}`);
+      for (const v of ch.recentVideos.slice(0, 5)) lines.push(`  - ${v.publishedAt.slice(0, 10)} ${v.title} · ${v.privacy} · 조회 ${v.views} · 좋아요 ${v.likes} · 댓글 ${v.comments}`);
     }
     lines.push("");
   }
@@ -85,6 +96,7 @@ async function main() {
   const watch = (env.YT_WATCH_CHANNELS || "").split(",").map((s) => s.trim()).filter(Boolean);
   const ids = [...new Set([mine, ...(watch.length ? watch : DEFAULT_CHANNELS)].filter(Boolean))];
 
+  const recentN = Math.min(50, Math.max(1, Number(env.RECENT_VIDEOS) || 15));
   const channels = [];
   for (const id of ids) {
     const ch = { id, title: id, comments: [], recentVideos: [] };
@@ -108,7 +120,7 @@ async function main() {
       if (uploads) {
         let items = [];
         try {
-          items = (await get(`playlistItems?part=contentDetails&playlistId=${uploads}&maxResults=5`)).items || [];
+          items = (await get(`playlistItems?part=contentDetails&playlistId=${uploads}&maxResults=${recentN}`)).items || [];
         } catch (e) {
           // 영상이 하나도 없거나 업로드 목록이 비공개면 404 playlistNotFound.
           if (!/playlistNotFound/.test(e.message)) throw e;
