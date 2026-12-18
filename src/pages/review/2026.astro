@@ -6,6 +6,7 @@ import data from "../../data/news.json";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { displayTitle, flattenFeed, hasDetailPage, isRepoItem, publicDaySummary, type Day, type FeedItem } from "../../lib/feed";
 import { mentionChips, mentionCount, shortSourceLabel } from "../../lib/mentions";
+import { storySections } from "../../../scripts/lib/story-scope.mjs";
 
 const YEAR = "2026";
 const days = (data.days as Day[]).filter((d) => d.date.startsWith(YEAR));
@@ -33,6 +34,10 @@ const monthLead = (m: string) => {
 };
 
 const top = rank(feed).slice(0, 10);
+// 2026-12-15: "2026 AI 10대 뉴스" 수요를 받는 AI 전용 10선. 첫 화면 AI 탭과 같은 기준(storySections)으로 고르고,
+// 같은 원문을 다룬 출처를 배지와 근거 링크로 모두 보여 준다.
+const aiTop = rank(feed.filter((it) => storySections(it).includes("ai"))).slice(0, 10);
+const chipsOf = (it: FeedItem) => mentionChips(it, { always: true }).filter((c, i, arr) => c.href && arr.findIndex((x) => x.href === c.href) === i);
 const srcCounts = new Map<string, number>();
 for (const it of feed) {
   const k = shortSourceLabel(it.src);
@@ -41,7 +46,7 @@ for (const it of feed) {
 const topSources = [...srcCounts].sort((a, b) => b[1] - a[1]).slice(0, 8);
 const topRepos = [...repos].sort((a, b) => (b.score ?? 0) - (a.score ?? 0)).filter((r, i, arr) => arr.findIndex((x) => x.url === r.url) === i).slice(0, 10);
 
-const title = `${YEAR}년 기술·AI·경제 뉴스 결산`;
+const title = `${YEAR}년 AI 10대 뉴스와 기술·경제 뉴스 결산`;
 const description = `${first}부터 ${last}까지 OIYO News가 정리한 ${feed.length.toLocaleString("ko-KR")}건의 기사에서 가장 많은 곳이 함께 다룬 소식 10개, 달별 화제 기사, 많이 소개된 GitHub 저장소를 모았어요.`;
 ---
 <BaseLayout title={title} description={description} canonical={`https://news.oiyo.net/review/${YEAR}/`} crumbs={[{ label: "날짜별", href: "/archive/" }, { label: `${YEAR} 결산` }]}>
@@ -55,7 +60,22 @@ const description = `${first}부터 ${last}까지 OIYO News가 정리한 ${feed.
     <div><dt>소개한 저장소</dt><dd>{repos.length}건</dd></div>
   </dl>
 
-  <h2 class="section-title">올해 가장 많이 다룬 소식 10</h2>
+  <h2 class="section-title" id="ai-top10">{YEAR} AI 10대 뉴스</h2>
+  <p class="note">AI 분야 기사 중 가장 많은 곳이 함께 다룬 순서예요. 배지를 누르면 각 출처의 원문(근거)으로 가요.</p>
+  <ol class="rank">
+    {aiTop.map((it) => (
+      <li>
+        <a href={hrefOf(it)}>{displayTitle(it)}</a>
+        <span class="meta">{it.date} · {weight(it)}곳에서 다룸{it.comments ? ` · 댓글 ${it.comments.toLocaleString("ko-KR")}` : ""}</span>
+        {blurb(it) && <p>{blurb(it)}</p>}
+        <ul class="chips" aria-label="근거 출처">
+          {chipsOf(it).map((c) => <li><a href={c.href} rel="noopener" title={c.title}>{c.kind ? `${c.kind} · ` : ""}{c.label}</a></li>)}
+        </ul>
+      </li>
+    ))}
+  </ol>
+
+  <h2 class="section-title">올해 가장 많이 다룬 소식 10 (전체 분야)</h2>
   <ol class="rank">
     {top.map((it) => (
       <li>
@@ -109,6 +129,9 @@ const description = `${first}부터 ${last}까지 OIYO News가 정리한 ${feed.
     .lead { font-size: 13.5px; margin: 0; }
     .month-jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
     .month-jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 14px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0; padding: 0; list-style: none; }
+    .chips li { padding: 0; border: 0; }
+    .chips a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); font-size: 12.5px; font-weight: 600; }
     .sources { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 0; list-style: none; }
   </style>
 </BaseLayout>
