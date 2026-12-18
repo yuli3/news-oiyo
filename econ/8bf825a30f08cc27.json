@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-17T23:05:51.772Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-18",
+  "key": "8bf825a30f08cc27",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 6.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 7.12,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 6.72,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 2.96,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 9.23,
+      "speed": 1.07,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "재정경제부. [보도참고] 2026년 12월 최근 경제동향.",
+    "미국 연준. 연준, 고정 달러 기준 20개 이상 업데이트 제안에 의견 청구.",
+    "유럽중앙은행. 크리스틴 라가르드, 보리스 부이치치: 통화 정책 성명.",
+    "유럽중앙은행. 통화정책 결정.",
+    "영란은행. Bank Rate 4% 유지 - December 2026 통화정책 요약 및 회의록.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

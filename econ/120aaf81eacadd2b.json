@@ -1,0 +1,52 @@
+{
+  "made": "2026-12-16T23:05:47.943Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-17",
+  "key": "120aaf81eacadd2b",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 2.96,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 10.9,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 3.36,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 3건입니다.",
+    "영란은행. 인덱스 연동 국채.",
+    "미국 연준 연설. Bowman, 미국 경제의 교차 흐름과 통화정책 전망.",
+    "영란은행. 지사 인터뷰 원고 공개를 발표.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}
