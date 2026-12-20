@@ -70,6 +70,9 @@ function shortKind(kind) {
   };
   if (kind === "econ" && existsSync(join(relay, "econ", `${kstDay()}.items.json`))) { console.log("econ: 오늘 목소리는 이미 만들었습니다."); return null; }
   let p = planOnce();
+  // 테크픽은 오늘(KST) 날짜 편만. 지난 편은 별 수가 바뀌어 해시가 달라지므로, 막지 않으면 맥 clone 이
+  // 오늘 머지 전 상태일 때마다 앞 편을 다시 읽히고 워크플로를 다시 돌린다(12-16·12-21에 본 일).
+  if (p && kind === "tech-picks" && !String(p.id).startsWith(kstDay())) { console.log(`tech-picks: 최신 편 ${p.id} 이 오늘 편이 아니라 건너뜁니다.`); return null; }
   if (p && r.refresh) p = r.refresh(p, planOnce);
   if (!p) { console.log(`${kind}: 오늘은 만들 영상이 없습니다.`); return null; }
   const dst = join(relay, kind, `${p.key}.m4a`);
