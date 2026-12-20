@@ -2,7 +2,7 @@
 id: trend-8e3fa2636aea9e05
 title: "20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트]"
 sourceUrl: https://www.hankyung.com/article/202612188211i
-summary: "소득세법 개정으로 2028년부터 1주택자 장기보유특별공제가 실거주 중심으로 바뀌어요. 보유 공제율은 연 2%로 낮아지고 10년 이상 실제 거주해야 최대 공제를 받아 매각 시기 점검이 필요하다는 칼럼이에요."
+summary: "소득세법 개정으로 2028년부터 1주택자 장기보유특별공제가 실거주 중심으로 바뀌어요. 보유 공제율은 연 2%가 되고 10년 이상 실제 거주해야 최대 공제를 받아 매각 시기 점검이 필요하다는 칼럼이에요."
 translationStatus: partial
 translatedBy: "Claude"
 translatedAt: 2026-12-20
