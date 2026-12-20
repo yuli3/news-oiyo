@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import { adaptTrendSignals } from "./lib/news-pipeline-adapter.mjs";
 import { loadTranslations, applyTranslation } from "./lib/translations.mjs";
 import { clusterSameStories } from "./lib/mentions.mjs";
+import { carriedDays } from "./lib/news-preserve.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const BRAIN = join(process.env.HOME, "coding", "company-brain");
@@ -57,10 +58,41 @@ if (dateFiles.length) {
 const translations = loadTranslations();
 let translated = 0;
 
+// 2026-12-20: 노트가 이 맥에 없는 날짜(2026-11-15..12-12 등)는 이미 발행된 news.json
+// 값을 그대로 이어 간다. 없으면 전체 sync 한 번에 발행된 26일치가 조용히 사라졌다.
+// 근거: scripts/lib/news-preserve.mjs 머리말.
+let prevPayload = null;
+if (existsSync(OUT)) {
+  try { prevPayload = JSON.parse(readFileSync(OUT, "utf8")); } catch { /* rebuilt below */ }
+}
+const noteDates = new Set(dateFiles.map((f) => f.replace(".md", "")));
+const carried = new Map(carriedDays(prevPayload?.days, noteDates).map((d) => [d.date, d]));
+const allDates = [...new Set([...noteDates, ...carried.keys()])].sort().reverse();
+let carriedItems = 0;
+
 const days = [];
-for (const f of dateFiles.slice().reverse()) {
+for (const date of allDates) {
+  if (carried.has(date)) {
+    const prev = carried.get(date);
+    const items = [];
+    for (const item of prev.items ?? []) {
+      // 같은 소식은 가장 최근 날짜에만 남긴다는 규칙을 이어 간 날에도 똑같이 적용한다.
+      if (seenCanonicalUrls.has(item.canonicalUrl) || seenContentHashes.has(item.contentHash)) {
+        dropped++;
+        continue;
+      }
+      if (item.canonicalUrl) seenCanonicalUrls.add(item.canonicalUrl);
+      if (item.contentHash) seenContentHashes.add(item.contentHash);
+      const out = { ...item };
+      if (translations.has(out.id)) { applyTranslation(out, translations.get(out.id)); translated++; }
+      items.push(out);
+    }
+    carriedItems += items.length;
+    if (items.length || prev.summary) days.push({ ...prev, items });
+    continue;
+  }
+  const f = `${date}.md`;
   const md = readFileSync(join(TRENDS, f), "utf8");
-  const date = f.replace(".md", "");
 
   const summary = (md.match(/## Summary\s+([\s\S]*?)(\n## |$)/) || [])[1]?.trim() ?? "";
 
@@ -128,6 +160,8 @@ let market = null;
 if (existsSync(MARKET)) {
   try { market = JSON.parse(readFileSync(MARKET, "utf8")); } catch { /* skip broken file */ }
 }
+// 시세 파일이 없거나 깨졌으면 발행된 시세를 지우지 않고 그대로 둔다(2026-12-20).
+if (!market && prevPayload?.market) market = prevPayload.market;
 
 const sourceContract = {
   schema: "oiyo.news-source",
@@ -138,4 +172,4 @@ const sourceContract = {
 const payload = { generatedAt: new Date().toISOString(), sourceContract, days, market };
 const dryRun = process.env.NEWS_SYNC_DRY_RUN === "1";
 if (!dryRun) writeFileSync(OUT, JSON.stringify(payload, null, 1), "utf8");
-console.log(`${dryRun ? "validated" : "synced"} ${days.length} day(s), ${days.reduce((s, d) => s + d.items.length, 0)} items (deduped/dropped ${dropped}), evergreen proposals=${evergreenProposalCount} (not published), market=${market ? "ok" : "none"}, translations=${translated}, same-story groups=${storyGroups} (absorbed ${storyAbsorbed})${dryRun ? "" : " → src/data/news.json"}`);
+console.log(`${dryRun ? "validated" : "synced"} ${days.length} day(s), ${days.reduce((s, d) => s + d.items.length, 0)} items (deduped/dropped ${dropped}), evergreen proposals=${evergreenProposalCount} (not published), market=${market ? "ok" : "none"}, translations=${translated}, same-story groups=${storyGroups} (absorbed ${storyAbsorbed}), carried from published news.json=${carried.size} day(s)/${carriedItems} items${dryRun ? "" : " → src/data/news.json"}`);

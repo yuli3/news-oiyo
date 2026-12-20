@@ -13,11 +13,12 @@
 // usage:
 //   node scripts/collect-market.mjs
 //   node scripts/collect-market.mjs --dry-run
-import { writeFileSync, existsSync, mkdirSync, appendFileSync } from "node:fs";
+import { writeFileSync, existsSync, mkdirSync, appendFileSync, readFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { backoffMs, retryAfterMs, sleep } from "./lib/polite-fetch.mjs";
+import { mergeMarketGroups } from "./lib/news-preserve.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const BRAIN = join(process.env.HOME, "coding", "company-brain");
@@ -402,9 +403,22 @@ async function main() {
     process.exit(1);
   }
 
+  // 2026-12-20: Yahoo 429 + 폴백 실패로 indices 말고 전부 빈 파일이 나와 사이트 시세표가
+  // 비게 될 뻔했다. 이번에 못 받은 종목은 직전 값(market-latest.json → 발행된 news.json
+  // 순)을 그 행의 원래 date 그대로 이어 간다. 이번에 받은 행이 늘 우선한다.
+  const readGroups = (p, pick) => {
+    try { return existsSync(p) ? pick(JSON.parse(readFileSync(p, "utf8"))) ?? {} : {}; } catch { return {}; }
+  };
+  const prevGroups = mergeMarketGroups(
+    readGroups(OUT, (j) => j.groups),
+    readGroups(join(__dirname, "..", "src", "data", "news.json"), (j) => j.market?.groups),
+  ).groups;
+  const merged = mergeMarketGroups(groups, prevGroups);
+  if (merged.carried) console.error(`  이번에 못 받은 ${merged.carried}행은 직전 값을 원래 날짜로 유지`);
+
   const payload = {
     generatedAt: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
-    groups,
+    groups: merged.groups,
   };
   if (!DRY) {
     mkdirSync(dirname(OUT), { recursive: true });

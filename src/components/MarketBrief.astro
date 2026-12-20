@@ -1,11 +1,13 @@
 ---
+// 수집기는 못 구한 값을 null 로 쓴다(CNBC 폴백 지수의 ret20 등). 타입이 null 을
+// 막으면 그날 데이터로 astro check 가 깨진다(2026-12-20).
 type MarketRow = {
   name: string;
   date?: string;
-  last?: number;
-  dayChange?: number;
-  ret20?: number;
-  vsMa20?: number;
+  last?: number | null;
+  dayChange?: number | null;
+  ret20?: number | null;
+  vsMa20?: number | null;
   signal?: string;
 };
 
