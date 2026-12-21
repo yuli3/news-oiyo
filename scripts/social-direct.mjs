@@ -138,7 +138,8 @@ async function youtube(queue, state, { dry, max }) {
     const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
       headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
       body: JSON.stringify({ id: s.id, status }) });
-    if (!r.ok) throw new Error(`날짜 옮기기 실패 ${item.slug} ${r.status} ${(await r.text()).slice(0, 300)}`);
+    // 옮기기가 막혀도(토큰 권한 등) 새 업로드는 계속한다. state 는 그대로라 다음 실행에서 다시 시도한다.
+    if (!r.ok) { console.log(`날짜 옮기기 실패(건너뜀) ${item.slug} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
     console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
     s.publishAt = status.publishAt;
   }
