@@ -59,6 +59,7 @@ jobs:
           YT_OIYO_REFRESH_TOKEN: ${{ secrets.YT_OIYO_REFRESH_TOKEN }}
           YT_JIPSA_REFRESH_TOKEN: ${{ secrets.YT_JIPSA_REFRESH_TOKEN }}
           YT_GIUN_REFRESH_TOKEN: ${{ secrets.YT_GIUN_REFRESH_TOKEN }}
+          YT_TECH_REFRESH_TOKEN: ${{ secrets.YT_TECH_REFRESH_TOKEN }}
           IG_OIYO_TOKEN: ${{ secrets.IG_OIYO_TOKEN }}
           IG_OIYO_ID: ${{ secrets.IG_OIYO_ID }}
           IG_GIUN_TOKEN: ${{ secrets.IG_GIUN_TOKEN }}
