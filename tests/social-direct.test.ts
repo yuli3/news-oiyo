@@ -68,3 +68,14 @@ test("유튜브: 큐에서 빠지거나 채널을 옮긴 예약은 비공개로 
   const out = orphanedYoutube(queue, state, new Date("2026-12-21T00:00:00Z"));
   assert.deepEqual(out.map((o: { key: string; channel: string }) => [o.key, o.channel]), [["t@oiyo", "oiyo"]]);
 });
+
+test("유튜브: 채널별 최근 24시간 업로드 수", async () => {
+  const { uploadsLast24h } = await load();
+  const state = { youtube: {
+    "a@oiyo": { uploadedAt: "2026-12-21T06:00:00Z" },
+    "b@oiyo": { uploadedAt: "2026-12-20T05:00:00Z" },
+    "c@giun": { uploadedAt: "2026-12-21T06:00:00Z" },
+  } };
+  assert.equal(uploadsLast24h(state, "oiyo", new Date("2026-12-21T10:00:00Z")), 1);
+  assert.equal(uploadsLast24h(state, "giun", new Date("2026-12-21T10:00:00Z")), 1);
+});
