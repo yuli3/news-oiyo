@@ -18,6 +18,14 @@ export function pickNext(uploads, log, wanted) {
   return uploads.find((u) => !done.has(u.id)) || null;
 }
 
+// 하루 한 편: Hermes 가 정시에 workflow_dispatch 로 걸고 GitHub cron 이 몇 시간 늦게 예비로 또 돈다(2026-12-21).
+// 늦은 예비 실행이 다음 편까지 올리지 않도록, 오늘(KST) 이미 올린 편이 있으면 건너뛴다. --episode 로 고르면 예외.
+const kstDay = (d) => new Date(new Date(d).getTime() + 9 * 3600e3).toISOString().slice(0, 10);
+export function uploadedToday(log, now = new Date()) {
+  const today = kstDay(now);
+  return Object.entries(log).find(([, v]) => v?.id && v.uploadedAt && kstDay(v.uploadedAt) === today)?.[0] || null;
+}
+
 export function toMeta(u) {
   return {
     id: u.id,
@@ -36,8 +44,15 @@ function main() {
   const uploads = JSON.parse(readFileSync(join(here, "uploads.json"), "utf8"));
   const logPath = arg("--log");
   const log = logPath && existsSync(logPath) ? JSON.parse(readFileSync(logPath, "utf8")) : {};
-  const u = pickNext(uploads, log, arg("--episode") || "");
+  const wanted = arg("--episode") || "";
   const out = process.env.GITHUB_OUTPUT;
+  const done = wanted ? null : uploadedToday(log);
+  if (done) {
+    console.log(`오늘은 이미 ${done} 을 올렸습니다. 하루 한 편이라 건너뜁니다(특정 편은 episode 입력으로).`);
+    if (out) appendFileSync(out, "skip=true\n");
+    return;
+  }
+  const u = pickNext(uploads, log, wanted);
   if (!u) {
     console.log("올릴 편이 남지 않았습니다.");
     if (out) appendFileSync(out, "skip=true\n");
