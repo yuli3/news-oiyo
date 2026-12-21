@@ -54,7 +54,7 @@ export async function getStaticPaths() {
     const related = [
       ...sameDay.filter((o) => storySections(o).some((x: string) => mine.has(x))),
       ...sameDay.filter((o) => !storySections(o).some((x: string) => mine.has(x))),
-    ].slice(0, 4).map((o) => ({ id: o.id as string, title: o.title, src: o.src }));
+    ].slice(0, 3).map((o) => ({ id: o.id as string, title: displayTitle(o), src: o.src })); // OIYO 결: 다음 고리 3줄, 한국어 제목 먼저
     const lead = it.storyOf ? byId.get(it.storyOf) : undefined;
     const primary = lead ? { id: lead.id as string, title: lead.title, url: lead.url, hasPage: hasDetailPage(lead) } : undefined;
     return { params: { id: it.id as string }, props: { item: it, related, primary } };
@@ -196,7 +196,7 @@ const jsonLd = {
   </article>
 
   {related.length > 0 && (
-    <nav class="related" aria-labelledby="related-heading">
+    <nav class="related" aria-labelledby="related-heading" data-next-links>
       <h2 id="related-heading">같은 날 함께 읽을 소식</h2>
       <ul>{related.map((r) => <li><a href={`/item/${r.id}/`}><span class="related-src">{SOURCE_LABEL[r.src] ?? r.src}</span>{r.title}</a></li>)}</ul>
       {item.date && <a class="related-more" href={`/${item.date}/`}>이 날 소식 전체 보기 →</a>}
@@ -213,7 +213,7 @@ const jsonLd = {
     .folded-note a { color:var(--accent); font-weight:700; margin-left:4px }
     .detail-art { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; margin: 4px 0 20px; background: var(--accent-soft); }
     .detail { padding: 16px 0 32px; max-width: 72ch; }
-    .eyebrow { margin: 0 0 8px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .eyebrow { margin: 0 0 8px; font-size: 13px; color: var(--muted); line-height: 1.45; }
     .item-source { font-weight: 750; color: var(--muted); }
     .item-source::before {
       content: ""; display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%;
@@ -224,17 +224,18 @@ const jsonLd = {
       overflow-wrap: anywhere;
     }
     .detail-label {
-      margin: 0 0 8px; font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
+      margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: 0.04em;
       text-transform: uppercase; color: var(--accent);
     }
     .detail-summary {
-      background: var(--card, #f3f2ec); border: 1px solid var(--border); border-left: 3px solid var(--accent);
-      border-radius: 10px; padding: 14px 16px; margin-bottom: 18px;
+      /* OIYO 결: 카드 상자 대신 배경 띠 + 가는 선 */
+      background: var(--tint); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 14px 16px; margin: 0 0 18px;
     }
     .detail-body {
       margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;
     }
-    .detail-basis { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+    .detail-basis { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
     .detail-translation { margin: 0 0 22px; }
     .detail-translation .detail-label { margin-bottom: 4px; }
     .translation-body { font-size: 15.5px; line-height: 1.8; color: var(--ink); overflow-wrap: anywhere; }
@@ -269,8 +270,8 @@ const jsonLd = {
     .related ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
     .related li a { display: block; padding: 12px 2px; border-bottom: 1px solid var(--border); color: var(--ink); text-decoration: none; line-height: 1.5; overflow-wrap: anywhere; }
     .related li a:hover { color: var(--accent); }
-    .related-src { display: block; font-size: 12px; color: var(--muted); font-weight: 700; }
+    .related-src { display: block; font-size: 13px; color: var(--muted); font-weight: 700; }
     .related-more { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
-    .detail-attrib { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.5; max-width: 60ch; }
+    .detail-attrib { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; max-width: 60ch; }
   </style>
 </BaseLayout>

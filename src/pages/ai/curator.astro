@@ -53,7 +53,7 @@ const groupLabel: Record<string, string> = {
     쏟아지는 AI 정보를 <b>한 곳에</b> 모았습니다: 모델 카탈로그, 실무 편입 도구,
     디자인·엔지니어링 레퍼런스, 그리고 <b>AI 소식을 어디서 볼지</b> 정리한 소식 소스까지.
     각 항목은 사용·검토 맥락을 정리한 한 줄 평입니다. 이 목록의 바깥 링크는 제휴가 아닙니다. 사이트에는 Google 광고가 실릴 수 있습니다. {total}개 수록.
-    <br /><span style="font-size:12.5px">모델 카탈로그 확인일자 {MODELS_UPDATED} · 세부 버전은 노후화를 늦추기 위해 계열 수준으로 표기</span>
+    <br /><span style="font-size:13px">모델 카탈로그 확인일자 {MODELS_UPDATED} · 세부 버전은 노후화를 늦추기 위해 계열 수준으로 표기</span>
   </p>
 
   <nav class="jump" aria-label="섹션 바로가기">
@@ -74,9 +74,9 @@ const groupLabel: Record<string, string> = {
             ) : (
               <a href={s.url}>{s.name}</a>
             )}
-            {s.by && <span style="font-size:11px;color:var(--muted);margin-left:6px">{s.by}{s.free === true ? " · 무료 티어" : ""}</span>}
+            {s.by && <span style="font-size:13px;color:var(--muted);margin-left:6px">{s.by}{s.free === true ? " · 무료 티어" : ""}</span>}
             <p class="sub" style="margin:.4em 0 .5em;font-size:13.5px">{s.note}</p>
-            {s.strengths && <span class="tag" style="font-size:11px">{s.strengths}</span>}
+            {s.strengths && <span class="tag" style="font-size:13px">{s.strengths}</span>}
           </div>
         ))}
         {c.rest.length > 0 && c.rest.map((s) => (
@@ -86,9 +86,9 @@ const groupLabel: Record<string, string> = {
             ) : (
               <a href={s.url}>{s.name}</a>
             )}
-            {s.by && <span style="font-size:11px;color:var(--muted);margin-left:6px">{s.by}{s.free === true ? " · 무료 티어" : ""}</span>}
+            {s.by && <span style="font-size:13px;color:var(--muted);margin-left:6px">{s.by}{s.free === true ? " · 무료 티어" : ""}</span>}
             <p class="sub" style="margin:.4em 0 .5em;font-size:13.5px">{s.note}</p>
-            {s.strengths && <span class="tag" style="font-size:11px">{s.strengths}</span>}
+            {s.strengths && <span class="tag" style="font-size:13px">{s.strengths}</span>}
           </div>
         ))}
       </div>
@@ -109,7 +109,7 @@ const groupLabel: Record<string, string> = {
     우리가 운영에 쓰는 모델 우선순위는 <a href="/systems/">AI-native Systems</a>, 자주 묻는 활용법은 <a href="/ai/faq/">AI 활용 FAQ</a>에서 확인하세요.
     일일 속보는 <a href="/">최신 뉴스</a>로.
   </p>
-  <p class="sub" style="font-size:12.5px">
+  <p class="sub" style="font-size:13px">
     모델 카탈로그 원본 데이터는 <a href="/ai/data/ai-models.json">ai-models.json</a>으로 공개되어 있습니다 (CC BY 4.0 · 출처 표기 시 자유 이용).
   </p>
 </BaseLayout>

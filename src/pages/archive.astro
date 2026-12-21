@@ -40,7 +40,7 @@ const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90)}…` : s);
   </script>
   <style>
     .month { margin-top: 8px; }
-    .month summary { list-style: none; cursor: pointer; }
+    .month summary { list-style: none; cursor: pointer; min-height: 44px; }
     .month summary::-webkit-details-marker { display: none; }
     .month summary h2 { display: flex; align-items: baseline; gap: 8px; margin: 20px 0 0; }
     .month summary h2::after { content: "+"; margin-left: auto; color: var(--muted); font-weight: 400; }
@@ -51,7 +51,7 @@ const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90)}…` : s);
     .days { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
     .days li { padding: 10px 0; border-bottom: 1px solid var(--border); }
     .days a { text-decoration: none; }
-    .count { color: var(--muted); font-size: 12px; margin-left: 6px; font-weight: 400; }
+    .count { color: var(--muted); font-size: 13px; margin-left: 6px; font-weight: 400; }
     .days p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
   </style>
 </BaseLayout>

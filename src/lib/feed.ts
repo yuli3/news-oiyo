@@ -222,3 +222,15 @@ export function flattenFeed(days: Day[], { includeRepos = false, includeFolded =
 export function pageCount(itemCount: number): number {
   return Math.max(1, Math.ceil(itemCount / ITEMS_PER_PAGE));
 }
+
+/**
+ * OIYO 결 A2 (company-brain design/oiyo-gyeol-design-system.md 5절): 목록의 첫 묶음(5줄) 다음 1곳,
+ * 긴 목록은 20줄마다 1곳 더. 마지막 줄 뒤에는 두지 않는다(그 자리는 A1).
+ */
+export const A2_FIRST = 5;
+export const A2_EVERY = 20;
+export function adAfter(index: number, total: number): boolean {
+  const n = index + 1;
+  if (n >= total) return false;
+  return n === A2_FIRST || (n > A2_FIRST && (n - A2_FIRST) % A2_EVERY === 0);
+}

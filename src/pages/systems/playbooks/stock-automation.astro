@@ -61,7 +61,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
   </p>
 
   <h2>실제 크론 구성 예시 (OIYO 운영 중)</h2>
-  <pre is:raw style="background:#1e2415;color:#e6e8dc;border-radius:12px;padding:14px 16px;font-size:12.5px;overflow-x:auto;line-height:1.5"># 평일 아침 파이프라인 (로컬 맥 미니에서 실행)
+  <pre is:raw style="background:#1e2415;color:#e6e8dc;border-radius:12px;padding:14px 16px;font-size:13px;overflow-x:auto;line-height:1.5"># 평일 아침 파이프라인 (로컬 맥 미니에서 실행)
 07:00  stock_analysis.py   # ①② 수집+지표 계산 → market-latest.json
 07:30  watcher.py          # 이상 신호 감시 (급락·데이터 누락 알림)
 08:00  daily_briefing.mjs  # ③④ AI 해석 + 리포트 생성

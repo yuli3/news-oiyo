@@ -20,6 +20,7 @@
     "cluster": "node scripts/cluster-stories.mjs",
     "update": "npm run collect && npm run collect:market && npm run audit:trends && npm run sync",
     "audit:headers-collision": "node scripts/audit-headers-collision.mjs",
+    "audit:gyeol": "node scripts/audit-gyeol.mjs",
     "audit:details": "node scripts/audit-detail-pages.mjs",
     "details:pending": "node scripts/list-pending-details.mjs",
     "details:apply": "node scripts/apply-detail-summaries.mjs",

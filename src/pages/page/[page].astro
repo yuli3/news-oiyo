@@ -2,10 +2,11 @@
 // Full archive starts at /page/1/; home is now a topic preview. Existing pages 2+ retain their offsets (2026-10-15).
 import data from "../../data/news.json";
 import Empty from "../../components/Empty.astro";
+import AdAnchor from "../../components/AdAnchor.astro";
 import NewsItem from "../../components/NewsItem.astro";
 import Pager from "../../components/Pager.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { flattenFeed, pageCount, ITEMS_PER_PAGE, SOURCE_COLOR, type Day, hasDetailPage } from "../../lib/feed";
+import { adAfter, flattenFeed, pageCount, ITEMS_PER_PAGE, SOURCE_COLOR, type Day, hasDetailPage } from "../../lib/feed";
 
 const feed = flattenFeed(data.days as Day[]);
 const totalPages = pageCount(feed.length);
@@ -28,7 +29,7 @@ const title = `기술·경제 트렌드 아카이브 ${pageNum + 1}페이지 —
       {items.length === 0 && <Empty id="news-empty-archive" />}
       {items.length > 0 && (
         <ol class="news-board">
-          {items.map((it) => (
+          {items.map((it, i) => (<>
             <NewsItem
               title={it.title}
               titleKo={it.titleKo}
@@ -47,13 +48,14 @@ const title = `기술·경제 트렌드 아카이브 ${pageNum + 1}페이지 —
               mentions={it.mentions}
               sourceId={it.sourceId}
             />
-          ))}
+            {adAfter(i, items.length) && <AdAnchor />}
+          </>))}
         </ol>
       )}
     <Pager pageNum={pageNum} totalPages={totalPages} />
     <style>
       .page-intro{padding:16px 0 20px}
-      .eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+      .eyebrow{color:var(--accent);font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
       .news-board{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--border)}
     </style>
 </BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import NewsItem from "./NewsItem.astro";
-import { displayTitle, hasDetailPage, SOURCE_COLOR, type FeedItem } from "../lib/feed";
+import AdAnchor from "./AdAnchor.astro";
+import { adAfter, displayTitle, hasDetailPage, SOURCE_COLOR, type FeedItem } from "../lib/feed";
 interface Props { items: FeedItem[]; label: string; filters?: boolean; desk?: "ai" | "finance" }
 const { items, label, filters = false, desk = "ai" } = Astro.props;
 // 2026-11-22: 금융 목록에도 HN·Reddit 칩이 나왔다. 분야별 칩을 쓰고, 현재 목록에 하나도 없는 칩은 숨긴다.
@@ -22,7 +23,7 @@ const entries = items.map((it,index) => ({ "@type":"ListItem",name:displayTitle(
   </div>}
   <p data-filter-empty hidden>이 출처의 항목은 현재 목록에 없어요. 다른 출처나 날짜별 목록을 확인해 주세요.</p>
   {items.length===0 ? <p>이 분야에서 아직 표시할 기사가 없어요. <a href="/archive/">날짜별 기사</a>를 둘러보세요.</p> :
-    <ol class="news-board" aria-label={label}>{items.map(it => <NewsItem {...it} href={it.url} source={it.src} sourceColor={SOURCE_COLOR[it.src]} itemId={hasDetailPage(it)?it.id:undefined} />)}</ol>}
+    <ol class="news-board" aria-label={label}>{items.map((it,i) => <><NewsItem {...it} href={it.url} source={it.src} sourceColor={SOURCE_COLOR[it.src]} itemId={hasDetailPage(it)?it.id:undefined} />{adAfter(i,items.length) && <AdAnchor />}</>)}</ol>}
   {entries.length>0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"ItemList",name:label,itemListElement:entries})} />}
 </div>
 <script>
