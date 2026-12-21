@@ -1,0 +1,98 @@
+---
+// 출시 특집 「○○로 이런 것까지 된다고? 실사용 N가지」 (2026-12-21). 데이터 src/data/ai-launch/<slug>.json.
+// 공식 발표 핵심과 공식 창구를 먼저 두고, 사람들이 해 본 것(만든 사람·원문 링크), 우리가 직접 해 본 것을 잇는다.
+// 남의 영상·이미지는 넣지 않는다(링크만). 같은 데이터로 테크픽 쇼츠를 만든다(scripts/render-ai-wow-short.mjs --launch).
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { launches, type LaunchSpecial } from "../../../lib/ai-wow";
+import { CATEGORIES, host } from "../../../../scripts/lib/ai-wow.mjs";
+
+export function getStaticPaths() {
+  return launches.map((l) => ({ params: { slug: l.slug }, props: { l } }));
+}
+const { l } = Astro.props as { l: LaunchSpecial };
+const canonical = `https://news.oiyo.net/ai/launch/${l.slug}/`;
+const cat = CATEGORIES as Record<string, { label: string; color: string }>;
+const ours = l.ours ?? [];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: l.title,
+  url: canonical,
+  datePublished: l.published,
+  about: { "@type": "SoftwareApplication", name: l.model.name, applicationCategory: "AI model", author: { "@type": "Organization", name: l.model.maker }, datePublished: l.model.released },
+  numberOfItems: l.items.length,
+  itemListElement: l.items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.title, url: it.url })),
+};
+---
+<BaseLayout title={l.title} description={l.lede} canonical={canonical} crumbs={[{ label: "AI", href: "/ai/" }, { label: "AI로 만든 놀라운 것", href: "/ai/wow/" }, { label: l.model.name }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <p class="kicker">새 AI 실사용 모음 · {l.model.maker} · {l.model.released} 공개 · {l.published} 정리</p>
+  <h1>{l.title}</h1>
+  <p class="lede">{l.lede}</p>
+
+  <section class="box">
+    <h2>공식 발표 핵심</h2>
+    <ul>{l.model.claims.map((c) => <li>{c}</li>)}</ul>
+    <p class="note">성능·가격 숫자는 {l.model.maker} 발표 기준이에요.</p>
+    <h3>공식 창구</h3>
+    <ul class="links">{l.model.official.map((o) => <li><a href={o.url} rel="noopener" target="_blank">{o.label}</a></li>)}</ul>
+  </section>
+
+  {ours.length > 0 && (
+    <section class="box ours">
+      <h2>OIYO가 직접 해 본 것</h2>
+      <ol>{ours.map((o) => <li><strong>{o.task}</strong> <span class="muted">({o.tool} · {o.date})</span><br />{o.result}{o.url && <> · <a href={o.url}>결과 보기</a></>}</li>)}</ol>
+    </section>
+  )}
+
+  <h2 class="sec">사람들이 실제로 해 본 것 {l.items.length}가지</h2>
+  <p class="note">영상·이미지는 다시 올리지 않고 원문 링크만 걸었어요. 원작은 만든 사람의 게시물에서 보세요. 비용·시간·조회수는 게시자 주장이에요.</p>
+  <ol class="wow">
+    {l.items.map((it, i) => (
+      <li id={it.id} style={`--c:${cat[it.category].color}`}>
+        <div class="head"><span class="no">{i + 1}</span><span class="cat">{cat[it.category].label}</span><span class="date">{it.date.slice(5).replace("-", ".")}</span></div>
+        <h3><a href={it.url} rel="noopener nofollow" target="_blank">{it.title}</a></h3>
+        <p class="by">만든 사람 {it.creator.profile ? <a href={it.creator.profile} rel="noopener nofollow" target="_blank">{it.creator.handle}</a> : <strong>{it.creator.handle}</strong>} · {it.creator.platform}</p>
+        <dl>
+          <div><dt>무엇을</dt><dd>{it.what}</dd></div>
+          <div><dt>어떻게</dt><dd>{it.how}</dd></div>
+          <div><dt>왜 놀라운가</dt><dd>{it.why}</dd></div>
+          {it.claim && <div><dt>숫자</dt><dd>{it.claim} <span class="muted">(주장)</span></dd></div>}
+        </dl>
+        <a class="src" href={it.url} rel="noopener nofollow" target="_blank">원문 보기 · {host(it.url)}</a>
+      </li>
+    ))}
+  </ol>
+  {l.sources && l.sources.length > 0 && (
+    <p class="note">사례를 찾은 곳: {l.sources.map((s, i) => <>{i > 0 && " · "}<a href={s.url} rel="noopener nofollow" target="_blank">{s.label}</a></>)}</p>
+  )}
+  <p class="note">소개를 원하지 않는 만든 사람은 support@oiyo.net으로 알려 주면 바로 빼요. <a href="/ai/wow/">매주 「AI로 만든 놀라운 것」 보기</a></p>
+  <style>
+    .kicker { color: var(--muted); font-size: 13px; margin: 0; }
+    .note { font-size: 13px; color: var(--muted); }
+    .box { border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; background: var(--card); margin: 16px 0; }
+    .box h2 { font-size: 17px; margin: 4px 0 8px; }
+    .box h3 { font-size: 14px; margin: 12px 0 4px; color: var(--muted); }
+    .box ul, .box ol { margin: 0; padding-left: 20px; line-height: 1.6; font-size: 14px; }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; padding: 0 !important; }
+    .links a { display: inline-flex; align-items: center; min-height: 44px; }
+    .sec { font-size: 18px; margin: 24px 0 4px; }
+    .wow { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; }
+    .wow li { border: 1px solid var(--border); border-left: 4px solid var(--c); border-radius: 12px; padding: 14px 16px; background: var(--card); }
+    .head { display: flex; gap: 8px; align-items: center; font-size: 12.5px; color: var(--muted); }
+    .no { font-weight: 800; font-size: 18px; color: var(--ink); min-width: 22px; }
+    .cat { font-weight: 700; }
+    .date { margin-left: auto; }
+    .wow h3 { font-size: 17px; line-height: 1.4; margin: 6px 0 2px; }
+    .wow h3 a { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+    .wow h3 a:hover { text-decoration: underline; }
+    .by { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+    .wow dl { margin: 0; display: grid; gap: 6px; }
+    .wow dl div { display: grid; grid-template-columns: 76px 1fr; gap: 8px; font-size: 14px; line-height: 1.55; }
+    .wow dt { color: var(--muted); font-weight: 700; font-size: 13px; }
+    .wow dd { margin: 0; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .src { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 14px; }
+    @media (max-width: 480px) { .wow dl div { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</BaseLayout>
