@@ -9,7 +9,7 @@ name: YouTube reactions
 
 on:
   schedule:
-    - cron: "33 23 * * *" # 08:33 KST
+    - cron: "33 23 * * *" # 08:33 KST 예비. 정시 실행은 맥 Hermes 가 workflow_dispatch 로 건다(2026-12-21). 읽기만 해서 두 번 돌아도 괜찮다.
   workflow_dispatch:
 
 permissions:
