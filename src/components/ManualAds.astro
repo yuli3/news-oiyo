@@ -20,7 +20,9 @@ interface Props {
 const ENABLED = true;
 const { slot = "7704648399", noindex = false } = Astro.props as Props;
 const client = "ca-pub-9541920090543312";
-const payload = JSON.stringify({ client, slot });
+// news-inarticle-a2a3 (9708529001, 2026-12-21): 콘텐츠 내 자동 삽입(fluid) 단위. 목록 A2와 긴 글 A3가 같이 쓴다.
+const inSlot = "9708529001";
+const payload = JSON.stringify({ client, slot, inSlot });
 ---
 
 {ENABLED && !noindex && (
@@ -53,9 +55,16 @@ const payload = JSON.stringify({ client, slot });
     var ins=document.createElement("ins");
     ins.className="adsbygoogle";ins.style.display="block";
     ins.setAttribute("data-ad-client",cfg.client);
-    ins.setAttribute("data-ad-slot",cfg.slot);
-    ins.setAttribute("data-ad-format","auto");
-    ins.setAttribute("data-full-width-responsive","true");
+    if(kind==="infeed"){
+      ins.style.textAlign="center";
+      ins.setAttribute("data-ad-layout","in-article");
+      ins.setAttribute("data-ad-format","fluid");
+      ins.setAttribute("data-ad-slot",cfg.inSlot);
+    }else{
+      ins.setAttribute("data-ad-slot",cfg.slot);
+      ins.setAttribute("data-ad-format","auto");
+      ins.setAttribute("data-full-width-responsive","true");
+    }
     wrap.appendChild(label);wrap.appendChild(ins);
     return wrap;
   }
@@ -73,7 +82,7 @@ const payload = JSON.stringify({ client, slot });
       if(art){
         var hs=art.querySelectorAll("h2");
         if(hs.length>=3&&(art.textContent||"").length>=2500){
-          var u3=build("display","news-article-a3");hs[1].parentNode.insertBefore(u3,hs[1]);watch(u3);
+          var u3=build("infeed","news-article-a3");hs[1].parentNode.insertBefore(u3,hs[1]);watch(u3);
         }
       }
     }
