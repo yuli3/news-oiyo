@@ -1,9 +1,16 @@
 ---
 // 2026-12-14 세운: "모두의 AI는 뉴스에 삽입. editorial 잡지 느낌으로." 12-15 출시 대비 해설 기사(한국어 단독).
 // 사실은 출시 전 보도 기준이며 본문에 그렇게 밝힌다. 출시일 공식 안내(시작 방법·무료 한도)로 다시 확인해 고친다.
+// 2026-12-21 주간 싱크탱크: 12-14 과기정통부 출시 행사 보도로 "출시 후 확인" 절 추가(시작법·KTX·대신 전화 번호·국민체험단).
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const published = "2026-12-14";
+const updated = "2026-12-21";
+const startRows = [
+  { name: "에이닷올 (SKT)", start: "1532-1000에 전화 또는 문자. 앱 설치 없이, 통신사와 관계없이 쓸 수 있어요. 앱·PC 웹도 있어요.", ktx: "조회·예매·결제·발권" },
+  { name: "톡톡박사 (카카오)", start: "카카오톡 안에서 바로(친구·채팅·더보기 탭). PC 앱·모바일 웹도 있어요. 전화로 쓰는 기능은 2월 예정.", ktx: "조회·예매" },
+  { name: "이음큐브 (KT)", start: "고객센터 100에 전화, 지니TV 셋톱박스, 다음(Daum), 휴대폰 앱.", ktx: "시간표 조회만 (예매는 나중에)" },
+];
 const services = [
   { name: "에이닷올", maker: "SK텔레콤", where: "전화·문자", how: "앱 설치 없이 전화를 걸거나 문자를 보내 물어요. 전화로 일을 대신 처리하는 기능이 대표 기능으로 소개됐어요.", fit: "앱이 어렵고 전화가 편한 분" },
   { name: "톡톡박사", maker: "카카오", where: "카카오톡", how: "채널을 친구로 추가하고 채팅하듯 물어요. 신청 절차까지 안내받는 방식으로 설계됐어요.", fit: "카톡을 매일 쓰는 분" },
@@ -13,6 +20,9 @@ const sources = [
   ["패트론타임스", "KTX 예매, 말로 한다… 전 국민 무료 AI '모두의 AI' 15일 출시", "2026-12-04", "https://www.patrontimes.co.kr/news/576224"],
   ["바이라인네트워크", "전국민 AI 서비스 '모두의 AI' 15일 출시…\"KTX 예매도 이용 가능\"", "2026-12", "https://byline.network/2026/12/2-504/"],
   ["조선일보", "모두의 AI 출시 일정 보도", "2026-12-02", "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/"],
+  ["지디넷코리아", "'모두의 AI' 15일 출시…전화·카톡·TV로 국산 AI 쓴다", "2026-12-14", "https://zdnet.co.kr/view/?no=20261214093006"],
+  ["위키트리", "모두의 AI 15일 무료 시작…KTX 예매는 SKT·카카오, KT는 조회만 가능", "2026-12-14", "https://www.wikitree.co.kr/articles/1183186"],
+  ["전자신문", "SKT 모두의 AI 대신 전화, 사용자 010 번호 표시 보도", "2026-12-13", "https://m.etnews.com/20261213000051"],
 ];
 const title = "전화로, 카톡으로, TV로 — '모두의 AI' 셋 중 무엇을 쓸까";
 const description = "12월 15일 나오는 무료 공공 AI '모두의 AI'. 에이닷올·톡톡박사·이음큐브 세 서비스를 쓰는 화면으로 나눠 읽고, KTX 예매 같은 공공 연계가 어디까지 왔는지, 개인 AI 비서와 무엇이 다른지 정리했어요.";
@@ -23,13 +33,33 @@ const description = "12월 15일 나오는 무료 공공 AI '모두의 AI'. 에�
       <p class="kicker">EDITORIAL · 생활 속 AI</p>
       <h1>{title}</h1>
       <p class="dek">이름은 하나, 서비스는 셋. 평소 가장 오래 들여다보는 화면이 답이에요.</p>
-      <p class="byline">OIYO 편집부 · <time datetime={published}>2026년 12월 14일</time> · 출시 전 보도 기준</p>
+      <p class="byline">OIYO 편집부 · <time datetime={published}>2026년 12월 14일</time> · <time datetime={updated}>12월 21일</time> 출시 행사 내용 더함</p>
     </header>
 
     <div class="mag-body">
       <p class="drop">정부가 추진한 무료 AI 서비스 '모두의 AI'가 12월 15일 문을 엽니다. 과학기술정보통신부가 이끌고 SK텔레콤·카카오·KT 세 컨소시엄이 국내 AI 모델로 만들었어요. 그런데 막상 쓰려고 하면 첫 질문이 생겨요. <strong>그래서 어디로 들어가면 되지?</strong> 모두의 AI는 앱 하나가 아니라, 들어가는 문이 서로 다른 서비스 세 개이기 때문이에요.</p>
 
       <p>보도에 따르면 셋 다 이용료가 없어요. 고르는 기준은 성능보다 <em>습관</em>에 가깝습니다. 전화가 편한 사람, 카톡이 편한 사람, TV 앞이 편한 사람. 각자의 자리로 AI가 찾아오는 구조예요.</p>
+
+      <section class="update" aria-labelledby="upd-title">
+        <h2 id="upd-title">출시 후 확인 (12월 21일 더함)</h2>
+        <p>모두의 AI는 <strong>12월 15일 오전 10시</strong>에 열렸어요. 12월 14일 과학기술정보통신부 출시 행사 보도로 확인한 시작 방법과 KTX 예매 범위예요. 보도에 이용 한도나 무료 기간이 끝나는 날짜는 나오지 않았어요.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="모두의 AI 세 서비스 시작 방법과 KTX 예매 범위">
+          <table>
+            <thead><tr><th scope="col">서비스</th><th scope="col">시작하는 법</th><th scope="col">KTX</th></tr></thead>
+            <tbody>
+              {startRows.map((r) => (
+                <tr><th scope="row">{r.name}</th><td>{r.start}</td><td>{r.ktx}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>AI가 대신 전화를 걸면 내 번호가 뜨나요?</strong> 에이닷올은 SKT 휴대폰 고객이라면 AI가 대신 건 전화에 본인 010 번호가 뜨도록 과기정통부 승인을 받았다고 보도됐어요. 다른 통신사 고객은 아직 정해지지 않았어요.</li>
+          <li><strong>일을 끝내기 전에 묻나요?</strong> 증명서 발급·예매처럼 일을 마치기 전에는 본인 승인과 본인 인증을 거쳐요.</li>
+          <li><strong>국민체험단:</strong> 12월 15일~30일. 답의 정확성·편향을 평가하는 「모두의 AI 감정사」와, 누구나 쓸모 있는 사례를 찾는 「모두의 AI 칭찬왕」이 있어요. 신청은 모두의 AI 공식 누리집에서 해요.</li>
+        </ul>
+      </section>
 
       <h2>세 개의 문</h2>
       <div class="doors">
@@ -86,7 +116,7 @@ const description = "12월 15일 나오는 무료 공공 AI '모두의 AI'. 에�
         <li>세금·노동·행정 문제를 상담 전에 정리하고 싶다면 <a href="https://tools.oiyo.net/ko/">오이요 도구 모음</a>의 무료 계산기와 길잡이도 함께 쓸 수 있어요.</li>
       </ol>
 
-      <p class="note">이 글은 출시 전 보도를 바탕으로 썼어요. 시작 방법과 무료 한도는 출시일 공식 안내가 나오면 확인해 고칠게요.</p>
+      <p class="note">본문은 출시 전 보도(12월 14일), 「출시 후 확인」 절은 12월 14일 출시 행사 보도를 바탕으로 했어요. 무료 한도가 공식으로 나오면 다시 고칠게요.</p>
 
       <section class="sources" aria-labelledby="src-title">
         <h2 id="src-title">출처</h2>
@@ -131,6 +161,10 @@ const description = "12월 15일 나오는 무료 공공 AI '모두의 AI'. 에�
     .table-wrap th,.table-wrap td{text-align:left;padding:12px;border-bottom:1px solid var(--border);vertical-align:top}
     .table-wrap thead th{background:var(--accent-soft)}
     .rules li{margin-bottom:.6em}
+    .update{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:4px 18px 8px;margin:8px 0 28px}
+    .update h2{border-top:0;margin-top:.8em}
+    .update ul{padding-left:18px}
+    .update li{margin-bottom:.6em}
     .note{font-size:.9rem;color:var(--muted);border-top:1px dashed var(--border);padding-top:12px}
     .sources{font-size:.85rem;color:var(--muted)}
     .sources ul{padding-left:18px}
