@@ -53,5 +53,5 @@ test("movedYoutube: 날짜가 바뀐 미래 예약만 옮긴다", async () => {
     "b@oiyo": { id: "B", publishAt: "2026-12-30T10:00:00.000Z" },
     "c@oiyo": { id: "C", publishAt: "2026-12-21T05:05:00.000Z" },
   } };
-  assert.deepEqual(movedYoutube(queue, state, now).map((i) => i.slug), ["a"]);
+  assert.deepEqual(movedYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["a"]);
 });
