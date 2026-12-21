@@ -212,7 +212,9 @@
     "youtube": "2027-01-01",
     "instagram": "2027-01-01"
    },
-   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남) · 12-21 운세라 오늘의 기운 채널로 옮김(CHOSEUN 규칙: 운세는 오늘의 기운에만)",
+   "ytChannel": "giun",
+   "igAccount": "giun"
   },
   {
    "slug": "night-sky-1426",
@@ -694,6 +696,25 @@
     "containsSyntheticMedia": true
    },
    "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
+  },
+  {
+   "slug": "donghwa-last-letter-2026",
+   "title": "올해의 마지막 편지",
+   "text": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 직접 만들었어요.",
+   "tags": "#새해 #새해인사 #2027 #동화 #애니메이션",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/donghwa-last-letter-2026.mp4",
+   "dates": {
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
+   },
+   "youtube": {
+    "title": "올해의 마지막 편지, 받는 사람은 '올해의 나' #새해 #shorts",
+    "containsSyntheticMedia": true,
+    "categoryId": "1"
+   },
+   "utm_campaign": "newyear2027",
+   "source": "12-21 제작법 「동화 등불 애니 (26년)」 첫 묶음 (company-brain projects/social/recipes/donghwa-deungbul-2026.md). CHOSEUN 12-21: 검사 기준 맞으면 직접 발행."
   }
  ]
 }
