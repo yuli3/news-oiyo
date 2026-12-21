@@ -1,5 +1,7 @@
 // 「OIYO 테크픽」 기술 소개 쇼츠 (2026-12-01). 한 편 = 깃허브 저장소·스킬·MCP 하나.
 // 2026-12-09: kind "course" = 대학이 직접 공개한 강의(스탠퍼드 온라인 등) 소개 「명강의」 코너. repo 대신 course 칸을 쓴다.
+// 2026-12-21: kind "talk" = 해외 대담·강연의 요점 + 「우리가 실제로 바꾼 것」 코너. repo 대신 talk·practice 칸을 쓴다.
+//   번역·원본 화면을 다시 쓰지 않는다. 설명란 첫 링크는 원본 대담, 본문은 우리 실사례(세운 12-21 레퍼런스 흐름).
 // 한 편 = src/data/tech-picks/<YYYY-MM-DD>-<slug>.json. 렌더러(scripts/render-tech-pick-short.mjs)와 테스트가 이 파일 하나를 쓴다.
 //
 // 규칙(레퍼런스 채널 분석, company-brain projects/social/plans/tech-shorts-channel-2026-12-01.md):
@@ -16,9 +18,13 @@ export const KINDS = {
   mcp: { label: "MCP", color: "#8ab4ff" },
   tool: { label: "AI 도구", color: "#f5a3c7" },
   course: { label: "명강의", color: "#ff8f86" },
+  talk: { label: "대담 한 줄", color: "#b9a6ff" },
 };
 /** 강의 소개 편인가(repo 대신 course). */
 export const isCourse = (ep) => ep?.kind === "course";
+/** 대담 편인가(repo 대신 talk + practice). */
+export const isTalk = (ep) => ep?.kind === "talk";
+const WATCH = /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/;
 const PLAYLIST = /^https:\/\/www\.youtube\.com\/playlist\?list=[\w-]+$/;
 const HYPE = /미친|충격|불법|끝났다|ㄷㄷ|역대급|무조건|치트키|사기급/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -33,7 +39,16 @@ export function validateEpisode(ep, file = "") {
   if (file && !file.endsWith(`${ep.id}.json`)) at("파일 이름과 id 불일치");
   if (!DATE.test(ep.date ?? "") || !String(ep.id).startsWith(ep.date)) at("date 형식 또는 id 날짜 불일치");
   if (!KINDS[ep.kind]) at(`kind 미등록: ${ep.kind}`);
-  if (isCourse(ep)) {
+  if (isTalk(ep)) {
+    const t = ep.talk || {};
+    if (ep.repo) at("대담 편에는 repo 를 두지 않는다");
+    if (!t.title?.trim() || !t.speaker?.trim() || !t.host?.trim()) at("talk.title·speaker·host 필수");
+    if (!WATCH.test(t.url ?? "")) at("talk.url 은 원본 대담 https://www.youtube.com/watch?v=… 필수");
+    if (!DATE.test(t.date ?? "")) at("talk.date(대담 날짜) 필수");
+    if (!t.speakerKo?.trim()) at("talk.speakerKo(이름 읽는 법, 나레이션용) 필수");
+    if (!ep.practice?.where?.trim()) at("practice.where(우리가 실제로 바꾼 것) 필수");
+    if (ep.sources?.[0] !== t.url) at("sources 첫 줄은 원본 대담 talk.url");
+  } else if (isCourse(ep)) {
     const c = ep.course || {};
     if (ep.repo) at("강의 편에는 repo 를 두지 않는다");
     if (!/^[A-Z]{2,5}\s?\d{2,4}[A-Z]?$/.test(c.code ?? "")) at("course.code(예: CS336) 필수");
@@ -76,7 +91,7 @@ export function starsLabel(n) {
   return n.toLocaleString("ko-KR");
 }
 
-export const episodeUrl = (ep) => (isCourse(ep) ? ep.course.url : ep.repo.url);
+export const episodeUrl = (ep) => (isTalk(ep) ? ep.talk.url : isCourse(ep) ? ep.course.url : ep.repo.url);
 
 /** 장면 길이: 훅 4 · 저장소 7 · 단계마다 7.5 · 설치 7 · 솔직 6.5 · 끝 4.5. 단계 4개여도 58초 안(나레이션이 1.1배 안팎으로 들어가는 길이). */
 export function timeline(steps, { fade = 0.5 } = {}) {
@@ -89,6 +104,17 @@ export function timeline(steps, { fade = 0.5 } = {}) {
 
 /** 장면별 나레이션(읽기 변환 전). 이름은 nameKo 로 읽는다. */
 export function narrationLines(ep) {
+  if (isTalk(ep)) {
+    const t = ep.talk;
+    return [
+      `${ep.hook}.`,
+      `${t.speakerKo}, ${t.hostKo || t.host}와의 대담에서. ${ep.oneLinerSay || ""}`.trim(),
+      ...ep.steps.map((s, i) => `${i + 1}. ${s.say || `${s.title}. ${s.body}`}`),
+      ep.practice.say || "우리 저장소에서 실제로 도는 검사입니다.",
+      `솔직히 말하면, ${ep.caveatSay || ep.caveat.split(/(?<=[.!?])\s/)[0]}`,
+      "원본 대담 링크는 설명란. AI 음성입니다.",
+    ];
+  }
   if (isCourse(ep)) {
     const c = ep.course;
     return [
@@ -113,6 +139,7 @@ export function narrationLines(ep) {
 
 /** 유튜브·인스타 게시 문구. */
 export function buildMeta(ep) {
+  if (isTalk(ep)) return buildTalkMeta(ep);
   if (isCourse(ep)) return buildCourseMeta(ep);
   const r = ep.repo;
   const title = `${ep.hook} | ${r.fullName.split("/")[1]} #shorts`;
@@ -194,6 +221,49 @@ function buildCourseMeta(ep) {
     id: ep.id,
     url: c.url,
     youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["스탠퍼드", "Stanford", "무료강의", c.code, "AI공부", "명강의"], categoryId: "27" },
+    instagram: { caption: caption.slice(0, 2200) },
+  };
+}
+
+/** 대담 편 게시 문구. 첫 링크는 원본 대담, 본문은 요점 + 우리 실사례. 대담 영상·번역은 쓰지 않는다. */
+function buildTalkMeta(ep) {
+  const t = ep.talk;
+  const title = `${ep.hook} | ${t.speaker} #shorts`;
+  const description = [
+    `원본 대담: ${t.url}`,
+    `${t.title} (${t.date}, ${t.host})`,
+    "",
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title} — ${s.body}`),
+    "",
+    `우리가 실제로 바꾼 것: ${ep.practice.where.replace(/\n/g, " ")}`,
+    ...(ep.practice.also ? [ep.practice.also] : []),
+    `솔직 한 줄: ${ep.caveat}`,
+    "",
+    "참고:",
+    ...ep.sources.map((u) => `- ${u}`),
+    "",
+    `${CHANNEL} 「대담 한 줄」 · 해외 대담의 요점과 우리가 실제로 해 본 것을 60초로. 대담 영상·번역은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.`,
+    "",
+    "#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화",
+  ].join("\n");
+  const caption = [
+    ep.hook,
+    "",
+    `${t.speaker} × ${t.host} 대담 (${t.date})`,
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title}`),
+    "",
+    `솔직 한 줄: ${ep.caveat}`,
+    `원본 대담: ${t.url}`,
+    "#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화 #바이브코딩",
+  ].join("\n");
+  return {
+    id: ep.id,
+    url: t.url,
+    youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI에이전트", "Claude Code", "클로드코드", t.speaker, "코드리뷰", "자동화"], categoryId: "28" },
     instagram: { caption: caption.slice(0, 2200) },
   };
 }
