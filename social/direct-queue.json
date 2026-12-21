@@ -525,6 +525,29 @@
    "dates": {
     "youtube": "2026-12-22"
    }
+  },
+  {
+   "slug": "one-minute-tool-21",
+   "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월)",
+   "text": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.",
+   "tags": "#세무사무소 #세무 #AI #MCP #업무자동화",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/aikit.mp4",
+   "youtube": {
+    "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월) #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-28"
+   },
+   "source": "도구팀 1분 도구 21편 (tools #357 머지)"
   }
  ]
 }
