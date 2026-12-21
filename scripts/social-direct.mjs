@@ -233,8 +233,13 @@ async function ytStats(acct, tokens) {
   const st = ch.statistics;
   const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
   const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
-  const comments = ((await getJson(`${API}/commentThreads?part=snippet&maxResults=20&order=time&allThreadsRelatedToChannelId=${ch.id}`, H)).items || [])
-    .map((c) => { const t = c.snippet.topLevelComment.snippet; return { video: c.snippet.videoId, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }; });
+  // 댓글: 댓글 있는 최근 영상 5편까지, 영상마다 최근 5개.
+  const comments = [];
+  for (const v of vids.filter((x) => Number(x.statistics.commentCount) > 0).slice(0, 5)) {
+    const r = await getJson(`${API}/commentThreads?part=snippet&maxResults=5&order=time&videoId=${v.id}`, H);
+    if (r.error) { comments.push({ video: v.id, error: r.error }); continue; }
+    for (const c of r.items || []) { const t = c.snippet.topLevelComment.snippet; comments.push({ video: v.id, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }); }
+  }
   const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
   const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
   return {
@@ -268,9 +273,9 @@ async function stats(queue, dir) {
   for (const [name, acct] of Object.entries(queue.accounts.youtube)) out.youtube[name] = await ytStats(acct, tokens).catch((e) => ({ error: e.message }));
   for (const [name, acct] of Object.entries(queue.accounts.instagram)) out.instagram[name] = await igStats(acct).catch((e) => ({ error: e.message }));
   for (const [n, y] of Object.entries(out.youtube)) console.log(y.error ? `yt ${n}: ${y.error}` :
-    `yt ${n}: 구독자 ${y.channel.subscribers} · 28일 조회 ${y.last28.views ?? "-"} · 시청 ${y.last28.estimatedMinutesWatched ?? "-"}분${y.last28.error ? ` (분석: ${y.last28.error})` : ""} · 새 댓글 ${y.comments.length}`);
+    `yt ${n}: 구독자 ${y.channel.subscribers} · 28일 조회 ${y.last28.views ?? "-"} · 시청 ${y.last28.estimatedMinutesWatched ?? "-"}분${y.last28.error ? ` (분석: ${y.last28.error})` : ""} · 댓글 ${y.comments.filter((c) => !c.error).length}${y.comments.find((c) => c.error) ? ` (댓글 오류: ${y.comments.find((c) => c.error).error})` : ""}`);
   for (const [n, g] of Object.entries(out.instagram)) console.log(g.error ? `ig ${n}: ${g.error}` :
-    `ig ${n}: 팔로워 ${g.account.followers ?? g.account.error} · 최근 ${g.recent.length}개 조회 합 ${g.recent.reduce((a, m) => a + (Number(m.insights.views) || 0), 0)}`);
+    `ig ${n}: 팔로워 ${g.account.followers ?? g.account.error} · 최근 ${g.recent.length}개 · 좋아요 ${g.recent.reduce((a, m) => a + (m.likes || 0), 0)} · 댓글 ${g.recent.reduce((a, m) => a + (m.comments || 0), 0)}${g.recent.find((m) => m.insights.error) ? ` (인사이트: ${g.recent.find((m) => m.insights.error).insights.error})` : ""}`);
   if (dir) {
     mkdirSync(dir, { recursive: true });
     const json = JSON.stringify(out, null, 1) + "\n";
