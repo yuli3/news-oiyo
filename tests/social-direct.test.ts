@@ -39,3 +39,19 @@ test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있�
     }
   }
 });
+
+test("movedYoutube: 날짜가 바뀐 미래 예약만 옮긴다", async () => {
+  const { movedYoutube } = await import("../scripts/social-direct.mjs");
+  const now = new Date("2026-12-21T05:00:00Z");
+  const queue = { items: [
+    { slug: "a", dates: { youtube: "2027-01-10" } },
+    { slug: "b", dates: { youtube: "2026-12-30" } },
+    { slug: "c", dates: { youtube: "2027-01-11" } },
+  ] };
+  const state = { youtube: {
+    "a@oiyo": { id: "A", publishAt: "2026-12-29T10:00:00.000Z" },
+    "b@oiyo": { id: "B", publishAt: "2026-12-30T10:00:00.000Z" },
+    "c@oiyo": { id: "C", publishAt: "2026-12-21T05:05:00.000Z" },
+  } };
+  assert.deepEqual(movedYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["a"]);
+});

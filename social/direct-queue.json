@@ -16,6 +16,10 @@
     "prefix": "YT_GIUN",
     "channelId": "UC_TQYo5AkOXnzH1Kh5HAsbg",
     "titles": "오늘의 기운 OIYO|오늘의 기운"
+   },
+   "tech": {
+    "prefix": "YT_TECH",
+    "titles": "OIYO 테크픽"
    }
   },
   "instagram": {
@@ -146,7 +150,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/future-2626.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/future-2626.mp4",
    "dates": {
-    "youtube": "2026-12-29",
+    "youtube": "2027-01-10",
     "instagram": "2027-01-17"
    }
   },
@@ -170,7 +174,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sillok-name-hanja.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sillok-name-hanja.mp4",
    "dates": {
-    "youtube": "2026-12-30",
+    "youtube": "2027-01-11",
     "instagram": "2027-01-21"
    }
   },
@@ -505,6 +509,45 @@
     "instagram": "2027-02-20"
    },
    "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "gpt-6-3-astra",
+   "title": "GPT-6.3 Astra로 이런 것까지 된다고? 7가지 #shorts",
+   "tags": "#AI #GPT-6.3Astra #OpenAI #AI활용",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/2026-12-22-gpt-6-3-astra.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "GPT-6.3 Astra로 이런 것까지 된다고? 7가지 #shorts",
+    "description": "OpenAI GPT-6.3 Astra(2026-12-11 공개)로 사람들이 실제로 해 본 것 7가지. 영상 속 화면은 OIYO가 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요.\n\n공식 발표: https://openai.com/index/introducing-gpt-6-3-astra/\n전체 20가지와 공식 창구 모음: https://news.oiyo.net/ai/launch/gpt-6-3-astra/\n\n1. 1966년에 불탄 샌프란시스코 수영장을 블렌더로 다시 지었어요\n   만든 사람: sharifshameem(X)\n   원문: https://x.com/sharifshameem/status/2131470229683548483\n2. 카메라 한 대와 공 치는 소리만으로 테니스 랠리를 3D로 되살렸어요\n   만든 사람: alexmichael(X)\n   원문: https://x.com/alexmichael/status/2131470040926912810\n3. 프롬프트 한 번으로 건물 부수는 물리 게임 「Aftershock」\n   만든 사람: mattshumer_(X)\n   원문: https://x.com/mattshumer_/status/2131474253505573013\n4. 부동산 매물 페이지 하나로 내레이션 달린 집 구경 영상을\n   만든 사람: venturetwins(X)\n   원문: https://x.com/venturetwins/status/2131605814012154240\n5. 멜로디를 따라 뮤직비디오를 편집하고, 노래 코치까지\n   만든 사람: romainhuet(X)\n   원문: https://x.com/romainhuet/status/2131499393945899177\n6. HTML 파일 하나(6.1MB)에 담은 해안 도로 레이싱 게임\n   만든 사람: Jakeronthia_(X)\n   원문: https://x.com/Jakeronthia_/status/2132081510282822104\n7. 무선 AI 카메라 회로 기판을 설계했어요\n   만든 사람: seveibar(X)\n   원문: https://x.com/seveibar/status/2131528530899140953\n\n성능·비용·시간은 발표사·게시자 주장이에요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI #GPT63Astra #AI활용",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-22"
+   }
+  },
+  {
+   "slug": "one-minute-tool-21",
+   "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월)",
+   "text": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.",
+   "tags": "#세무사무소 #세무 #AI #MCP #업무자동화",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/aikit.mp4",
+   "youtube": {
+    "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월) #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-28"
+   },
+   "source": "도구팀 1분 도구 21편 (tools #357 머지)"
   }
  ]
 }
