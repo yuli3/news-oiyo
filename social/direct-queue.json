@@ -644,6 +644,40 @@
     "containsSyntheticMedia": true
    },
    "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "longform-yearend-8",
+   "title": "연말정산 2026, 8가지만 미리 보면 끝 (카드·월세·의료비·IRP·부양가족·중도퇴사·피부양자)",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/longform-yearend-2026-8.mp4",
+   "time": "12:00",
+   "dates": {
+    "youtube": "2026-12-28"
+   },
+   "youtube": {
+    "longform": true,
+    "title": "연말정산 2026, 8가지만 미리 보면 끝 (카드·월세·의료비·IRP·부양가족·중도퇴사·피부양자)",
+    "description": "연말정산에서 많이 묻는 8가지를 실제 계산기 화면 그대로, 예시 숫자로 보여 드려요. 1월에 뭘 언제 하는지부터 카드·월세·의료비·연금저축·IRP·부모님 부양가족·중도퇴사·건강보험 피부양자까지.\n\n0:00 시작\n0:04 1월에 뭘 언제 하나요\n0:27 신용카드 vs 체크카드\n0:50 월세 세액공제\n1:11 의료비 세액공제\n1:29 연금저축·IRP\n1:50 부모님 부양가족 공제\n2:09 올해 중간에 퇴사했다면\n2:34 부모님 건강보험 피부양자\n\n오이요 연말정산 한곳에(가입 없이 무료): https://tools.oiyo.net/ko/year-end-settlement-preview-2026/?utm_source=youtube&utm_medium=longform&utm_campaign=ye2026_jan&utm_content=longform-yearend-8\n\n오이요 한마디: 공제는 몰라서 못 받는 게 제일 아까워요. 1월 19일 일괄제공 동의만은 꼭 챙겨요.\n예시 값 기준 추정이고, 국세청 안내·법령을 정리한 일반 정보예요. 세무 대리·자문이 아니에요.\n#연말정산 #13월의월급 #세액공제 #직장인 #오이요",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
+  },
+  {
+   "slug": "longform-calendar-jan-feb",
+   "title": "2027년 1~2월, 달력에 미리 적어 둘 것 12가지 (빨간 날·연차·최저시급·세금 마감·설·대보름)",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/longform-calendar-2027-jan-feb.mp4",
+   "time": "12:00",
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "youtube": {
+    "longform": true,
+    "title": "2027년 1~2월, 달력에 미리 적어 둘 것 12가지 (빨간 날·연차·최저시급·세금 마감·설·대보름)",
+    "description": "2027년 1~2월에 미리 알아 두면 좋은 날짜 12가지를 한 번에. 빨간 날과 연차 꿀조합, 첫 해돋이, 최저시급 10,700원, 사장님 세금 마감(부가세 1월 25일), 대한·우수, 설 세뱃돈, 정월대보름(2월 21일), 손 없는 날까지.\n\n0:00 시작\n0:04 2027 빨간 날 한 번에\n0:21 연차 며칠로 최장 연휴\n0:39 2027년 첫 해돋이\n0:56 토정비결로 보는 정미년\n1:14 새해 목표 81칸 만다라트\n1:31 최저시급 10,700원\n1:49 사장님 1~3월 세금 마감\n2:09 대한, 왜 소한이 더 추울까\n2:26 설 세뱃돈 신권 몇 장\n2:44 우수, 비가 많이 올까\n3:01 정월대보름 부럼\n3:19 이사, 손 없는 날 주말\n\n2027 달력: https://oiyo.net/ko/calendar-2027/?utm_source=youtube&utm_medium=longform&utm_campaign=cal_2027_jan&utm_content=longform-calendar-jan-feb\n\n오이요 한마디: 새해 계획은 날짜부터 적으면 반은 끝나요.\n날짜는 관공서 공휴일 규정·한국천문연구원 자료 기준이에요.\n#2027달력 #공휴일 #연차 #설날 #정월대보름 #오이요",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
   }
  ]
 }
