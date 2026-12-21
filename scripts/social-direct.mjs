@@ -11,7 +11,7 @@
 //       19:00 KST에 맥 Hermes가 `gh workflow run social-direct.yml -f target=instagram`으로 부른다(Actions cron은 몇 시간 늦음).
 // 비밀값(계정마다 접두어, 대기열 accounts 참고): <P>_REFRESH_TOKEN(유튜브, YT_CLIENT_ID·YT_CLIENT_SECRET 공용), <P>_TOKEN·<P>_ID(인스타).
 // 비밀값이 없는 계정은 건너뛴다(조용히 실패하지 않고 로그에 남김).
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 
 const env = process.env;
 const KST = "+09:00";
@@ -219,6 +219,66 @@ async function check(queue) {
   }
 }
 
+// 통계(가져오기 쉬운 것부터): 유튜브 구독자·조회·최근 영상 반응·댓글·시청 시간, 인스타 팔로워·최근 릴스 반응·인사이트·댓글.
+// 쓰기는 하지 않는다. 결과는 --stats-dir 에 YYYY-MM-DD.json 과 latest.json 으로 남긴다. 토큰 값은 찍지 않는다.
+const getJson = async (url, headers) => { const r = await fetch(url, { headers }); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error?.message || `HTTP ${r.status}` }; };
+const daysAgo = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+
+async function ytStats(acct, tokens) {
+  const access = await channelToken(acct, tokens);
+  if (!access) return { error: "토큰 없음" };
+  const H = { Authorization: `Bearer ${access}` }, API = "https://www.googleapis.com/youtube/v3";
+  const ch = (await getJson(`${API}/channels?part=snippet,statistics,contentDetails&mine=true`, H)).items?.[0];
+  if (!ch) return { error: "채널 못 찾음" };
+  const st = ch.statistics;
+  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
+  const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
+  const comments = ((await getJson(`${API}/commentThreads?part=snippet&maxResults=20&order=time&allThreadsRelatedToChannelId=${ch.id}`, H)).items || [])
+    .map((c) => { const t = c.snippet.topLevelComment.snippet; return { video: c.snippet.videoId, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }; });
+  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
+  const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
+  return {
+    channel: { id: ch.id, title: ch.snippet.title, subscribers: Number(st.subscriberCount), views: Number(st.viewCount), videos: Number(st.videoCount) },
+    last28,
+    recent: vids.map((v) => ({ id: v.id, title: v.snippet.title, publishedAt: v.status.publishAt || v.snippet.publishedAt, privacy: v.status.privacyStatus,
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0) })),
+    comments,
+  };
+}
+
+async function igStats(acct) {
+  const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
+  if (!tok || !id) return { error: "토큰 없음" };
+  const base = igBase(tok), q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const me = await getJson(`${base}/${id}?${q({ fields: "username,followers_count,follows_count,media_count" })}`);
+  const media = (await getJson(`${base}/${id}/media?${q({ fields: "id,caption,media_product_type,timestamp,like_count,comments_count,permalink", limit: "15" })}`)).data || [];
+  const recent = [];
+  for (const m of media) {
+    const ins = await getJson(`${base}/${m.id}/insights?${q({ metric: m.media_product_type === "REELS" ? "views,reach,saved,shares,ig_reels_avg_watch_time,ig_reels_video_view_total_time" : "views,reach,saved,shares" })}`);
+    const insights = ins.data ? Object.fromEntries(ins.data.map((d) => [d.name, d.values?.[0]?.value ?? d.total_value?.value])) : { error: ins.error };
+    const cm = m.comments_count ? ((await getJson(`${base}/${m.id}/comments?${q({ fields: "text,username,timestamp", limit: "5" })}`)).data || []) : [];
+    recent.push({ id: m.id, type: m.media_product_type, at: m.timestamp, caption: (m.caption || "").split("\n")[0].slice(0, 80), permalink: m.permalink,
+      likes: m.like_count, comments: m.comments_count, insights, commentTexts: cm.map((c) => ({ user: c.username, text: c.text.slice(0, 200), at: c.timestamp })) });
+  }
+  return { account: me.error ? { error: me.error } : { username: me.username, followers: me.followers_count, follows: me.follows_count, media: me.media_count }, recent };
+}
+
+async function stats(queue, dir) {
+  const tokens = {}, out = { at: new Date().toISOString(), youtube: {}, instagram: {} };
+  for (const [name, acct] of Object.entries(queue.accounts.youtube)) out.youtube[name] = await ytStats(acct, tokens).catch((e) => ({ error: e.message }));
+  for (const [name, acct] of Object.entries(queue.accounts.instagram)) out.instagram[name] = await igStats(acct).catch((e) => ({ error: e.message }));
+  for (const [n, y] of Object.entries(out.youtube)) console.log(y.error ? `yt ${n}: ${y.error}` :
+    `yt ${n}: 구독자 ${y.channel.subscribers} · 28일 조회 ${y.last28.views ?? "-"} · 시청 ${y.last28.estimatedMinutesWatched ?? "-"}분${y.last28.error ? ` (분석: ${y.last28.error})` : ""} · 새 댓글 ${y.comments.length}`);
+  for (const [n, g] of Object.entries(out.instagram)) console.log(g.error ? `ig ${n}: ${g.error}` :
+    `ig ${n}: 팔로워 ${g.account.followers ?? g.account.error} · 최근 ${g.recent.length}개 조회 합 ${g.recent.reduce((a, m) => a + (Number(m.insights.views) || 0), 0)}`);
+  if (dir) {
+    mkdirSync(dir, { recursive: true });
+    const json = JSON.stringify(out, null, 1) + "\n";
+    writeFileSync(`${dir}/${kstNow().date}.json`, json);
+    writeFileSync(`${dir}/latest.json`, json);
+  }
+}
+
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
   const target = process.argv[2];
@@ -228,6 +288,7 @@ async function main() {
   const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
   try {
     if (target === "check") return await check(queue);
+    if (target === "stats") return await stats(queue, arg("--stats-dir", ""));
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);
   } finally {
