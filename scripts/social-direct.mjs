@@ -96,6 +96,14 @@ export function orphanedYoutube(queue, state, now = new Date()) {
     .map(([k, s]) => ({ key: k, channel: k.split("@")[1] || "oiyo", s }));
 }
 
+// 채널마다 최근 24시간에 올린 개수. 유튜브 채널 하루 업로드 한도(12-21 실측: 미인증 OIYO가 24시간 10개째 다음에서 막힘)를 넘기지 않게 쓴다.
+export const YT_DAILY_MAX = 8;
+export function uploadsLast24h(state, channel, now = new Date()) {
+  const since = now.getTime() - 24 * 3600e3;
+  return Object.entries(state.youtube || {})
+    .filter(([k, s]) => (k.split("@")[1] || "oiyo") === channel && s.uploadedAt && new Date(s.uploadedAt).getTime() > since).length;
+}
+
 // 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
 export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
@@ -172,6 +180,14 @@ async function youtube(queue, state, { dry, max }) {
     const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
     if (!acct) { console.log(`건너뜀 ${item.slug}: 모르는 유튜브 채널 ${item.ytChannel}`); continue; }
     if (limited.has(acct.prefix)) continue;
+    const ch = item.ytChannel || "oiyo";
+    const cap = acct.dailyMax || YT_DAILY_MAX;
+    if (!dry && uploadsLast24h(state, ch) >= cap) {
+      const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+      console.log(`24시간 ${cap}개 채움: ${ch} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
+      limited.add(acct.prefix);
+      continue;
+    }
     const res = youtubeResource(item);
     if (dry) { console.log(`[dry] ${key(item, "youtube")} ${res.status.privacyStatus} ${res.status.publishAt || "now"} ${res.snippet.title}`); done++; continue; }
     await channelToken(acct, tokens);
@@ -188,7 +204,8 @@ async function youtube(queue, state, { dry, max }) {
     if (!init.ok || !location) {
       const text = await init.text();
       if (/uploadLimitExceeded/.test(text)) {
-        console.log(`하루 업로드 한도: ${acct.prefix} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터).`);
+        const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+        console.log(`하루 업로드 한도: ${acct.prefix} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
         limited.add(acct.prefix);
         continue;
       }
