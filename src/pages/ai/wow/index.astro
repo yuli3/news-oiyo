@@ -1,7 +1,7 @@
 ---
 // 「이번 주 AI로 만든 놀라운 것 N선」 목록 (2026-11-25).
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { wowIssues } from "../../../lib/ai-wow";
+import { launches, wowIssues } from "../../../lib/ai-wow";
 import { weekLabel } from "../../../../scripts/lib/ai-wow.mjs";
 const title = "AI로 만든 놀라운 것 — 매주 N선";
 const description = "사람들이 AI로 처음 해 본 일을 매주 골라 만든 사람과 원문 링크와 함께 소개해요. 평면도로 가구 배치, 코드로 만든 영화, 취미로 찾은 행성 후보 같은 것들이요.";
@@ -9,6 +9,17 @@ const description = "사람들이 AI로 처음 해 본 일을 매주 골라 만�
 <BaseLayout title={title} description={description} canonical="https://news.oiyo.net/ai/wow/" crumbs={[{ label: "AI", href: "/ai/" }, { label: "AI로 만든 놀라운 것" }]}>
   <h1>AI로 만든 놀라운 것</h1>
   <p class="lede">{description}</p>
+  {launches.length > 0 && (
+    <>
+      <h2>새 AI 실사용 모음</h2>
+      <ul class="list">
+        {launches.map((l) => (
+          <li><a href={`/ai/launch/${l.slug}/`}><strong>{l.title}</strong><span>{l.model.maker} · {l.model.released} 공개 · {l.items.length}가지</span></a></li>
+        ))}
+      </ul>
+      <h2>매주 N선</h2>
+    </>
+  )}
   <ul class="list">
     {wowIssues.map((issue) => (
       <li>

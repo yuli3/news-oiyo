@@ -11,7 +11,7 @@
 //       19:00 KST에 맥 Hermes가 `gh workflow run social-direct.yml -f target=instagram`으로 부른다(Actions cron은 몇 시간 늦음).
 // 비밀값(계정마다 접두어, 대기열 accounts 참고): <P>_REFRESH_TOKEN(유튜브, YT_CLIENT_ID·YT_CLIENT_SECRET 공용), <P>_TOKEN·<P>_ID(인스타).
 // 비밀값이 없는 계정은 건너뛴다(조용히 실패하지 않고 로그에 남김).
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 
 const env = process.env;
 const KST = "+09:00";
@@ -76,6 +76,17 @@ export function pendingYoutube(queue, state) {
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
 
+// 이미 올렸는데 큐의 날짜가 바뀐 항목: 새 공개 시각이 아직 미래이고, 예전 예약도 아직 공개 전일 때만 옮긴다.
+export function movedYoutube(queue, state, now = new Date()) {
+  const soon = now.getTime() + 15 * 60e3;
+  return queue.items.filter((i) => {
+    const s = i.dates?.youtube && state.youtube?.[key(i, "youtube")];
+    if (!s?.publishAt) return false;
+    const want = youtubeResource(i, now).status.publishAt;
+    return want && want !== s.publishAt && new Date(s.publishAt).getTime() > soon;
+  });
+}
+
 // 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
 export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
@@ -97,27 +108,48 @@ async function ytToken(prefix) {
   return j.access_token;
 }
 
+// 채널마다 한 번 토큰을 받고, 토큰이 기대한 채널인지 확인한다(다르면 멈춤).
+async function channelToken(acct, tokens) {
+  if (!(acct.prefix in tokens)) {
+    tokens[acct.prefix] = await ytToken(acct.prefix);
+    if (!tokens[acct.prefix]) console.log(`${acct.prefix}_REFRESH_TOKEN 이 없어 이 채널은 건너뜁니다.`);
+    else {
+      const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${tokens[acct.prefix]}` } })).json()).items?.[0];
+      const norm = (t) => String(t || "").replace(/\s+/g, "");
+      const ok = ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").map(norm).includes(norm(ch.snippet.title)));
+      if (!ok) throw new Error(`${acct.prefix} 토큰 채널(${ch?.snippet?.title} ${ch?.id})이 기대(${acct.channelId || acct.titles})와 달라 멈춥니다.`);
+      console.log(`채널 확인: ${ch.snippet.title} (${ch.id})`);
+    }
+  }
+  return tokens[acct.prefix];
+}
+
 async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
   const tokens = {};
   let done = 0;
+  for (const item of movedYoutube(queue, state)) {
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const s = state.youtube[key(item, "youtube")];
+    const { status } = youtubeResource(item);
+    if (dry) { console.log(`[dry] 날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`); continue; }
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ id: s.id, status }) });
+    // 옮기기가 막혀도(토큰 권한 등) 새 업로드는 계속한다. state 는 그대로라 다음 실행에서 다시 시도한다.
+    if (!r.ok) { console.log(`날짜 옮기기 실패(건너뜀) ${item.slug} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
+    s.publishAt = status.publishAt;
+  }
   for (const item of pendingYoutube(queue, state)) {
     if (done >= max) break;
     const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
     if (!acct) { console.log(`건너뜀 ${item.slug}: 모르는 유튜브 채널 ${item.ytChannel}`); continue; }
     const res = youtubeResource(item);
     if (dry) { console.log(`[dry] ${key(item, "youtube")} ${res.status.privacyStatus} ${res.status.publishAt || "now"} ${res.snippet.title}`); done++; continue; }
-    if (!(acct.prefix in tokens)) {
-      tokens[acct.prefix] = await ytToken(acct.prefix);
-      if (!tokens[acct.prefix]) console.log(`${acct.prefix}_REFRESH_TOKEN 이 없어 ${item.ytChannel || "oiyo"} 채널은 건너뜁니다.`);
-      else {
-        const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${tokens[acct.prefix]}` } })).json()).items?.[0];
-        const norm = (t) => String(t || "").replace(/\s+/g, "");
-        const ok = ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").map(norm).includes(norm(ch.snippet.title)));
-        if (!ok) throw new Error(`${acct.prefix} 토큰 채널(${ch?.snippet?.title} ${ch?.id})이 기대(${acct.channelId || acct.titles})와 달라 멈춥니다.`);
-        console.log(`채널 확인: ${ch.snippet.title} (${ch.id})`);
-      }
-    }
+    await channelToken(acct, tokens);
     const access = tokens[acct.prefix];
     if (!access) continue;
     const vid = await fetch(item.video);
@@ -188,6 +220,71 @@ async function check(queue) {
   }
 }
 
+// 통계(가져오기 쉬운 것부터): 유튜브 구독자·조회·최근 영상 반응·댓글·시청 시간, 인스타 팔로워·최근 릴스 반응·인사이트·댓글.
+// 쓰기는 하지 않는다. 결과는 --stats-dir 에 YYYY-MM-DD.json 과 latest.json 으로 남긴다. 토큰 값은 찍지 않는다.
+const getJson = async (url, headers) => { const r = await fetch(url, { headers }); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error?.message || `HTTP ${r.status}` }; };
+const daysAgo = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+
+async function ytStats(acct, tokens) {
+  const access = await channelToken(acct, tokens);
+  if (!access) return { error: "토큰 없음" };
+  const H = { Authorization: `Bearer ${access}` }, API = "https://www.googleapis.com/youtube/v3";
+  const ch = (await getJson(`${API}/channels?part=snippet,statistics,contentDetails&mine=true`, H)).items?.[0];
+  if (!ch) return { error: "채널 못 찾음" };
+  const st = ch.statistics;
+  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
+  const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
+  // 댓글: 댓글 있는 최근 영상 5편까지, 영상마다 최근 5개.
+  const comments = [];
+  for (const v of vids.filter((x) => Number(x.statistics.commentCount) > 0).slice(0, 5)) {
+    const r = await getJson(`${API}/commentThreads?part=snippet&maxResults=5&order=time&videoId=${v.id}`, H);
+    if (r.error) { comments.push({ video: v.id, error: r.error }); continue; }
+    for (const c of r.items || []) { const t = c.snippet.topLevelComment.snippet; comments.push({ video: v.id, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }); }
+  }
+  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
+  const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
+  return {
+    channel: { id: ch.id, title: ch.snippet.title, subscribers: Number(st.subscriberCount), views: Number(st.viewCount), videos: Number(st.videoCount) },
+    last28,
+    recent: vids.map((v) => ({ id: v.id, title: v.snippet.title, publishedAt: v.status.publishAt || v.snippet.publishedAt, privacy: v.status.privacyStatus,
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0) })),
+    comments,
+  };
+}
+
+async function igStats(acct) {
+  const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
+  if (!tok || !id) return { error: "토큰 없음" };
+  const base = env.IG_GRAPH_BASE || "https://graph.facebook.com/v23.0", q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const me = await getJson(`${base}/${id}?${q({ fields: "username,followers_count,follows_count,media_count" })}`);
+  const media = (await getJson(`${base}/${id}/media?${q({ fields: "id,caption,media_product_type,timestamp,like_count,comments_count,permalink", limit: "15" })}`)).data || [];
+  const recent = [];
+  for (const m of media) {
+    const ins = await getJson(`${base}/${m.id}/insights?${q({ metric: m.media_product_type === "REELS" ? "views,reach,saved,shares,ig_reels_avg_watch_time,ig_reels_video_view_total_time" : "views,reach,saved,shares" })}`);
+    const insights = ins.data ? Object.fromEntries(ins.data.map((d) => [d.name, d.values?.[0]?.value ?? d.total_value?.value])) : { error: ins.error };
+    const cm = m.comments_count ? ((await getJson(`${base}/${m.id}/comments?${q({ fields: "text,username,timestamp", limit: "5" })}`)).data || []) : [];
+    recent.push({ id: m.id, type: m.media_product_type, at: m.timestamp, caption: (m.caption || "").split("\n")[0].slice(0, 80), permalink: m.permalink,
+      likes: m.like_count, comments: m.comments_count, insights, commentTexts: cm.map((c) => ({ user: c.username, text: c.text.slice(0, 200), at: c.timestamp })) });
+  }
+  return { account: me.error ? { error: me.error } : { username: me.username, followers: me.followers_count, follows: me.follows_count, media: me.media_count }, recent };
+}
+
+async function stats(queue, dir) {
+  const tokens = {}, out = { at: new Date().toISOString(), youtube: {}, instagram: {} };
+  for (const [name, acct] of Object.entries(queue.accounts.youtube)) out.youtube[name] = await ytStats(acct, tokens).catch((e) => ({ error: e.message }));
+  for (const [name, acct] of Object.entries(queue.accounts.instagram)) out.instagram[name] = await igStats(acct).catch((e) => ({ error: e.message }));
+  for (const [n, y] of Object.entries(out.youtube)) console.log(y.error ? `yt ${n}: ${y.error}` :
+    `yt ${n}: 구독자 ${y.channel.subscribers} · 28일 조회 ${y.last28.views ?? "-"} · 시청 ${y.last28.estimatedMinutesWatched ?? "-"}분${y.last28.error ? ` (분석: ${y.last28.error})` : ""} · 댓글 ${y.comments.filter((c) => !c.error).length}${y.comments.find((c) => c.error) ? ` (댓글 오류: ${y.comments.find((c) => c.error).error})` : ""}`);
+  for (const [n, g] of Object.entries(out.instagram)) console.log(g.error ? `ig ${n}: ${g.error}` :
+    `ig ${n}: 팔로워 ${g.account.followers ?? g.account.error} · 최근 ${g.recent.length}개 · 좋아요 ${g.recent.reduce((a, m) => a + (m.likes || 0), 0)} · 댓글 ${g.recent.reduce((a, m) => a + (m.comments || 0), 0)}${g.recent.find((m) => m.insights.error) ? ` (인사이트: ${g.recent.find((m) => m.insights.error).insights.error})` : ""}`);
+  if (dir) {
+    mkdirSync(dir, { recursive: true });
+    const json = JSON.stringify(out, null, 1) + "\n";
+    writeFileSync(`${dir}/${kstNow().date}.json`, json);
+    writeFileSync(`${dir}/latest.json`, json);
+  }
+}
+
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
   const target = process.argv[2];
@@ -197,6 +294,7 @@ async function main() {
   const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
   try {
     if (target === "check") return await check(queue);
+    if (target === "stats") return await stats(queue, arg("--stats-dir", ""));
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);
   } finally {

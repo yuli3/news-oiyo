@@ -13,7 +13,7 @@ name: Econ shorts
 
 on:
   schedule:
-    - cron: "30 23 * * *" # 08:30 KST (맥 목소리 08:05 뒤)
+    - cron: "30 23 * * *" # 08:30 KST 예비. 정시 실행은 맥 Hermes 가 workflow_dispatch 로 건다(2026-12-21). 두 번 돌아도 같은 날 다시 올리지 않는다(--prev).
   workflow_dispatch:
     inputs:
       dry_run:

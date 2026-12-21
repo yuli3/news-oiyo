@@ -2,7 +2,7 @@
 # - 유튜브: 대기열이 바뀌거나 매일 한 번, 아직 안 올린 항목을 올리고 공개 시각(publishAt)을 건다. 늦게 돌아도 괜찮다.
 # - 인스타: 예약 API가 없다. 맥 Hermes가 매일 19:00 KST 에 `gh workflow run social-direct.yml -f target=instagram` 으로 부른다.
 #   아래 10:20 UTC cron 은 Hermes 가 못 부른 날의 늦은 대비(state 가 있어 두 번 게시하지 않음).
-# 기록: social-direct-log 브랜치 state.json. 스크립트·규칙: scripts/social-direct.mjs, social/direct-queue.json.
+# 기록: social-direct-log 브랜치 state.json, 통계는 같은 브랜치 stats/<날짜>.json·latest.json (매일 07:40 KST 대). 스크립트·규칙: scripts/social-direct.mjs, social/direct-queue.json.
 name: Social direct publish
 
 on:
@@ -12,10 +12,11 @@ on:
   schedule:
     - cron: "10 1 * * *"   # 유튜브 10:10 KST
     - cron: "20 10 * * *"  # 인스타 19:20 KST (대비용)
+    - cron: "40 22 * * *"  # 통계 07:40 KST (늦게 돌아도 괜찮음)
   workflow_dispatch:
     inputs:
       target:
-        description: "youtube | instagram | all | check(토큰 채널 확인만)"
+        description: "youtube | instagram | all | check(토큰 채널 확인만) | stats(통계만)"
         default: youtube
       dry_run:
         type: boolean
@@ -42,7 +43,7 @@ jobs:
         run: |
           T="${{ inputs.target }}"
           if [ -z "$T" ]; then
-            if [ "${{ github.event.schedule }}" = "20 10 * * *" ]; then T=instagram; else T=youtube; fi
+            case "${{ github.event.schedule }}" in "20 10 * * *") T=instagram ;; "40 22 * * *") T=stats ;; *) T=youtube ;; esac
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
       - name: Load state (social-direct-log branch)
@@ -59,12 +60,13 @@ jobs:
           YT_OIYO_REFRESH_TOKEN: ${{ secrets.YT_OIYO_REFRESH_TOKEN }}
           YT_JIPSA_REFRESH_TOKEN: ${{ secrets.YT_JIPSA_REFRESH_TOKEN }}
           YT_GIUN_REFRESH_TOKEN: ${{ secrets.YT_GIUN_REFRESH_TOKEN }}
+          YT_TECH_REFRESH_TOKEN: ${{ secrets.YT_TECH_REFRESH_TOKEN }}
           IG_OIYO_TOKEN: ${{ secrets.IG_OIYO_TOKEN }}
           IG_OIYO_ID: ${{ secrets.IG_OIYO_ID }}
           IG_GIUN_TOKEN: ${{ secrets.IG_GIUN_TOKEN }}
           IG_GIUN_ID: ${{ secrets.IG_GIUN_ID }}
           IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
-        run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json" ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json" --stats-dir "$RUNNER_TEMP/log/stats" ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save state
         if: ${{ always() && !inputs.dry_run && steps.t.outputs.target != 'check' }}
         run: |
@@ -74,7 +76,7 @@ jobs:
           git init -q -b social-direct-log .
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state.json
+          git add -A
           git commit -qm "social direct: ${{ steps.t.outputs.target }} $(date -u +%FT%TZ)" || exit 0
           git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" social-direct-log
           cat state.json

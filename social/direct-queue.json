@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -16,6 +16,10 @@
     "prefix": "YT_GIUN",
     "channelId": "UC_TQYo5AkOXnzH1Kh5HAsbg",
     "titles": "오늘의 기운 OIYO|오늘의 기운"
+   },
+   "tech": {
+    "prefix": "YT_TECH",
+    "titles": "OIYO 테크픽"
    }
   },
   "instagram": {
@@ -38,7 +42,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/cotton-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/cotton-1426.mp4",
    "dates": {
-    "instagram": "2027-01-09"
+    "instagram": "2027-01-09",
+    "youtube": "2026-12-25"
+   },
+   "youtube": {
+    "title": "1426년 한양이라면 내 월급은 면포 몇 필? #타임슬립 #Shorts",
+    "description": "1426년 한양이라면 내 월급은 면포 몇 필일까? 면포·쌀·저화·동전으로 바꾸고 세종실록 속 말값·포상금과 견줘 봐요.\n\n조선 타임슬립: https://oiyo.net/ko/cotton-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=timeslip&utm_content=cotton1426\n#타임슬립 #조선 #세종 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
    }
   },
   {
@@ -146,7 +157,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/future-2626.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/future-2626.mp4",
    "dates": {
-    "youtube": "2026-12-29",
+    "youtube": "2027-01-10",
     "instagram": "2027-01-17"
    }
   },
@@ -170,7 +181,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sillok-name-hanja.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sillok-name-hanja.mp4",
    "dates": {
-    "youtube": "2026-12-30",
+    "youtube": "2027-01-11",
     "instagram": "2027-01-21"
    }
   },
@@ -507,6 +518,184 @@
    "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남)"
   },
   {
+   "slug": "gpt-6-3-astra",
+   "title": "GPT-6.3 Astra로 이런 것까지 된다고? 7가지 #shorts",
+   "tags": "#AI #GPT-6.3Astra #OpenAI #AI활용",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/2026-12-22-gpt-6-3-astra.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "GPT-6.3 Astra로 이런 것까지 된다고? 7가지 #shorts",
+    "description": "OpenAI GPT-6.3 Astra(2026-12-11 공개)로 사람들이 실제로 해 본 것 7가지. 영상 속 화면은 OIYO가 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요.\n\n공식 발표: https://openai.com/index/introducing-gpt-6-3-astra/\n전체 20가지와 공식 창구 모음: https://news.oiyo.net/ai/launch/gpt-6-3-astra/\n\n1. 1966년에 불탄 샌프란시스코 수영장을 블렌더로 다시 지었어요\n   만든 사람: sharifshameem(X)\n   원문: https://x.com/sharifshameem/status/2131470229683548483\n2. 카메라 한 대와 공 치는 소리만으로 테니스 랠리를 3D로 되살렸어요\n   만든 사람: alexmichael(X)\n   원문: https://x.com/alexmichael/status/2131470040926912810\n3. 프롬프트 한 번으로 건물 부수는 물리 게임 「Aftershock」\n   만든 사람: mattshumer_(X)\n   원문: https://x.com/mattshumer_/status/2131474253505573013\n4. 부동산 매물 페이지 하나로 내레이션 달린 집 구경 영상을\n   만든 사람: venturetwins(X)\n   원문: https://x.com/venturetwins/status/2131605814012154240\n5. 멜로디를 따라 뮤직비디오를 편집하고, 노래 코치까지\n   만든 사람: romainhuet(X)\n   원문: https://x.com/romainhuet/status/2131499393945899177\n6. HTML 파일 하나(6.1MB)에 담은 해안 도로 레이싱 게임\n   만든 사람: Jakeronthia_(X)\n   원문: https://x.com/Jakeronthia_/status/2132081510282822104\n7. 무선 AI 카메라 회로 기판을 설계했어요\n   만든 사람: seveibar(X)\n   원문: https://x.com/seveibar/status/2131528530899140953\n\n성능·비용·시간은 발표사·게시자 주장이에요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI #GPT63Astra #AI활용",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-22"
+   }
+  },
+  {
+   "slug": "one-minute-tool-21",
+   "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월)",
+   "text": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.",
+   "tags": "#세무사무소 #세무 #AI #MCP #업무자동화",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/aikit.mp4",
+   "youtube": {
+    "title": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP는? (2026년 12월) #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-28"
+   },
+   "source": "도구팀 1분 도구 21편 (tools #357 머지)"
+  },
+  {
+   "slug": "dongji-2026",
+   "title": "2026 동지",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-dongji.mp4",
+   "dates": {
+    "youtube": "2026-12-22"
+   },
+   "time": "12:00",
+   "youtube": {
+    "title": "2026 동지는 중동지, 팥죽 쑤는 해 #동지 #shorts",
+    "description": "오늘 12월 22일은 동지예요. 올해는 음력 11월 14일이라 중동지, 팥죽을 쑤는 해예요. 애동지·중동지·노동지 구분과 풍습을 정리했어요.\n\n2026 동지: https://oiyo.net/ko/dongji-2026/?utm_source=youtube&utm_medium=shorts&utm_campaign=season_dongji&utm_content=dongji2026\n#동지 #팥죽 #중동지 #절기 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-21 Buffer 유튜브 게시 실패(채널 일일 업로드 한도) → 동지 당일 12:00로 옮김. 인스타는 12-21 Buffer로 나감"
+  },
+  {
+   "slug": "one-minute-tool-10-santa",
+   "title": "송년회 마니또",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-santa.mp4",
+   "dates": {
+    "youtube": "2026-12-22",
+    "instagram": "2026-12-22"
+   },
+   "youtube": {
+    "title": "송년회 마니또, 방장도 모르게 뽑는 법 #마니또 #shorts",
+    "description": "송년회 마니또, 방장도 모르게 뽑을 수 있어요. 이름만 적으면 사람마다 자기 결과만 보이는 링크가 나와요.\n\n마니또 뽑기(가입 없이 무료): https://tools.oiyo.net/ko/secret-santa-generator/?utm_source=youtube&utm_medium=shorts&utm_campaign=yearend2026&utm_content=one-minute-tool-10\n\n이름은 서버에 저장하지 않아요.\n#마니또 #시크릿산타 #송년회 #크리스마스 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "송년회 마니또, 방장도 모르게 뽑을 수 있다? 이름만 적으면 각자 링크로 자기 마니또만 봐요.\n\n검색: 오이요 마니또 뽑기 (가입 없이 무료)\ntools.oiyo.net/ko/secret-santa-generator/?utm_source=instagram&utm_medium=reels&utm_campaign=yearend2026&utm_content=one-minute-tool-10\n\n#마니또 #시크릿산타 #송년회 #크리스마스선물"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "sunrise-2027",
+   "title": "2027 첫 해돋이",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-sunrise-yt.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-sunrise-ig.mp4",
+   "dates": {
+    "youtube": "2026-12-23",
+    "instagram": "2026-12-23"
+   },
+   "youtube": {
+    "title": "2027년 첫 해, 가장 먼저 보는 곳은? #Shorts",
+    "description": "2027년 1월 1일(금) 첫 해는 독도 7시 26분, 육지는 간절곶 7시 31분에 떠요. 서울은 7시 47분. 해맞이 명소와 내 위치 일출 시각을 확인하세요.\n\n2027 첫 해돋이: https://oiyo.net/ko/sunrise-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=sunrise2027\n#해맞이 #새해 #일출 #2027 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "2027년 첫 해는 독도 7시 26분, 육지는 간절곶 7시 31분. 서울은 7시 47분이에요. 우리 동네 일출 시각도 바로 볼 수 있어요.\n\n검색: 오이요 2027 해돋이\noiyo.net/ko/sunrise-2027/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=sunrise2027\n\n#해맞이 #새해 #일출 #2027 #OIYO"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "mandalart-2027",
+   "title": "2027 만다라트",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-mandalart-yt.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-mandalart-ig.mp4",
+   "dates": {
+    "youtube": "2026-12-24",
+    "instagram": "2026-12-24"
+   },
+   "youtube": {
+    "title": "2027 새해 목표, 81칸 만다라트로 쪼개기 #Shorts",
+    "description": "가운데 핵심 목표 1개, 세부 목표 8개, 실천 64개. 인쇄 없이 폰에서 채우고 배경화면 이미지로 저장하세요.\n\n2027 만다라트: https://oiyo.net/ko/mandalart-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=mandalart2027\n#만다라트 #새해목표 #2027 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "새해 목표, 81칸으로 쪼개면 덜 무너져요. 핵심 1개 → 세부 8개 → 실천 64개. 폰에서 채우고 배경화면으로 저장해요.\n\n검색: 오이요 만다라트\noiyo.net/ko/mandalart-2027/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=mandalart2027\n\n#만다라트 #새해목표 #2027 #OIYO"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "one-minute-tool-8-pension",
+   "title": "연금 최적화",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-pension.mp4",
+   "dates": {
+    "youtube": "2026-12-29"
+   },
+   "youtube": {
+    "title": "연말정산 환급, 12월 31일 전에 더 늘리는 법 #IRP #shorts",
+    "description": "올해 연말정산 환급, 12월 31일 전에 연금저축·IRP로 더 늘릴 수 있어요. 한도까지 얼마 남았는지 1분이면 보여요.\n\n연금 최적화 계산기(가입 없이 무료): https://tools.oiyo.net/ko/pension-optimizer-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=ye2026_jan&utm_content=one-minute-tool-8\n\n예시 값 기준 추정이에요. 12월 31일 납입분까지 올해 공제에 들어가요.\n#연말정산 #IRP #연금저축 #세액공제 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "one-minute-tool-6-weekly-holiday",
+   "title": "주휴수당",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-weekly-holiday.mp4",
+   "dates": {
+    "youtube": "2026-12-30"
+   },
+   "youtube": {
+    "title": "알바 주휴수당, 한 달에 얼마일까? #주휴수당 #shorts",
+    "description": "알바 주 15시간 넘으면 주휴수당, 한 달에 얼마일까요? 시급만 넣으면 1분이면 나와요.\n\n주휴수당 계산기(가입 없이 무료): https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=one_minute_tool&utm_content=one-minute-tool-6\n\n2026년 최저시급 10,320원 기준 예시예요.\n#주휴수당 #알바 #최저시급 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "longform-yearend-8",
+   "title": "연말정산 2026, 8가지만 미리 보면 끝 (카드·월세·의료비·IRP·부양가족·중도퇴사·피부양자)",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/longform-yearend-2026-8.mp4",
+   "time": "12:00",
+   "dates": {
+    "youtube": "2026-12-28"
+   },
+   "youtube": {
+    "longform": true,
+    "title": "연말정산 2026, 8가지만 미리 보면 끝 (카드·월세·의료비·IRP·부양가족·중도퇴사·피부양자)",
+    "description": "연말정산에서 많이 묻는 8가지를 실제 계산기 화면 그대로, 예시 숫자로 보여 드려요. 1월에 뭘 언제 하는지부터 카드·월세·의료비·연금저축·IRP·부모님 부양가족·중도퇴사·건강보험 피부양자까지.\n\n0:00 시작\n0:04 1월에 뭘 언제 하나요\n0:27 신용카드 vs 체크카드\n0:50 월세 세액공제\n1:11 의료비 세액공제\n1:29 연금저축·IRP\n1:50 부모님 부양가족 공제\n2:09 올해 중간에 퇴사했다면\n2:34 부모님 건강보험 피부양자\n\n오이요 연말정산 한곳에(가입 없이 무료): https://tools.oiyo.net/ko/year-end-settlement-preview-2026/?utm_source=youtube&utm_medium=longform&utm_campaign=ye2026_jan&utm_content=longform-yearend-8\n\n오이요 한마디: 공제는 몰라서 못 받는 게 제일 아까워요. 1월 19일 일괄제공 동의만은 꼭 챙겨요.\n예시 값 기준 추정이고, 국세청 안내·법령을 정리한 일반 정보예요. 세무 대리·자문이 아니에요.\n#연말정산 #13월의월급 #세액공제 #직장인 #오이요",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
+  },
+  {
+   "slug": "longform-calendar-jan-feb",
+   "title": "2027년 1~2월, 달력에 미리 적어 둘 것 12가지 (빨간 날·연차·최저시급·세금 마감·설·대보름)",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/longform-calendar-2027-jan-feb.mp4",
+   "time": "12:00",
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "youtube": {
+    "longform": true,
+    "title": "2027년 1~2월, 달력에 미리 적어 둘 것 12가지 (빨간 날·연차·최저시급·세금 마감·설·대보름)",
+    "description": "2027년 1~2월에 미리 알아 두면 좋은 날짜 12가지를 한 번에. 빨간 날과 연차 꿀조합, 첫 해돋이, 최저시급 10,700원, 사장님 세금 마감(부가세 1월 25일), 대한·우수, 설 세뱃돈, 정월대보름(2월 21일), 손 없는 날까지.\n\n0:00 시작\n0:04 2027 빨간 날 한 번에\n0:21 연차 며칠로 최장 연휴\n0:39 2027년 첫 해돋이\n0:56 토정비결로 보는 정미년\n1:14 새해 목표 81칸 만다라트\n1:31 최저시급 10,700원\n1:49 사장님 1~3월 세금 마감\n2:09 대한, 왜 소한이 더 추울까\n2:26 설 세뱃돈 신권 몇 장\n2:44 우수, 비가 많이 올까\n3:01 정월대보름 부럼\n3:19 이사, 손 없는 날 주말\n\n2027 달력: https://oiyo.net/ko/calendar-2027/?utm_source=youtube&utm_medium=longform&utm_campaign=cal_2027_jan&utm_content=longform-calendar-jan-feb\n\n오이요 한마디: 새해 계획은 날짜부터 적으면 반은 끝나요.\n날짜는 관공서 공휴일 규정·한국천문연구원 자료 기준이에요.\n#2027달력 #공휴일 #연차 #설날 #정월대보름 #오이요",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
+  },
+  {
    "slug": "history-map-3d-ch1",
    "title": "삼국은 왜 한강을 두고 싸웠을까? 3D 지도로 본 185년",
    "text": "371년 백제의 평양성 공격부터 554년 관산성까지, 한강 유역의 주인이 네 번 바뀐 과정을 실제 위성 사진과 지형 위에서 봐요. 지도는 wiki에서 직접 돌려 볼 수 있어요.\n\n위성: Copernicus Sentinel-2(가공) · 지형: Copernicus DEM GLO-90 © DLR e.V., Airbus Defence and Space GmbH, provided under COPERNICUS by the EU and ESA · 사료: 『삼국사기』, 광개토왕릉비, 『일본서기』 · 세력 범위는 교과서 수준의 약도예요.",
@@ -515,8 +704,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "dates": {
-    "youtube": "2027-01-09",
-    "instagram": "2027-01-28"
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-29"
    },
    "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
   }

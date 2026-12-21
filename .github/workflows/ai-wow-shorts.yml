@@ -16,6 +16,10 @@ on:
         description: "렌더할 호(예: 2026-W48). 비우면 가장 최근 호"
         type: string
         default: ""
+      launch:
+        description: "출시 특집 slug(예: gpt-6-3-astra). 주면 week 대신 이걸 렌더하고 latest.json 은 건드리지 않는다"
+        type: string
+        default: ""
       dry_run:
         description: "브랜치 게시 없이 아티팩트만"
         type: boolean
@@ -50,7 +54,8 @@ jobs:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
           NARRATION: ${{ vars.NARRATION }}
           WEEK: ${{ inputs.week }}
-        run: node scripts/render-ai-wow-short.mjs --out "$RUNNER_TEMP/out" ${WEEK:+--week "$WEEK"}
+          LAUNCH: ${{ inputs.launch }}
+        run: node scripts/render-ai-wow-short.mjs --out "$RUNNER_TEMP/out" ${LAUNCH:+--launch "$LAUNCH"} ${WEEK:+--week "$WEEK"}
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -60,6 +65,7 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env:
           WEEK: ${{ steps.render.outputs.week }}
+          LAUNCH: ${{ inputs.launch }}
         run: |
           set -euo pipefail
           KEEP="$RUNNER_TEMP/keep"
@@ -69,9 +75,14 @@ jobs:
           fi
           cp "$RUNNER_TEMP/out/$WEEK.mp4" "$RUNNER_TEMP/out/$WEEK.json" "$KEEP/"
           cd "$KEEP"
+          # 출시 특집은 주간 게시가 읽는 latest.json 을 덮지 않는다(<slug>.json 에 videoUrl 만 더하고, 특집 영상은 지우지 않음).
+          if [ -n "$LAUNCH" ]; then
+            node -e 'const fs=require("fs");const w=process.env.WEEK;const m=JSON.parse(fs.readFileSync(w+".json","utf8"));m.videoUrl=`https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/ai-wow-shorts/${w}.mp4`;fs.writeFileSync(w+".json",JSON.stringify(m,null,2)+"\n")'
+          else
           rm -f latest.json
-          ls *.mp4 | sort -r | tail -n +9 | while read -r f; do rm -f "$f" "${f%.mp4}.json"; done
+          ls 20*.mp4 | sort -r | tail -n +9 | while read -r f; do rm -f "$f" "${f%.mp4}.json"; done
           node -e 'const fs=require("fs");const w=process.env.WEEK;const m=JSON.parse(fs.readFileSync(w+".json","utf8"));m.videoUrl=`https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/ai-wow-shorts/${w}.mp4`;fs.writeFileSync("latest.json",JSON.stringify(m,null,2)+"\n")'
+          fi
           git init -q -b ai-wow-shorts .
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

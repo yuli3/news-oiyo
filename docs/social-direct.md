@@ -26,3 +26,7 @@
 
 ## 손으로
 Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬 확인: `node scripts/social-direct.mjs youtube --dry-run --max 40 --state /tmp/s.json`.
+
+## 날짜 바꾸기
+
+이미 올린 유튜브 항목도 `dates.youtube`(또는 `time`)만 고쳐 머지하면 된다. 다음 youtube 실행이 예약 공개 시각을 새 날짜로 옮긴다(아직 공개 전인 예약만, videos.update 50 단위).
