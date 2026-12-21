@@ -294,7 +294,7 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
   @media (prefers-reduced-motion:reduce){.wire-page .dot.live{animation:none}}
   .wire-page .wire-btn,.wire-page .chip{min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
   .wire-page .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-  .wire-page .chip.small{min-height:36px;font-size:13px}
+  .wire-page .chip.small{min-height:44px;font-size:13px}
   /* 2026-11-22: 모바일에서 주제 칩이 세 줄을 차지했다. 한 줄 가로 스크롤로 바꿔 첫 헤드라인을 올린다. */
   @media(max-width:640px){.wire-page .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-14px;padding:2px 14px}.wire-page .chips::-webkit-scrollbar{display:none}.wire-page .chip{flex:none}.wire-page .lede{font-size:15px}}
   .wire-page .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
@@ -309,7 +309,7 @@ const filters: [string, string][] = [["all", "전체"], ["high", "주목"], ...O
   .wire-page .row.fresh{animation:wire-flash 3s ease-out}
   @keyframes wire-flash{from{background:var(--accent-soft)}to{background:transparent}}
   @media (prefers-reduced-motion:reduce){.wire-page .row.fresh{animation:none;background:var(--accent-soft)}}
-  .wire-page .flag{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;background:var(--accent);color:var(--card);font-size:12px;vertical-align:2px}
+  .wire-page .flag{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;background:var(--accent);color:var(--card);font-size:13px;vertical-align:2px}
   .wire-page .en{display:block;margin-top:2px;color:var(--muted);font-size:13px;line-height:1.45}
   .wire-page .flag.flash{background:var(--ink)}
   .wire-page .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;color:var(--muted);font-size:13px}

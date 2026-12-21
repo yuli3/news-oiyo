@@ -67,13 +67,13 @@ const updated=kst?`${kst.getUTCMonth()+1}월 ${kst.getUTCDate()}일 ${String(kst
     .desk-tabs button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:84px;padding:14px 18px;border:1.5px solid var(--border);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
     .desk-tabs strong{font-size:22px;line-height:1.2;font-family:'Gowun Batang',Georgia,serif}.desk-tabs span{font-size:14px;color:var(--muted);line-height:1.45}
     .desk-tabs button:hover{border-color:var(--accent)}.desk-tabs button[aria-selected=true]{border-color:var(--accent);background:var(--accent);color:#fff}.desk-tabs button[aria-selected=true] span{color:oklch(.93 .02 255)}
-    .desk-count{font-style:normal;font-size:12.5px;font-weight:800;color:var(--accent)}.desk-tabs button[aria-selected=true] .desk-count{color:#fff}
+    .desk-count{font-style:normal;font-size:13px;font-weight:800;color:var(--accent)}.desk-tabs button[aria-selected=true] .desk-count{color:#fff}
     .desk-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     .desk{min-width:0}.desk[hidden]{display:none}
     /* 저장된 선택이 금융이면 스크립트 실행 전에도 금융부터 보이게 한다(깜빡임 방지). */
     :global(html[data-desk=finance]) #desk-ai{display:none}:global(html[data-desk=finance]) #desk-finance{display:block}
-    .desk-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.desk h2{margin:0 0 8px}.desk h2 a{color:var(--ink);text-decoration:none}.desk-all{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}.desk-intro{font-size:14px;color:var(--muted);margin:0 0 16px}.live-link{margin:0 0 16px}
+    .desk-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.desk h2{margin:0 0 8px}.desk h2 a{color:var(--ink);text-decoration:none}.desk-all{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}.desk-intro{font-size:14px;color:var(--muted);margin:0 0 16px}.live-link{margin:0 0 16px}
     .more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700;text-underline-offset:3px}.archive-link{margin-top:32px;color:var(--muted);font-size:14px}
-    @media(max-width:720px){.page-intro{padding:10px 0 0}.page-intro h1{font-size:27px;line-height:1.3}.page-intro .lede{font-size:15px}.desk-tabs{margin:18px 0 22px;gap:8px}.desk-tabs button{min-height:72px;padding:12px 14px}.desk-tabs strong{font-size:19px}.desk-tabs span{font-size:12.5px}}
+    @media(max-width:720px){.page-intro{padding:10px 0 0}.page-intro h1{font-size:27px;line-height:1.3}.page-intro .lede{font-size:15px}.desk-tabs{margin:18px 0 22px;gap:8px}.desk-tabs button{min-height:72px;padding:12px 14px}.desk-tabs strong{font-size:19px}.desk-tabs span{font-size:13px}}
   </style>
 </BaseLayout>

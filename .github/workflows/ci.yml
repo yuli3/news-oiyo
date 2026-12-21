@@ -46,6 +46,10 @@ jobs:
       - name: shadcn lint (blocking on new violations)
         run: npm run lint:shadcn
 
+      # OIYO 결 (2026-12-21): 글자 최소 13px. company-brain design/oiyo-gyeol-design-system.md
+      - name: OIYO 결 audit
+        run: npm run audit:gyeol
+
       - name: Type Check
         run: npm run type-check
       - name: Remote showcase sync contract

@@ -2,60 +2,102 @@
 /**
  * Hand-placed AdSense units for OIYO News, alongside Auto ads (세운 결정 2026-10-17: 하이브리드 전환).
  *
- * Places a clean, responsive display unit after the news content / analysis article before the footer.
- *
- * Ensures:
- * 1) Height reservation (min-h-72) to prevent Cumulative Layout Shift (CLS).
- * 2) IntersectionObserver lazy loading (loads only within 300px of viewport to protect viewability).
- * 3) MutationObserver auto-hiding when AdSense returns 'unfilled'.
- * 4) Localized '광고' disclaimer.
+ * 2026-12-21 OIYO 결 전면 적용 (세운 카드 "전면 적용"). 규격: company-brain
+ * projects/oiyo-ecosystem/design/oiyo-gyeol-design-system.md 5·6절.
+ * - A1: 본문을 다 읽은 바로 아래, 화면마다 1곳 (이 컴포넌트가 놓인 자리). 예약 높이 휴대폰 280px / 데스크톱 250px.
+ * - A2: 목록 첫 묶음(5줄) 다음, 긴 목록은 20줄마다 ([data-news-ad-anchor="a2"], AdAnchor.astro). 예약 160/140px.
+ * - A3: 긴 글(소제목 h2 3개 이상, 2,500자 이상)의 두 번째 h2 앞 1곳. 예약 280/250px.
+ * - A4: 자동 광고의 하단 앵커(코드 없음, BaseLayout data-overlays="bottom").
+ * 카드 상자 대신 배경 띠 + 점선(카드 안에 카드 금지). 운영 도메인(또는 oiyo:ads-preview=1)에서만 채우고,
+ * 'unfilled'면 숨긴다. A2·A3는 news 전용 인피드·콘텐츠 내 단위가 없어 지금은 같은 디스플레이 단위를 쓴다.
  */
 interface Props {
   slot?: string;
   noindex?: boolean;
 }
 
-// Off switch: false removes the unit from every page. oiyo-news-article-end has been news's own unit
-// since 2026-10-26; before that it borrowed blog's article-end slot, which mixed the per-site numbers.
+// Off switch: false removes every unit. oiyo-news-article-end (7704648399) has been news's own unit since 2026-10-26.
 const ENABLED = true;
 const { slot = "7704648399", noindex = false } = Astro.props as Props;
 const client = "ca-pub-9541920090543312";
+const payload = JSON.stringify({ client, slot });
 ---
 
 {ENABLED && !noindex && (
-  <aside class="not-prose my-8 min-h-72 rounded-2xl border border-border bg-card p-3 shadow-xs max-w-225 mx-auto" data-manual-ad="news-bottom" aria-label="광고">
-    <p class="mb-1 text-center text-xs text-muted-foreground">광고</p>
-    <ins
-      class="adsbygoogle block"
-      data-ad-client={client}
-      data-ad-slot={slot}
-      data-ad-format="auto"
-      data-full-width-responsive="true"
-    />
+  <aside class="news-ad news-ad-display" data-manual-ad="news-bottom" aria-label="광고">
+    <p class="news-ad-label">광고</p>
+    <ins class="adsbygoogle" style="display:block" data-ad-client={client} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true" />
   </aside>
   <script is:inline set:html={`(function(){
-  var host=location.hostname;
+  var cfg=${payload};
   var preview=false;try{preview=localStorage.getItem("oiyo:ads-preview")==="1"}catch(e){}
-  if(!/(^|\\.)oiyo\\.net$/.test(host)&&!preview)return;
-  var wrap=document.querySelector('[data-manual-ad="news-bottom"]');
-  if(!wrap)return;
-  var ins=wrap.querySelector('ins.adsbygoogle');
-  if(!ins)return;
-  if("MutationObserver" in window){
-    new MutationObserver(function(){
-      if(ins.getAttribute("data-ad-status")==="unfilled")wrap.hidden=true;
-    }).observe(ins,{attributes:true,attributeFilter:["data-ad-status"]});
+  if(!/(^|\\.)oiyo\\.net$/.test(location.hostname)&&!preview)return;
+  document.documentElement.setAttribute("data-news-ads","1");
+  var main=document.getElementById("main-content")||document.querySelector("main");
+  var a1=document.querySelector('[data-manual-ad="news-bottom"]');
+  var units=[];
+  function watch(wrap){
+    var ins=wrap.querySelector("ins.adsbygoogle");
+    if(ins&&"MutationObserver" in window){
+      new MutationObserver(function(){if(ins.getAttribute("data-ad-status")==="unfilled")wrap.hidden=true;})
+        .observe(ins,{attributes:true,attributeFilter:["data-ad-status"]});
+    }
+    units.push(wrap);
   }
-  function fill(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}wrap.setAttribute("data-manual-ad-requested","1")}
-  if(!("IntersectionObserver" in window)){fill();return}
-  var io=new IntersectionObserver(function(entries){
+  function build(kind,name){
+    var wrap=document.createElement("aside");
+    wrap.className="news-ad news-ad-"+kind;
+    wrap.setAttribute("data-manual-ad",name);
+    wrap.setAttribute("aria-label","광고");
+    var label=document.createElement("p");label.className="news-ad-label";label.textContent="광고";
+    var ins=document.createElement("ins");
+    ins.className="adsbygoogle";ins.style.display="block";
+    ins.setAttribute("data-ad-client",cfg.client);
+    ins.setAttribute("data-ad-slot",cfg.slot);
+    ins.setAttribute("data-ad-format","auto");
+    ins.setAttribute("data-full-width-responsive","true");
+    wrap.appendChild(label);wrap.appendChild(ins);
+    return wrap;
+  }
+  // 상세 틀: 본문 → A1 → 다음 고리. 다음 고리가 있으면 A1을 그 앞으로 옮긴다.
+  var next=document.querySelector("[data-next-links]");
+  if(a1&&next&&next.parentNode)next.parentNode.insertBefore(a1,next);
+  if(a1)watch(a1);
+  if(main){
+    // A2: list anchors placed at build time.
+    var anchors=main.querySelectorAll('[data-news-ad-anchor="a2"]');
+    for(var i=0;i<anchors.length;i++){var u=build("infeed","news-list-a2");anchors[i].appendChild(u);watch(u);}
+    // A3: long reading only, before the 2nd h2 (same rule as oiyo.net #184).
+    if(!anchors.length){
+      var art=main.querySelector("[data-news-prose]")||main.querySelector("article");
+      if(art){
+        var hs=art.querySelectorAll("h2");
+        if(hs.length>=3&&(art.textContent||"").length>=2500){
+          var u3=build("display","news-article-a3");hs[1].parentNode.insertBefore(u3,hs[1]);watch(u3);
+        }
+      }
+    }
+  }
+  function fill(el){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}el.setAttribute("data-manual-ad-requested","1")}
+  var io=("IntersectionObserver" in window)?new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if(!e.isIntersecting)return;
-      if(wrap.getAttribute("data-manual-ad-requested"))return;
-      fill();
-      io.unobserve(wrap);
+      var el=e.target;if(el.getAttribute("data-manual-ad-requested"))return;
+      fill(el);io.unobserve(el);
     });
-  },{rootMargin:"300px 0px"});
-  io.observe(wrap);
+  },{rootMargin:"300px 0px"}):null;
+  units.forEach(function(u){if(io)io.observe(u);else fill(u);});
 })()`} />
 )}
+
+<style is:global>
+  /* 광고 자리는 운영 도메인에서만 보인다(로컬·미리보기 기본은 숨김 → 빈 띠가 남지 않음). */
+  .news-ad{display:none;margin:32px auto;max-width:900px;padding:10px 8px 12px;background:var(--ad-slot,var(--accent-soft));border-top:1px dashed var(--ad-slot-line,var(--border));border-bottom:1px dashed var(--ad-slot-line,var(--border))}
+  html[data-news-ads] .news-ad{display:block}
+  .news-ad[hidden]{display:none!important}
+  .news-ad-label{margin:0 0 6px;text-align:center;font-size:13px;color:var(--muted)}
+  .news-ad-display>ins.adsbygoogle{min-height:280px}
+  .news-ad-infeed{margin:16px 0}
+  .news-ad-infeed>ins.adsbygoogle{min-height:160px}
+  @media (min-width:768px){.news-ad-display>ins.adsbygoogle{min-height:250px}.news-ad-infeed>ins.adsbygoogle{min-height:140px}}
+</style>
