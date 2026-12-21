@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -42,7 +42,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/cotton-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/cotton-1426.mp4",
    "dates": {
-    "instagram": "2027-01-09"
+    "instagram": "2027-01-09",
+    "youtube": "2026-12-25"
+   },
+   "youtube": {
+    "title": "1426년 한양이라면 내 월급은 면포 몇 필? #타임슬립 #Shorts",
+    "description": "1426년 한양이라면 내 월급은 면포 몇 필일까? 면포·쌀·저화·동전으로 바꾸고 세종실록 속 말값·포상금과 견줘 봐요.\n\n조선 타임슬립: https://oiyo.net/ko/cotton-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=timeslip&utm_content=cotton1426\n#타임슬립 #조선 #세종 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
    }
   },
   {
@@ -548,6 +555,95 @@
     "instagram": "2027-01-28"
    },
    "source": "도구팀 1분 도구 21편 (tools #357 머지)"
+  },
+  {
+   "slug": "one-minute-tool-10-santa",
+   "title": "송년회 마니또",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-santa.mp4",
+   "dates": {
+    "youtube": "2026-12-22",
+    "instagram": "2026-12-22"
+   },
+   "youtube": {
+    "title": "송년회 마니또, 방장도 모르게 뽑는 법 #마니또 #shorts",
+    "description": "송년회 마니또, 방장도 모르게 뽑을 수 있어요. 이름만 적으면 사람마다 자기 결과만 보이는 링크가 나와요.\n\n마니또 뽑기(가입 없이 무료): https://tools.oiyo.net/ko/secret-santa-generator/?utm_source=youtube&utm_medium=shorts&utm_campaign=yearend2026&utm_content=one-minute-tool-10\n\n이름은 서버에 저장하지 않아요.\n#마니또 #시크릿산타 #송년회 #크리스마스 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "송년회 마니또, 방장도 모르게 뽑을 수 있다? 이름만 적으면 각자 링크로 자기 마니또만 봐요.\n\n검색: 오이요 마니또 뽑기 (가입 없이 무료)\ntools.oiyo.net/ko/secret-santa-generator/?utm_source=instagram&utm_medium=reels&utm_campaign=yearend2026&utm_content=one-minute-tool-10\n\n#마니또 #시크릿산타 #송년회 #크리스마스선물"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "sunrise-2027",
+   "title": "2027 첫 해돋이",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-sunrise-yt.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-sunrise-ig.mp4",
+   "dates": {
+    "youtube": "2026-12-23",
+    "instagram": "2026-12-23"
+   },
+   "youtube": {
+    "title": "2027년 첫 해, 가장 먼저 보는 곳은? #Shorts",
+    "description": "2027년 1월 1일(금) 첫 해는 독도 7시 26분, 육지는 간절곶 7시 31분에 떠요. 서울은 7시 47분. 해맞이 명소와 내 위치 일출 시각을 확인하세요.\n\n2027 첫 해돋이: https://oiyo.net/ko/sunrise-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=sunrise2027\n#해맞이 #새해 #일출 #2027 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "2027년 첫 해는 독도 7시 26분, 육지는 간절곶 7시 31분. 서울은 7시 47분이에요. 우리 동네 일출 시각도 바로 볼 수 있어요.\n\n검색: 오이요 2027 해돋이\noiyo.net/ko/sunrise-2027/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=sunrise2027\n\n#해맞이 #새해 #일출 #2027 #OIYO"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "mandalart-2027",
+   "title": "2027 만다라트",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-mandalart-yt.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-mandalart-ig.mp4",
+   "dates": {
+    "youtube": "2026-12-24",
+    "instagram": "2026-12-24"
+   },
+   "youtube": {
+    "title": "2027 새해 목표, 81칸 만다라트로 쪼개기 #Shorts",
+    "description": "가운데 핵심 목표 1개, 세부 목표 8개, 실천 64개. 인쇄 없이 폰에서 채우고 배경화면 이미지로 저장하세요.\n\n2027 만다라트: https://oiyo.net/ko/mandalart-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=mandalart2027\n#만다라트 #새해목표 #2027 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "새해 목표, 81칸으로 쪼개면 덜 무너져요. 핵심 1개 → 세부 8개 → 실천 64개. 폰에서 채우고 배경화면으로 저장해요.\n\n검색: 오이요 만다라트\noiyo.net/ko/mandalart-2027/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=mandalart2027\n\n#만다라트 #새해목표 #2027 #OIYO"
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "one-minute-tool-8-pension",
+   "title": "연금 최적화",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-pension.mp4",
+   "dates": {
+    "youtube": "2026-12-29"
+   },
+   "youtube": {
+    "title": "연말정산 환급, 12월 31일 전에 더 늘리는 법 #IRP #shorts",
+    "description": "올해 연말정산 환급, 12월 31일 전에 연금저축·IRP로 더 늘릴 수 있어요. 한도까지 얼마 남았는지 1분이면 보여요.\n\n연금 최적화 계산기(가입 없이 무료): https://tools.oiyo.net/ko/pension-optimizer-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=ye2026_jan&utm_content=one-minute-tool-8\n\n예시 값 기준 추정이에요. 12월 31일 납입분까지 올해 공제에 들어가요.\n#연말정산 #IRP #연금저축 #세액공제 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
+  },
+  {
+   "slug": "one-minute-tool-6-weekly-holiday",
+   "title": "주휴수당",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/buffer-weekly-holiday.mp4",
+   "dates": {
+    "youtube": "2026-12-30"
+   },
+   "youtube": {
+    "title": "알바 주휴수당, 한 달에 얼마일까? #주휴수당 #shorts",
+    "description": "알바 주 15시간 넘으면 주휴수당, 한 달에 얼마일까요? 시급만 넣으면 1분이면 나와요.\n\n주휴수당 계산기(가입 없이 무료): https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=one_minute_tool&utm_content=one-minute-tool-6\n\n2026년 최저시급 10,320원 기준 예시예요.\n#주휴수당 #알바 #최저시급 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "source": "12-21 Buffer에서 옮김 (CHOSEUN: 유튜브·인스타는 우리 스크립트)"
   }
  ]
 }
