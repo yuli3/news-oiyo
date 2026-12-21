@@ -249,7 +249,7 @@ async function ytStats(acct, tokens) {
 async function igStats(acct) {
   const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
   if (!tok || !id) return { error: "토큰 없음" };
-  const base = igBase(tok), q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const base = env.IG_GRAPH_BASE || "https://graph.facebook.com/v23.0", q = (o) => new URLSearchParams({ ...o, access_token: tok });
   const me = await getJson(`${base}/${id}?${q({ fields: "username,followers_count,follows_count,media_count" })}`);
   const media = (await getJson(`${base}/${id}/media?${q({ fields: "id,caption,media_product_type,timestamp,like_count,comments_count,permalink", limit: "15" })}`)).data || [];
   const recent = [];
