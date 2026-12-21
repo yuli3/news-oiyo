@@ -6,6 +6,7 @@ sourceUrl: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-con
 summary: "메타가 AI Muse와 나눈 대화에서 뽑은 관심사를 인스타그램·페이스북에 넘겨 광고·쇼핑 추천에 쓰는 'Interests' 기능을 내놨어요. 기존 사용자는 기본 꺼짐, 새 사용자는 기본 켜짐이에요. 브루스 슈나이어는 통제 장치가 찾기 어렵고 기본값도 바뀔 거라고 봐요."
 translationStatus: full
 translatedBy: "Hermes 초안 + Claude 검수"
+sourceShort: true
 translatedAt: 2026-12-22
 ---
 
