@@ -76,6 +76,17 @@ export function pendingYoutube(queue, state) {
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
 
+// 이미 올렸는데 큐의 날짜가 바뀐 항목: 새 공개 시각이 아직 미래이고, 예전 예약도 아직 공개 전일 때만 옮긴다.
+export function movedYoutube(queue, state, now = new Date()) {
+  const soon = now.getTime() + 15 * 60e3;
+  return queue.items.filter((i) => {
+    const s = i.dates?.youtube && state.youtube?.[key(i, "youtube")];
+    if (!s?.publishAt) return false;
+    const want = youtubeResource(i, now).status.publishAt;
+    return want && want !== s.publishAt && new Date(s.publishAt).getTime() > soon;
+  });
+}
+
 // 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
 export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
@@ -97,27 +108,47 @@ async function ytToken(prefix) {
   return j.access_token;
 }
 
+// 채널마다 한 번 토큰을 받고, 토큰이 기대한 채널인지 확인한다(다르면 멈춤).
+async function channelToken(acct, tokens) {
+  if (!(acct.prefix in tokens)) {
+    tokens[acct.prefix] = await ytToken(acct.prefix);
+    if (!tokens[acct.prefix]) console.log(`${acct.prefix}_REFRESH_TOKEN 이 없어 이 채널은 건너뜁니다.`);
+    else {
+      const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${tokens[acct.prefix]}` } })).json()).items?.[0];
+      const norm = (t) => String(t || "").replace(/\s+/g, "");
+      const ok = ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").map(norm).includes(norm(ch.snippet.title)));
+      if (!ok) throw new Error(`${acct.prefix} 토큰 채널(${ch?.snippet?.title} ${ch?.id})이 기대(${acct.channelId || acct.titles})와 달라 멈춥니다.`);
+      console.log(`채널 확인: ${ch.snippet.title} (${ch.id})`);
+    }
+  }
+  return tokens[acct.prefix];
+}
+
 async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
   const tokens = {};
   let done = 0;
+  for (const item of movedYoutube(queue, state)) {
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const s = state.youtube[key(item, "youtube")];
+    const { status } = youtubeResource(item);
+    if (dry) { console.log(`[dry] 날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`); continue; }
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ id: s.id, status }) });
+    if (!r.ok) throw new Error(`날짜 옮기기 실패 ${item.slug} ${r.status} ${(await r.text()).slice(0, 300)}`);
+    console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
+    s.publishAt = status.publishAt;
+  }
   for (const item of pendingYoutube(queue, state)) {
     if (done >= max) break;
     const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
     if (!acct) { console.log(`건너뜀 ${item.slug}: 모르는 유튜브 채널 ${item.ytChannel}`); continue; }
     const res = youtubeResource(item);
     if (dry) { console.log(`[dry] ${key(item, "youtube")} ${res.status.privacyStatus} ${res.status.publishAt || "now"} ${res.snippet.title}`); done++; continue; }
-    if (!(acct.prefix in tokens)) {
-      tokens[acct.prefix] = await ytToken(acct.prefix);
-      if (!tokens[acct.prefix]) console.log(`${acct.prefix}_REFRESH_TOKEN 이 없어 ${item.ytChannel || "oiyo"} 채널은 건너뜁니다.`);
-      else {
-        const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${tokens[acct.prefix]}` } })).json()).items?.[0];
-        const norm = (t) => String(t || "").replace(/\s+/g, "");
-        const ok = ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").map(norm).includes(norm(ch.snippet.title)));
-        if (!ok) throw new Error(`${acct.prefix} 토큰 채널(${ch?.snippet?.title} ${ch?.id})이 기대(${acct.channelId || acct.titles})와 달라 멈춥니다.`);
-        console.log(`채널 확인: ${ch.snippet.title} (${ch.id})`);
-      }
-    }
+    await channelToken(acct, tokens);
     const access = tokens[acct.prefix];
     if (!access) continue;
     const vid = await fetch(item.video);
