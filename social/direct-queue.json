@@ -698,6 +698,20 @@
    "source": "12-16 롱폼(company-brain projects/social/longform/posts.json), 12-21 Buffer 대신 직접 배포"
   },
   {
+   "slug": "history-map-3d-ch1",
+   "title": "삼국은 왜 한강을 두고 싸웠을까? 3D 지도로 본 185년",
+   "text": "371년 백제의 평양성 공격부터 554년 관산성까지, 한강 유역의 주인이 네 번 바뀐 과정을 실제 위성 사진과 지형 위에서 봐요. 지도는 wiki에서 직접 돌려 볼 수 있어요.\n\n위성: Copernicus Sentinel-2(가공) · 지형: Copernicus DEM GLO-90 © DLR e.V., Airbus Defence and Space GmbH, provided under COPERNICUS by the EU and ESA · 사료: 『삼국사기』, 광개토왕릉비, 『일본서기』 · 세력 범위는 교과서 수준의 약도예요.",
+   "tags": "#한국사 #삼국시대 #한강 #3D지도 #고구려 #백제 #신라",
+   "url": "https://wiki.oiyo.net/ko/history-map-3d-ch1/",
+   "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-29"
+   },
+   "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
+  },
+  {
    "slug": "donghwa-last-letter-2026",
    "title": "올해의 마지막 편지",
    "text": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 직접 만들었어요.",
