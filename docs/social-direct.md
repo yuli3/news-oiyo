@@ -30,3 +30,9 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 ## 날짜 바꾸기
 
 이미 올린 유튜브 항목도 `dates.youtube`(또는 `time`)만 고쳐 머지하면 된다. 다음 youtube 실행이 예약 공개 시각을 새 날짜로 옮긴다(아직 공개 전인 예약만, videos.update 50 단위).
+
+## 큐에서 빼거나 채널을 옮길 때
+이미 예약 업로드된 항목을 큐에서 지우거나 `ytChannel` 을 바꾸면, 다음 실행이 예전 영상을 **비공개로 내린다**(삭제하지 않음, state 에 `withdrawnAt`). 공개가 이미 지난 영상은 건드리지 않는다.
+
+## 하루 업로드 한도
+`uploadLimitExceeded` 가 나면 그 채널만 이번 실행에서 멈추고 다른 채널은 계속 올린다. 작업은 실패로 끝나지 않고, 다음 실행(10:10 KST 등)이 이어 올린다.

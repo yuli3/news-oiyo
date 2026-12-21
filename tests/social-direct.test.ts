@@ -55,3 +55,16 @@ test("movedYoutube: 날짜가 바뀐 미래 예약만 옮긴다", async () => {
   } };
   assert.deepEqual(movedYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["a"]);
 });
+
+test("유튜브: 큐에서 빠지거나 채널을 옮긴 예약은 비공개로 내릴 대상, 지난 것·이미 내린 것은 제외", async () => {
+  const { orphanedYoutube } = await load();
+  const queue = { items: [{ ...item, slug: "t", ytChannel: "giun" }, item] };
+  const state = { youtube: {
+    "t@oiyo": { id: "A", publishAt: "2027-01-01T10:00:00.000Z" },
+    "x@oiyo": { id: "B", publishAt: "2027-01-05T10:00:00.000Z" },
+    "old@oiyo": { id: "C", publishAt: "2026-12-01T10:00:00.000Z" },
+    "gone@oiyo": { id: "D", publishAt: "2027-01-02T10:00:00.000Z", withdrawnAt: "2026-12-21T00:00:00Z" },
+  } };
+  const out = orphanedYoutube(queue, state, new Date("2026-12-21T00:00:00Z"));
+  assert.deepEqual(out.map((o: { key: string; channel: string }) => [o.key, o.channel]), [["t@oiyo", "oiyo"]]);
+});

@@ -87,6 +87,15 @@ export function movedYoutube(queue, state, now = new Date()) {
   });
 }
 
+// 이미 예약했는데 큐에서 빠졌거나 다른 채널로 옮겨 간 항목: 아직 공개 전이면 비공개로 내린다(지우지 않음).
+export function orphanedYoutube(queue, state, now = new Date()) {
+  const keys = new Set(queue.items.filter((i) => i.dates?.youtube).map((i) => key(i, "youtube")));
+  const soon = now.getTime() + 15 * 60e3;
+  return Object.entries(state.youtube || {})
+    .filter(([k, s]) => !keys.has(k) && s.publishAt && !s.withdrawnAt && new Date(s.publishAt).getTime() > soon)
+    .map(([k, s]) => ({ key: k, channel: k.split("@")[1] || "oiyo", s }));
+}
+
 // 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
 export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
@@ -143,10 +152,26 @@ async function youtube(queue, state, { dry, max }) {
     console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
     s.publishAt = status.publishAt;
   }
+  for (const o of orphanedYoutube(queue, state)) {
+    if (dry) { console.log(`[dry] 비공개로 내림 ${o.key} (${o.s.publishAt} 예약, 큐에 없음)`); continue; }
+    const acct = queue.accounts.youtube[o.channel];
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ id: o.s.id, status: { privacyStatus: "private", selfDeclaredMadeForKids: false } }) });
+    if (!r.ok) { console.log(`비공개로 내리기 실패(건너뜀) ${o.key} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`비공개로 내림 ${o.key} ${o.s.url} (큐에 없어 ${o.s.publishAt} 공개 취소)`);
+    o.s.withdrawnAt = new Date().toISOString();
+    o.s.publishAt = null;
+    o.s.privacy = "private";
+  }
+  const limited = new Set(); // 하루 업로드 한도에 걸린 채널: 이번 실행에서는 그 채널만 멈추고 다른 채널은 계속한다.
   for (const item of pendingYoutube(queue, state)) {
     if (done >= max) break;
     const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
     if (!acct) { console.log(`건너뜀 ${item.slug}: 모르는 유튜브 채널 ${item.ytChannel}`); continue; }
+    if (limited.has(acct.prefix)) continue;
     const res = youtubeResource(item);
     if (dry) { console.log(`[dry] ${key(item, "youtube")} ${res.status.privacyStatus} ${res.status.publishAt || "now"} ${res.snippet.title}`); done++; continue; }
     await channelToken(acct, tokens);
@@ -160,7 +185,15 @@ async function youtube(queue, state, { dry, max }) {
       headers: { ...auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(body.length) },
       body: JSON.stringify(res) });
     const location = init.headers.get("location");
-    if (!init.ok || !location) throw new Error(`업로드 시작 실패 ${init.status} ${(await init.text()).slice(0, 300)}`);
+    if (!init.ok || !location) {
+      const text = await init.text();
+      if (/uploadLimitExceeded/.test(text)) {
+        console.log(`하루 업로드 한도: ${acct.prefix} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터).`);
+        limited.add(acct.prefix);
+        continue;
+      }
+      throw new Error(`업로드 시작 실패 ${init.status} ${text.slice(0, 300)}`);
+    }
     const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(body.length) }, body });
     const v = await put.json();
     if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
