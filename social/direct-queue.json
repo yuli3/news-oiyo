@@ -5,7 +5,8 @@
    "oiyo": {
     "prefix": "YT_OIYO",
     "titles": "OIYO|오이요",
-    "channelId": "UCPce2JW_e3dJlsPinikQB8Q"
+    "channelId": "UCPce2JW_e3dJlsPinikQB8Q",
+    "dailyMax": 20
    },
    "jipsa": {
     "prefix": "YT_JIPSA",

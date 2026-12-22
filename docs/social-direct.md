@@ -39,3 +39,4 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 - 12-21 실측: 미인증 OIYO 채널이 24시간 안에 10개를 올린 뒤 11번째에서 `uploadLimitExceeded`(같은 날 Buffer 업로드도 같은 한도로 실패). 한도는 채널 단위라 스튜디오 수작업 업로드도 같이 센다.
 - 그래서 스크립트는 채널마다 최근 24시간 8개(`YT_DAILY_MAX`, 계정별 `dailyMax` 로 바꿈)까지만 올리고 나머지는 다음 실행으로 넘긴다. 남은 2개는 스튜디오 수작업용 여유.
 - 막힌 항목의 공개가 30시간 안이면 로그에 「스튜디오 수작업 업로드 검토」가 찍힌다 → 배포 담당이 스튜디오에서 올리고 예약한다.
+- 12-22: OIYO 채널 전화 인증 완료(support@ 계정) → `accounts.youtube.oiyo.dailyMax` 20. 다른 채널은 기본 8.
