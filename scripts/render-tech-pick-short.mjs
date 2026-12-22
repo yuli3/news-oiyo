@@ -253,6 +253,7 @@ async function main() {
   writeFileSync(join(outDir, `${ep.id}.json`), JSON.stringify({ ...meta, length: tl.length, video: `${ep.id}.mp4`, narration: voice ? { engine: voice.engine, voice: voice.voice, key: voice.key } : null, lines: lines.map((l) => l.shown) }, null, 2) + "\n");
   console.log(mp4);
   setOut("id", ep.id);
+  setOut("narrated", voice ? "true" : "false");
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
