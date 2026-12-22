@@ -713,6 +713,20 @@
    "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
   },
   {
+   "slug": "neighborhood-3d-ch1",
+   "title": "구두 공장 골목이 카페 골목이 되기까지, 성수동을 공공 지도로 세워 봤어요",
+   "text": "서울숲 자리의 수원지와 경마장, 1964년 준공업지역의 구두 공장, 2호선 고가역과 유리 빌딩, 지금의 카페 533곳까지. 실제 건물 바닥 5,815동을 공개 지도 자료로 3D로 세웠어요. wiki에서 직접 돌려 볼 수 있어요.\n\n건물·길·장소 © OpenStreetMap 기여자, Overture Maps Foundation (ODbL·CDLA) · 높이 자료가 없는 건물은 추정했고 벽·창은 그려 넣었어요.",
+   "tags": "#성수동 #서울숲 #3D지도 #우리동네 #서울",
+   "url": "https://wiki.oiyo.net/ko/neighborhood-3d-ch1/",
+   "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
+   "dates": {
+    "youtube": "2027-01-15",
+    "instagram": "2027-02-04"
+   },
+   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)"
+  },
+  {
    "slug": "donghwa-last-letter-2026",
    "title": "올해의 마지막 편지",
    "text": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 직접 만들었어요.",
