@@ -170,7 +170,7 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-05-night.mp4",
    "dates": {
-    "instagram": "2026-12-30"
+    "instagram": "2027-02-02"
    },
    "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
   },
@@ -713,6 +713,20 @@
    "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
   },
   {
+   "slug": "neighborhood-3d-ch1",
+   "title": "구두 공장 골목이 카페 골목이 되기까지, 성수동을 공공 지도로 세워 봤어요",
+   "text": "서울숲 자리의 수원지와 경마장, 1964년 준공업지역의 구두 공장, 2호선 고가역과 유리 빌딩, 지금의 카페 533곳까지. 실제 건물 바닥 5,815동을 공개 지도 자료로 3D로 세웠어요. wiki에서 직접 돌려 볼 수 있어요.\n\n건물·길·장소 © OpenStreetMap 기여자, Overture Maps Foundation (ODbL·CDLA) · 높이 자료가 없는 건물은 추정했고 벽·창은 그려 넣었어요.",
+   "tags": "#성수동 #서울숲 #3D지도 #우리동네 #서울",
+   "url": "https://wiki.oiyo.net/ko/neighborhood-3d-ch1/",
+   "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
+   "dates": {
+    "youtube": "2027-01-30",
+    "instagram": "2027-02-07"
+   },
+   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)"
+  },
+  {
    "slug": "donghwa-last-letter-2026",
    "title": "올해의 마지막 편지",
    "text": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 직접 만들었어요.",
@@ -763,17 +777,62 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tax-office-free-mcp.mp4",
    "youtube": {
     "title": "가산세, 아직 계산기로 두드리세요? 무료 계산 MCP #shorts",
-    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 304,620원 (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\n둘 다 OIYO 계산 MCP의 실제 결과예요(2026-12-22 실행, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #shorts",
     "categoryId": "27"
    },
    "instagram": {
-    "caption": "가산세, 아직 계산기로 두드리세요? 근거 조문까지 붙여 주는 무료 계산 MCP\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 304,620원 (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\n둘 다 OIYO 계산 MCP의 실제 결과예요(2026-12-22 실행, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #OIYO"
+    "caption": "가산세, 아직 계산기로 두드리세요? 근거 조문까지 붙여 주는 무료 계산 MCP\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #OIYO"
    },
    "dates": {
     "youtube": "2027-01-20",
     "instagram": "2027-01-31"
    },
    "source": "마케팅팀 · 전문직 사무소용 쇼츠 2편 (2026-12-22, 링크 분석 제안 세운 승인)"
+  },
+  {
+   "slug": "office-ai-workflow",
+   "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 (도구 4개 실제 실행)",
+   "text": "MarkItDown·OIYO 계산 MCP·법제처 OPEN LAW MCP·문서 스킬로 가상 거래처 가산세 검토서를 만들고, AI의 첫 답을 원문 조문으로 바로잡은 과정.",
+   "tags": "#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처",
+   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-ai-workflow.mp4",
+   "youtube": {
+    "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 #shorts",
+    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n따라 하기 글(흐름도·예시 파일): 위 링크\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "거래처 엑셀에서 검토서까지, AI로 한 바퀴\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-22",
+    "instagram": "2027-02-06"
+   },
+   "source": "마케팅팀 · 전문직 사무소용 쇼츠 3편 (2026-12-22, 세운 「쇼츠와 따라 하기 글」 선택)"
+  },
+  {
+   "slug": "haetae-giant-howto",
+   "title": "한강에 150m 해태가 걷는다면: AI로 거대 생물 영상 만드는 법",
+   "text": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.",
+   "tags": "#AI영상 #AI활용법 #구글플로우 #나노바나나 #해태 #한강 #프롬프트",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/haetae-giant-howto.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "AI로 거대 생물 영상 만드는 법 | 한강을 걷는 150m 해태 #shorts",
+    "description": "한강에 150m 해태가 걷는다면?\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #해태 #한강 #프롬프트",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #해태 #한강 #프롬프트 #OIYO"
+   },
+   "dates": {
+    "youtube": "2026-12-24",
+    "instagram": "2026-12-30"
+   },
+   "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md"
   },
   {
    "slug": "one-minute-tool-refundday",
@@ -843,8 +902,7 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/seolleave.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-23",
-    "instagram": "2027-02-02"
+    "youtube": "2027-01-23"
    },
    "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
   },
