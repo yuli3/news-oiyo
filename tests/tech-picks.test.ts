@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { mergeFacts } from "../scripts/refresh-tech-pick-facts.mjs";
-import { buildMeta, episodeUrl, isCourse, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
+import { buildMeta, episodeUrl, isCourse, isTalk, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
 
 const dir = new URL("../src/data/tech-picks/", import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
@@ -40,7 +40,7 @@ test("설명란에 저장소 링크·확인 날짜·솔직 한 줄·참고 링�
   for (const { ep } of eps) {
     const m = buildMeta(ep);
     assert.ok(m.youtube.title.length <= 100);
-    const facts = isCourse(ep) ? [ep.course.url, ep.course.checkedAt, String(ep.course.lectures)] : [ep.repo.url, ep.repo.checkedAt];
+    const facts = isTalk(ep) ? [ep.talk.url, ep.talk.date] : isCourse(ep) ? [ep.course.url, ep.course.checkedAt, String(ep.course.lectures)] : [ep.repo.url, ep.repo.checkedAt];
     for (const s of [...facts, ep.caveat, ...ep.sources]) assert.ok(m.youtube.description.includes(s), s);
     assert.ok(m.instagram.caption.length <= 2200);
   }
@@ -73,6 +73,27 @@ test("「명강의」 편: 원작자 재생목록 링크·센 강의 수·보는
   assert.match(errs, /playlist/);
   assert.match(errs, /lectures/);
   assert.match(errs, /watch/);
+  assert.match(errs, /repo 를 두지/);
+  assert.doesNotMatch(errs, /stars|install/);
+});
+
+test("「대담 한 줄」 편: 설명란 첫 줄이 원본 대담이고, 우리 사례가 있어야 하며, 저장소 규칙은 묻지 않는다", () => {
+  const talks = eps.filter(({ ep }) => isTalk(ep));
+  assert.ok(talks.length >= 1);
+  for (const { ep } of talks) {
+    assert.equal(episodeUrl(ep), ep.talk.url);
+    assert.equal(buildMeta(ep).youtube.description.split("\n")[0], `원본 대담: ${ep.talk.url}`);
+    assert.match(narrationLines(ep).at(-1), /AI 음성/);
+  }
+  const bad = structuredClone(talks[0].ep);
+  bad.talk.url = "https://youtu.be/abc";
+  delete bad.practice;
+  bad.sources = ["https://example.com"];
+  bad.repo = { fullName: "a/b" };
+  const errs = validateEpisode(bad).join("\n");
+  assert.match(errs, /talk\.url/);
+  assert.match(errs, /practice/);
+  assert.match(errs, /sources 첫 줄/);
   assert.match(errs, /repo 를 두지/);
   assert.doesNotMatch(errs, /stars|install/);
 });
