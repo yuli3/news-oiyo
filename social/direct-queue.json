@@ -847,6 +847,95 @@
     "instagram": "2027-02-02"
    },
    "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-vatpenalty",
+   "title": "부가세 1월 25일 마감, 하루 늦으면 가산세 얼마? (오이요 1분 도구 #22)",
+   "text": "부가세 신고를 하루 놓치면 무신고 가산세 20%가 붙지만, 1개월 안에 기한후신고하면 절반이 깎여요. 납부지연은 하루 0.022%씩 붙어요.\n\n부가세 가산세 계산기(가입 없이 무료, 국세기본법 제47조의2·제48조)",
+   "tags": "#부가세 #부가세신고 #가산세 #사장님 #오이요",
+   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-24"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-annualleave",
+   "title": "작년에 못 쓴 연차, 남은 7일이면 수당 얼마? (오이요 1분 도구 #23)",
+   "text": "남은 연차 × 하루 통상임금이 미사용 연차수당이에요. 회사가 사용촉진을 제대로 했다면 수당이 없을 수도 있어요. 1월 월급명세서에서 확인해요.\n\n연차 계산기(가입 없이 무료, 근로기준법 제60조·제61조)",
+   "tags": "#연차 #연차수당 #직장인 #월급 #오이요",
+   "url": "https://tools.oiyo.net/ko/annual-leave-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/annualleave.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/annualleave.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-25",
+    "instagram": "2027-02-14"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-silson",
+   "title": "같은 병원비, 실손보험 세대마다 얼마나 다를까? (오이요 1분 도구 #24)",
+   "text": "같은 영수증이라도 3·4·5세대 실손보험은 자기부담이 달라 받는 보험금이 달라요. 가입한 달만 알면 내 세대가 나와요.\n\n실손보험 세대별 보험금 계산기(가입 없이 무료, 실손의료보험 표준약관)",
+   "tags": "#실손보험 #보험금 #병원비 #4세대실손 #오이요",
+   "url": "https://tools.oiyo.net/ko/silson-insurance-generation-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/silson.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/silson.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-26",
+    "instagram": "2027-02-10"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-isapension",
+   "title": "ISA vs 연금저축, 해마다 900만 원 넣으면 세금 더 아끼는 쪽은? (오이요 1분 도구 #25)",
+   "text": "연금저축·IRP는 넣을 때 세금을 돌려받고, ISA는 수익에 붙는 세금을 덜어요. 두 계좌는 경쟁이 아니라 같이 쓰는 게 기본이에요.\n\nISA vs 연금저축 비교 계산기(가입 없이 무료, 추정)",
+   "tags": "#ISA #연금저축 #IRP #절세 #오이요",
+   "url": "https://tools.oiyo.net/ko/isa-vs-pension-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/isapension.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/isapension.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-27",
+    "instagram": "2027-02-11"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-jeonse",
+   "title": "전세 3억 vs 월세 100만, 한 달에 어느 쪽이 덜 들까? (오이요 1분 도구 #26)",
+   "text": "전세는 대출 이자와 묶인 내 돈의 이자, 월세는 월세 그대로. 한 달 비용으로 나란히 놓고 두 집이 같아지는 월세를 찾아요.\n\n전세 vs 월세 비용 비교 계산기(가입 없이 무료, 2026년 규정 기준)",
+   "tags": "#전세 #월세 #이사 #전세대출 #오이요",
+   "url": "https://tools.oiyo.net/ko/jeonse-vs-rent-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/jeonse.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/jeonse.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-28",
+    "instagram": "2027-02-12"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "one-minute-tool-retiretax",
+   "title": "퇴직금 8천만 원, 세금 떼면 실제로 얼마 받을까? (오이요 1분 도구 #27)",
+   "text": "오래 일할수록 근속연수공제가 커져 퇴직소득세가 줄어요. IRP로 받으면 세금을 연금 받을 때로 미룰 수 있어요.\n\n퇴직소득세 계산기(가입 없이 무료, 소득세법 제48조·제55조)",
+   "tags": "#퇴직금 #퇴직소득세 #IRP #퇴사 #오이요",
+   "url": "https://tools.oiyo.net/ko/retirement-tax-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/retiretax.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/retiretax.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "dates": {
+    "youtube": "2027-01-29",
+    "instagram": "2027-02-13"
+   },
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
   }
  ]
 }
