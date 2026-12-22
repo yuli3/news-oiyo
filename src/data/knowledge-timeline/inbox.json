@@ -1,6 +1,6 @@
 {
  "about": "지식 시간선 새 점 후보. scripts/timeline-inbox.mjs가 매일 뉴스에서 덧붙인다. status: pending(검토 전) | added(eventId) | rejected.",
- "scannedThrough": "2026-12-22",
+ "scannedThrough": "2026-12-23",
  "candidates": [
   {
    "newsId": "trend-e6f1391d505a634b",
@@ -288,6 +288,38 @@
    "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
    "reason": "연구 결과 보도",
+   "status": "pending"
+  },
+  {
+   "newsId": "trend-a691f8556cc47767",
+   "date": "2026-12-23",
+   "title": "Making AI represent knowledge more accurately using less space",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "reason": "연구 원문 (arxiv.org)",
+   "status": "pending"
+  },
+  {
+   "newsId": "trend-8c3bbe619ac64e22",
+   "date": "2026-12-23",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing",
+   "reason": "연구소·회사 발표 (mistral.ai)",
+   "status": "pending"
+  },
+  {
+   "newsId": "trend-461f4c5b9b49e829",
+   "date": "2026-12-23",
+   "title": "AI in programming languages theory: a position paper",
+   "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+   "reason": "연구 결과 보도",
+   "status": "pending"
+  },
+  {
+   "newsId": "trend-bbf239d7aeb94b81",
+   "date": "2026-12-23",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "reason": "연구 원문 (deepmind.google)",
    "status": "pending"
   }
  ]
