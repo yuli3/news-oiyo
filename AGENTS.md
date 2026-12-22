@@ -26,6 +26,12 @@ git add src/data/news.json && git commit -m "sync $(date +%F)" && git push
 
 `/expert-review/` = 공개 순위표·공식 가격표·리뷰어 실사용 기록으로 쓰는 성능·가격 리뷰. **모든 편에 가격 비교표 필수**(빌드가 막음). 형식·규칙: **[docs/expert-review-series.md](docs/expert-review-series.md)**.
 
+## AI 지식 시간선 (2026-12-22, 세운)
+
+`/ai/timeline/` = AI를 만든 발견을 1차 원문과 함께 점으로, 선행 관계를 선으로 이은 시간선. 정본 자료 `src/data/knowledge-timeline/ai.json`, 계산·검사 `scripts/lib/knowledge-timeline.mjs`(빌드가 `validate`로 막음: 원문 없는 점, 거꾸로 된 선행, 막힌 이유 없는 미해결 점).
+- **자동**: 점별 "관련 뉴스"와 다음 칸의 "최근 90일 뉴스 수"는 빌드 때 `news.json`에서 다시 센다(점의 `match` 낱말). 새 점 후보(논문·연구소 원문, 모델 공개)는 빌드 때 최근 30일 뉴스에서 다시 골라 화면·JSON에 "검토 전"으로 보인다(수집 경로와 무관). `npm run update` 마지막 단계 `timeline:inbox`는 같은 후보를 `inbox.json`에 `pending`으로 저장한다.
+- **매일 업데이트 때 할 일**: `inbox.json`의 pending을 훑어 시간선에 남을 일(새 능력·첫 공개·법·풀린 문제)만 원문을 읽고 `ai.json` events에 점으로 올리고 선을 잇는다 → 후보 `status: "added"`, `eventId`. 나머지는 `"rejected"`. 원문 없이 보도만 있는 것은 점으로 올리지 않는다.
+
 ## 왜 이 능력이 repo 안에 있나
 
 앞 세대 수집기는 Hermes 스킬 `oiyo-news-feed`였다. 2026-08-29 Hermes가 퇴장하자 **능력이 런타임과 함께 사라졌고 피드는 그날 멈췄다.** 09-01에야 발견됐다. 교훈은 하나다 — 능력은 런타임이 아니라 repo가 소유한다. 스킬·플러그인·크론에 능력을 두면 그 런타임이 사라질 때 같이 죽는다.
