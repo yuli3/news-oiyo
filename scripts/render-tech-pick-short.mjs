@@ -11,7 +11,7 @@ import { appendFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } f
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildMeta, CHANNEL, isCourse, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
+import { buildMeta, CHANNEL, isCourse, isTalk, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
 import { speakKo } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -118,7 +118,44 @@ ${ep.watch.also ? `<div class=also>${esc(ep.watch.also)}</div>` : ""}</div>
   return out;
 }
 
+/** 「대담 한 줄」 편: 훅 → 대담 카드 → 요점·우리 사례 2~4 → 우리 검사 → 솔직 한 줄 → 끝. 대담 영상·번역은 쓰지 않는다. */
+function talkScenes(ep) {
+  const k = KINDS.talk;
+  const t = ep.talk;
+  const n = ep.steps.length;
+  const top = (right) => `<div class=top><span class=brand>${esc(CHANNEL)}</span><span class=chip>${esc(right)}</span></div>`;
+  const out = [];
+  out.push(page(k.color, `${top(k.label)}
+<div class="c center"><div class=hook style="font-size:${[...ep.hook].length > 18 ? 104 : 118}px">${hookHtml(ep.hook, ep.hookEm)}</div>
+<div class=pill>🎙 ${esc(t.speaker)} × ${esc(t.host)}</div></div>
+<div class=foot><span>원본 대담은 설명란</span><span>60초</span></div>`));
+  out.push(page(k.color, `${top("오늘의 대담")}
+<div class=c><div class=card><div class=repo style="font-family:inherit">${esc(t.speaker)}</div>
+<div class=desc style="font-size:40px;opacity:.75">${esc(t.title)}</div>
+<div class=desc>${esc(ep.oneLiner)}</div>
+<div class=facts><b class=star>${esc(t.date)}</b><b>진행 ${esc(t.host)}</b>${t.lang ? `<b>${esc(t.lang)}</b>` : ""}</div></div></div>
+<div class=foot><span>요점은 우리 말로 다시 썼어요</span></div>`));
+  ep.steps.forEach((s, i) => {
+    out.push(page(k.color, `${top(`${s.tag || "요점"} ${i + 1} / ${n}`)}<div class=bar><i style="width:${((i + 1) / n) * 100}%"></i></div>
+<div class=c><div class=no>${i + 1}</div><h1>${esc(s.title)}</h1><div class=body>${esc(s.body)}</div></div>
+<div class=foot><span>${s.tag === "우리 사례" ? "OIYO 실제 작업 기록" : esc(t.speaker)}</span></div>`));
+  });
+  out.push(page(k.color, `${top("우리가 바꾼 것")}
+<div class=c><div class=label>${esc(ep.practice.label || "우리 저장소에서 도는 검사")}</div>
+<div class=term><div class=tb><i></i><i></i><i></i></div><pre>${cmdHtml(ep.practice.where).replace(/^/, "<b>&gt;</b> ")}</pre></div>
+${ep.practice.also ? `<div class=also>${esc(ep.practice.also)}</div>` : ""}</div>
+<div class=foot><span>OIYO 실제 작업 기록</span></div>`));
+  out.push(page("#ffd36b", `${top("주의")}
+<div class=c><div class=honest>솔직 한 줄</div><div class=cav>${esc(ep.caveat)}</div></div>
+<div class=foot><span>${esc(t.speaker)}</span></div>`));
+  out.push(page(k.color, `<div class="c center"><div class=sub>원본 대담 링크는<br>설명란 첫 줄에</div>
+<div class=big>대담 한 줄,<br>우리가 해 본 것</div><div class=pill>${esc(CHANNEL)} · 대담 한 줄</div>
+<div class=note>대담 영상·번역은 쓰지 않았어요. 화면은 OIYO가 만든 글자 카드예요.<br>AI 음성으로 읽었어요.</div></div>`));
+  return out;
+}
+
 function scenes(ep) {
+  if (isTalk(ep)) return talkScenes(ep);
   if (isCourse(ep)) return courseScenes(ep);
   const k = KINDS[ep.kind];
   const r = ep.repo;
