@@ -776,6 +776,28 @@
    "source": "마케팅팀 · 전문직 사무소용 쇼츠 2편 (2026-12-22, 링크 분석 제안 세운 승인)"
   },
   {
+   "slug": "office-ai-workflow",
+   "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 (도구 4개 실제 실행)",
+   "text": "MarkItDown·OIYO 계산 MCP·법제처 OPEN LAW MCP·문서 스킬로 가상 거래처 가산세 검토서를 만들고, AI의 첫 답을 원문 조문으로 바로잡은 과정.",
+   "tags": "#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처",
+   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-ai-workflow.mp4",
+   "youtube": {
+    "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 #shorts",
+    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n따라 하기 글(흐름도·예시 파일): 위 링크\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "거래처 엑셀에서 검토서까지, AI로 한 바퀴\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-22",
+    "instagram": "2027-02-04"
+   },
+   "source": "마케팅팀 · 전문직 사무소용 쇼츠 3편 (2026-12-22, 세운 「쇼츠와 따라 하기 글」 선택)"
+  },
+  {
    "slug": "haetae-giant-howto",
    "title": "한강에 150m 해태가 걷는다면: AI로 거대 생물 영상 만드는 법",
    "text": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.",
