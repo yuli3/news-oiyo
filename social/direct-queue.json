@@ -730,6 +730,28 @@
    },
    "utm_campaign": "newyear2027",
    "source": "12-21 제작법 「동화 등불 애니 (26년)」 첫 묶음 (company-brain projects/social/recipes/donghwa-deungbul-2026.md). CHOSEUN 12-21: 검사 기준 맞으면 직접 발행."
+  },
+  {
+   "slug": "pro-office-github-mcp-10",
+   "title": "회계·세무·법무·법률사무소 AI 세팅: 깃허브·공식 MCP 10선",
+   "text": "회계·세무·법무·법률사무소에서 AI에 바로 붙일 수 있는 공식 MCP와 깃허브 인기 저장소 10개. 저희가 만든 것은 따로 표시했어요.",
+   "tags": "#세무사무소 #회계사무소 #법무사무소 #법률사무소 #MCP #깃허브",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "tax_season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/pro-office-github-mcp-10.mp4",
+   "youtube": {
+    "title": "사무소 AI 세팅, 깃허브·공식 MCP 10선 (회계·세무·법무·법률) #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=pro-office-github-mcp-10\n\n회계·세무·법무·법률사무소에서 AI에 바로 붙일 수 있는 공식 MCP와 깃허브 인기 저장소 10개를 모았어요.\n\n공식 MCP·플러그인\n법제처 OPEN LAW MCP (공식): https://open.law.go.kr/LSO/mcp/mcpConnectGuide.do\n[저희가 만든 것] OIYO 계산 MCP: https://api.oiyo.net/mcp\nAnthropic knowledge-work-plugins (공식): https://github.com/anthropics/knowledge-work-plugins\n[저희가 만든 것] 법령 길잡이 스킬: https://github.com/yuli3/oiyo-skills\n\n깃허브 인기 저장소\nMarkItDown (Microsoft): https://github.com/microsoft/markitdown\nStirling PDF: https://github.com/Stirling-Tools/Stirling-PDF\n[저희가 만든 것] 세무 자문 보조 스킬: https://github.com/yuli3/oiyo-skills\nPaperless-ngx: https://github.com/paperless-ngx/paperless-ngx\nkorean-law-mcp (커뮤니티, 정부 공식 아님): https://github.com/chrisryugj/korean-law-mcp\n[저희가 만든 것] 세법 리서치 스킬: https://github.com/yuli3/oiyo-skills\n\n[저희가 만든 것] 표시는 OIYO가 무료로 공개한 작업물이에요. 별 수는 2026-12-22 기준.\n고객 주민번호·계좌·홈택스 비밀번호는 AI에 넣지 마세요. AI 결과는 검토용 초안이고, 최종 판단은 자격사가 해요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #회계사무소 #법무사무소 #법률사무소 #MCP #깃허브 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "사무소 AI 세팅, 깃허브·공식 MCP 10선 (회계·세무·법무·법률)\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=pro-office-github-mcp-10\n\n공식 MCP·플러그인\n법제처 OPEN LAW MCP (공식): https://open.law.go.kr/LSO/mcp/mcpConnectGuide.do\n[저희가 만든 것] OIYO 계산 MCP: https://api.oiyo.net/mcp\nAnthropic knowledge-work-plugins (공식): https://github.com/anthropics/knowledge-work-plugins\n[저희가 만든 것] 법령 길잡이 스킬: https://github.com/yuli3/oiyo-skills\n\n깃허브 인기 저장소\nMarkItDown (Microsoft): https://github.com/microsoft/markitdown\nStirling PDF: https://github.com/Stirling-Tools/Stirling-PDF\n[저희가 만든 것] 세무 자문 보조 스킬: https://github.com/yuli3/oiyo-skills\nPaperless-ngx: https://github.com/paperless-ngx/paperless-ngx\nkorean-law-mcp (커뮤니티, 정부 공식 아님): https://github.com/chrisryugj/korean-law-mcp\n[저희가 만든 것] 세법 리서치 스킬: https://github.com/yuli3/oiyo-skills\n\n[저희가 만든 것] 표시는 OIYO가 무료로 공개한 작업물이에요. 별 수는 2026-12-22 기준.\n고객 주민번호·계좌·홈택스 비밀번호는 AI에 넣지 마세요. AI 결과는 검토용 초안이고, 최종 판단은 자격사가 해요.\n\n#세무사무소 #회계사무소 #법무사무소 #법률사무소 #MCP #깃허브 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-30"
+   },
+   "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)"
   }
  ]
 }
