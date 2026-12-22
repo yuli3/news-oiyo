@@ -30,8 +30,8 @@ src/data/tech-picks/<id>.json  (main 에 머지)
 
 장면: 훅 4초 → 저장소 카드 7 → 단계마다 7.5 → 설치 7 → 솔직 한 줄 6.5 → 끝 4.5 (단계 3개 48초, 4개 55초).
 로컬: `NODE_PATH=$(npm root -g) node scripts/render-tech-pick-short.mjs --id <id> --out /tmp/tp`.
-나레이션은 맥 Qwen3-TTS(CustomVoice Sohee)가 `scripts/voice/mac-relay.mjs` 로 voice-relay 브랜치에 먼저 만들고, 새로 만들면 이 워크플로를 다시 돌린다. 머지 직후 실행은 목소리가 없으면 올리지 않고 기다린다. 맥 목소리 작업(08:05·14:05·20:05 KST, 그날 날짜 편만)이 다시 돌린 실행이 올린다.
-맥이 꺼져 있거나 20:05 뒤에 머지했으면 워크플로를 손으로 돌린다(`id` 입력). 손으로 돌리면 목소리가 없어도 배경음만으로 올라간다.
+나레이션은 맥 Qwen3-TTS(CustomVoice Sohee)가 `scripts/voice/mac-relay.mjs` 로 voice-relay 브랜치에 먼저 만들고, 새로 만들면 이 워크플로를 다시 돌린다(맥은 그날 날짜 편만 읽는다).
+목소리가 없으면 올리지 않는다(`scripts/tech-pick-voice-gate.mjs`): 머지 직후 실행은 기다리고, 다시 돌린 실행에도 없으면 실패한다. 20:40 KST 점검이 오늘·어제 편이 안 올라갔으면 실패로 알린다. 날짜가 지난 편은 맥이 읽지 않으니 편 날짜를 오늘로 바꿔 다시 머지한다.
 
 ## 게시
 
