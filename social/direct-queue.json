@@ -850,8 +850,8 @@
   },
   {
    "slug": "one-minute-tool-vatpenalty",
-   "title": "부가세 1월 25일 마감, 하루 늦으면 가산세 얼마? (오이요 1분 도구 #22)",
-   "text": "부가세 신고를 하루 놓치면 무신고 가산세 20%가 붙지만, 1개월 안에 기한후신고하면 절반이 깎여요. 납부지연은 하루 0.022%씩 붙어요.\n\n부가세 가산세 계산기(가입 없이 무료, 국세기본법 제47조의2·제48조)",
+   "title": "부가세 1월 25일 마감, 일주일 늦으면 가산세 얼마? (오이요 1분 도구 #22)",
+   "text": "부가세 신고를 놓치면 무신고 가산세 20%가 붙지만, 1개월 안에 기한후신고하면 절반이 깎여요. 납부지연은 하루 0.022%, 2026년 7월부터 낸 날은 빼고 세요.\n\n부가세 가산세 계산기(가입 없이 무료, 국세기본법 제47조의2·제47조의4·제48조)",
    "tags": "#부가세 #부가세신고 #가산세 #사장님 #오이요",
    "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
