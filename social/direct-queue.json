@@ -135,7 +135,7 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/snowman-stack.mp4",
    "dates": {
     "youtube": "2026-12-28",
-    "instagram": "2027-01-02"
+    "instagram": "2027-02-15"
    }
   },
   {
@@ -146,7 +146,7 @@
    "url": "https://oiyo.net/ko/reincarnation-country/",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-1.mp4",
    "dates": {
-    "instagram": "2026-12-29"
+    "instagram": "2027-01-03"
    },
    "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
   },
@@ -237,7 +237,7 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/vs-01-monday.mp4",
    "dates": {
-    "instagram": "2027-01-03"
+    "instagram": "2027-02-09"
    },
    "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
   },
@@ -830,7 +830,7 @@
    },
    "dates": {
     "youtube": "2026-12-24",
-    "instagram": "2026-12-30"
+    "instagram": "2027-01-02"
    },
    "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md"
   },
@@ -1045,6 +1045,36 @@
    "dates": {
     "youtube": "2026-12-30"
    }
+  },
+  {
+   "slug": "contest-woholmate",
+   "title": "워홀메이트 홍보영상 공모전 출품작",
+   "text": "가방은 벌써 다 쌌는데, 아직 나라를 못 정했다면? 🧳\n다섯 가지 조건으로 후보 두 곳을 좁혀 보고, 멜버른 4주 예산도 미리 계산해 봤어요. 로그인 없이 시작할 수 있어요.\n👉 woholmate.com\n(화면 속 금액과 공고 수는 2026.12.23 기준 예시예요. AI로 만든 영상이에요.)\n#워홀메이트 #워홀메이트공모전 #워킹홀리데이 #워홀 #호주워홀",
+   "url": "https://woholmate.com",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/abfeb5176407685f0c3a5ace14a9d030598e994e/contest-tmp/final/woholmate-reel.mp4",
+   "igAccount": "oiyo",
+   "instagram": {
+    "caption": "가방은 벌써 다 쌌는데, 아직 나라를 못 정했다면? 🧳\n다섯 가지 조건으로 후보 두 곳을 좁혀 보고, 멜버른 4주 예산도 미리 계산해 봤어요. 로그인 없이 시작할 수 있어요.\n👉 woholmate.com\n(화면 속 금액과 공고 수는 2026.12.23 기준 예시예요. AI로 만든 영상이에요.)\n#워홀메이트 #워홀메이트공모전 #워킹홀리데이 #워홀 #호주워홀"
+   },
+   "dates": {
+    "instagram": "2026-12-29"
+   },
+   "source": "공모전 출품작(12-31 23:59 마감). 캡션 글자·해시태그를 바꾸지 말 것. 심사가 끝날 때까지 지우거나 비공개로 돌리지 말 것. 상금헌터 스레드"
+  },
+  {
+   "slug": "contest-bomnaln",
+   "title": "봄날엔 AI 디저트 공모전 출품작 「달뜨는 바다떡」",
+   "text": "메뉴명: 달뜨는 바다떡 🌕\n여수 밤바다를 닮은 짙푸른 블루베리 쫀득떡에 다크초콜릿 물결과 바다소금 한 꼬집. 반으로 가르면 유자 크림 보름달이 떠올라요. 한 상자 여섯 개는 초승달부터 보름달까지!\n(AI로 상상한 디저트예요.)\n@bomnaln_official @yeosu.unnie\n#AI런맛어때_상상해봄 #봄날엔 #봄날엔AI공모전",
+   "url": "https://www.instagram.com/bomnaln_official/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/abfeb5176407685f0c3a5ace14a9d030598e994e/contest-tmp/final/bomnaln-reel.mp4",
+   "igAccount": "oiyo",
+   "instagram": {
+    "caption": "메뉴명: 달뜨는 바다떡 🌕\n여수 밤바다를 닮은 짙푸른 블루베리 쫀득떡에 다크초콜릿 물결과 바다소금 한 꼬집. 반으로 가르면 유자 크림 보름달이 떠올라요. 한 상자 여섯 개는 초승달부터 보름달까지!\n(AI로 상상한 디저트예요.)\n@bomnaln_official @yeosu.unnie\n#AI런맛어때_상상해봄 #봄날엔 #봄날엔AI공모전"
+   },
+   "dates": {
+    "instagram": "2026-12-30"
+   },
+   "source": "공모전 출품작(12-31 23:59 마감). 캡션 글자·해시태그를 바꾸지 말 것. 심사가 끝날 때까지 지우거나 비공개로 돌리지 말 것. 상금헌터 스레드"
   }
  ]
 }
