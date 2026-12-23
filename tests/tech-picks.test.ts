@@ -98,7 +98,7 @@ test("「대담 한 줄」 편: 설명란 첫 줄이 원본 대담이고, 우리
   assert.doesNotMatch(errs, /stars|install/);
 });
 
-const launchFixture = () => ({
+const launchFixture = (): any => ({
   id: "2027-01-05-example-model",
   date: "2027-01-05",
   kind: "launch",
