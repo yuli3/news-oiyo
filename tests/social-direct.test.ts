@@ -92,3 +92,12 @@ test("유튜브: 맞춤 섬네일은 올라간 영상에 한 번만 넣는다", 
   } };
   assert.deepEqual(pendingThumbnails(queue, state).map((i: { slug: string }) => i.slug), ["new"]);
 });
+
+test("손으로 쓴 설명·캡션 속 oiyo.net 링크에 UTM, 메일·이미 붙은 링크는 그대로", async () => {
+  const { utmLinks } = await import("../scripts/social-direct.mjs");
+  const out = utmLinks("https://news.oiyo.net/ai/wow/2026-W52/. 문의 support@oiyo.net · tools.oiyo.net/ko/x/ · https://oiyo.net/?utm_source=a", "youtube", "shorts", "c", "s");
+  assert.ok(out.includes("https://news.oiyo.net/ai/wow/2026-W52/?utm_source=youtube&utm_medium=shorts&utm_campaign=c&utm_content=s."));
+  assert.ok(out.includes("support@oiyo.net "));
+  assert.ok(out.includes("tools.oiyo.net/ko/x/?utm_source=youtube"));
+  assert.ok(out.includes("https://oiyo.net/?utm_source=a"));
+});
