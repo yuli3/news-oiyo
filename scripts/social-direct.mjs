@@ -96,6 +96,14 @@ export function orphanedYoutube(queue, state, now = new Date()) {
     .map(([k, s]) => ({ key: k, channel: k.split("@")[1] || "oiyo", s }));
 }
 
+// 맞춤 섬네일(item.thumbnail)이 있는데 아직 안 넣은 업로드. 이미 올라간 영상에도 나중에 넣을 수 있다.
+export function pendingThumbnails(queue, state) {
+  return queue.items.filter((i) => {
+    const s = i.thumbnail && state.youtube?.[key(i, "youtube")];
+    return s?.id && !s.withdrawnAt && s.thumbnail !== i.thumbnail;
+  });
+}
+
 // 채널마다 최근 24시간에 올린 개수. 유튜브 채널 하루 업로드 한도(12-21 실측: 미인증 OIYO가 24시간 10개째 다음에서 막힘)를 넘기지 않게 쓴다.
 export const YT_DAILY_MAX = 8;
 export function uploadsLast24h(state, channel, now = new Date()) {
@@ -219,6 +227,22 @@ async function youtube(queue, state, { dry, max }) {
     done++;
   }
   if (!done) console.log("유튜브: 올릴 항목 없음");
+  // 섬네일이 막혀도(채널 인증 등) 업로드 결과는 남긴다. 다음 실행에서 다시 시도한다.
+  for (const item of pendingThumbnails(queue, state)) {
+    if (dry) { console.log(`[dry] 섬네일 ${key(item, "youtube")}`); continue; }
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const s = state.youtube[key(item, "youtube")];
+    const img = await fetch(item.thumbnail);
+    if (!img.ok) { console.log(`섬네일 건너뜀 ${item.slug}: 주소 ${img.status}`); continue; }
+    const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${s.id}`, { method: "POST",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": item.thumbnail.endsWith(".png") ? "image/png" : "image/jpeg" },
+      body: Buffer.from(await img.arrayBuffer()) });
+    if (!r.ok) { console.log(`섬네일 실패(건너뜀) ${item.slug} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`섬네일 넣음 ${key(item, "youtube")} ${s.url}`);
+    s.thumbnail = item.thumbnail;
+  }
 }
 
 async function instagram(queue, state, { dry }) {
