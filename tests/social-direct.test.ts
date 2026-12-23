@@ -83,7 +83,7 @@ test("유튜브: 채널별 최근 24시간 업로드 수", async () => {
 test("유튜브: 맞춤 섬네일은 올라간 영상에 한 번만 넣는다", async () => {
   const { pendingThumbnails } = await load();
   const t = "https://example.com/a.jpg";
-  const queue = { items: ["new", "done", "waiting", "gone"].map((slug) => ({ ...item, slug, thumbnail: t })).concat({ ...item, slug: "none" }) };
+  const queue = { items: [...["new", "done", "waiting", "gone"].map((slug) => ({ ...item, slug, thumbnail: t })), { ...item, slug: "none" }] };
   const state = { youtube: {
     "new@oiyo": { id: "A" },
     "done@oiyo": { id: "B", thumbnail: t },
