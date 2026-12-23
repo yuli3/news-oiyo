@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { mergeFacts } from "../scripts/refresh-tech-pick-facts.mjs";
-import { buildMeta, episodeUrl, isCourse, isTalk, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
+import { buildMeta, episodeUrl, isCourse, isLaunch, isTalk, narrationLines, starsLabel, timeline, validateEpisode } from "../scripts/lib/tech-picks.mjs";
 
 const dir = new URL("../src/data/tech-picks/", import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
@@ -94,6 +94,51 @@ test("「대담 한 줄」 편: 설명란 첫 줄이 원본 대담이고, 우리
   assert.match(errs, /talk\.url/);
   assert.match(errs, /practice/);
   assert.match(errs, /sources 첫 줄/);
+  assert.match(errs, /repo 를 두지/);
+  assert.doesNotMatch(errs, /stars|install/);
+});
+
+const launchFixture = () => ({
+  id: "2027-01-05-example-model",
+  date: "2027-01-05",
+  kind: "launch",
+  model: { name: "Example Model 2", nameKo: "예시 모델 2", company: "Example Lab", released: "2027-01-04", announcement: "https://example.com/news/example-model-2" },
+  hook: "새 모델, 표 계산 직접 해 봤어요",
+  hookEm: "직접",
+  oneLiner: "공식 발표 요점과 저희가 한 번 돌려본 결과예요.",
+  steps: [
+    { tag: "공식 발표", title: "긴 문서를 한 번에", body: "공식 발표에 적힌 입력 길이예요." },
+    { tag: "직접 해 봄", title: "20줄 표 계산", body: "같은 문제를 3번 냈고 3번 모두 맞혔어요." },
+  ],
+  test: { ranAt: "2027-01-05", where: "20줄 매출표 합계 → 3/3 정답", say: "세 번 모두 맞혔습니다." },
+  caveat: "문제 하나로 본 결과라 일반화하긴 어려워요.",
+  sources: ["https://example.com/news/example-model-2"],
+});
+
+test("「새 모델 첫날」 편: 공식 발표가 첫 링크, 직접 해 본 결과 필수, 발표 뒤 2일 안, 소문 금지", () => {
+  const ep = launchFixture();
+  assert.ok(isLaunch(ep));
+  assert.deepEqual(validateEpisode(ep), []);
+  assert.equal(episodeUrl(ep), ep.model.announcement);
+  const m = buildMeta(ep);
+  assert.equal(m.youtube.description.split("\n")[0], `공식 발표: ${ep.model.announcement}`);
+  assert.ok(m.youtube.description.includes(ep.test.ranAt));
+  assert.equal(narrationLines(ep).length, timeline(ep.steps.length).durs.length);
+  assert.match(narrationLines(ep).at(-1), /AI 음성/);
+
+  const bad = launchFixture();
+  bad.date = "2027-01-09"; bad.id = "2027-01-09-example-model";
+  bad.steps[1].tag = "공식 발표";
+  delete bad.test;
+  bad.sources = ["https://example.com/other"];
+  bad.oneLiner = "유출된 벤치마크에 따르면";
+  bad.repo = { fullName: "a/b" };
+  const errs = validateEpisode(bad).join("\n");
+  assert.match(errs, /2일 안/);
+  assert.match(errs, /직접 해 봄/);
+  assert.match(errs, /test\.where/);
+  assert.match(errs, /sources 첫 줄/);
+  assert.match(errs, /소문·유출/);
   assert.match(errs, /repo 를 두지/);
   assert.doesNotMatch(errs, /stars|install/);
 });
