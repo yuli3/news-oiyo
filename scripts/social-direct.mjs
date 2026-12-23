@@ -306,7 +306,7 @@ async function ytStats(acct, tokens) {
   const ch = (await getJson(`${API}/channels?part=snippet,statistics,contentDetails&mine=true`, H)).items?.[0];
   if (!ch) return { error: "채널 못 찾음" };
   const st = ch.statistics;
-  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
+  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=50&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
   const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
   // 댓글: 댓글 있는 최근 영상 5편까지, 영상마다 최근 5개.
   const comments = [];
@@ -315,13 +315,22 @@ async function ytStats(acct, tokens) {
     if (r.error) { comments.push({ video: v.id, error: r.error }); continue; }
     for (const c of r.items || []) { const t = c.snippet.topLevelComment.snippet; comments.push({ video: v.id, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }); }
   }
-  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
+  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost,likes,dislikes,shares,comments`, H);
   const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
+  // 영상별 누적 분석(2026-12-23 세운: 조회·좋아요·싫어요·댓글 등 모든 정보를 애널리틱스에서). 노출수·클릭률은 Analytics API 에 없음(Studio 전용).
+  const per = {};
+  if (ids.length) {
+    const pv = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2020-01-01&endDate=${daysAgo(0)}&dimensions=video&filters=video==${ids.join(",")}&metrics=views,likes,dislikes,shares,comments,estimatedMinutesWatched,averageViewDuration,averageViewPercentage&maxResults=50`, H);
+    for (const row of pv.rows || []) per[row[0]] = Object.fromEntries(pv.columnHeaders.slice(1).map((h, i) => [h.name, row[i + 1]]));
+    if (pv.error) per._error = pv.error;
+  }
   return {
     channel: { id: ch.id, title: ch.snippet.title, subscribers: Number(st.subscriberCount), views: Number(st.viewCount), videos: Number(st.videoCount) },
     last28,
     recent: vids.map((v) => ({ id: v.id, title: v.snippet.title, publishedAt: v.status.publishAt || v.snippet.publishedAt, privacy: v.status.privacyStatus,
-      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0) })),
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0),
+      analytics: per[v.id] || null })),
+    analyticsError: per._error || null,
     comments,
   };
 }
