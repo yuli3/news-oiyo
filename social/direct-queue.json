@@ -994,6 +994,24 @@
     "instagram": "2027-02-13"
    },
    "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+  },
+  {
+   "slug": "ai-wow-2026-W52",
+   "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일) #shorts",
+   "text": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일)\n\n1. 여든 살에 아이패드로 클로드와 대화하며 '지혜의 식탁'을 만들었어요 — pmandelstein(HN)\n2. 세 살·다섯 살 아이가 말로 설계한 크리스마스 게임 두 편 — xiaojenna(HN)\n3. 회로 설계 경험 없이 AI와 선전에서 보름 만에 만든 공기질 측정기 — Thibault Mathian(Blog)\n4. GPT-Astra 6.3에게 실시간 전략 멀티플레이 게임을 통째로 맡겼어요 — nickandbro(HN)\n5. 아들을 위해 클로드 코드로 만든 초등학생 파이썬 모험 — sguys99(GeekNews)\n6. 동네 성탄 장식 5천여 집을 찍고 클로드가 화려함 점수를 매긴 지도 — tim-fan(HN)\n7. 직접 만든 신시사이저로 AI 모델 9가지에게 같은 곡을 작곡시켰어요 — jeilers(HN)\n\n원문 링크 전부: news.oiyo.net/ai/wow/2026-W52\n#AI #클로드코드 #바이브코딩 #AI활용 #개발자",
+   "url": "https://news.oiyo.net/ai/wow/2026-W52/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/ai-wow-shorts/2026-W52.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일) #shorts",
+    "description": "12월 14~20일 사람들이 AI로 처음 해 본 일 7가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.\n\n1. 여든 살에 아이패드로 클로드와 대화하며 '지혜의 식탁'을 만들었어요\n   만든 사람: pmandelstein(HN) · Hacker News Show HN\n   원문: https://wisdomtable.ai/\n2. 세 살·다섯 살 아이가 말로 설계한 크리스마스 게임 두 편\n   만든 사람: xiaojenna(HN) · Hacker News Show HN\n   원문: https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi\n3. 회로 설계 경험 없이 AI와 선전에서 보름 만에 만든 공기질 측정기\n   만든 사람: Thibault Mathian(Blog) · GeekNews\n   원문: https://livingmechanisms.com/blog/piaf-in-shenzhen\n4. GPT-Astra 6.3에게 실시간 전략 멀티플레이 게임을 통째로 맡겼어요\n   만든 사람: nickandbro(HN) · Hacker News Show HN\n   원문: https://rtsonline.io/\n5. 아들을 위해 클로드 코드로 만든 초등학생 파이썬 모험\n   만든 사람: sguys99(GeekNews) · GeekNews Show GN\n   원문: https://jarangter.co.kr/post/b02ed74c-094a-4ea0-9bc5-c2f92a01c85d\n6. 동네 성탄 장식 5천여 집을 찍고 클로드가 화려함 점수를 매긴 지도\n   만든 사람: tim-fan(HN) · Hacker News Ask HN (2026년 12월)\n   원문: https://festivity.tim-fan.xyz/2026/rancho-penasquitos/\n7. 직접 만든 신시사이저로 AI 모델 9가지에게 같은 곡을 작곡시켰어요\n   만든 사람: jeilers(HN) · Hacker News Show HN\n   원문: https://jwaschkau.github.io/music-demo/\n\n전체 8선과 자세한 설명: https://news.oiyo.net/ai/wow/2026-W52/\n조회수·비용·시간은 게시자 주장이에요.\n\n#AI #클로드코드 #바이브코딩 #AI활용"
+   },
+   "dates": {
+    "youtube": "2026-12-25",
+    "instagram": "2027-02-08"
+   },
+   "source": "주간 AI로 만든 놀라운 것 루틴 12-23 (news #227, 쇼츠 run 51219291231)"
   }
  ]
 }
