@@ -1,0 +1,30 @@
+{
+  "week": "2026-W51",
+  "url": "https://news.oiyo.net/ai/wow/2026-W51/",
+  "youtube": {
+    "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 7~13일) #shorts",
+    "description": "12월 7~13일 사람들이 AI로 처음 해 본 일 7가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.\n\n1. 낡은 AI 스피커에 말을 걸어 고향 마을을 144km² 3D 게임으로\n   만든 사람: Bartosz Kotrys(Blog) · Hacker News\n   원문: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot\n2. AI 에이전트들에게 보름 동안 비디오 코덱을 짜게 했어요\n   만든 사람: cribbinsb(GitHub) · Hacker News Show HN\n   원문: https://github.com/cribbinsb/nanocodec\n3. 클로드와 함께 20년 된 앰프를 에어플레이 앰프로 되살렸어요\n   만든 사람: scosman(GitHub) · Hacker News Show HN\n   원문: https://github.com/scosman/resistance-is-futile\n4. AI 6종이 만든 게임을 사람들이 몇 시간 했는지로 순위를 매겼어요\n   만든 사람: sebazooka(HN) · Hacker News Show HN\n   원문: https://arcay.ai/season-1/week-1\n5. 프롬프트 한 줄로 『괴델, 에셔, 바흐』 영상 강의와 실험 놀이터까지\n   만든 사람: Signal & Noise(Blog) · Hacker News Show HN\n   원문: https://www.signalandnoise.email/projects/geb-astra/\n6. 미니 LP를 얹으면 게임이 켜지는 아이들용 레트로 게임기\n   만든 사람: simedw(Blog) · Hacker News Show HN\n   원문: https://simedw.com/2026/12/10/skiva-retro-console\n7. 읽고 싶은 책 목록을 붙여넣으면 동네 도서관에서 빌릴 책을 골라 줘요\n   만든 사람: eun4005(GeekNews) · GeekNews Show GN\n   원문: https://read-on-me-beta.pages.dev/\n\n전체 8선과 자세한 설명: https://news.oiyo.net/ai/wow/2026-W51/\n조회수·비용·시간은 게시자 주장이에요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI #클로드코드 #바이브코딩 #AI활용",
+    "tags": [
+      "AI",
+      "클로드코드",
+      "바이브코딩",
+      "AI활용",
+      "Claude Code"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "이번 주 AI로 만든 놀라운 것 7선 (12월 7~13일)\n\n1. 낡은 AI 스피커에 말을 걸어 고향 마을을 144km² 3D 게임으로 — Bartosz Kotrys(Blog)\n2. AI 에이전트들에게 보름 동안 비디오 코덱을 짜게 했어요 — cribbinsb(GitHub)\n3. 클로드와 함께 20년 된 앰프를 에어플레이 앰프로 되살렸어요 — scosman(GitHub)\n4. AI 6종이 만든 게임을 사람들이 몇 시간 했는지로 순위를 매겼어요 — sebazooka(HN)\n5. 프롬프트 한 줄로 『괴델, 에셔, 바흐』 영상 강의와 실험 놀이터까지 — Signal & Noise(Blog)\n6. 미니 LP를 얹으면 게임이 켜지는 아이들용 레트로 게임기 — simedw(Blog)\n7. 읽고 싶은 책 목록을 붙여넣으면 동네 도서관에서 빌릴 책을 골라 줘요 — eun4005(GeekNews)\n\n원문 링크 전부: news.oiyo.net/ai/wow/2026-W51\n#AI #클로드코드 #바이브코딩 #AI활용 #개발자"
+  },
+  "x": {
+    "text": "이번 주 AI로 만든 놀라운 것 8선 (12월 7~13일)\n\n· 낡은 AI 스피커에 말을 걸어 고향 마을을 144km² 3D 게임으로 (Bartosz Kotrys(Blog))\n· AI 에이전트들에게 보름 동안 비디오 코덱을 짜게 했어요 (cribbinsb(GitHub))\n\n만든 사람·원문 링크 전부 👇\nhttps://news.oiyo.net/ai/wow/2026-W51/"
+  },
+  "length": 57.7,
+  "video": "2026-W51.mp4",
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "b9e05b0313e62625"
+  }
+}
