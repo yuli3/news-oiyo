@@ -10,11 +10,18 @@ name: Senior story (소문난썰방)
 # 변수 YT_STORY_PRIVACY(기본 public).
 # 설정 안내: docs/senior-story-youtube.md. 토큰이 없으면 렌더 없이 끝난다(dry_run 은 예외).
 
+# 2026-12-23 쉼: 세운 님 채널 재편 카드 「제안대로 재편」(운영실, company-brain projects/ops-dashboard/channel-portfolio.json).
+# 시니어 사연은 「사연먼저읽을게요」 한 곳으로 모으고 소문난썰방 화·금 자동 편성은 멈춘다(채널·영상은 그대로).
+# 예약 실행을 지웠고, 맥 Hermes 가 workflow_dispatch 로 걸어도 force 가 아니면 아무것도 하지 않는다.
+# 다시 켤 때: 아래 schedule 을 되살리고 job 의 if 를 지운다.
+
 on:
-  schedule:
-    - cron: "0 10 * * 2,5" # 화·금 19:00 KST — 예비. 정시 실행은 맥 Hermes 가 workflow_dispatch 로 건다(2026-12-21).
   workflow_dispatch:
     inputs:
+      force:
+        description: "쉼 중에도 한 편 돌리기(소문난썰방은 2026-12-23부터 쉼)"
+        type: boolean
+        default: false
       episode:
         description: "특정 편만 (예: ep003). 비우면 다음 편"
         type: string
@@ -34,6 +41,7 @@ concurrency:
 
 jobs:
   episode:
+    if: ${{ inputs.force == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
