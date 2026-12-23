@@ -1,0 +1,146 @@
+{
+  "week": "2026-W52",
+  "title": "이번 주 AI로 만든 놀라운 것 8선",
+  "range": {
+    "from": "2026-12-14",
+    "to": "2026-12-20"
+  },
+  "published": "2026-12-23",
+  "lede": "여든 살 재단사 출신이 아이패드로 클로드와 대화하며 만든 '지혜의 식탁', 세 살·다섯 살 아이가 말로 설계한 크리스마스 게임, 회로 설계를 처음 해 보는 개발자가 선전에서 보름 만에 완성한 공기질 측정기까지. 이번 주 사람들이 AI로 처음 해 본 일 8가지를 만든 사람과 원문 링크와 함께 모았어요.",
+  "items": [
+    {
+      "id": "wisdom-table-age-80",
+      "title": "여든 살에 아이패드로 클로드와 대화하며 '지혜의 식탁'을 만들었어요",
+      "creator": {
+        "name": "pmandelstein",
+        "handle": "pmandelstein",
+        "platform": "HN"
+      },
+      "url": "https://wisdomtable.ai/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-17",
+      "category": "tool",
+      "what": "삶의 큰 질문을 적으면 붓다·소크라테스·아인슈타인부터 바텐더·할머니·호스피스 간호사까지 고른 인물들이 한 식탁에 앉아 함께 답해 주는 무료 웹 놀이터 「The Wisdom Table」이에요.",
+      "how": "프로그래머가 아닌 만든 이가 아이패드에서 몇 달 동안 Claude와 이야기하며 만들었어요. 사이트는 작은 Cloudflare Worker를 거쳐 Claude를 불러요.",
+      "why": "코딩을 배운 적 없는 여든 살도 말로 설명해서 자기 생각을 담은 서비스를 직접 세상에 내놓을 수 있다는 걸 보여 줘요.",
+      "claim": "Show HN 510점, 만든 이는 재단사 출신이자 60년 선 수행자라고 소개(작성자 주장, 일부 이력은 댓글에서 확인 요청)"
+    },
+    {
+      "id": "kids-designed-christmas-games",
+      "title": "세 살·다섯 살 아이가 말로 설계한 크리스마스 게임 두 편",
+      "creator": {
+        "name": "xiaojenna",
+        "handle": "xiaojenna",
+        "platform": "HN"
+      },
+      "url": "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-20",
+      "category": "game",
+      "what": "요정들이 트리 장식을 훔쳐 가면 눌러서 산타가 막게 하는 「Save the Baubles」, 동굴에서 나온 괴물이 진저브레드 쿠키를 훔치면 소년이 걷어차는 「Kick 'Em Monsters」예요.",
+      "how": "다섯 살 아이는 게임 규칙을 종이에 글로 적고(글씨 연습도 겸했대요) 그대로 Claude에게 불러 줬고, 세 살 아이는 말로만 설명했어요. 게임마다 프롬프트 한 번으로 만들고 배경 음악은 ElevenMusic으로 붙였어요.",
+      "why": "아이가 상상한 놀이를 그날 바로 직접 해 볼 수 있는 게임으로 바꿔 줘요. 아이에게는 '내가 만든 게임'이 생겨요."
+    },
+    {
+      "id": "piaf-air-monitor-shenzhen",
+      "title": "회로 설계 경험 없이 AI와 선전에서 보름 만에 만든 공기질 측정기",
+      "creator": {
+        "name": "Thibault Mathian",
+        "handle": "Thibault Mathian",
+        "platform": "Blog"
+      },
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen",
+      "via": "GeekNews",
+      "date": "2026-12-18",
+      "category": "device",
+      "what": "전자잉크 화면이 달린 공기질 측정기 「Piaf」예요. 기판을 직접 설계해 공장에 맡기고, 케이스는 알루미늄을 CNC로 깎아 완제품처럼 만들었어요.",
+      "how": "PCB도 CAD도 해 본 적 없는 소프트웨어 개발자가 Gemini 4 Neon과 Antigravity에게 회로도를 그리게 하고 서브에이전트들이 검토하게 했어요. 설계를 Git으로 관리하는 '코드로서의 하드웨어' 도구도 직접 만들었고, 타오바오 판매자와의 흥정까지 AI에게 맡겼어요.",
+      "why": "AI 덕분에 소프트웨어 개발자가 처음 하는 하드웨어도 공장 생산까지 한 번에 가 볼 수 있다는 걸 날짜별 기록으로 보여 줘요.",
+      "claim": "설계 시작 3.5일 만에 기판 발주, 조립 기판 5장 385유로(작성자 주장)"
+    },
+    {
+      "id": "rts-online-gpt-astra",
+      "title": "GPT-Astra 6.3에게 실시간 전략 멀티플레이 게임을 통째로 맡겼어요",
+      "creator": {
+        "name": "nickandbro",
+        "handle": "nickandbro",
+        "platform": "HN"
+      },
+      "url": "https://rtsonline.io/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-15",
+      "category": "game",
+      "what": "브라우저에서 여럿이 함께 하는 실시간 전략(RTS) 게임 「rtsonline」이에요. 지도 편집기, 육각 보호막을 두르는 감시 유닛까지 들어 있어요.",
+      "how": "길 찾기·화면 효과·조작을 GPT-Astra 6.3이 여러 서브에이전트로 나눠 짰고, Codex Cloud에서 돌렸어요. 사람은 플레이 영상을 보며 조금씩 방향만 바로잡았어요.",
+      "why": "예전엔 팀이 몇 달 걸리던 멀티플레이 전략 게임을 게임 경험 있는 한 사람이 AI와 함께 띄울 수 있게 됐어요.",
+      "claim": "월 200달러 요금제의 한 주 사용량을 다 썼어요(작성자 주장)"
+    },
+    {
+      "id": "pyroad-kids-python-claude-code",
+      "title": "아들을 위해 클로드 코드로 만든 초등학생 파이썬 모험",
+      "creator": {
+        "name": "sguys99",
+        "handle": "sguys99",
+        "platform": "GeekNews"
+      },
+      "url": "https://jarangter.co.kr/post/b02ed74c-094a-4ea0-9bc5-c2f92a01c85d",
+      "via": "GeekNews Show GN",
+      "date": "2026-12-20",
+      "category": "tool",
+      "what": "초등학교 4~6학년이 설치 없이 브라우저에서 진짜 파이썬 코드를 쓰며 섬·바다·도시를 모험하는 학습 사이트 「pyRoad」(pyroad.kr)예요. 튜터 캐릭터 '파이뱀'이 단계별 힌트를 주고, 스테이지 끝엔 보스 배틀이 있어요.",
+      "how": "게임 좋아하는 아들을 둔 부모가 거의 Claude Code로 만들었어요. 작업 하나에 서브에이전트 하나·커밋 하나로 나눠 진행하고, 결정 109개를 Q1~Q109로 기록해 세션이 바뀌어도 같은 고민을 되풀이하지 않게 했어요.",
+      "why": "블록 코딩에서 글자 코딩으로 넘어가는 아이들의 벽을, 부모가 AI와 함께 직접 낮춘 한국 사례예요.",
+      "claim": "첫 버전 퀘스트 44개 → 지금 그림책 3권·스테이지 21개·퀘스트 134개(작성자 주장)"
+    },
+    {
+      "id": "merry-mapping-christmas-lights",
+      "title": "동네 성탄 장식 5천여 집을 찍고 클로드가 화려함 점수를 매긴 지도",
+      "creator": {
+        "name": "tim-fan",
+        "handle": "tim-fan",
+        "platform": "HN"
+      },
+      "url": "https://festivity.tim-fan.xyz/2026/rancho-penasquitos/",
+      "via": "Hacker News Ask HN (2026년 12월)",
+      "date": "2026-12-14",
+      "category": "space",
+      "what": "미국 샌디에이고 란초 페냐스키토스 동네의 크리스마스 조명 집들을 한 장의 지도로 보여 줘요. 빛나는 점을 누르면 그 집의 가장 잘 나온 사진이 떠요.",
+      "how": "차에 카메라를 달고 동네를 돌며 사진을 찍은 뒤, 가장 밝은 상위 10% 집의 사진을 Claude가 0~10점으로 매겨 지도 색깔을 정했어요. 어린이 병원 모금 행사 「Merry Mapping」과 함께해요.",
+      "why": "연말 동네 구경을 데이터 지도로 바꿔, 어느 골목이 가장 반짝이는지 한눈에 찾게 해 줘요.",
+      "claim": "5,736집·사진 35,574장, 약 102km를 5시간 37분 동안 촬영(페이지 표기)"
+    },
+    {
+      "id": "synth-engine-nine-models",
+      "title": "직접 만든 신시사이저로 AI 모델 9가지에게 같은 곡을 작곡시켰어요",
+      "creator": {
+        "name": "jeilers",
+        "handle": "jeilers",
+        "platform": "HN"
+      },
+      "url": "https://jwaschkau.github.io/music-demo/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-19",
+      "category": "game",
+      "what": "신시사이저 소리만으로 곡을 만드는 음악 제작 도구를 만들고, Claude·GPT·Gemini 모델 9가지 설정에게 같은 주문으로 짧은 곡을 쓰게 해 나란히 들어 볼 수 있게 했어요.",
+      "how": "도구 자체를 Claude Code로 만들었어요. AI는 글자 기반 도구로 소리를 분석하고 악기 값을 맞추며, 전용 악보 문법으로 곡을 써요.",
+      "why": "음악 생성 AI가 아니라 '작곡가처럼 악기를 다루는 AI'를 비교해 볼 수 있는 실험이에요.",
+      "claim": "모델들이 비슷한 멜로디를 자주 되풀이해 여러 번 손으로 고쳐 줘야 했다(작성자 평)"
+    },
+    {
+      "id": "wikitv-live-episode",
+      "title": "위키백과 문서를 누르면 AI가 그 자리에서 TV 방송을 만들어요",
+      "creator": {
+        "name": "Alberto",
+        "handle": "albtaiuti",
+        "platform": "HN"
+      },
+      "url": "https://television.wiki/",
+      "via": "Hacker News Show HN",
+      "date": "2026-12-16",
+      "category": "video",
+      "what": "아무 위키백과 문서나 열고 「Watch」를 누르면, 그 문서로 방송 한 편의 대본을 쓰고 보는 동안 영상을 실시간으로 만들어 틀어 주는 「WikiTV」예요.",
+      "how": "실시간 영상·월드 모델을 다루는 Reactor로 만든 실험이에요. Reactor 공동창업자 Alberto와 pen.dev 창업자 Tom Krcha가 함께 만들었어요.",
+      "why": "글로 된 백과사전을 '틀어 두는 방송'으로 바꿔, 읽기 대신 보며 배우는 길을 보여 줘요."
+    }
+  ]
+}
