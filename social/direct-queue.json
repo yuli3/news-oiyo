@@ -1012,6 +1012,39 @@
     "instagram": "2026-12-26"
    },
    "source": "주간 AI로 만든 놀라운 것 루틴 12-23 (news #227, 쇼츠 run 51219291231)"
+  },
+  {
+   "slug": "zero-won-shorts-factory",
+   "title": "쇼츠 한 편, 새로 낸 돈 0원. 맥 한 대로 재 봤습니다 #shorts",
+   "tags": "#AI영상 #맥미니 #쇼츠제작",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/zero-won-shorts-2026-12-28.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "쇼츠 한 편, 새로 낸 돈 0원. 맥 한 대로 재 봤습니다 #shorts",
+    "description": "48초짜리 쇼츠 한 편을 맥 미니(M6, 메모리 16GB) 한 대로 만들며 단계마다 시간을 쟀습니다. 2026-12-23 측정.\n\n목소리 Qwen3-TTS 22초\n음악 ACE-Step 1.5 3분 19초\n화면 HyperFrames 렌더 21초\n합치기 ffmpeg 1초\n합계 243초\n\n합계에 없는 것: 화면 구성을 AI가 짠 71초, 대본 쓰기, 처음 모델 내려받기, 맥 값, 전기료, AI 구독료.\n\n클라우드 월 결제 요금(2026년 12월 확인)\nElevenLabs Starter $6: https://elevenlabs.io/pricing\nSuno Pro $10: https://suno.com/pricing\nCreatomate Essential $54: https://creatomate.com/pricing\n더 싼 조합도 있고, 결과물 품질은 비교하지 않았습니다.\n\n쓴 도구\nQwen3-TTS: https://github.com/QwenLM/Qwen3-TTS\nACE-Step 1.5: https://github.com/ace-step/ACE-Step-1.5\nHyperFrames: https://github.com/heygen-com/hyperframes\n\nAI 음성과 AI 음악을 썼습니다.\n\n#AI영상 #맥미니 #쇼츠제작",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-28"
+   }
+  },
+  {
+   "slug": "one-person-company-30days",
+   "title": "AI로 굴린 1인 회사 30일, 실패 기록과 수익까지 공개",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/one-person-company-2026-12-30.mp4",
+   "ytChannel": "tech",
+   "time": "12:00",
+   "youtube": {
+    "longform": true,
+    "title": "AI로 굴린 1인 회사 30일, 실패 기록과 수익까지 공개",
+    "description": "사이트 9곳을 한 사람과 AI가 굴립니다. 2026년 11월 23일부터 12월 22일까지, 무엇이 돌았고 무엇이 망가졌는지 기록에서 세어 봤습니다.\n\n0:00 결과 먼저\n0:30 누가 무슨 일을 하나\n1:09 하루 시간표\n1:44 실패 다섯 가지\n3:07 사람이 아직 하는 일\n3:22 돈\n3:47 오늘의 요약\n\n숫자를 센 방법\n깃허브 자동 실행: 저장소 9개의 Actions 기록. 성공 2,689, 실패 100, 취소 109\n합쳐진 수정 889건: 일한 양이고 성과가 아닙니다\n예약 작업: 맥 미니의 실행 기록 11월 24일~12월 22일. 일부 작업은 옛 결과가 지워져 실패가 실제보다 적게 잡혔을 수 있습니다\n광고 수익 $5.95: 애드센스 총액, 12월 1~21일. 구독료 $140은 한 달 기준입니다\n\n사이트: https://oiyo.net/?utm_source=youtube&utm_medium=longform&utm_campaign=tech&utm_content=one-person-company-30days\n\nAI 음성과 AI 음악을 썼습니다.\n\n#1인회사 #AI에이전트 #자동화",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-30"
+   }
   }
  ]
 }
