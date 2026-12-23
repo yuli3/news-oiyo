@@ -31,12 +31,27 @@ export function withUtm(url, source, medium, campaign, content) {
   return u.toString();
 }
 
+// 손으로 쓴 설명·캡션 속 우리 사이트(*.oiyo.net) 링크에도 UTM을 붙인다(2026-12-23 채널 점검: 74편 중 UTM 30편).
+// 이미 utm_ 이 있는 링크, 메일 주소(@oiyo.net)는 건드리지 않는다. 주소 끝 마침표·괄호는 링크에서 뺀다.
+export function utmLinks(text, source, medium, campaign, content) {
+  if (!text) return text;
+  return text.replace(/(?<![@\w.])((?:https?:\/\/)?(?:[a-z0-9-]+\.)*oiyo\.net(?:\/[^\s)\]]*)?)/gi, (m, url, off, all) => {
+    const tail = (url.match(/[.,!?。]+$/) || [""])[0];
+    const core = tail ? url.slice(0, -tail.length) : url;
+    if (/utm_/.test(core)) return m;
+    if (!/^https?:\/\//i.test(core) && !core.includes("/")) return m; // "oiyo.net" 글자만 있으면 그대로
+    const scheme = /^https?:\/\//i.test(core);
+    const full = withUtm(scheme ? core : `https://${core}`, source, medium, campaign, content);
+    return (scheme ? full : full.replace(/^https:\/\//, "")) + tail;
+  });
+}
+
 const linkOf = (item) => item.url || `https://oiyo.net/ko/${item.slug}/`;
 
 export function youtubeMeta(item) {
   const link = withUtm(linkOf(item), "youtube", item.youtube?.longform ? "longform" : "shorts", item.utm_campaign, item.slug);
   const short = !item.youtube?.longform;
-  const description = item.youtube?.description
+  const description = utmLinks(item.youtube?.description, "youtube", short ? "shorts" : "longform", item.utm_campaign, item.slug)
     || [item.text, link, `${item.tags || ""}${short ? " #shorts" : ""}`.trim()].filter(Boolean).join("\n\n");
   const title = item.youtube?.title || `${item.title}${short ? " #Shorts" : ""}`;
   return {
@@ -49,7 +64,7 @@ export function youtubeMeta(item) {
 }
 
 export function instagramCaption(item) {
-  if (item.instagram?.caption) return item.instagram.caption;
+  if (item.instagram?.caption) return utmLinks(item.instagram.caption, "instagram", "reels", item.utm_campaign, item.slug);
   const link = withUtm(linkOf(item), "instagram", "reels", item.utm_campaign, item.slug).replace(/^https:\/\//, "");
   return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
 }
