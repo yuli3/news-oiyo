@@ -17,6 +17,11 @@ company-brain `projects/social/plans/tech-shorts-channel-2026-12-01.md`, 수익�
    - `repo.nameKo`: 이름 읽는 법(나레이션용).
 3. `npm test` → PR → CI 초록이면 머지. 머지되면 워크플로가 렌더한다.
 
+### 「직접 재 봤다」 (kind `test`, 2026-12-23)
+
+이미 구독 중인 도구로 직접 잰 결과. 먼저 news.oiyo.net 에 과제·정답·회차별 결과를 실은 기사를 올리고, 편에는 `test`(task·subjects·date·url)와
+`tip`(따라 할 한 줄), `steps[].bars`(name·ok·of 막대)를 쓴다. 비교 대상인 AI 가 채점했으면 `caveat` 에 밝힌다. 예: `2026-12-25-ai-bakery-test.json`.
+
 ## 파이프라인
 
 ```

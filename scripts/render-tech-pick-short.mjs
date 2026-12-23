@@ -11,7 +11,7 @@ import { appendFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } f
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildMeta, CHANNEL, isCourse, isTalk, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
+import { buildMeta, CHANNEL, isCourse, isTalk, isTest, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
 import { speakKo } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -63,6 +63,11 @@ h1{font-size:88px;font-weight:800;line-height:1.25}
 .also{font-size:42px;opacity:.75}
 .honest{font-size:64px;font-weight:900;color:#0c1512;background:#ffd36b;border-radius:20px;padding:16px 36px;align-self:flex-start}
 .cav{font-size:66px;font-weight:700;line-height:1.42}
+.bars{display:flex;flex-direction:column;gap:34px}
+.bars p{display:flex;justify-content:space-between;align-items:baseline;font-size:50px;font-weight:800;margin-bottom:14px}
+.bars p span{font-size:44px;font-weight:700;opacity:.85}
+.bars div{height:44px;border-radius:12px;background:#ffffff1c;overflow:hidden}
+.bars i{display:block;height:100%;background:var(--a)}
 .foot{position:absolute;bottom:180px;left:70px;right:70px;font-size:34px;opacity:.7;display:flex;justify-content:space-between;gap:20px}
 .big{font-size:104px;font-weight:900;line-height:1.2}
 .sub{font-size:54px;font-weight:700;line-height:1.4;opacity:.9}
@@ -154,7 +159,42 @@ ${ep.practice.also ? `<div class=also>${esc(ep.practice.also)}</div>` : ""}</div
   return out;
 }
 
+/** 「직접 재 봤다」 편: 훅 → 과제 카드 → 결과 막대 2~4 → 따라 할 한 줄 → 솔직 한 줄 → 끝. */
+function testScenes(ep) {
+  const k = KINDS.test;
+  const t = ep.test;
+  const n = ep.steps.length;
+  const top = (right) => `<div class=top><span class=brand>${esc(CHANNEL)}</span><span class=chip>${esc(right)}</span></div>`;
+  const out = [];
+  out.push(page(k.color, `${top(k.label)}
+<div class="c center"><div class=hook style="font-size:${[...ep.hook].length > 18 ? 104 : 118}px">${hookHtml(ep.hook, ep.hookEm)}</div>
+<div class=pill style="font-family:inherit">${esc(t.subjects)}</div></div>
+<div class=foot><span>과제·정답은 설명란</span><span>60초</span></div>`));
+  out.push(page(k.color, `${top("시킨 일")}
+<div class=c><div class=label>${esc(t.task)}</div>
+<div class=desc>${esc(ep.oneLiner)}</div>
+${t.answer ? `<div class=label style="opacity:.8">정답</div><div class=big style="color:var(--a);margin-top:-24px">${esc(t.answer)}</div>` : ""}</div>
+<div class=foot><span>${esc(t.date)} 측정</span></div>`));
+  ep.steps.forEach((s, i) => {
+    const bars = (s.bars || []).map((b) => `<section><p>${esc(b.name)}<span>${b.of}번 중 ${b.ok}번</span></p><div><i style="width:${(b.ok / b.of) * 100}%"></i></div></section>`).join("");
+    out.push(page(k.color, `${top(`결과 ${i + 1} / ${n}`)}<div class=bar><i style="width:${((i + 1) / n) * 100}%"></i></div>
+<div class=c><h1>${i + 1}. ${esc(s.title)}</h1>${bars ? `<div class=bars>${bars}</div>` : ""}<div class=body>${esc(s.body)}</div></div>
+<div class=foot><span>${esc(t.date)} 측정</span></div>`));
+  });
+  out.push(page(k.color, `${top("따라 할 한 줄")}
+<div class=c><div class=label>${esc(ep.tip.label || "이 문장을 붙이세요")}</div>
+<div class=card><div class=cav>${esc(ep.tip.text)}</div></div>
+${ep.tip.also ? `<div class=also>${esc(ep.tip.also)}</div>` : ""}</div>`));
+  out.push(page("#ffd36b", `${top("주의")}
+<div class=c><div class=honest>솔직 한 줄</div><div class=cav>${esc(ep.caveat)}</div></div>`));
+  out.push(page(k.color, `<div class="c center"><div class=sub>오늘의 요약</div>
+<div class=big>${(ep.summary || ["직접 재고,", "그대로 적어요"]).map(esc).join("<br>")}</div><div class=pill style="font-family:inherit">${esc(CHANNEL)}</div>
+<div class=note>과제·정답·회차별 결과는 설명란 링크에 있어요.<br>AI 음성으로 읽었어요.</div></div>`));
+  return out;
+}
+
 function scenes(ep) {
+  if (isTest(ep)) return testScenes(ep);
   if (isTalk(ep)) return talkScenes(ep);
   if (isCourse(ep)) return courseScenes(ep);
   const k = KINDS[ep.kind];
