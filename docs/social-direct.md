@@ -10,7 +10,7 @@
 
 ## 항목
 `slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
-`youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
+`youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 롱폼은 `thumbnail`(공개 이미지 주소, 1280×720 jpg·png, 2MB 이하)을 적으면 맞춤 섬네일도 넣는다. 이미 올라간 영상에도 된다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
 
 ## 비밀값 (Settings → Secrets → Actions)
 | 이름 | 무엇 | 받는 법 |

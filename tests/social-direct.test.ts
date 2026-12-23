@@ -79,3 +79,16 @@ test("유튜브: 채널별 최근 24시간 업로드 수", async () => {
   assert.equal(uploadsLast24h(state, "oiyo", new Date("2026-12-21T10:00:00Z")), 1);
   assert.equal(uploadsLast24h(state, "giun", new Date("2026-12-21T10:00:00Z")), 1);
 });
+
+test("유튜브: 맞춤 섬네일은 올라간 영상에 한 번만 넣는다", async () => {
+  const { pendingThumbnails } = await load();
+  const t = "https://example.com/a.jpg";
+  const queue = { items: ["new", "done", "waiting", "gone"].map((slug) => ({ ...item, slug, thumbnail: t })).concat({ ...item, slug: "none" }) };
+  const state = { youtube: {
+    "new@oiyo": { id: "A" },
+    "done@oiyo": { id: "B", thumbnail: t },
+    "gone@oiyo": { id: "C", withdrawnAt: "2026-12-21T00:00:00Z" },
+    "none@oiyo": { id: "D" },
+  } };
+  assert.deepEqual(pendingThumbnails(queue, state).map((i: { slug: string }) => i.slug), ["new"]);
+});
