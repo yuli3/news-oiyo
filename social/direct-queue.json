@@ -1201,7 +1201,12 @@
     "title": "꼬리를 바르르 떠는 고양이 | 집사 공감툰 #shorts",
     "description": "꼬리를 세우고 떨면, 반갑다는 뜻\n꼬리를 곧게 세우고 끝을 바르르 떠는 건 반가움·기대처럼 들뜬 마음일 때가 많아요.\n중성화하지 않은 고양이는 영역 표시(스프레이) 직전에도 이렇게 떨 수 있어요.\n\n참고: International Cat Care 고양이 몸짓 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이꼬리 #고양이행동 #집사"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-tail-quiver"
+   }
   },
   {
    "slug": "pet-cat-leg-rub",
@@ -1219,7 +1224,12 @@
     "title": "다리에 몸을 비비는 고양이 | 집사 공감툰 #shorts",
     "description": "비비기는 냄새로 하는 인사\n고양이 얼굴·옆구리에는 냄새샘이 있어서, 몸을 비비면 집사에게 자기 냄새를 묻혀요.\n친한 고양이끼리도 서로 비벼요. 밥 때만이 아니라 '우리 편'이라는 인사이기도 해요.\n\n참고: International Cat Care · Crowell-Davis 외 (2004), 고양이 사회 행동 연구\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이행동 #냄새표시 #집사"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-leg-rub"
+   }
   },
   {
    "slug": "PET-261222-BOX01",
@@ -1237,7 +1247,12 @@
     "title": "선물보다 상자가 먼저인 고양이 | 집사 공감툰 #shorts",
     "description": "상자는 고양이의 안심 공간\n숨을 상자를 준 보호소 고양이가 그렇지 않은 고양이보다 새 환경에 더 빨리 적응했다는 연구가 있어요.\n좁고 가려진 곳은 고양이에게 안전한 쉼터예요. 상자 하나쯤 남겨 두세요.\n\n참고: Vinke 외 (2014), Applied Animal Behaviour Science\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이상자 #고양이행동 #집사"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#PET-261222-BOX01"
+   }
   },
   {
    "slug": "pet-cat-zoomies-night",
@@ -1255,7 +1270,12 @@
     "title": "밤 10시 우다다, 왜 그 시간일까? | 집사 공감툰 #shorts",
     "description": "고양이는 해 질 녘·새벽에 바빠요\n고양이는 원래 어스름한 저녁과 새벽에 가장 활발해요. 낮에 쌓인 힘을 밤에 몰아서 쓰기도 해요.\n자기 전에 사냥 놀이를 하고 밥을 주면, 밤 우다다가 줄어드는 경우가 많아요. 놀고 난 끈은 꼭 치워 두세요.\n\n참고: International Cat Care 고양이 놀이·행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #우다다 #고양이행동 #집사"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-zoomies-night"
+   }
   },
   {
    "slug": "pet-dog-walk-stop",
@@ -1273,7 +1293,12 @@
     "title": "산책 중 갑자기 멈춰 버티는 강아지 | 집사 공감툰 #shorts",
     "description": "멈추는 데는 이유가 있어요\n냄새를 더 맡고 싶거나, 무서운 소리·물건이 있거나, 지쳤거나, 발이 아플 때 강아지가 버틸 수 있어요.\n줄을 세게 당기지 말고 발바닥과 주변을 먼저 봐 주세요. 자주 절거나 아파하면 동물병원에 연락하세요.\n\n참고: 미국켄넬클럽(AKC) 산책 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지산책 #반려견 #견주"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-walk-stop"
+   }
   },
   {
    "slug": "pet-dog-toy-greet",
@@ -1291,7 +1316,12 @@
     "title": "집에 오면 장난감부터 물고 오는 강아지 | 집사 공감툰 #shorts",
     "description": "들뜬 마음을 장난감에 담아요\n반가운 마음이 너무 클 때, 입에 뭔가를 물면 흥분이 조금 가라앉아요.\n장난감을 물고 왔을 때 칭찬해 주면 같이 놀자는 신호로 굳어지기도 해요. 뛰어오르기 대신 좋은 인사법이에요.\n\n참고: 미국켄넬클럽(AKC) 반려견 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지행동 #반려견 #견주"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-toy-greet"
+   }
   },
   {
    "slug": "pet-dog-back-sleep",
@@ -1309,7 +1339,12 @@
     "title": "잘 때 등을 딱 붙이고 자는 강아지 | 집사 공감툰 #shorts",
     "description": "등을 맡긴다는 건 믿는다는 뜻\n잘 때 등을 붙이는 건 따뜻함과 안심을 찾는 행동이에요. 무리 지어 사는 개들도 서로 붙어서 자요.\n잘 때는 가장 약한 순간이라, 등을 내준 상대를 믿고 있다고 볼 수 있어요.\n\n참고: 미국켄넬클럽(AKC) 강아지 잠자는 자세 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지잠 #반려견 #견주"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-back-sleep"
+   }
   },
   {
    "slug": "pet-dog-grass",
@@ -1327,7 +1362,12 @@
     "title": "산책길에 풀 뜯는 강아지, 괜찮을까? | 집사 공감툰 #shorts",
     "description": "풀 뜯기, 대부분은 흔한 행동\n반려견 보호자 설문에서 풀을 먹는 개는 흔했고, 먹기 전에 아파 보인 경우는 적었어요.\n다만 제초제·농약 뿌린 풀은 피하고, 자주 토하거나 기운이 없으면 동물병원에 연락하세요.\n\n참고: Sueda 외 (2008), Applied Animal Behaviour Science · AKC\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #풀먹는강아지 #강아지산책 #견주"
    },
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-grass"
+   }
   },
   {
    "slug": "gi-tti-rat-2027",
