@@ -279,19 +279,27 @@
    }
   },
   {
-   "slug": "one-minute-tool-taxseason",
-   "title": "사장님, 1~3월 세금 마감 내 건 언제? (오이요 1분 도구 #12)",
-   "text": "부가세 2기 확정 1월 25일, 사업장현황신고 2월 10일, 법인세 3월 31일. 내 상황(근로자·사업주·개인사업자·법인)을 고르면 할 일을 기한 순서로 보여 줘요. 마감 하나 놓치면 가산세, 달력에 먼저 적어요.\n\n세무 시즌 점검표(가입 없이 무료)",
-   "tags": "#부가세 #종합소득세 #사업자 #세금신고 #오이요",
-   "url": "https://tools.oiyo.net/ko/tax-season-checklist-2027/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
+   "slug": "vat-deadline-2027-01",
+   "title": "부가세 하루 늦으면 가산세 30만 원 (1월 25일 마감)",
+   "text": "부가세 2기 확정신고 마감은 2027년 1월 25일(월)이에요. 세액 300만 원으로 계산해 봤어요.\n\n• 하루 늦게 신고(1/26): 가산세 300,000원\n• 한 달 뒤 신고(2/25): 319,800원 (무신고가산세 50% 감면)\n• 하루 더 지나 신고(2/26): 440,460원 (감면이 30%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연, 낸 날은 빼고 셈), 제48조(기한후신고 감면)\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.",
+   "tags": "#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님",
+   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
    "utm_campaign": "cal_2027_jan",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "youtube": {
+    "title": "부가세 하루 늦으면 가산세 30만 원 (1월 25일 마감) #shorts",
+    "description": "내 가산세 계산하기(무료): https://tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월)이에요. 세액 300만 원으로 계산해 봤어요.\n\n• 하루 늦게 신고(1/26): 가산세 300,000원\n• 한 달 뒤 신고(2/25): 319,800원 (무신고가산세 50% 감면)\n• 하루 더 지나 신고(2/26): 440,460원 (감면이 30%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연, 낸 날은 빼고 셈), 제48조(기한후신고 감면)\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "부가세, 하루만 늦어도 가산세 30만 원\n\n👉 프로필 링크 → tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월)이에요. 세액 300만 원으로 계산해 봤어요.\n\n• 하루 늦게 신고(1/26): 가산세 300,000원\n• 한 달 뒤 신고(2/25): 319,800원 (무신고가산세 50% 감면)\n• 하루 더 지나 신고(2/26): 440,460원 (감면이 30%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연, 낸 날은 빼고 셈), 제48조(기한후신고 감면)\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님"
+   },
    "dates": {
     "youtube": "2027-01-05",
     "instagram": "2027-01-05"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+   "source": "12-25 미달이던 세무 시즌 점검표 편(one-minute-tool-taxseason)을 다시 만든 것. 재료 /mnt/project-files/vat-deadline-short-2026-12-24/"
   },
   {
    "slug": "sejong-birthdays",
