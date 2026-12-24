@@ -96,10 +96,21 @@ export function qualityBlocked(item, platform) {
   return !(q && q.verdict === "pass" && Number(q.score) >= QUALITY_MIN);
 }
 
-// 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없음.
-export function pendingYoutube(queue, state) {
+const replacedKey = (item, old) => `${item.slug}#rev${old.rev || 1}@${item.ytChannel || "oiyo"}`;
+
+// 새 판(rev): 예약까지 해 둔 영상을 새 파일로 바꿀 때 큐 항목에 rev 를 2, 3… 으로 올린다.
+// 옛 영상이 아직 공개 전일 때만 새로 올린다(이미 공개된 편은 다시 올리지 않는다).
+export function needsReupload(item, s, now = new Date()) {
+  return (item.rev || 1) > (s?.rev || 1) && !!s?.publishAt && new Date(s.publishAt).getTime() > now.getTime() + 15 * 60e3;
+}
+
+// 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없거나 새 판으로 바꿔야 함.
+export function pendingYoutube(queue, state, now = new Date()) {
   return queue.items
-    .filter((i) => i.dates?.youtube && !state.youtube?.[key(i, "youtube")])
+    .filter((i) => {
+      const s = state.youtube?.[key(i, "youtube")];
+      return i.dates?.youtube && (!s || needsReupload(i, s, now));
+    })
     .filter((i) => !qualityBlocked(i, "youtube"))
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
@@ -261,7 +272,14 @@ async function youtube(queue, state, { dry, max }) {
     const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(body.length) }, body });
     const v = await put.json();
     if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
-    state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString() };
+    const old = state.youtube[key(item, "youtube")];
+    state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString(),
+      ...(item.rev ? { rev: item.rev } : {}) };
+    // 옛 판은 큐에 없는 항목으로 남겨, 다음 실행의 orphanedYoutube 가 예약을 풀고 비공개로 내리게 한다.
+    if (old) {
+      state.youtube[replacedKey(item, old)] = old;
+      console.log(`새 판으로 바꿈 ${key(item, "youtube")}: 옛 판 ${old.url} 은 비공개로 내려야 함(토큰 권한이 없으면 스튜디오에서)`);
+    }
     console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${item.time || "19:00"} KST` : "바로 공개"})`);
     done++;
   }
