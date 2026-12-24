@@ -279,19 +279,32 @@
    }
   },
   {
-   "slug": "one-minute-tool-taxseason",
-   "title": "사장님, 1~3월 세금 마감 내 건 언제? (오이요 1분 도구 #12)",
-   "text": "부가세 2기 확정 1월 25일, 사업장현황신고 2월 10일, 법인세 3월 31일. 내 상황(근로자·사업주·개인사업자·법인)을 고르면 할 일을 기한 순서로 보여 줘요. 마감 하나 놓치면 가산세, 달력에 먼저 적어요.\n\n세무 시즌 점검표(가입 없이 무료)",
-   "tags": "#부가세 #종합소득세 #사업자 #세금신고 #오이요",
-   "url": "https://tools.oiyo.net/ko/tax-season-checklist-2027/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
+   "slug": "vat-deadline-2027-01",
+   "title": "부가세 놓쳤다면 일주일 안에: 하루 차이로 가산세 약 2배",
+   "text": "부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.",
+   "tags": "#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님",
+   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
    "utm_campaign": "cal_2027_jan",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "youtube": {
+    "title": "부가세 놓쳤다면 일주일 안에! 하루 차이로 가산세 약 2배 #shorts",
+    "description": "내 가산세 계산하기(무료): https://tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "부가세 신고 놓쳤다면, 일주일 안에 하세요\n\n👉 프로필 링크 → tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님"
+   },
    "dates": {
     "youtube": "2027-01-05",
     "instagram": "2027-01-05"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+   "source": "12-25 미달이던 세무 시즌 점검표 편(one-minute-tool-taxseason)을 다시 만든 것. 재료 /mnt/project-files/vat-deadline-short-2026-12-24/",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#vat-deadline-2027-01"
+   }
   },
   {
    "slug": "sejong-birthdays",
@@ -777,50 +790,6 @@
    "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)"
   },
   {
-   "slug": "tax-office-free-mcp",
-   "title": "세무사무소용 무료 계산 MCP: 가산세를 근거 조문까지",
-   "text": "AI에 물으면 가산세를 근거 조문까지 붙여 계산해 주는 무료 MCP. 부가세 기한후 신고와 지급명세서 예시.",
-   "tags": "#세무사무소 #가산세 #MCP #클로드 #세무",
-   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
-   "utm_campaign": "tax_season_2027",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tax-office-free-mcp.mp4",
-   "youtube": {
-    "title": "가산세, 아직 계산기로 두드리세요? 무료 계산 MCP #shorts",
-    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #shorts",
-    "categoryId": "27"
-   },
-   "instagram": {
-    "caption": "가산세, 아직 계산기로 두드리세요? 근거 조문까지 붙여 주는 무료 계산 MCP\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #OIYO"
-   },
-   "dates": {
-    "youtube": "2027-01-20",
-    "instagram": "2027-01-31"
-   },
-   "source": "마케팅팀 · 전문직 사무소용 쇼츠 2편 (2026-12-22, 링크 분석 제안 세운 승인)"
-  },
-  {
-   "slug": "office-ai-workflow",
-   "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 (도구 4개 실제 실행)",
-   "text": "MarkItDown·OIYO 계산 MCP·법제처 OPEN LAW MCP·문서 스킬로 가상 거래처 가산세 검토서를 만들고, AI의 첫 답을 원문 조문으로 바로잡은 과정.",
-   "tags": "#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처",
-   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
-   "utm_campaign": "tax_season_2027",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-ai-workflow.mp4",
-   "youtube": {
-    "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 #shorts",
-    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n따라 하기 글(흐름도·예시 파일): 위 링크\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #shorts",
-    "categoryId": "27"
-   },
-   "instagram": {
-    "caption": "거래처 엑셀에서 검토서까지, AI로 한 바퀴\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #OIYO"
-   },
-   "dates": {
-    "youtube": "2027-01-22",
-    "instagram": "2027-02-06"
-   },
-   "source": "마케팅팀 · 전문직 사무소용 쇼츠 3편 (2026-12-22, 세운 「쇼츠와 따라 하기 글」 선택)"
-  },
-  {
    "slug": "haetae-giant-howto",
    "title": "한강에 150m 해태가 걷는다면: AI로 거대 생물 영상 만드는 법",
    "text": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.",
@@ -920,20 +889,6 @@
     "youtube": "2027-01-23"
    },
    "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
-  },
-  {
-   "slug": "one-minute-tool-vatpenalty",
-   "title": "부가세 1월 25일 마감, 일주일 늦으면 가산세 얼마? (오이요 1분 도구 #22)",
-   "text": "부가세 신고를 놓치면 무신고 가산세 20%가 붙지만, 1개월 안에 기한후신고하면 절반이 깎여요. 납부지연은 하루 0.022%, 2026년 7월부터 낸 날은 빼고 세요.\n\n부가세 가산세 계산기(가입 없이 무료, 국세기본법 제47조의2·제47조의4·제48조)",
-   "tags": "#부가세 #부가세신고 #가산세 #사장님 #오이요",
-   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
-   "utm_campaign": "cal_2027_jan",
-   "dates": {
-    "youtube": "2027-01-24"
-   },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
   },
   {
    "slug": "one-minute-tool-annualleave",
