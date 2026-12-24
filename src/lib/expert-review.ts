@@ -12,7 +12,7 @@ export interface PriceRow {
   lmarena?: { score: number; usdPerVideo: number } | null;
   usdPerMin?: number | null;
   usdPerMonth?: number | null;
-  /** 텍스트 AI(tableMode "tokens"): AA Intelligence Index, 입력·출력 100만 토큰 USD, AA 지수 한 번 돌린 비용 */
+  /** 텍스트 AI(tableMode "tokens"): AA Intelligence Index, 입력·출력 100만 토큰 USD, AA 평가 과제 하나당 비용(Cost per Task) */
   aaIndex?: number | null;
   usdIn?: number | null;
   usdOut?: number | null;
