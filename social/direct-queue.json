@@ -1695,6 +1695,23 @@
     "score": 85.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-color-water"
    }
+  },
+  {
+   "slug": "ai-dance-somi-2026-12",
+   "title": "그림 한 장이 춤춘다, AI로 이것까지 돼요 #shorts",
+   "tags": "#AI영상 #AI애니메이션 #Gemini",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-dance-somi-2026-12-26.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "그림 한 장이 춤춘다, AI로 이것까지 돼요 #shorts",
+    "description": "그림 한 장과 노래 한 곡으로 만든 10초 춤 영상이에요. 사람이 그린 장면은 없어요.\n\n만든 순서\n1. Gemini로 캐릭터 그림 한 장 (털모자 공주 소미, 우리 원작 캐릭터)\n2. 같은 채팅에서 '이 그림을 첫 장면으로' 춤 영상 요청 (Veo, 10초)\n3. 지시문에 컷 순서까지 적기: 전신 → 얼굴 클로즈업 → 다시 전신\n4. Gemini로 만든 K팝풍 노래를 깔고, 클로즈업으로 바뀌는 순간에 노래 드롭이 오도록 맞추기\n\n비용은 0원, Google AI Pro 구독 안에서 했어요.\n\n그림·영상(Gemini, Veo)과 음악(Gemini)은 모두 AI로 만들었어요.\n\n#AI영상 #AI애니메이션 #Gemini",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-26"
+   },
+   "source": "12-25 세운 「AI로 이런 것도 만들 수 있어요! 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터, 개드립 740305976 연출 구조만 참고"
   }
  ]
 }
