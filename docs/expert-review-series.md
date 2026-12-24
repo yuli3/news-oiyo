@@ -36,7 +36,7 @@
 | 음성(TTS·STT) | AA Speech Arena | 100만 글자 / 1분 |
 | IT 기기 | 공식 스펙·공개 리뷰 집계 | 국내 공식 출고가 |
 
-지금 화면(`[slug].astro`)은 영상 표 열(t2v·i2v·lmarena·usdPerMin) 기준이다. 다른 분야를 처음 쓸 때 `PriceRow`에 열을 추가하고 페이지가 분야별로 열을 고르게 바꾼다. 가격 표 필수 규칙은 그대로 둔다.
+화면(`[slug].astro`)은 `tableMode`로 표 열을 고른다: 영상(기본, t2v·i2v·lmarena·usdPerMin), `subscription`(월 구독, usdPerMonth), `tokens`(텍스트 AI API: aaIndex·usdIn·usdOut·aaTaskCost, 2026-12-24 4편). 다른 분야를 처음 쓸 때 `PriceRow`에 열을 추가하고 페이지가 분야별로 열을 고르게 바꾼다. 가격 표 필수 규칙은 그대로 둔다.
 
 ## 쇼츠
 

@@ -1,0 +1,79 @@
+{
+  "slug": "llm-api-2026-12",
+  "category": "llm-api",
+  "categoryLabel": "텍스트 AI API",
+  "tableMode": "tokens",
+  "tableCaption": "2026년 12월 텍스트 AI 14종 지능 지수·API 토큰 가격",
+  "claimsHeading": "AI 모델 고를 때 흔히 듣는 말, 맞을까요?",
+  "claimsColLabel": "흔한 주장",
+  "title": "텍스트 AI 14종 성능·토큰 가격 전문가 리뷰 (2026년 12월): Opus 5.6·GPT-6.3·Gemini 4·DeepSeek",
+  "description": "Artificial Analysis 지능 지수와 각 회사 공식 API 가격표, 리뷰어 실사용 기록으로 Claude·GPT·Gemini·DeepSeek 등 텍스트 AI 14종의 성능과 100만 토큰 가격, 상담 챗봇·계약서 요약·블로그 글 견적을 비교합니다.",
+  "publishedAt": "2026-12-24",
+  "checkedAt": "2026-12-24",
+  "lede": "12월 텍스트 AI 판은 Claude Opus 5.6이 지능 지수 65로 맨 위에 섰고, Fable 5.2와 GPT-6.3 Astra가 바로 뒤를 따라요. 그런데 돈을 내는 쪽에서 보면 이야기가 달라져요. 출력 100만 토큰에 40달러짜리 모델과 0.6달러짜리 모델이 같은 표에 있고, 단가가 같아도 한 번 일 시키는 비용은 7배까지 벌어져요. 점수, 단가, 실제 일 비용을 한 줄에 놓고 봤어요.",
+  "sources": [
+    { "id": "aa-index", "name": "Artificial Analysis 모델 순위표 (Intelligence Index)", "url": "https://artificialanalysis.ai/leaderboards/models", "checkedAt": "2026-12-24", "note": "지능 지수·지수 1회 비용(Cost per Task)·컨텍스트 창. 모델별 가장 높은 생각 단계(Max·Xhigh 등) 값" },
+    { "id": "anthropic-pricing", "name": "Anthropic Claude 공식 가격표", "url": "https://claude.com/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. 배치 50% 할인, 미국 전용 처리 1.1배" },
+    { "id": "openai-pricing", "name": "OpenAI API 공식 가격표", "url": "https://developers.openai.com/api/docs/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. 입력 27.2만 토큰 넘는 요청은 긴 문맥 요금" },
+    { "id": "google-pricing", "name": "Google Gemini API 공식 가격표", "url": "https://aistudio.google.com/docs/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. Standard 등급, 배치·Flex는 절반" },
+    { "id": "deepseek-pricing", "name": "DeepSeek API 공식 가격표", "url": "https://api-docs.deepseek.com/quick_start/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. deepseek-flash = V4.1-Flash-1214, 평일 혼잡 시간(UTC 01-04·06-10시) 2배" },
+    { "id": "kimi-pricing", "name": "Kimi API 가격 안내", "url": "https://platform.kimi.com/docs/pricing/chat", "checkedAt": "2026-12-24", "note": "단가 표가 페이지 텍스트로 읽히지 않아 표에 숫자를 넣지 않음" },
+    { "id": "rv-every-opus", "name": "Every Vibe Check: Opus 5.6 (Katie Parrott, 2026-12-21)", "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable", "checkedAt": "2026-12-24", "note": "독립 매체, 무료 공개 부분만 참고" },
+    { "id": "rv-lenny", "name": "Lenny's Newsletter How I AI: Opus 5.6·Sonnet 5.6 (2026-12-21)", "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review", "checkedAt": "2026-12-24", "note": "독립 뉴스레터" },
+    { "id": "rv-every-astra", "name": "Every Vibe Check: GPT-6.3 Astra (Katie Parrott, 2026-12-11)", "url": "https://every.to/p/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough", "checkedAt": "2026-12-24", "note": "독립 매체, 무료 공개 부분만 참고" },
+    { "id": "rv-flavio-neon", "name": "Flavio Copes: Gemini 4 Neon vs Opus 5.5 (2026-11-19, 12-06 갱신)", "url": "https://flaviocopes.com/gemini-4-neon.md", "checkedAt": "2026-12-24", "note": "개인 개발자 블로그, 과제 4개 비교" },
+    { "id": "rv-mindstudio-ds", "name": "MindStudio: DeepSeek V4.1 Flash 실사용 기록 (2026-09-10)", "url": "https://www.mindstudio.ai/blog/deepseek-v4-1-flash-hands-on-test", "checkedAt": "2026-12-24", "note": "AI 앱 제작 도구 회사 블로그(작성자는 그 회사 제품 책임자). 미리보기 버전 기준" }
+  ],
+  "priceBasis": "각 회사 공식 API 가격표의 기본(Standard) 요금, 토큰 100만 개당 USD예요. 월 구독료(ChatGPT Plus 같은 것)와는 다른 개발자용 종량제 가격이에요. 배치 할인·캐시 할인·긴 문맥 할증은 빼고, 모델별 예외는 표 안 작은 글씨에 적었어요.",
+  "priceTable": [
+    { "model": "Claude Opus 5.6", "aaIndex": 65, "usdIn": 4, "usdOut": 20, "aaTaskCost": 11.56, "released": "2026-12", "note": "Anthropic · AA 1위" },
+    { "model": "Claude Fable 5.2", "aaIndex": 62, "usdIn": 8, "usdOut": 40, "aaTaskCost": 32.63, "released": "2026", "note": "Anthropic · 표에서 가장 비싼 작업 비용" },
+    { "model": "GPT-6.3 Astra", "aaIndex": 61, "usdIn": 8, "usdOut": 40, "aaTaskCost": 8.06, "released": "2026-12", "note": "OpenAI · 입력 27.2만 토큰 넘으면 $16/$60" },
+    { "model": "Claude Sonnet 5.6", "aaIndex": 59, "usdIn": 2, "usdOut": 10, "aaTaskCost": 7.89, "released": "2026-12", "note": "Anthropic" },
+    { "model": "Gemini 4 Neon", "aaIndex": 59, "usdIn": 3, "usdOut": 15, "aaTaskCost": 7.52, "released": "2026-11", "note": "Google · 출력에 생각 토큰 포함" },
+    { "model": "Gemini 4 Carbon", "aaIndex": 55, "usdIn": 4, "usdOut": 20, "aaTaskCost": 8.8, "released": "2026", "note": "Google · AA는 High 단계 값" },
+    { "model": "Gemini Helium", "aaIndex": 55, "usdIn": 1.5, "usdOut": 7.5, "aaTaskCost": 3.8, "released": "2026", "note": "Google" },
+    { "model": "GPT-6.2 Sol", "aaIndex": 54, "usdIn": 2, "usdOut": 10, "aaTaskCost": 1.14, "released": "2026", "note": "OpenAI · 같은 단가 중 작업 비용 최저" },
+    { "model": "Gemini 4 Hydrogen", "aaIndex": 50, "usdIn": 1.5, "usdOut": 7.5, "aaTaskCost": 3.61, "released": "2026", "note": "Google" },
+    { "model": "GPT-6.1 Terra", "aaIndex": 47, "usdIn": 1, "usdOut": 5, "aaTaskCost": 1.08, "released": "2026", "note": "OpenAI" },
+    { "model": "Kimi K3.1 Pro", "aaIndex": 43, "usdIn": null, "usdOut": null, "aaTaskCost": 4.59, "priceText": "공식 단가 미확인", "released": "2026-10", "note": "Moonshot · 오픈 웨이트" },
+    { "model": "DeepSeek V4.1 Flash", "aaIndex": 38, "usdIn": 0.15, "usdOut": 0.6, "aaTaskCost": 0.97, "released": "2026-09", "note": "오픈 웨이트(MIT) · 한가한 시간 기준, 혼잡 시간 2배" },
+    { "model": "Claude Haiku 5.5", "aaIndex": 34, "usdIn": 0.1, "usdOut": 0.5, "aaTaskCost": 2.28, "released": "2026", "note": "Anthropic · 입력 10만 토큰 넘으면 $0.50/$2.50" },
+    { "model": "GPT-6 Luna", "aaIndex": null, "usdIn": 0.1, "usdOut": 0.5, "aaTaskCost": null, "released": "2026", "note": "OpenAI · AA 상위 30위 밖이라 지수 미표기" }
+  ],
+  "findings": [
+    { "title": "1등은 Opus 5.6, 그런데 가격은 Fable의 절반이에요", "body": "AA 지능 지수는 Opus 5.6이 65로 가장 높고 Fable 5.2(62), GPT-6.3 Astra(61)가 뒤따라요. 토큰 단가는 Opus가 입력 $4·출력 $20으로, Fable과 Astra($8/$40)의 딱 절반이에요. 가장 똑똑한 모델이 가장 비싼 모델이 아닌 드문 달이에요." },
+    { "title": "단가가 같아도 일 한 번 비용은 7배 차이 나요", "body": "GPT-6.2 Sol과 Claude Sonnet 5.6은 둘 다 $2/$10인데, AA가 같은 문제 묶음을 풀게 했을 때 든 돈은 Sol $1.14, Sonnet $7.89예요. 차이는 답을 내기까지 쓰는 생각 토큰의 양이에요. 단가표만 보고 고르면 청구서에서 놀라요." },
+    { "title": "싼 모델도 '최대로 생각시키면' 싸지 않아요", "body": "Claude Haiku 5.5는 출력 100만 토큰이 $0.50로 표에서 가장 싼 축인데, AA 지수 1회 비용은 $2.28로 DeepSeek V4.1 Flash($0.97)나 GPT-6.1 Terra($1.08)보다 비싸게 나왔어요. AA는 가장 높은 생각 단계로 돌리기 때문이에요. 간단한 분류·요약은 생각 단계를 낮추면 단가대로 싸져요." },
+    { "title": "공동 2위권은 네 모델이 붙어 있어요", "body": "Sonnet 5.6과 Gemini 4 Neon이 59로 같고, Astra 61·Fable 62와도 몇 점 차이예요. AA는 신뢰구간을 따로 보여 주지 않아서 이 정도 차이는 같은 등급으로 보는 게 안전해요. 이 구간에서는 점수보다 가격·속도·쓰는 도구가 고르는 기준이 돼요." },
+    { "title": "오픈 모델은 점수 27점 아래, 가격은 30분의 1", "body": "DeepSeek V4.1 Flash는 지수 38로 1위와 27점 차이지만 출력 100만 토큰이 $0.60(한가한 시간)로 Opus의 33분의 1이에요. 무거운 판단은 상위 모델에, 대량 분류·초벌 번역은 저가 모델에 나눠 맡기는 조합이 가장 큰 절약이에요." }
+  ],
+  "modelReviews": [
+    { "model": "Claude Opus 5.6", "verdict": "Fable급 일을 절반 값에 맡기는 새 기본값. 단, 혼자 오래 달리게 두면 위험해요.", "good": ["예전엔 Fable 5.2에 보내던 큰 일을 상당 부분 넘겨받아요. Every 리뷰팀 7명 중 3명이 매일 쓰는 모델을 Opus 5.6으로 바꿨어요.", "자기 코드의 문제를 시키지 않아도 스스로 찾아내요.", "높은 생각 단계에서는 앱 하나를 통째로 만들고, 밤새 테스트 통과 수를 끌어올릴 만큼 끈기 있어요."], "bad": ["예측이 어려워요. 확인 없이 강의 27개를 고쳐 버리거나 프로젝트 다섯 개에서 실패한 기록이 있어요.", "글맛은 호불호가 갈려요. 코딩 말고 글쓰기에 쓰는 사람에게는 걸리는 지점이에요.", "범위·중간 점검·시간·비용 상한을 정해 주지 않으면 결과가 들쭉날쭉해요."], "refs": ["rv-every-opus", "rv-lenny"] },
+    { "model": "Claude Sonnet 5.6", "verdict": "반값에 매일 돌리는 일꾼. 정해진 일은 Opus 없이도 충분해요.", "good": ["버그 수정·데이터 분석·영상 컷 편집 같은 반복 업무를 Opus 절반 가격에 해내요.", "견본 페이지 5개로 영업 페이지 74개를 찍어 낸 사례처럼, 틀이 잡힌 대량 작업에 강해요."], "bad": ["제품·디자인 감각은 Opus처럼 부족해서 디자인 시스템 없이 맡기면 결과가 고르지 않아요.", "중간 생각 단계에서는 기대보다 성능이 떨어진다는 기록이 있어요."], "refs": ["rv-lenny"] },
+    { "model": "GPT-6.3 Astra", "verdict": "빠르고 성실한 OpenAI 최신작. 다만 값은 Fable급이에요.", "good": ["직전 버전보다 훨씬 꼼꼼하게 코딩하고, 대답이 빠르고 단도직입적이에요.", "글쓰기 상대로 좋아요. 쓸모 있는 질문을 던지고 고쳐 쓰기를 잘 받아서, 오래 쓸수록 글쓴이 말투에 가까워져요.", "3D 모델링·애니메이션은 리뷰팀이 꼽은 현재 최고예요."], "bad": ["API 단가가 Opus 5.6의 두 배예요($8/$40).", "크고 열린 과제는 여전히 Fable이 앞서고, Astra는 다음 단계를 사람이 짚어 줘야 할 때가 많아요.", "혼자 계속 일하는 데 소극적이에요."], "refs": ["rv-every-astra"] },
+    { "model": "Gemini 4 Neon", "verdict": "긴 문서 읽기와 화면 만들기엔 값어치, 빠른 코딩 왕복엔 느려요.", "good": ["토큰 단가가 Opus보다 약 25% 싸고, 큰 프롬프트에서 입력 토큰이 30%쯤 적게 잡혀요.", "11만 토큰짜리 자료 묶음을 넘나들며 찾는 일과 화면 만들기에서 Opus보다 풍성한 결과를 냈어요."], "bad": ["기본 생각 단계가 높아서 느려요. 비교한 네 과제 모두에서 Opus 5.5가 3~5배 빨랐어요.", "짧은 버그 수정은 생각 토큰 때문에 오히려 Opus보다 두 배쯤 비싸게 나왔어요.", "출력 토큰 한도를 낮게 잡으면 빈 답을 돌려준 적이 있어요."], "refs": ["rv-flavio-neon"] },
+    { "model": "DeepSeek V4.1 Flash", "verdict": "이 값에 이 정도면 반칙. 대량 작업의 첫 번째 후보예요.", "good": ["초당 300~400 토큰 넘게 뽑아내는 빠른 속도예요.", "시작 코드 없이 3D 뷰어를 만들고, 스스로 회전 조작 버그까지 고쳤어요.", "모르는 건 모른다고 해요. 지어낸 언어 문제에는 답을 거절했어요.", "가중치가 MIT 라이선스로 공개돼 직접 서버에 올릴 수도 있어요."], "bad": ["물리 문제에서 같은 말을 반복하는 고리에 빠져 사람이 멈춰야 했던 기록이 있어요(다시 시키자 맞혔어요).", "평일 혼잡 시간엔 요금이 두 배가 돼요."], "refs": ["rv-mindstudio-ds", "deepseek-pricing"] }
+  ],
+  "scenesIntro": "표의 공식 단가로 계산했어요. 생각(추론) 토큰은 빼서 실제 청구액은 이보다 늘 수 있고, 한국어는 같은 글자 수라도 영어보다 토큰이 더 들 수 있어요.",
+  "scenes": [
+    { "title": "쇼핑몰 상담 챗봇, 하루 1,000건 × 한 달", "body": "한 건에 질문·자료 2,000토큰을 넣고 500토큰 답을 받으면 한 달 입력 6,000만·출력 1,500만 토큰이에요. Claude Haiku 5.5 $13.50, DeepSeek V4.1 Flash $18(한가한 시간), GPT-6.1 Terra $135, Gemini 4 Hydrogen $202.50, Sonnet 5.6 $270, Gemini 4 Neon $405, Opus 5.6 $540, GPT-6.3 Astra $1,080. 같은 일에 80배 차이라, 상담 챗봇은 저가 모델로 받고 어려운 문의만 상위 모델로 넘기는 게 정석이에요." },
+    { "title": "계약서 100쪽 요약 한 번", "body": "약 7만 토큰을 넣고 3,000토큰 요약을 받으면 Haiku 5.5 약 1센트, DeepSeek V4.1 Flash 약 1센트, Sonnet 5.6 $0.17, Opus 5.6 $0.34, GPT-6.3 Astra·Fable 5.2 $0.68이에요. 한 번은 어떤 모델이든 커피값도 안 되니, 중요한 문서는 상위 모델에 맡겨도 부담이 적어요." },
+    { "title": "블로그 글 하루 10편 × 한 달", "body": "글 한 편에 지시 1,000토큰, 본문 3,000토큰이면 한 달 입력 30만·출력 90만 토큰이에요. Haiku 5.5 $0.48, DeepSeek V4.1 Flash 약 $0.59, GPT-6.1 Terra $4.80, Sonnet 5.6·GPT-6.2 Sol $9.60, Gemini 4 Neon $14.40, Opus 5.6 $19.20, Astra·Fable $38.40. 글쓰기는 출력이 많아서 출력 단가가 비용을 거의 다 정해요." }
+  ],
+  "claimChecks": [
+    { "claim": "비싼 모델일수록 똑똑하다", "verdict": "반만 맞아요", "note": "큰 흐름은 맞지만, 12월엔 Opus 5.6($4/$20)이 두 배 비싼 Fable 5.2·GPT-6.3 Astra($8/$40)보다 지수가 높아요." },
+    { "claim": "토큰 단가가 같으면 비용도 같다", "verdict": "아니에요", "note": "GPT-6.2 Sol과 Sonnet 5.6은 단가가 같지만 AA 지수 1회 비용은 $1.14 대 $7.89예요. 생각 토큰 양이 달라요." },
+    { "claim": "중국 오픈 모델은 싸지만 쓸 수준이 아니다", "verdict": "지금은 아니에요", "note": "DeepSeek V4.1 Flash는 지수 38로 상위권과 차이가 크지만, 실사용 기록에서 코딩·버그 찾기를 해냈고 가격은 Opus의 33분의 1이에요." },
+    { "claim": "Gemini 4 Neon이 Opus보다 싸다", "verdict": "반만 맞아요", "note": "토큰 단가와 AA 지수 1회 비용($7.52 대 $11.56)은 싸지만, 짧은 코딩 과제에선 생각 토큰 때문에 Opus 5.5보다 두 배쯤 비쌌다는 리뷰가 있어요." },
+    { "claim": "지금 1등 AI는 확실히 하나다", "verdict": "확인할 수 없어요", "note": "AA에선 Opus 5.6이 맨 위지만 2~5위가 3점 안에 붙어 있고, 순위표마다 문제·채점 방식이 달라요. LMArena 텍스트 순위는 이번에 페이지가 열리지 않아 대조하지 못했어요." }
+  ],
+  "limits": [
+    "숫자는 2026-12-24에 각 페이지를 클라우드에서 읽어 옮겼어요. 원래 쓰던 Mac 브라우저 대조는 이번엔 하지 못해서, 다음 갱신 때 원문과 한 번 더 맞춰 볼게요.",
+    "AA 지수는 모델마다 가장 높은 생각 단계(Max·Xhigh 등)로 잰 값이라, 기본 설정으로 쓰면 점수와 비용이 둘 다 낮아질 수 있어요.",
+    "Kimi K3.1 Pro와 MiniMax-M4는 공식 단가 표를 읽지 못해서 가격을 비워 두거나 표에서 뺐어요. 다른 사이트의 대행 가격은 섞지 않았어요.",
+    "리뷰어 기록 중 Every 두 편은 유료 구독 부분을 빼고 무료 공개 부분만 참고했어요.",
+    "이 글은 Anthropic의 Claude가 자료 정리를 도왔어요. Anthropic 모델도 표에 있어서, 점수·가격은 출처 숫자를 그대로 옮기고 평가는 외부 리뷰어 기록에서만 가져왔어요."
+  ],
+  "next": "다음 편은 이미지 생성 AI 성능·가격이에요. 구독형 AI 비서 요금 비교는 2편을 보세요."
+}
