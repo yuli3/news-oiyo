@@ -12,7 +12,7 @@
   "checkedAt": "2026-12-24",
   "lede": "12월 텍스트 AI 판은 Claude Opus 5.6이 지능 지수 65로 맨 위에 섰고, Fable 5.2와 GPT-6.3 Astra가 바로 뒤를 따라요. 그런데 돈을 내는 쪽에서 보면 이야기가 달라져요. 출력 100만 토큰에 40달러짜리 모델과 0.6달러짜리 모델이 같은 표에 있고, 단가가 같아도 한 번 일 시키는 비용은 7배까지 벌어져요. 점수, 단가, 실제 일 비용을 한 줄에 놓고 봤어요.",
   "sources": [
-    { "id": "aa-index", "name": "Artificial Analysis 모델 순위표 (Intelligence Index)", "url": "https://artificialanalysis.ai/leaderboards/models", "checkedAt": "2026-12-24", "note": "지능 지수·지수 1회 비용(Cost per Task)·컨텍스트 창. 모델별 가장 높은 생각 단계(Max·Xhigh 등) 값" },
+    { "id": "aa-index", "name": "Artificial Analysis 모델 순위표 (Intelligence Index)", "url": "https://artificialanalysis.ai/leaderboards/models", "checkedAt": "2026-12-24", "note": "지능 지수·평가 과제 하나당 비용(Cost per Task)·컨텍스트 창. 모델별 가장 높은 생각 단계(Max·Xhigh 등) 값" },
     { "id": "anthropic-pricing", "name": "Anthropic Claude 공식 가격표", "url": "https://claude.com/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. 배치 50% 할인, 미국 전용 처리 1.1배" },
     { "id": "openai-pricing", "name": "OpenAI API 공식 가격표", "url": "https://developers.openai.com/api/docs/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. 입력 27.2만 토큰 넘는 요청은 긴 문맥 요금" },
     { "id": "google-pricing", "name": "Google Gemini API 공식 가격표", "url": "https://aistudio.google.com/docs/pricing", "checkedAt": "2026-12-24", "note": "판매사 공식 가격표. Standard 등급, 배치·Flex는 절반" },
@@ -43,8 +43,8 @@
   ],
   "findings": [
     { "title": "1등은 Opus 5.6, 그런데 가격은 Fable의 절반이에요", "body": "AA 지능 지수는 Opus 5.6이 65로 가장 높고 Fable 5.2(62), GPT-6.3 Astra(61)가 뒤따라요. 토큰 단가는 Opus가 입력 $4·출력 $20으로, Fable과 Astra($8/$40)의 딱 절반이에요. 가장 똑똑한 모델이 가장 비싼 모델이 아닌 드문 달이에요." },
-    { "title": "단가가 같아도 일 한 번 비용은 7배 차이 나요", "body": "GPT-6.2 Sol과 Claude Sonnet 5.6은 둘 다 $2/$10인데, AA가 같은 문제 묶음을 풀게 했을 때 든 돈은 Sol $1.14, Sonnet $7.89예요. 차이는 답을 내기까지 쓰는 생각 토큰의 양이에요. 단가표만 보고 고르면 청구서에서 놀라요." },
-    { "title": "싼 모델도 '최대로 생각시키면' 싸지 않아요", "body": "Claude Haiku 5.5는 출력 100만 토큰이 $0.50로 표에서 가장 싼 축인데, AA 지수 1회 비용은 $2.28로 DeepSeek V4.1 Flash($0.97)나 GPT-6.1 Terra($1.08)보다 비싸게 나왔어요. AA는 가장 높은 생각 단계로 돌리기 때문이에요. 간단한 분류·요약은 생각 단계를 낮추면 단가대로 싸져요." },
+    { "title": "단가가 같아도 일 한 번 비용은 7배 차이 나요", "body": "GPT-6.2 Sol과 Claude Sonnet 5.6은 둘 다 $2/$10인데, AA 평가 과제 하나를 푸는 데 든 돈은 Sol $1.14, Sonnet $7.89예요. 차이는 답을 내기까지 쓰는 생각 토큰의 양이에요. 단가표만 보고 고르면 청구서에서 놀라요." },
+    { "title": "싼 모델도 '최대로 생각시키면' 싸지 않아요", "body": "Claude Haiku 5.5는 출력 100만 토큰이 $0.50로 표에서 가장 싼 축인데, AA 평가 과제 하나당 비용은 $2.28로 DeepSeek V4.1 Flash($0.97)나 GPT-6.1 Terra($1.08)보다 비싸게 나왔어요. AA는 가장 높은 생각 단계로 과제를 풀게 하기 때문이에요. 간단한 분류·요약은 생각 단계를 낮추면 단가대로 싸져요." },
     { "title": "공동 2위권은 네 모델이 붙어 있어요", "body": "Sonnet 5.6과 Gemini 4 Neon이 59로 같고, Astra 61·Fable 62와도 몇 점 차이예요. AA는 신뢰구간을 따로 보여 주지 않아서 이 정도 차이는 같은 등급으로 보는 게 안전해요. 이 구간에서는 점수보다 가격·속도·쓰는 도구가 고르는 기준이 돼요." },
     { "title": "오픈 모델은 점수 27점 아래, 가격은 30분의 1", "body": "DeepSeek V4.1 Flash는 지수 38로 1위와 27점 차이지만 출력 100만 토큰이 $0.60(한가한 시간)로 Opus의 33분의 1이에요. 무거운 판단은 상위 모델에, 대량 분류·초벌 번역은 저가 모델에 나눠 맡기는 조합이 가장 큰 절약이에요." }
   ],
@@ -63,13 +63,13 @@
   ],
   "claimChecks": [
     { "claim": "비싼 모델일수록 똑똑하다", "verdict": "반만 맞아요", "note": "큰 흐름은 맞지만, 12월엔 Opus 5.6($4/$20)이 두 배 비싼 Fable 5.2·GPT-6.3 Astra($8/$40)보다 지수가 높아요." },
-    { "claim": "토큰 단가가 같으면 비용도 같다", "verdict": "아니에요", "note": "GPT-6.2 Sol과 Sonnet 5.6은 단가가 같지만 AA 지수 1회 비용은 $1.14 대 $7.89예요. 생각 토큰 양이 달라요." },
+    { "claim": "토큰 단가가 같으면 비용도 같다", "verdict": "아니에요", "note": "GPT-6.2 Sol과 Sonnet 5.6은 단가가 같지만 AA 평가 과제 하나당 비용은 $1.14 대 $7.89예요. 생각 토큰 양이 달라요." },
     { "claim": "중국 오픈 모델은 싸지만 쓸 수준이 아니다", "verdict": "지금은 아니에요", "note": "DeepSeek V4.1 Flash는 지수 38로 상위권과 차이가 크지만, 실사용 기록에서 코딩·버그 찾기를 해냈고 가격은 Opus의 33분의 1이에요." },
-    { "claim": "Gemini 4 Neon이 Opus보다 싸다", "verdict": "반만 맞아요", "note": "토큰 단가와 AA 지수 1회 비용($7.52 대 $11.56)은 싸지만, 짧은 코딩 과제에선 생각 토큰 때문에 Opus 5.5보다 두 배쯤 비쌌다는 리뷰가 있어요." },
+    { "claim": "Gemini 4 Neon이 Opus보다 싸다", "verdict": "반만 맞아요", "note": "토큰 단가와 AA 과제당 비용($7.52 대 $11.56)은 싸지만, 짧은 코딩 과제에선 생각 토큰 때문에 Opus 5.5보다 두 배쯤 비쌌다는 리뷰가 있어요." },
     { "claim": "지금 1등 AI는 확실히 하나다", "verdict": "확인할 수 없어요", "note": "AA에선 Opus 5.6이 맨 위지만 2~5위가 3점 안에 붙어 있고, 순위표마다 문제·채점 방식이 달라요. LMArena 텍스트 순위는 이번에 페이지가 열리지 않아 대조하지 못했어요." }
   ],
   "limits": [
-    "숫자는 2026-12-24에 각 페이지를 클라우드에서 읽어 옮겼어요. 원래 쓰던 Mac 브라우저 대조는 이번엔 하지 못해서, 다음 갱신 때 원문과 한 번 더 맞춰 볼게요.",
+    "숫자는 2026-12-24에 각 페이지를 읽어 옮겼고, 같은 날 브라우저로 AA 순위표 원문과 대조해 상위 5개와 GPT-6.2 Sol·Haiku 5.5·DeepSeek V4.1 Flash의 점수·비용이 같음을 확인했어요. 나머지 행은 다음 갱신 때 한 번 더 맞춰 볼게요.",
     "AA 지수는 모델마다 가장 높은 생각 단계(Max·Xhigh 등)로 잰 값이라, 기본 설정으로 쓰면 점수와 비용이 둘 다 낮아질 수 있어요.",
     "Kimi K3.1 Pro와 MiniMax-M4는 공식 단가 표를 읽지 못해서 가격을 비워 두거나 표에서 뺐어요. 다른 사이트의 대행 가격은 섞지 않았어요.",
     "리뷰어 기록 중 Every 두 편은 유료 구독 부분을 빼고 무료 공개 부분만 참고했어요.",
