@@ -299,7 +299,12 @@
     "youtube": "2027-01-05",
     "instagram": "2027-01-05"
    },
-   "source": "12-25 미달이던 세무 시즌 점검표 편(one-minute-tool-taxseason)을 다시 만든 것. 재료 /mnt/project-files/vat-deadline-short-2026-12-24/"
+   "source": "12-25 미달이던 세무 시즌 점검표 편(one-minute-tool-taxseason)을 다시 만든 것. 재료 /mnt/project-files/vat-deadline-short-2026-12-24/",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#vat-deadline-2027-01"
+   }
   },
   {
    "slug": "sejong-birthdays",
