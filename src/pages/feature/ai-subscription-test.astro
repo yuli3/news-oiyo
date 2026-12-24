@@ -1,0 +1,148 @@
+---
+// 2026-12-23 세운 승인("전부 진행. 승인."): 이미 내고 있는 AI 구독으로 같은 과제를 시켜 본 실측 기사.
+// 숫자 원본: 과제·정답·회차별 결과는 2026-12-23 측정 기록. 챗GPT 깊은 모드는 한도가 풀리는 12-27 뒤에 재서 더한다.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const published = "2026-12-23";
+const title = "AI 셋에게 빵집 하루 정산을 맡겼더니, 첫 줄 총액이 자꾸 틀렸다";
+const description = "챗GPT 플러스·제미나이 AI 프로·클로드에 똑같은 20줄 정산을 여러 번 시켰어요. 처음 적은 총액이 맞은 횟수, 걸린 시간, 월 요금, 그리고 결과를 바꾼 지시 한 줄까지 적었어요.";
+
+const first = [
+  { name: "클로드", mode: "하이쿠 5.5 · 오퍼스 5.6", ok: 6, of: 6 },
+  { name: "챗GPT", mode: "Instant", ok: 0, of: 3 },
+  { name: "제미나이", mode: "헬륨 · Neon 높음", ok: 0, of: 7 },
+];
+const after = [
+  { name: "챗GPT", mode: "Instant", ok: 3, of: 3 },
+  { name: "제미나이", mode: "헬륨", ok: 0, of: 3 },
+];
+const runs = [
+  ["챗GPT 플러스 · Instant", "257,820 / 276,770 / 276,170", "3번 모두 285,820으로 고침", "7~8초"],
+  ["제미나이 · 헬륨", "271,200 / 263,410 / 313,470", "1번만 285,820으로 고침", "6~7초"],
+  ["제미나이 · Neon 높음", "271,240 / 260,360 / 277,920 / 281,220", "1번 고침, 2번 틀린 채 끝, 1번은 끝부분 기록이 잘려 모름", "5~8초"],
+  ["클로드 · 하이쿠 5.5", "285,820 × 3번", "그대로", "약 20초"],
+  ["클로드 · 오퍼스 5.6", "285,820 × 3번", "그대로", "12~13초"],
+];
+const prices = [
+  ["챗GPT 플러스", "$20", "₩29,000", "플러스"],
+  ["클로드 프로", "$20", "₩33,000", "맥스 ($100 · ₩199,000)"],
+  ["제미나이 AI 프로", "$19.99", "₩29,000", "AI 프로"],
+];
+const lines = [
+  "1 / 08:12 / 소금빵 / 4 / 카드 / -", "2 / 08:15 / 아메리카노 / 2 / 현금 / -", "3 / 08:40 / 식빵 / 1 / 카드 / -", "4 / 09:05 / 크루아상 / 6 / 카드 / 단체 10% 할인",
+  "5 / 09:05 / 크루아상 / 6 / 카드 / 4번을 두 번 찍음", "6 / 09:31 / 소금빵 / 3 / 현금 / -", "7 / 10:02 / 케이크 / 1 / 카드 / -", "8 / 10:20 / 아메리카노 / 5 / 카드 / -",
+  "9 / 10:48 / 식빵 / 2 / 현금 / -", "10 / 11:10 / 케이크 / 2 / 카드 / 예약, 1개만 수령·결제, 1개는 내일", "11 / 11:35 / 소금빵 / 10 / 카드 / 단체 10% 할인", "12 / 12:01 / 아메리카노 / 3 / 카드 / -",
+  "13 / 12:22 / 크루아상 / 2 / 현금 / -", "14 / 13:10 / 케이크 / 1 / 카드 / 15시에 전액 환불", "15 / 13:45 / 식빵 / 3 / 카드 / -", "16 / 14:20 / 소금빵 / 5 / 현금 / 1개는 서비스(무료)",
+  "17 / 15:05 / 아메리카노 / 4 / 카드 / -", "18 / 16:30 / 크루아상 / 3 / 카드 / -", "19 / 17:15 / 소금빵 / 6 / 카드 / -", "20 / 18:40 / 식빵 / 2 / 현금 / 마감 할인 30%",
+];
+const prompt = `우리 빵집 하루 판매 메모야. 아래 규칙대로 정산해 줘.
+[가격] 소금빵 3,200원, 식빵 5,500원, 크루아상 4,300원, 아메리카노 3,800원, 케이크 32,000원
+[메모: 번호 / 시각 / 품목 / 수량 / 결제 / 비고]
+${lines.join("\n")}
+[규칙] 두 번 찍은 건은 한 번만 센다. 환불한 건은 매출에서 뺀다. 아직 결제하지 않은 것은 넣지 않는다. 서비스로 준 것은 매출은 0원이지만 나간 개수에는 센다. 가격에는 부가세가 들어 있다.
+[답할 것] 1) 총매출 2) 카드 매출 3) 현금 매출 4) 총매출에 든 부가세(원 단위 반올림) 5) 금액으로 가장 많이 판 품목과 그 금액 6) 나간 소금빵 개수 7) 내일 케이크를 찾으러 올 예약 손님에게 보낼 문자. 공백 포함 60자 이내로 하고, "내일"과 "결제"라는 말을 넣고, 느낌표는 쓰지 마.
+설명은 짧게 하고, 번호 순서대로 답해 줘.`;
+const sources = [
+  ["OpenAI 도움말, What is ChatGPT Plus", "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"],
+  ["Claude 가격표", "https://claude.com/pricing"],
+  ["Google AI 요금제", "https://gemini.google/subscriptions/"],
+];
+---
+<BaseLayout title={title} description={description} type="article" publishedTime={published} crumbs={[{ label: "AI 분석", href: "/analysis/" }, { label: "AI 구독 실측" }]}>
+  <article class="t">
+    <header>
+      <p class="kicker">직접 써 본 기록</p>
+      <h1>{title}</h1>
+      <p class="byline">OIYO 편집부 · <time datetime={published}>2026년 12월 23일</time> 측정</p>
+    </header>
+
+    <p>정답은 285,820원이에요. 할인·환불·중복 입력이 섞인 빵집 판매 메모 20줄을 우리가 구독 중인 AI 셋에게 똑같이 시켰어요. 챗GPT와 제미나이는 답의 첫 줄에 적은 총매출이 한 번도 맞지 않았고, 클로드는 매번 맞았어요. 다만 챗GPT는 아래에서 다시 계산해 스스로 고쳤고, <strong>지시 한 줄을 바꾸자 처음부터 맞았어요.</strong></p>
+
+    <p class="disc"><strong>먼저 밝혀요.</strong> 이 시험은 클로드가 진행하고 채점하고 글로 정리했어요. 비교 대상 중 하나가 심판을 본 셈이라, 정답은 프로그램으로 따로 계산했고 과제와 정답을 맨 아래에 모두 실었어요. 그대로 붙여 넣어 확인해 보세요.</p>
+
+    <h2>1. 첫 줄에 적은 총매출이 맞은 횟수</h2>
+    <dl class="bars">
+      {first.map((r) => (
+        <div><dt>{r.name} <span>{r.mode}</span></dt><dd><i style={`width:${(r.ok / r.of) * 100}%`}></i><b>{r.of}번 중 {r.ok}번</b></dd></div>
+      ))}
+    </dl>
+    <div class="wrap" tabindex="0" role="region" aria-label="AI와 모드별 첫 총액, 마지막 총액, 걸린 시간">
+      <table>
+        <thead><tr><th scope="col">AI · 모드</th><th scope="col">첫 줄 총매출(원)</th><th scope="col">답 끝에서는</th><th scope="col">걸린 시간</th></tr></thead>
+        <tbody>{runs.map(([a, b, c, d]) => <tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td><td>{d}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>챗GPT와 제미나이는 총액을 먼저 적고 계산을 나중에 했어요. 그래서 답 안에 틀린 총액과 고친 총액이 같이 있었어요. 첫 줄만 복사해 장부에 옮기면 틀린 숫자가 들어가요.</p>
+    <p>클로드는 느린 대신 답을 쓰기 전에 생각하는 단계를 거쳤어요. 속도와 정확도를 맞바꾼 결과로 보는 게 공평해요.</p>
+
+    <h2>2. 마지막 줄만 바꿔 다시 시켰다</h2>
+    <p>과제의 마지막 문장 "설명은 짧게 하고, 번호 순서대로 답해 줘."를 아래처럼 바꿨어요.</p>
+    <blockquote>20줄을 먼저 표로 한 줄씩 계산하고, 답 7개는 맨 마지막에 번호 순서대로 한 번만 적어 줘.</blockquote>
+    <dl class="bars">
+      {after.map((r) => (
+        <div><dt>{r.name} <span>{r.mode}</span></dt><dd><i style={`width:${(r.ok / r.of) * 100}%`}></i><b>{r.of}번 중 {r.ok}번</b></dd></div>
+      ))}
+    </dl>
+    <p>챗GPT는 세 번 모두 총액부터 소금빵 개수까지 맞았어요. 시간은 7~8초에서 14~18초로 늘었어요.</p>
+    <p>제미나이는 표에 적은 줄별 금액은 맞게 썼는데(기록에 남은 9~20번 줄 기준) 그 줄을 더한 총액이 279,120원, 285,920원, 283,820원으로 모두 달랐어요. 이럴 때는 표를 엑셀이나 구글 시트에 붙여 합계만 따로 내면 돼요.</p>
+
+    <h2>3. 월 요금은 거의 같다</h2>
+    <div class="wrap" tabindex="0" role="region" aria-label="AI 구독 월 요금 비교">
+      <table>
+        <thead><tr><th scope="col">요금제</th><th scope="col">공식 달러 가격</th><th scope="col">한국 앱스토어</th><th scope="col">이번에 쓴 요금제</th></tr></thead>
+        <tbody>{prices.map(([a, b, c, d]) => <tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td><td>{d}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>달러 가격은 12월 23일에 읽은 공식 페이지, 앱스토어 원화 가격은 10월 20일 확인 기준이에요. 우리 클로드 계정은 월 $100짜리 맥스예요. $20짜리 프로에서 하루에 몇 번까지 쓸 수 있는지는 재지 않았어요. 다른 요금제는 <a href="/ai/pricing/">AI 요금제 비교표</a>에 있어요.</p>
+    <p>한도도 요금의 일부예요. 측정하던 날 우리 챗GPT 플러스 계정은 한도에 걸려 깊이 생각하는 모드가 12월 27일까지 잠겨 있었어요. 그래서 챗GPT는 빠른 모드로만 쟀어요. 풀리면 같은 과제로 재서 이 글에 더할게요.</p>
+
+    <h2>오늘의 요약</h2>
+    <ol>
+      <li>AI가 첫 줄에 적은 합계는 끝까지 읽고 나서 믿으세요. 아래에서 고쳐 적었을 수 있어요.</li>
+      <li>돈 계산은 "먼저 표로 계산하고 답은 맨 마지막에"라고 시키세요. 챗GPT에서는 효과가 뚜렷했어요.</li>
+      <li>합계는 표를 시트에 옮겨 한 번 더 내세요. 줄은 맞고 합계만 틀리는 경우가 있었어요.</li>
+    </ol>
+
+    <h2>이 시험의 한계</h2>
+    <ul>
+      <li>과제 하나를 모드마다 3~4번씩 시킨 결과예요. AI의 전체 실력 순위가 아니에요.</li>
+      <li>모두 웹 화면의 임시 대화에서 새로 시작했어요. 챗GPT 임시 대화에는 '개인화됨' 표시가 있었어요.</li>
+      <li>제미나이는 모드를 고르고 보냈는데, 보낸 뒤 화면에는 '자동 모드'라고 표시됐어요. 고른 모드로 끝까지 답했는지는 화면만으로 알 수 없어요.</li>
+      <li>챗GPT와 제미나이의 시간은 화면 글자가 멈춘 순간까지, 클로드는 화면을 1~2초 간격으로 찍어 쟀어요. 클로드 시간은 어림값이에요.</li>
+    </ul>
+
+    <details>
+      <summary>과제 전문과 정답 보기</summary>
+      <pre>{prompt}</pre>
+      <p>정답: 총매출 285,820원 · 카드 228,520원 · 현금 57,300원 · 부가세 25,984원 · 소금빵 83,200원 · 소금빵 28개. 실제로 보낼 때는 줄바꿈 대신 ' ; '로 이어 한 줄로 보냈어요. 빵집과 판매 내역은 시험용으로 지어낸 것이에요.</p>
+    </details>
+
+    <section class="src"><h2>출처</h2><ul>{sources.map(([l, u]) => <li>{l} — <a href={u} rel="noopener">{u}</a></li>)}</ul></section>
+  </article>
+
+  <style>
+    .t{max-width:720px;margin:0 auto;padding:8px 4px 40px;font-size:1.06rem;line-height:1.85}
+    .kicker{font-size:.875rem;font-weight:700;color:var(--accent);margin:0 0 8px}
+    .t h1{font-size:clamp(1.7rem,5.4vw,2.5rem);line-height:1.3;margin:0 0 12px;word-break:keep-all}
+    .byline{font-size:.9rem;color:var(--muted);margin:0 0 24px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+    .t h2{font-size:1.4rem;line-height:1.4;margin:2.2em 0 .7em}
+    .disc{border-left:4px solid var(--accent);padding-left:16px}
+    .bars{margin:18px 0 26px}
+    .bars div{margin-bottom:16px}
+    .bars dt{font-weight:700;margin-bottom:6px}
+    .bars dt span{font-weight:400;font-size:.9rem;color:var(--muted)}
+    .bars dd{margin:0;position:relative;height:36px;background:var(--accent-soft);display:flex;align-items:center;justify-content:flex-end}
+    .bars i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);opacity:.35}
+    .bars b{position:relative;padding-right:12px;color:var(--ink)}
+    .wrap{overflow-x:auto;margin:18px 0}
+    .wrap table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem;line-height:1.6}
+    .wrap th,.wrap td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--border);vertical-align:top}
+    .wrap thead th{border-bottom:2px solid var(--ink)}
+    .t blockquote{margin:20px 0;padding:4px 0 4px 18px;border-left:4px solid var(--accent);font-size:1.15rem;font-weight:700}
+    .t li{margin-bottom:.5em}
+    .t summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}
+    .t pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem;line-height:1.7;background:var(--accent-soft);padding:16px}
+    .src{font-size:.9rem;color:var(--muted)}
+    .src a{overflow-wrap:anywhere}
+  </style>
+</BaseLayout>

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const load = () => import("../scripts/social-direct.mjs");
-const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" } };
+const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" }, quality: { verdict: "pass", score: 90 } };
 
 test("유튜브: 미래 날짜는 private + 그날 19:00 KST publishAt, 지난 날짜는 바로 public", async () => {
   const { youtubeResource } = await load();
@@ -22,6 +22,23 @@ test("인스타: 게시 시각 전엔 안 올리고, 계정마다 하나씩, 이
   assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T09:00:00Z")).map((i: any) => i.slug), ["y"]);
   assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["y", "z"]);
   assert.deepEqual(dueInstagram(q, { instagram: { "y@oiyo": { id: "1" } } }, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["x", "z"]);
+});
+
+test("품질 게이트: 2027-01-01부터 합격 기록(85점 이상 pass) 없는 항목은 올리지 않고 보류로 남김", async () => {
+  const { pendingYoutube, dueInstagram, qualityBlocked, heldForQuality } = await load();
+  const old = { ...item, slug: "old", dates: { youtube: "2026-12-30", instagram: "2026-12-30" } };
+  const pass = { ...item, slug: "pass", quality: { verdict: "pass", score: 88 } };
+  const low = { ...item, slug: "low", quality: { verdict: "pass", score: 80 } };
+  const none = { ...item, slug: "none", quality: undefined };
+  assert.equal(qualityBlocked(old, "youtube"), false);
+  assert.equal(qualityBlocked(pass, "instagram"), false);
+  assert.equal(qualityBlocked(low, "instagram"), true);
+  assert.equal(qualityBlocked(none, "youtube"), true);
+  const q = { items: [old, pass, low, none] };
+  assert.deepEqual(pendingYoutube(q, {}).map((i: any) => i.slug), ["old", "pass"]);
+  assert.deepEqual(dueInstagram({ items: [pass, none] }, {}, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["pass"]);
+  assert.deepEqual(heldForQuality(q, {}, "youtube").map((i: any) => i.slug), ["low", "none"]);
+  assert.deepEqual(heldForQuality(q, { youtube: { "none@oiyo": { id: "v" } } }, "youtube").map((i: any) => i.slug), ["low"]);
 });
 
 test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 둘 없음", () => {
@@ -91,4 +108,13 @@ test("유튜브: 맞춤 섬네일은 올라간 영상에 한 번만 넣는다", 
     "none@oiyo": { id: "D" },
   } };
   assert.deepEqual(pendingThumbnails(queue, state).map((i: { slug: string }) => i.slug), ["new"]);
+});
+
+test("손으로 쓴 설명·캡션 속 oiyo.net 링크에 UTM, 메일·이미 붙은 링크는 그대로", async () => {
+  const { utmLinks } = await import("../scripts/social-direct.mjs");
+  const out = utmLinks("https://news.oiyo.net/ai/wow/2026-W52/. 문의 support@oiyo.net · tools.oiyo.net/ko/x/ · https://oiyo.net/?utm_source=a", "youtube", "shorts", "c", "s");
+  assert.ok(out.includes("https://news.oiyo.net/ai/wow/2026-W52/?utm_source=youtube&utm_medium=shorts&utm_campaign=c&utm_content=s."));
+  assert.ok(out.includes("support@oiyo.net "));
+  assert.ok(out.includes("tools.oiyo.net/ko/x/?utm_source=youtube"));
+  assert.ok(out.includes("https://oiyo.net/?utm_source=a"));
 });

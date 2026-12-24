@@ -2,6 +2,9 @@
 // 2026-12-09: kind "course" = 대학이 직접 공개한 강의(스탠퍼드 온라인 등) 소개 「명강의」 코너. repo 대신 course 칸을 쓴다.
 // 2026-12-21: kind "talk" = 해외 대담·강연의 요점 + 「우리가 실제로 바꾼 것」 코너. repo 대신 talk·practice 칸을 쓴다.
 //   번역·원본 화면을 다시 쓰지 않는다. 설명란 첫 링크는 원본 대담, 본문은 우리 실사례(세운 12-21 레퍼런스 흐름).
+// 2026-12-23: kind "launch" = 새 AI 모델 출시 당일 편 「새 모델 첫날」(세운 12-23 카드 「이벤트 방식으로 바꾸기」).
+//   공식 발표 요점 + 우리가 직접 한 번 돌려본 결과 하나. 소문·유출 금지, 숫자는 우리가 잰 것만. 발표 뒤 2일 안에만.
+//   감지는 company-brain projects/ai-workenv/runbooks/new-model-routine.md 의 새 모델 루틴이 한다.
 // 한 편 = src/data/tech-picks/<YYYY-MM-DD>-<slug>.json. 렌더러(scripts/render-tech-pick-short.mjs)와 테스트가 이 파일 하나를 쓴다.
 //
 // 규칙(레퍼런스 채널 분석, company-brain projects/social/plans/tech-shorts-channel-2026-12-01.md):
@@ -19,11 +22,17 @@ export const KINDS = {
   tool: { label: "AI 도구", color: "#f5a3c7" },
   course: { label: "명강의", color: "#ff8f86" },
   talk: { label: "대담 한 줄", color: "#b9a6ff" },
+  launch: { label: "새 모델 첫날", color: "#6be0d0" },
 };
 /** 강의 소개 편인가(repo 대신 course). */
 export const isCourse = (ep) => ep?.kind === "course";
 /** 대담 편인가(repo 대신 talk + practice). */
 export const isTalk = (ep) => ep?.kind === "talk";
+/** 새 모델 출시 당일 편인가(repo 대신 model + test). */
+export const isLaunch = (ep) => ep?.kind === "launch";
+/** 출시 당일 편은 발표일 뒤 이 날수 안에만 낸다. */
+export const LAUNCH_MAX_DAYS = 2;
+const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
 const WATCH = /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/;
 const PLAYLIST = /^https:\/\/www\.youtube\.com\/playlist\?list=[\w-]+$/;
 const HYPE = /미친|충격|불법|끝났다|ㄷㄷ|역대급|무조건|치트키|사기급/;
@@ -39,7 +48,24 @@ export function validateEpisode(ep, file = "") {
   if (file && !file.endsWith(`${ep.id}.json`)) at("파일 이름과 id 불일치");
   if (!DATE.test(ep.date ?? "") || !String(ep.id).startsWith(ep.date)) at("date 형식 또는 id 날짜 불일치");
   if (!KINDS[ep.kind]) at(`kind 미등록: ${ep.kind}`);
-  if (isTalk(ep)) {
+  if (isLaunch(ep)) {
+    const m = ep.model || {};
+    if (ep.repo) at("새 모델 편에는 repo 를 두지 않는다");
+    if (!m.name?.trim() || !m.company?.trim()) at("model.name·company 필수");
+    if (!m.nameKo?.trim()) at("model.nameKo(이름 읽는 법, 나레이션용) 필수");
+    if (!https(m.announcement)) at("model.announcement(공식 발표 https) 필수");
+    if (!DATE.test(m.released ?? "")) at("model.released(공식 발표 날짜) 필수");
+    else if (DATE.test(ep.date ?? "")) {
+      const d = daysBetween(m.released, ep.date);
+      if (d < 0 || d > LAUNCH_MAX_DAYS) at(`출시 당일 편은 발표 뒤 ${LAUNCH_MAX_DAYS}일 안에만: ${d}일`);
+    }
+    const t = ep.test || {};
+    if (!t.where?.trim()) at("test.where(우리가 직접 돌려본 것과 결과) 필수");
+    if (!DATE.test(t.ranAt ?? "")) at("test.ranAt(직접 돌려본 날짜) 필수");
+    if (!(ep.steps || []).some((x) => x?.tag === "직접 해 봄")) at("steps 에 tag 「직접 해 봄」 하나 이상 필수");
+    if (ep.sources?.[0] !== m.announcement) at("sources 첫 줄은 공식 발표 model.announcement");
+    if (/유출|루머|소문|카더라/.test(JSON.stringify(ep))) at("소문·유출 정보 금지: 공식 발표만");
+  } else if (isTalk(ep)) {
     const t = ep.talk || {};
     if (ep.repo) at("대담 편에는 repo 를 두지 않는다");
     if (!t.title?.trim() || !t.speaker?.trim() || !t.host?.trim()) at("talk.title·speaker·host 필수");
@@ -91,7 +117,7 @@ export function starsLabel(n) {
   return n.toLocaleString("ko-KR");
 }
 
-export const episodeUrl = (ep) => (isTalk(ep) ? ep.talk.url : isCourse(ep) ? ep.course.url : ep.repo.url);
+export const episodeUrl = (ep) => (isLaunch(ep) ? ep.model.announcement : isTalk(ep) ? ep.talk.url : isCourse(ep) ? ep.course.url : ep.repo.url);
 
 /** 장면 길이: 훅 4 · 저장소 7 · 단계마다 7.5 · 설치 7 · 솔직 6.5 · 끝 4.5. 단계 4개여도 58초 안(나레이션이 1.1배 안팎으로 들어가는 길이). */
 export function timeline(steps, { fade = 0.5 } = {}) {
@@ -104,6 +130,17 @@ export function timeline(steps, { fade = 0.5 } = {}) {
 
 /** 장면별 나레이션(읽기 변환 전). 이름은 nameKo 로 읽는다. */
 export function narrationLines(ep) {
+  if (isLaunch(ep)) {
+    const m = ep.model;
+    return [
+      `${ep.hook}.`,
+      `${m.company}, ${m.nameKo} 공개. ${ep.oneLinerSay || ""}`.trim(),
+      ...ep.steps.map((s, i) => `${i + 1}. ${s.say || `${s.title}. ${s.body}`}`),
+      ep.test.say || "저희가 직접 한 번 돌려본 결과입니다.",
+      `솔직히 말하면, ${ep.caveatSay || ep.caveat.split(/(?<=[.!?])\s/)[0]}`,
+      "공식 발표 링크는 설명란. AI 음성입니다.",
+    ];
+  }
   if (isTalk(ep)) {
     const t = ep.talk;
     return [
@@ -139,6 +176,7 @@ export function narrationLines(ep) {
 
 /** 유튜브·인스타 게시 문구. */
 export function buildMeta(ep) {
+  if (isLaunch(ep)) return buildLaunchMeta(ep);
   if (isTalk(ep)) return buildTalkMeta(ep);
   if (isCourse(ep)) return buildCourseMeta(ep);
   const r = ep.repo;
@@ -264,6 +302,50 @@ function buildTalkMeta(ep) {
     id: ep.id,
     url: t.url,
     youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI에이전트", "Claude Code", "클로드코드", t.speaker, "코드리뷰", "자동화"], categoryId: "28" },
+    instagram: { caption: caption.slice(0, 2200) },
+  };
+}
+
+/** 새 모델 첫날 편 게시 문구. 첫 링크는 공식 발표, 본문은 공식 요점 + 우리가 직접 돌려본 결과. */
+function buildLaunchMeta(ep) {
+  const m = ep.model;
+  const title = `${ep.hook} | ${m.name} #shorts`;
+  const description = [
+    `공식 발표: ${m.announcement}`,
+    `${m.company} · ${m.name} (${m.released} 발표)`,
+    ...(m.docs ? [`공식 문서: ${m.docs}`] : []),
+    "",
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. [${s.tag || "공식 발표"}] ${s.title} — ${s.body}`),
+    "",
+    `우리가 직접 돌려본 것(${ep.test.ranAt}): ${ep.test.where.replace(/\n/g, " ")}`,
+    ...(ep.test.also ? [ep.test.also] : []),
+    `솔직 한 줄: ${ep.caveat}`,
+    "",
+    "참고:",
+    ...ep.sources.map((u) => `- ${u}`),
+    "",
+    `${CHANNEL} 「새 모델 첫날」 · 새 AI 모델이 나온 날, 공식 발표 요점과 우리가 직접 한 번 돌려본 결과를 60초로. 소문·유출은 다루지 않아요. 화면은 OIYO가 만든 글자 카드예요.`,
+    "",
+    "#AI신모델 #인공지능 #AI뉴스 #클로드코드 #생성형AI",
+  ].join("\n");
+  const caption = [
+    ep.hook,
+    "",
+    `${m.company} ${m.name} · ${m.released} 발표`,
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title}`),
+    "",
+    `솔직 한 줄: ${ep.caveat}`,
+    `공식 발표: ${m.announcement}`,
+    "#AI신모델 #인공지능 #AI뉴스 #클로드코드 #생성형AI #AI도구",
+  ].join("\n");
+  return {
+    id: ep.id,
+    url: m.announcement,
+    youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI 신모델", m.name, m.company, "인공지능", "AI뉴스", "생성형AI"], categoryId: "28" },
     instagram: { caption: caption.slice(0, 2200) },
   };
 }

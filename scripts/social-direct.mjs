@@ -31,12 +31,27 @@ export function withUtm(url, source, medium, campaign, content) {
   return u.toString();
 }
 
+// 손으로 쓴 설명·캡션 속 우리 사이트(*.oiyo.net) 링크에도 UTM을 붙인다(2026-12-23 채널 점검: 74편 중 UTM 30편).
+// 이미 utm_ 이 있는 링크, 메일 주소(@oiyo.net)는 건드리지 않는다. 주소 끝 마침표·괄호는 링크에서 뺀다.
+export function utmLinks(text, source, medium, campaign, content) {
+  if (!text) return text;
+  return text.replace(/(?<![@\w.])((?:https?:\/\/)?(?:[a-z0-9-]+\.)*oiyo\.net(?:\/[^\s)\]]*)?)/gi, (m, url, off, all) => {
+    const tail = (url.match(/[.,!?。]+$/) || [""])[0];
+    const core = tail ? url.slice(0, -tail.length) : url;
+    if (/utm_/.test(core)) return m;
+    if (!/^https?:\/\//i.test(core) && !core.includes("/")) return m; // "oiyo.net" 글자만 있으면 그대로
+    const scheme = /^https?:\/\//i.test(core);
+    const full = withUtm(scheme ? core : `https://${core}`, source, medium, campaign, content);
+    return (scheme ? full : full.replace(/^https:\/\//, "")) + tail;
+  });
+}
+
 const linkOf = (item) => item.url || `https://oiyo.net/ko/${item.slug}/`;
 
 export function youtubeMeta(item) {
   const link = withUtm(linkOf(item), "youtube", item.youtube?.longform ? "longform" : "shorts", item.utm_campaign, item.slug);
   const short = !item.youtube?.longform;
-  const description = item.youtube?.description
+  const description = utmLinks(item.youtube?.description, "youtube", short ? "shorts" : "longform", item.utm_campaign, item.slug)
     || [item.text, link, `${item.tags || ""}${short ? " #shorts" : ""}`.trim()].filter(Boolean).join("\n\n");
   const title = item.youtube?.title || `${item.title}${short ? " #Shorts" : ""}`;
   return {
@@ -49,7 +64,7 @@ export function youtubeMeta(item) {
 }
 
 export function instagramCaption(item) {
-  if (item.instagram?.caption) return item.instagram.caption;
+  if (item.instagram?.caption) return utmLinks(item.instagram.caption, "instagram", "reels", item.utm_campaign, item.slug);
   const link = withUtm(linkOf(item), "instagram", "reels", item.utm_campaign, item.slug).replace(/^https:\/\//, "");
   return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
 }
@@ -69,10 +84,23 @@ export function youtubeResource(item, now = new Date()) {
 
 const key = (item, platform) => `${item.slug}@${item[platform === "youtube" ? "ytChannel" : "igAccount"] || "oiyo"}`;
 
+// 품질 게이트 (세운 2026-12-24 「테스트를 통과한 작품만 내놓는다」). 게시일이 QUALITY_FROM 이후인 항목은
+// quality.verdict === "pass" 이고 점수가 합격선 이상이어야 올린다. 채점: company-brain scripts/quality-gate.py,
+// 기준표 projects/company-brain/quality-gate/rubrics.json. 이미 올린 항목(state 에 있음)은 건드리지 않는다.
+export const QUALITY_FROM = "2027-01-01";
+export const QUALITY_MIN = 85;
+export function qualityBlocked(item, platform) {
+  const d = item.dates?.[platform];
+  if (!d || d < QUALITY_FROM) return false;
+  const q = item.quality;
+  return !(q && q.verdict === "pass" && Number(q.score) >= QUALITY_MIN);
+}
+
 // 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없음.
 export function pendingYoutube(queue, state) {
   return queue.items
     .filter((i) => i.dates?.youtube && !state.youtube?.[key(i, "youtube")])
+    .filter((i) => !qualityBlocked(i, "youtube"))
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
 
@@ -117,6 +145,7 @@ export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
   const due = queue.items
     .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
+    .filter((i) => !qualityBlocked(i, "instagram"))
     .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && (i.time || "19:00") <= time))
     .sort((a, b) => a.dates.instagram.localeCompare(b.dates.instagram));
   const seen = new Set();
@@ -149,8 +178,18 @@ async function channelToken(acct, tokens) {
   return tokens[acct.prefix];
 }
 
+// 보류 항목은 조용히 빠지지 않게 로그에 남긴다(배포 담당이 아침에 본다).
+export function heldForQuality(queue, state, platform) {
+  return queue.items.filter((i) => i.dates?.[platform] && !state[platform]?.[key(i, platform)] && qualityBlocked(i, platform));
+}
+function logHeld(queue, state, platform) {
+  const held = heldForQuality(queue, state, platform);
+  if (held.length) console.log(`품질 게이트 보류 ${platform} ${held.length}건(합격 기록 quality 없음): ${held.map((i) => `${i.slug}(${i.dates[platform]})`).join(", ")}`);
+}
+
 async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
+  logHeld(queue, state, "youtube");
   const tokens = {};
   let done = 0;
   for (const item of movedYoutube(queue, state)) {
@@ -247,6 +286,7 @@ async function youtube(queue, state, { dry, max }) {
 
 async function instagram(queue, state, { dry }) {
   state.instagram ||= {};
+  logHeld(queue, state, "instagram");
   const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
   for (const item of dueInstagram(queue, state)) {
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
@@ -306,7 +346,7 @@ async function ytStats(acct, tokens) {
   const ch = (await getJson(`${API}/channels?part=snippet,statistics,contentDetails&mine=true`, H)).items?.[0];
   if (!ch) return { error: "채널 못 찾음" };
   const st = ch.statistics;
-  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
+  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=50&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
   const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
   // 댓글: 댓글 있는 최근 영상 5편까지, 영상마다 최근 5개.
   const comments = [];
@@ -315,13 +355,22 @@ async function ytStats(acct, tokens) {
     if (r.error) { comments.push({ video: v.id, error: r.error }); continue; }
     for (const c of r.items || []) { const t = c.snippet.topLevelComment.snippet; comments.push({ video: v.id, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }); }
   }
-  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
+  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost,likes,dislikes,shares,comments`, H);
   const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
+  // 영상별 누적 분석(2026-12-23 세운: 조회·좋아요·싫어요·댓글 등 모든 정보를 애널리틱스에서). 노출수·클릭률은 Analytics API 에 없음(Studio 전용).
+  const per = {};
+  if (ids.length) {
+    const pv = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2020-01-01&endDate=${daysAgo(0)}&dimensions=video&filters=video==${ids.join(",")}&metrics=views,likes,dislikes,shares,comments,estimatedMinutesWatched,averageViewDuration,averageViewPercentage&maxResults=50`, H);
+    for (const row of pv.rows || []) per[row[0]] = Object.fromEntries(pv.columnHeaders.slice(1).map((h, i) => [h.name, row[i + 1]]));
+    if (pv.error) per._error = pv.error;
+  }
   return {
     channel: { id: ch.id, title: ch.snippet.title, subscribers: Number(st.subscriberCount), views: Number(st.viewCount), videos: Number(st.videoCount) },
     last28,
     recent: vids.map((v) => ({ id: v.id, title: v.snippet.title, publishedAt: v.status.publishAt || v.snippet.publishedAt, privacy: v.status.privacyStatus,
-      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0) })),
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0),
+      analytics: per[v.id] || null })),
+    analyticsError: per._error || null,
     comments,
   };
 }

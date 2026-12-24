@@ -11,7 +11,7 @@ import { appendFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } f
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildMeta, CHANNEL, isCourse, isTalk, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
+import { buildMeta, CHANNEL, isCourse, isLaunch, isTalk, KINDS, narrationLines, starsLabel, timeline, validateEpisode } from "./lib/tech-picks.mjs";
 import { speakKo } from "./lib/econ-shorts.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -154,7 +154,44 @@ ${ep.practice.also ? `<div class=also>${esc(ep.practice.also)}</div>` : ""}</div
   return out;
 }
 
+/** 「새 모델 첫날」 편: 훅 → 모델 카드 → 공식 요점·직접 해 봄 2~4 → 우리가 돌려본 것 → 솔직 한 줄 → 끝. */
+function launchScenes(ep) {
+  const k = KINDS.launch;
+  const m = ep.model;
+  const n = ep.steps.length;
+  const top = (right) => `<div class=top><span class=brand>${esc(CHANNEL)}</span><span class=chip>${esc(right)}</span></div>`;
+  const out = [];
+  out.push(page(k.color, `${top(k.label)}
+<div class="c center"><div class=hook style="font-size:${[...ep.hook].length > 18 ? 104 : 118}px">${hookHtml(ep.hook, ep.hookEm)}</div>
+<div class=pill>🆕 ${esc(m.company)} · ${esc(m.name)}</div></div>
+<div class=foot><span>공식 발표는 설명란</span><span>60초</span></div>`));
+  out.push(page(k.color, `${top("오늘 나온 모델")}
+<div class=c><div class=card><div class=repo style="font-family:inherit">${esc(m.name)}</div>
+<div class=desc>${esc(ep.oneLiner)}</div>
+<div class=facts><b class=star>${esc(m.released)} 발표</b><b>${esc(m.company)}</b></div>
+<div class=asof>공식 발표 기준 · 소문·유출은 다루지 않아요</div></div></div>
+<div class=foot><span>요점은 우리 말로 다시 썼어요</span></div>`));
+  ep.steps.forEach((s, i) => {
+    out.push(page(k.color, `${top(`${s.tag || "공식 발표"} ${i + 1} / ${n}`)}<div class=bar><i style="width:${((i + 1) / n) * 100}%"></i></div>
+<div class=c><div class=no>${i + 1}</div><h1>${esc(s.title)}</h1><div class=body>${esc(s.body)}</div></div>
+<div class=foot><span>${s.tag === "직접 해 봄" ? `OIYO 직접 실행 · ${esc(ep.test.ranAt)}` : `${esc(m.company)} 공식 발표`}</span></div>`));
+  });
+  out.push(page(k.color, `${top("직접 돌려봤어요")}
+<div class=c><div class=label>${esc(ep.test.label || "우리가 해 본 것")}</div>
+<div class=term><div class=tb><i></i><i></i><i></i></div><pre>${cmdHtml(ep.test.where).replace(/^/, "<b>&gt;</b> ")}</pre></div>
+${ep.test.also ? `<div class=also>${esc(ep.test.also)}</div>` : ""}</div>
+<div class=foot><span>OIYO 직접 실행 · ${esc(ep.test.ranAt)}</span></div>`));
+  out.push(page("#ffd36b", `${top("주의")}
+<div class=c><div class=honest>솔직 한 줄</div><div class=cav>${esc(ep.caveat)}</div></div>
+<div class=foot><span>${esc(m.name)}</span></div>`));
+  out.push(page(k.color, `<div class="c center"><div class=sub>공식 발표 링크는<br>설명란 첫 줄에</div>
+<div class=big>새 모델 첫날,<br>직접 돌려본 것</div><div class=pill>${esc(CHANNEL)} · 새 모델 첫날</div>
+<div class=note>발표 화면·영상은 쓰지 않았어요. 화면은 OIYO가 만든 글자 카드예요.<br>AI 음성으로 읽었어요.</div></div>`));
+  return out;
+}
+
 function scenes(ep) {
+  if (isLaunch(ep)) return launchScenes(ep);
   if (isTalk(ep)) return talkScenes(ep);
   if (isCourse(ep)) return courseScenes(ep);
   const k = KINDS[ep.kind];
