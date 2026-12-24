@@ -1384,7 +1384,12 @@
    "time": "18:30",
    "ytChannel": "giun",
    "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rat-2027"
+   }
   },
   {
    "slug": "gi-tti-ox-2027",
@@ -1401,7 +1406,12 @@
    "time": "18:30",
    "ytChannel": "giun",
    "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-ox-2027"
+   }
   },
   {
    "slug": "gi-tti-tiger-2027",
@@ -1418,7 +1428,12 @@
    "time": "18:30",
    "ytChannel": "giun",
    "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-tiger-2027"
+   }
   },
   {
    "slug": "gi-tti-rabbit-2027",
@@ -1435,7 +1450,12 @@
    "time": "18:30",
    "ytChannel": "giun",
    "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rabbit-2027"
+   }
   },
   {
    "slug": "gi-tti-dragon-2027",
@@ -1452,7 +1472,12 @@
    "time": "18:30",
    "ytChannel": "giun",
    "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)"
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-dragon-2027"
+   }
   },
   {
    "slug": "gi-tti-snake-2027",
