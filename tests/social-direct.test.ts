@@ -118,3 +118,20 @@ test("손으로 쓴 설명·캡션 속 oiyo.net 링크에 UTM, 메일·이미 �
   assert.ok(out.includes("tools.oiyo.net/ko/x/?utm_source=youtube"));
   assert.ok(out.includes("https://oiyo.net/?utm_source=a"));
 });
+
+test("유튜브: rev 를 올리면 공개 전 예약만 새 판으로 다시 올리고, 옛 판은 비공개로 내릴 목록에 남는다", async () => {
+  const { pendingYoutube, orphanedYoutube } = await load();
+  const now = new Date("2026-12-25T00:00:00Z");
+  const it = (slug: string, rev?: number) => ({ ...item, slug, dates: { youtube: "2027-01-04" }, quality: { verdict: "pass", score: 90 }, ...(rev ? { rev } : {}) });
+  const queue = { items: [it("swap", 2), it("same"), it("done", 2), it("live", 2)] };
+  const future = "2027-01-04T10:00:00Z";
+  const state = { youtube: {
+    "swap@oiyo": { id: "A", publishAt: future },
+    "same@oiyo": { id: "B", publishAt: future },
+    "done@oiyo": { id: "C", publishAt: future, rev: 2 },
+    "done#rev1@oiyo": { id: "C0", publishAt: future },
+    "live@oiyo": { id: "D", publishAt: "2026-12-20T10:00:00Z" },
+  } };
+  assert.deepEqual(pendingYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["swap"]);
+  assert.deepEqual(orphanedYoutube(queue, state, now).map((o: { key: string; channel: string }) => [o.key, o.channel]), [["done#rev1@oiyo", "oiyo"]]);
+});
