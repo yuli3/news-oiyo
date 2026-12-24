@@ -747,7 +747,12 @@
    "instagram": {
     "caption": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 Google Flow Music(AI), 효과음은 Mixkit 녹음 소리예요.\n\n👉 프로필 링크 → https://oiyo.net/ko/\n\n#새해 #새해인사 #2027 #동화 #애니메이션 #OIYO"
    },
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/donghwa-last-letter-2026-snd2.mp4"
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/donghwa-last-letter-2026-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#donghwa-last-letter-2026"
+   }
   },
   {
    "slug": "pro-office-github-mcp-10",
@@ -837,7 +842,12 @@
     "instagram": "2027-01-02"
    },
    "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/haetae-giant-howto-snd2.mp4"
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/haetae-giant-howto-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#haetae-giant-howto"
+   }
   },
   {
    "slug": "one-minute-tool-refundday",
@@ -1104,7 +1114,12 @@
     "instagram": "2027-01-10"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-imugi-lookup-snd2.mp4"
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-imugi-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-imugi-lookup"
+   }
   },
   {
    "slug": "giant-bear-lookup",
@@ -1128,7 +1143,12 @@
     "instagram": "2027-01-15"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-bear-lookup-snd2.mp4"
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-bear-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-bear-lookup"
+   }
   },
   {
    "slug": "giant-whale-lookup",
@@ -1152,7 +1172,12 @@
     "instagram": "2027-01-20"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-whale-lookup-snd2.mp4"
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-whale-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-whale-lookup"
+   }
   },
   {
    "slug": "engine-4stroke-3d",
@@ -1581,7 +1606,7 @@
    "text": "겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n그림과 목소리, 음악은 AI로 만들었어요.",
    "tags": "#겨울코디 #색조합 #오행",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/gi-color-water-2027-01-07.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/gi-color-water-2027-01-07.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/gi-color-water-2027-01-07-v2.mp4",
    "ytChannel": "giun",
    "igAccount": "giun",
    "youtube": {
@@ -1594,7 +1619,11 @@
     "youtube": "2027-01-07",
     "instagram": "2027-01-07"
    },
-   "source": "12-24 세운 카드 「둘 다」: 오행별 3색 코디 1편(물)"
+   "source": "12-24 세운 카드 「둘 다」: 오행별 3색 코디 1편(물) · 12-24 품질 게이트 1회차 79.2 미달 → 인스타용 v2(첫 장면 질문, 곡·효과음 출처, 링크). 유튜브 예약본은 그대로",
+   "url": "https://oiyo.net/ko/fortune/",
+   "instagram": {
+    "caption": "어두운 겨울옷에 한 색만 더한다면? 🧣\n\n겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n👉 오늘의 운세는 프로필 링크 → https://oiyo.net/ko/fortune/\n\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#겨울코디 #색조합 #오행 #오늘의기운"
+   }
   }
  ]
 }
