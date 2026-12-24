@@ -1147,6 +1147,45 @@
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/"
   },
   {
+   "slug": "engine-4stroke-3d",
+   "title": "엔진은 어떻게 움직일까? 4행정을 3D로 천천히",
+   "text": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.",
+   "tags": "#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/engine-4stroke-3d.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "엔진 속에서 1초에 25번 일어나는 일 | 4행정 3D로 천천히 #shorts",
+    "description": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.\n\n#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.\n\n#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-02-21"
+   },
+   "source": "12-24 마케팅팀 · 엔진 작동 원리 3D 쇼츠 (세운 「전부 진행해봄」 12-24, 시험 1편). 원본 /mnt/project-files/engine-4stroke-3d-2026-12-24/"
+  },
+  {
+   "slug": "expert-review-llm-capture-2026-12",
+   "title": "단가는 같은데 과제당 비용은 7배? 공식 화면으로 본 AI 가격 (2026년 12월) #shorts",
+   "tags": "#AI모델비교 #AI가격 #전문가리뷰",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/expert-review-llm-capture-2027-01-01.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "단가는 같은데 과제당 비용은 7배? 공식 화면으로 본 AI 가격 (2026년 12월) #shorts",
+    "description": "GPT-6.2 Sol과 Claude Sonnet 5.6은 100만 토큰 단가가 입력 $2, 출력 $10로 같습니다. 그런데 평가 과제 하나당 든 돈은 $1.14와 $7.89입니다. 점수는 Sonnet 59, Sol 54입니다.\n\nClaude Haiku 5.5는 출력 단가가 $0.50(입력 10만 토큰 이하)로 Sol의 20분의 1이지만, 과제당 비용은 $2.28로 Sol의 2배입니다.\n\n지능 지수 상위 5 (점수 / 출력 단가 / 과제당 비용)\nClaude Opus 5.6: 65 / $20 / $11.56\nClaude Fable 5.2: 62 / $40 / $32.63\nGPT-6.3 Astra: 61 / $40 / $8.06\nClaude Sonnet 5.6: 59 / $10 / $7.89\nGemini 4 Neon: 59 / $15 / $7.52\n\n과제당 비용은 Artificial Analysis가 모델마다 가장 높은 생각 단계로 잰 값입니다. 단가는 개발자용 API 기본 요금이고 월 구독료와 다릅니다. 확인일 2026-12-24.\n\n14종 전체 표와 장단점: https://news.oiyo.net/expert-review/llm-api-2026-12/\n화면 출처 (2026-12-24 캡처)\nhttps://artificialanalysis.ai/leaderboards/models\nhttps://developers.openai.com/api/docs/pricing\nhttps://claude.com/pricing\n\n설명 목소리와 음악은 AI로 만들었습니다.\n\n#AI모델비교 #AI가격 #전문가리뷰",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-01"
+   }
+  },
+  {
    "slug": "pet-cat-tail-quiver",
    "title": "꼬리를 바르르 떠는 고양이 | 집사 공감툰",
    "text": "꼬리를 세우고 떨면, 반갑다는 뜻\n꼬리를 곧게 세우고 끝을 바르르 떠는 건 반가움·기대처럼 들뜬 마음일 때가 많아요.\n중성화하지 않은 고양이는 영역 표시(스프레이) 직전에도 이렇게 떨 수 있어요.\n\n참고: International Cat Care 고양이 몸짓 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이꼬리 #고양이행동 #집사",

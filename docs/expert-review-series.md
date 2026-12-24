@@ -36,11 +36,11 @@
 | 음성(TTS·STT) | AA Speech Arena | 100만 글자 / 1분 |
 | IT 기기 | 공식 스펙·공개 리뷰 집계 | 국내 공식 출고가 |
 
-지금 화면(`[slug].astro`)은 영상 표 열(t2v·i2v·lmarena·usdPerMin) 기준이다. 다른 분야를 처음 쓸 때 `PriceRow`에 열을 추가하고 페이지가 분야별로 열을 고르게 바꾼다. 가격 표 필수 규칙은 그대로 둔다.
+화면(`[slug].astro`)은 `tableMode`로 표 열을 고른다: 영상(기본, t2v·i2v·lmarena·usdPerMin), `subscription`(월 구독, usdPerMonth), `tokens`(텍스트 AI API: aaIndex·usdIn·usdOut·aaTaskCost = AA 평가 과제 하나당 비용, 2026-12-24 4편). 다른 분야를 처음 쓸 때 `PriceRow`에 열을 추가하고 페이지가 분야별로 열을 고르게 바꾼다. 가격 표 필수 규칙은 그대로 둔다.
 
 ## 쇼츠
 
-새 채널을 만들지 않고 **OIYO 테크픽** 채널에 올린다(show.oiyo.net에도 소개). 한 편당 쇼츠는 가격 비교표 상위 5행과 모델별 한 줄 평을 카드로 보여 주고, 화면 아래에 출처와 확인일을 둔다. 렌더러는 company-brain pet-webtoon/expert-review-shorts.mjs(마케팅팀, PR #293)이고, JSON 경로만 바꾸면 된다.
+새 채널을 만들지 않고 **OIYO 테크픽** 채널에 올린다. show.oiyo.net 소개는 2026-12-22 결정(show에 더 투자하지 않음)으로 하지 않는다. 한 편당 쇼츠는 가격 비교표 상위 5행과 모델별 한 줄 평을 카드로 보여 주고, 화면 아래에 출처와 확인일을 둔다. 렌더러는 company-brain pet-webtoon/expert-review-shorts.mjs(마케팅팀, PR #293)이고, JSON 경로만 바꾸면 된다.
 
 ## 담당과 워크플로 (2026-12-10 세운: "테크픽이나 show에 올리기. 담당자와 워크플로우 만들기")
 
@@ -50,8 +50,10 @@
 | 2. 숫자 | 뉴스팀 | 순위표(AA·LMArena)는 Mac Chrome get_page_text로 원문을 읽고, 가격은 공식 가격표에서 가져온다 | JSON `priceTable`·`sources`·`checkedAt` |
 | 3. 쓰는 맛 | 뉴스팀 | 독립 리뷰어 기록을 3곳 이상 읽는다. 판매사 글이면 note에 적는다 | `modelReviews`·`scenes`·`claimChecks` |
 | 4. 공개 | 뉴스팀 | `npm test`와 `npm run build` → PR → CI 녹색이면 병합. auto mode가 막으면 세운 카드 | news.oiyo.net/expert-review/<slug>/ |
-| 5. 쇼츠 | 마케팅팀 CMO(퍼뜨리기 반장) | 병합 알림을 받으면 expert-review-shorts.mjs로 렌더링 → 테크픽 업로드 → show.oiyo.net 소개 | Notion 채널별 배포 대장 행 |
+| 5. 쇼츠 | 마케팅팀 CMO(퍼뜨리기 반장) | 병합 알림을 받으면 expert-review-shorts.mjs로 렌더링 → 테크픽 업로드 | Notion 채널별 배포 대장 행 |
 | 6. 갱신 | 뉴스팀 | 한 달 뒤 순위·가격을 다시 읽고 `checkedAt`을 올린다. 크게 바뀌면 본문에 업데이트 한 줄을 넣는다 | JSON `checkedAt` |
 
 - 뉴스팀은 병합하면 마케팅팀 스레드에 JSON 경로와 URL을 꼭 알린다. 알리지 않으면 쇼츠가 안 만들어진다.
 - 쇼츠 화면에도 "우리가 직접 테스트했다"는 문구는 쓰지 않는다.
+- 쇼츠는 표를 새로 그리지 않고 공식 순위표·가격표 화면을 캡처해 형광펜으로 짚으며 비교한다(2026-12-24 세운: "공식사이트에서 그대로 가져오면 더 신뢰감"). 주소와 캡처 날짜를 화면에 적는다.
+- 쇼츠에는 믿음직한 남자 목소리(맥 Qwen3-TTS, 화자 ryan, 차분한 뉴스 해설 톤) 설명을 넣고 배경음악을 말소리보다 약 10dB 낮게 깐다(2026-12-24 세운). 숫자·영문 이름은 대본에 한글로 풀어 쓰고, 자막에는 숫자로 적는다.
