@@ -40,3 +40,7 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 - 그래서 스크립트는 채널마다 최근 24시간 8개(`YT_DAILY_MAX`, 계정별 `dailyMax` 로 바꿈)까지만 올리고 나머지는 다음 실행으로 넘긴다. 남은 2개는 스튜디오 수작업용 여유.
 - 막힌 항목의 공개가 30시간 안이면 로그에 「스튜디오 수작업 업로드 검토」가 찍힌다 → 배포 담당이 스튜디오에서 올리고 예약한다.
 - 12-22: OIYO 채널 전화 인증 완료(support@ 계정) → `accounts.youtube.oiyo.dailyMax` 20. 다른 채널은 기본 8.
+
+## 품질 게이트 (2026-12-24~)
+
+세운 12-24 「테스트를 통과한 작품만 내놓는다」. 게시일이 **2027-01-01 이후**인 항목은 `quality: {"verdict": "pass", "score": 85 이상, "ref": "<quality-scores.jsonl 시각>"}`이 있어야 올린다. 없으면 올리지 않고 실행 로그에 「품질 게이트 보류」로 남긴다. 이미 올린 항목은 건드리지 않는다. 채점은 company-brain `scripts/quality-gate.py score`, 기준표 `projects/company-brain/quality-gate/rubrics.json`.

@@ -84,10 +84,23 @@ export function youtubeResource(item, now = new Date()) {
 
 const key = (item, platform) => `${item.slug}@${item[platform === "youtube" ? "ytChannel" : "igAccount"] || "oiyo"}`;
 
+// 품질 게이트 (세운 2026-12-24 「테스트를 통과한 작품만 내놓는다」). 게시일이 QUALITY_FROM 이후인 항목은
+// quality.verdict === "pass" 이고 점수가 합격선 이상이어야 올린다. 채점: company-brain scripts/quality-gate.py,
+// 기준표 projects/company-brain/quality-gate/rubrics.json. 이미 올린 항목(state 에 있음)은 건드리지 않는다.
+export const QUALITY_FROM = "2027-01-01";
+export const QUALITY_MIN = 85;
+export function qualityBlocked(item, platform) {
+  const d = item.dates?.[platform];
+  if (!d || d < QUALITY_FROM) return false;
+  const q = item.quality;
+  return !(q && q.verdict === "pass" && Number(q.score) >= QUALITY_MIN);
+}
+
 // 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없음.
 export function pendingYoutube(queue, state) {
   return queue.items
     .filter((i) => i.dates?.youtube && !state.youtube?.[key(i, "youtube")])
+    .filter((i) => !qualityBlocked(i, "youtube"))
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
 
@@ -132,6 +145,7 @@ export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
   const due = queue.items
     .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
+    .filter((i) => !qualityBlocked(i, "instagram"))
     .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && (i.time || "19:00") <= time))
     .sort((a, b) => a.dates.instagram.localeCompare(b.dates.instagram));
   const seen = new Set();
@@ -164,8 +178,18 @@ async function channelToken(acct, tokens) {
   return tokens[acct.prefix];
 }
 
+// 보류 항목은 조용히 빠지지 않게 로그에 남긴다(배포 담당이 아침에 본다).
+export function heldForQuality(queue, state, platform) {
+  return queue.items.filter((i) => i.dates?.[platform] && !state[platform]?.[key(i, platform)] && qualityBlocked(i, platform));
+}
+function logHeld(queue, state, platform) {
+  const held = heldForQuality(queue, state, platform);
+  if (held.length) console.log(`품질 게이트 보류 ${platform} ${held.length}건(합격 기록 quality 없음): ${held.map((i) => `${i.slug}(${i.dates[platform]})`).join(", ")}`);
+}
+
 async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
+  logHeld(queue, state, "youtube");
   const tokens = {};
   let done = 0;
   for (const item of movedYoutube(queue, state)) {
@@ -262,6 +286,7 @@ async function youtube(queue, state, { dry, max }) {
 
 async function instagram(queue, state, { dry }) {
   state.instagram ||= {};
+  logHeld(queue, state, "instagram");
   const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
   for (const item of dueInstagram(queue, state)) {
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
