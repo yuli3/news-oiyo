@@ -1623,6 +1623,11 @@
    "url": "https://oiyo.net/ko/fortune/",
    "instagram": {
     "caption": "어두운 겨울옷에 한 색만 더한다면? 🧣\n\n겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n👉 오늘의 운세는 프로필 링크 → https://oiyo.net/ko/fortune/\n\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#겨울코디 #색조합 #오행 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-color-water"
    }
   }
  ]
