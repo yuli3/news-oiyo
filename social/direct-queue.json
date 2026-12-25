@@ -2345,6 +2345,33 @@
     "score": 88.6,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-n-wombat-cube-poop"
    }
+  },
+  {
+   "slug": "animal-explainer-m-otter-armpit-pocket",
+   "title": "해달은 조개를 어떻게 깰까",
+   "text": "배 위 돌로 조개 깨기, 돌은 겨드랑이 주머니에.",
+   "tags": "#알고보면신기한동물 #해달 #동물상식 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-m-otter-armpit-pocket.mp4",
+   "youtube": {
+    "title": "해달은 조개를 어떻게 깰까? #shorts",
+    "description": "해달은 배 위에 돌을 올려 조개를 깨요. 그 돌과 먹이는 앞다리 밑 피부 주머니에 넣어 두고, 차가운 바다는 1제곱인치에 최대 100만 가닥인 촘촘한 털로 버텨요. 쉴 때는 무리 지어 떠 있고, 해초를 몸에 감기도 해요.\n\n출처: 조지아 수족관 · 남방해달 https://www.georgiaaquarium.org/animal/southern-sea-otter/\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=m-otter-armpit-pocket\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 해달이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #해달 #동물상식 #AI영상 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-27"
+   },
+   "times": {
+    "youtube": "20:00"
+   },
+   "utm_campaign": "animal_explainer",
+   "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u M편, 코디네이터가 이어서 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-m-otter-armpit-pocket"
+   }
   }
  ]
 }
