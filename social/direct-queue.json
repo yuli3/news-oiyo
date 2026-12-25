@@ -111,11 +111,24 @@
   },
   {
    "slug": "hanyang-fire-1426",
-   "title": "1426 한양 대화재, 내가 대책을 낸다면?",
-   "text": "1426년 2월 15일 한양 대화재로 돌아가 불 대책 5가지를 골라 보세요. 세종 조정이 실제로 정한 대책과 맞춰 봐요.",
-   "tags": "#타임슬립 #조선 #세종",
-   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/hanyang-fire-1426.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/hanyang-fire-1426.mp4",
+   "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다",
+   "text": "1426년 2월 15일 한양 대화재. 하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었어요.",
+   "tags": "#한양대화재 #세종 #조선왕조실록 #오이요",
+   "url": "https://oiyo.net/ko/hanyang-fire-1426/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "youtube": {
+    "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다 #조선 #shorts",
+    "description": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=instagram&utm_medium=reel&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요"
+   },
+   "source": "조선왕조실록 세종 8년 2월 15·16·26일",
+   "utm_campaign": "hanyang-fire-1426-v2",
+   "rev": 2,
    "dates": {
     "youtube": "2026-12-27",
     "instagram": "2027-01-04"
@@ -123,7 +136,11 @@
    "times": {
     "instagram": "21:00"
    },
-   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
+   "quality": {
+    "verdict": "pass",
+    "score": 89.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#hanyang-fire-1426-v2"
+   }
   },
   {
    "slug": "sticker-when-04-morning",
@@ -157,18 +174,6 @@
     "instagram": "21:00"
    },
    "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
-  },
-  {
-   "slug": "quiz-reincarnation-1",
-   "title": "지금 다시 태어나면 가장 확률 높은 나라는?",
-   "text": "지금 다시 태어나면 가장 확률 높은 나라는?\n\n정답: 인도 (17.5%)\n신생아 6명 중 1명은 인도에서 태어나요. 중국은 6.7%\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-1.mp4",
-   "dates": {
-    "instagram": "2027-01-03"
-   },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
   },
   {
    "slug": "future-2626",
@@ -301,18 +306,6 @@
    "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
-   "slug": "quiz-reincarnation-2",
-   "title": "한국에서 다시 태어날 확률은?",
-   "text": "한국에서 다시 태어날 확률은?\n\n정답: 549명 중 1명 (0.18%)\n217개 나라 중 81위예요. 한 해 신생아 약 24만 명\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-2.mp4",
-   "dates": {
-    "instagram": "2027-01-04"
-   },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
-  },
-  {
    "slug": "son-eomneun-nal-2027-v2",
    "quality": {
     "verdict": "pass",
@@ -418,18 +411,6 @@
    "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
-   "slug": "quiz-reincarnation-3",
-   "title": "다시 태어나면 아프리카일 확률은?",
-   "text": "다시 태어나면 아프리카일 확률은?\n\n정답: 약 35% (35.2%)\n아시아 49.4%, 유럽은 4.7%뿐이에요\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-3.mp4",
-   "dates": {
-    "instagram": "2027-01-08"
-   },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
-  },
-  {
    "slug": "parallel-lives",
    "title": "타임슬립 속 내 평행 인생 연표",
    "text": "신라부터 오늘까지, 타임슬립 시리즈에서 뽑은 내 결과를 연표 한 장에 모아 봐요.",
@@ -483,18 +464,6 @@
    "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
-   "slug": "quiz-reincarnation-4",
-   "title": "2050년, 신생아가 두 번째로 많은 나라는?",
-   "text": "2050년, 신생아가 두 번째로 많은 나라는?\n\n정답: 나이지리아 (6.1%)\n1위는 여전히 인도. 중국은 5.6%로 4위 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-4.mp4",
-   "dates": {
-    "instagram": "2027-01-13"
-   },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
-  },
-  {
    "slug": "sticker-when-02-friend",
    "title": "이 이모티콘 언제 써요? #2 찐친 위로 편",
    "text": "이 이모티콘 언제 써요? #2 찐친 위로 편\n\n이 스티커는 이럴 때 써요. 찐친한테는 대충이 예의.\n\n나온 스티커: 밤티 보리·콩이: 대충 답장\n밤티 보리·콩이 LINE: https://line.me/S/sticker/38452190\nOGQ마켓은 심사 중이에요\n\n그림: OIYO가 코드로 그린 캐릭터(보리·콩이). 스티커 제작에 AI 도구를 일부 썼어요.",
@@ -541,18 +510,6 @@
     "youtube": "21:00",
     "instagram": "21:00"
    }
-  },
-  {
-   "slug": "quiz-reincarnation-5",
-   "title": "1950년보다 지금 한국 아기는 몇 명?",
-   "text": "1950년보다 지금 한국 아기는 몇 명?\n\n정답: 3분의 1쯤 (78만 → 24만)\n한 해 신생아가 1950년의 31%예요. 2050년엔 약 21만 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-5.mp4",
-   "dates": {
-    "instagram": "2027-01-18"
-   },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
   },
   {
    "slug": "jeolgi-daehan-2027",
@@ -1944,7 +1901,186 @@
     "youtube": "2027-01-03"
    },
    "source": "12-25 세운 「하나 더 만들어 기술적으로 이런 게 가능하다 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터 소미 2번째 편, 원본 /mnt/project-files/dance-test-2026-12-23/somi-mv-2scenes.mp4. 품질 게이트 2회차 85.5 합격",
-   "quality": {"verdict": "pass", "score": 85.5, "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-dance-somi-mv-2027-01"}
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-dance-somi-mv-2027-01"
+   }
+  },
+  {
+   "slug": "reincarnation-odds-2027-01",
+   "title": "지금 다시 태어난다면 어느 나라? 한국은 549명 중 1명",
+   "text": "지금 다시 태어난다면 어느 나라일까요? 인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.",
+   "tags": "#환생 #세계인구 #통계 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/reincarnation-odds-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/reincarnation-odds-2027-01.mp4",
+   "youtube": {
+    "title": "다시 태어나면 한국일 확률, 549명 중 1명 #환생 #shorts",
+    "description": "지금 다시 태어난다면 어느 나라일까요? 2024년에 태어난 아기 비율로 계산해 봤어요.\n인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.\n내 다음 생 뽑아 보기: https://oiyo.net/ko/reincarnation-country/?utm_source=youtube&utm_medium=shorts&utm_campaign=reincarnation-odds-2027-01\n자료: 유엔 세계인구전망 2024 https://population.un.org/wpp/ (출생아 수, 중위 시나리오. 2050년은 전망치)\n재미로 보는 통계예요. 여러분은 어느 나라가 나왔나요?\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#환생 #세계인구 #통계 #오이요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "지금 다시 태어난다면 어느 나라일까요? 2024년에 태어난 아기 비율로 계산해 봤어요.\n인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.\n내 다음 생 뽑아 보기: https://oiyo.net/ko/reincarnation-country/?utm_source=instagram&utm_medium=reel&utm_campaign=reincarnation-odds-2027-01\n자료: 유엔 세계인구전망 2024 https://population.un.org/wpp/ (출생아 수, 중위 시나리오. 2050년은 전망치)\n재미로 보는 통계예요. 여러분은 어느 나라가 나왔나요?\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#환생 #세계인구 #통계 #오이요"
+   },
+   "dates": {
+    "youtube": "2026-12-26",
+    "instagram": "2026-12-26"
+   },
+   "source": "UN World Population Prospects 2024",
+   "utm_campaign": "reincarnation-odds-2027-01",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#reincarnation-odds-2027-01"
+   },
+   "time": "12:00"
+  },
+  {
+   "slug": "office-role-excel",
+   "title": "엑셀 쓰는 직장인 AI 필수 4가지 (직군별 AI 필수템 1편)",
+   "text": "엑셀용 공식 AI 앱·스킬·깃허브 MCP를 별 수와 실제 실행 화면으로 소개하는 직군별 시리즈 1편.",
+   "tags": "#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화",
+   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-excel.mp4",
+   "youtube": {
+    "title": "엑셀 쓰는 직장인, 이 4개 모르면 손해예요 #shorts",
+    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-excel\n\n엑셀 쓰는 직장인 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인: 엑셀 버전. Claude in Excel은 Microsoft 365(윈도우·맥 16.46+·웹)에서 돼요. Excel 2016·2019 영구판, VBA는 안 돼요. https://claude.com/docs/office-agents/excel\n✔ 필수 앱(공식): Claude in Excel, Pro 요금제부터. Microsoft도 Excel 에이전트 모드를 공식으로 냈어요.\n✔ 필수 깃허브: haris-musa/excel-mcp-server ★4,439 (MIT, 도구 46개, 엑셀 없이 차트·피벗·수식) https://github.com/haris-musa/excel-mcp-server\n✔ 필수 스킬: anthropics/skills의 xlsx ★21만 (수식이 살아 있는 계산표) https://github.com/anthropics/skills\n➕ microsoft/markitdown ★20만 (엑셀·워드·PDF → AI가 읽는 글) https://github.com/microsoft/markitdown\n\n영상 속 표와 차트는 가상 빵집 자료로 excel-mcp-server를 실제로 돌린 결과예요.\n고객·직원 개인정보는 지우고 넣고, AI가 만든 수식은 한 번 확인하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이고, 음악 Google Flow Music, 효과음 Mixkit. 다음 편: 회계팀 필수 도구.\n\n#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "엑셀 쓰는 직장인, 이 4개 모르면 손해예요\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-excel\n\n엑셀 쓰는 직장인 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인: 엑셀 버전. Claude in Excel은 Microsoft 365(윈도우·맥 16.46+·웹)에서 돼요. Excel 2016·2019 영구판, VBA는 안 돼요. https://claude.com/docs/office-agents/excel\n✔ 필수 앱(공식): Claude in Excel, Pro 요금제부터. Microsoft도 Excel 에이전트 모드를 공식으로 냈어요.\n✔ 필수 깃허브: haris-musa/excel-mcp-server ★4,439 (MIT, 도구 46개, 엑셀 없이 차트·피벗·수식) https://github.com/haris-musa/excel-mcp-server\n✔ 필수 스킬: anthropics/skills의 xlsx ★21만 (수식이 살아 있는 계산표) https://github.com/anthropics/skills\n➕ microsoft/markitdown ★20만 (엑셀·워드·PDF → AI가 읽는 글) https://github.com/microsoft/markitdown\n\n영상 속 표와 차트는 가상 빵집 자료로 excel-mcp-server를 실제로 돌린 결과예요.\n고객·직원 개인정보는 지우고 넣고, AI가 만든 수식은 한 번 확인하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이고, 음악 Google Flow Music, 효과음 Mixkit. 다음 편: 회계팀 필수 도구.\n\n#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-12"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 1편 엑셀 (2026-12-22 세운 요청, 12-25 「예제는 배포」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-excel"
+   }
+  },
+  {
+   "slug": "office-role-accounting",
+   "title": "회계팀 AI 필수 4가지 (직군별 AI 필수템 2편)",
+   "text": "회계팀용 공식 출처·Anthropic 재무 플러그인·ERPNext·우리 회계팀 스킬을 실제 실행 화면으로 소개.",
+   "tags": "#회계 #경리 #AI활용 #클로드 #세무 #업무자동화",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-accounting.mp4",
+   "youtube": {
+    "title": "회계팀이라면, 이 4개는 깔고 시작하세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-accounting\n\n회계팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 세율은 원문으로. 국가법령정보센터 https://www.law.go.kr · 국세청 https://www.nts.go.kr · 홈택스 https://www.hometax.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins finance ★38,592 — 분개·결산·대사·SOX. 가상 빵집 통장↔장부 대사를 돌려 차액 0원까지 맞춤. https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: frappe/erpnext ★42,458 (GPL-3.0, 회계·재고·급여) https://github.com/frappe/erpnext\n✔ 저희가 만든 회계팀 스킬 open-accounting-team: 가결산으로 올해 세금 미리 보기(가상 빵집 약 945만 원, 노란우산 500만 → 세금 −132만·현금 −368만) https://github.com/yuli3/oiyo-skills\n➕ 저희가 만든 국세청 자료 MCP(국세청 공식 서버 아님): 질의회신·판례·집행기준 검색 https://nts.oiyo.net/mcp\n\n계산은 어림이고 신고서가 아니에요. 신고는 본인이나 세무대리인이 하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#회계 #경리 #AI활용 #클로드 #세무 #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "회계팀이라면, 이 4개는 깔고 시작하세요\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-accounting\n\n회계팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 세율은 원문으로. 국가법령정보센터 https://www.law.go.kr · 국세청 https://www.nts.go.kr · 홈택스 https://www.hometax.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins finance ★38,592 — 분개·결산·대사·SOX. 가상 빵집 통장↔장부 대사를 돌려 차액 0원까지 맞춤. https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: frappe/erpnext ★42,458 (GPL-3.0, 회계·재고·급여) https://github.com/frappe/erpnext\n✔ 저희가 만든 회계팀 스킬 open-accounting-team: 가결산으로 올해 세금 미리 보기(가상 빵집 약 945만 원, 노란우산 500만 → 세금 −132만·현금 −368만) https://github.com/yuli3/oiyo-skills\n➕ 저희가 만든 국세청 자료 MCP(국세청 공식 서버 아님): 질의회신·판례·집행기준 검색 https://nts.oiyo.net/mcp\n\n계산은 어림이고 신고서가 아니에요. 신고는 본인이나 세무대리인이 하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#회계 #경리 #AI활용 #클로드 #세무 #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-15"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 2편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-accounting"
+   }
+  },
+  {
+   "slug": "office-role-marketing",
+   "title": "마케팅팀 AI 필수 4가지 (직군별 AI 필수템 3편)",
+   "text": "마케팅팀용 공정위 지침·Anthropic 마케팅 플러그인·marketingskills·Postiz·우리 협찬 계산기를 실제 화면으로 소개.",
+   "tags": "#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅",
+   "url": "https://tools.oiyo.net/ko/influencer-deal-calculator/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-marketing.mp4",
+   "youtube": {
+    "title": "마케팅팀이라면, 협찬 계약 전에 이 4개부터 #shorts",
+    "description": "https://tools.oiyo.net/ko/influencer-deal-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-marketing\n\n마케팅팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 협찬 글은 첫머리에 「광고」. 공정거래위원회 추천·보증 등에 관한 표시·광고 심사지침 https://www.ftc.go.kr/www/selectCmitJrsdLawordList.do?key=302&searchLawordClCd=04\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins marketing — 캠페인 계획·SEO 점검·성과 보고서 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: coreyhaines31/marketingskills ★68,309 (MIT, 3일 새 +580) https://github.com/coreyhaines31/marketingskills\n➕ gitroomhq/postiz-app ★44,464 (AGPL-3.0, SNS 예약 게시 직접 설치) https://github.com/gitroomhq/postiz-app\n✔ 저희가 만든 협찬 계산기(MCP evaluate_influencer_deal): 150만 원·조회 8만이면 예상 주문 38건, 본전 104건, ROAS 0.82 → 약 94만 원 손해.\n\n숫자는 예상치예요. 실제 전환율로 다시 넣어 보세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "마케팅팀이라면, 협찬 계약 전에 이 4개부터\n\n👉 프로필 링크 → tools.oiyo.net/ko/influencer-deal-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-marketing\n\n마케팅팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 협찬 글은 첫머리에 「광고」. 공정거래위원회 추천·보증 등에 관한 표시·광고 심사지침 https://www.ftc.go.kr/www/selectCmitJrsdLawordList.do?key=302&searchLawordClCd=04\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins marketing — 캠페인 계획·SEO 점검·성과 보고서 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: coreyhaines31/marketingskills ★68,309 (MIT, 3일 새 +580) https://github.com/coreyhaines31/marketingskills\n➕ gitroomhq/postiz-app ★44,464 (AGPL-3.0, SNS 예약 게시 직접 설치) https://github.com/gitroomhq/postiz-app\n✔ 저희가 만든 협찬 계산기(MCP evaluate_influencer_deal): 150만 원·조회 8만이면 예상 주문 38건, 본전 104건, ROAS 0.82 → 약 94만 원 손해.\n\n숫자는 예상치예요. 실제 전환율로 다시 넣어 보세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-18"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 3편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-marketing"
+   }
+  },
+  {
+   "slug": "office-role-management",
+   "title": "경영팀 AI 필수 4가지 (직군별 AI 필수템 4편)",
+   "text": "경영팀용 기업마당·Anthropic 스몰비즈니스 플러그인·Odoo·우리 런웨이 계산과 회의 한 장을 실제 화면으로 소개.",
+   "tags": "#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업",
+   "url": "https://tools.oiyo.net/ko/unit-economics-runway-calculator/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-management.mp4",
+   "youtube": {
+    "title": "경영팀이라면, 회사 숫자부터 이 4개로 #shorts",
+    "description": "https://tools.oiyo.net/ko/unit-economics-runway-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-management\n\n경영팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 정부 지원사업은 기업마당 공고 원문으로 https://www.bizinfo.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins small-business — 스킬 44개(재무·영업·마케팅·운영·채용), 보내기·결제 전엔 확인 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: odoo/odoo ★56,667 (Community LGPL-3.0, 회계·CRM·재고) https://github.com/odoo/odoo\n✔ 저희가 만든 경영팀 스킬 open-management-team + 런웨이 계산(MCP): 현금 6천만·월 500만 적자면 그대로 12개월, 매출이 매달 3% 늘면 8개월째 흑자. 경영 회의는 결론·숫자·다음 행동 한 장으로. https://github.com/yuli3/oiyo-skills\n\n계산은 넣은 숫자만큼만 맞아요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "경영팀이라면, 회사 숫자부터 이 4개로\n\n👉 프로필 링크 → tools.oiyo.net/ko/unit-economics-runway-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-management\n\n경영팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 정부 지원사업은 기업마당 공고 원문으로 https://www.bizinfo.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins small-business — 스킬 44개(재무·영업·마케팅·운영·채용), 보내기·결제 전엔 확인 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: odoo/odoo ★56,667 (Community LGPL-3.0, 회계·CRM·재고) https://github.com/odoo/odoo\n✔ 저희가 만든 경영팀 스킬 open-management-team + 런웨이 계산(MCP): 현금 6천만·월 500만 적자면 그대로 12개월, 매출이 매달 3% 늘면 8개월째 흑자. 경영 회의는 결론·숫자·다음 행동 한 장으로. https://github.com/yuli3/oiyo-skills\n\n계산은 넣은 숫자만큼만 맞아요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-21"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 4편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-management"
+   }
+  },
+  {
+   "slug": "gi-cheobang-01",
+   "title": "계획은 완벽한데 시작이 늦다면? | 기운 처방 #shorts",
+   "text": "계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #미루기 #습관 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-01.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "계획은 완벽한데 시작이 늦다면? | 기운 처방 #shorts",
+    "description": "계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #미루기 #습관 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-08"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「오늘의 기운 컨텐츠 하나 더」 → 새 시리즈 기운 처방 1편. 소재 /mnt/project-files/giun-cheobang-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "계획은 완벽한데, 시작은 내일? 🔥\n\n계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #미루기 #습관 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-01"
+   }
   }
  ]
 }
