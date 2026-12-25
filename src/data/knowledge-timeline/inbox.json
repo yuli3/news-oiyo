@@ -1,6 +1,6 @@
 {
  "about": "지식 시간선 새 점 후보. scripts/timeline-inbox.mjs가 매일 뉴스에서 덧붙인다. status: pending(검토 전) | added(eventId) | rejected.",
- "scannedThrough": "2026-12-24",
+ "scannedThrough": "2026-12-25",
  "candidates": [
   {
    "newsId": "trend-e6f1391d505a634b",
