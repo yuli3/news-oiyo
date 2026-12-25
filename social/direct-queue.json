@@ -2058,7 +2058,7 @@
    },
    "quality": {
     "verdict": "pass",
-    "score": 86.1,
+    "score": 88.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-01"
    }
   }
