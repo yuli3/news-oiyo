@@ -1957,7 +1957,12 @@
     "youtube": "2027-01-06",
     "instagram": "2027-01-12"
    },
-   "source": "마케팅팀 · 직군별 AI 쇼츠 1편 엑셀 (2026-12-22 세운 요청, 12-25 「예제는 배포」)"
+   "source": "마케팅팀 · 직군별 AI 쇼츠 1편 엑셀 (2026-12-22 세운 요청, 12-25 「예제는 배포」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-excel"
+   }
   },
   {
    "slug": "office-role-accounting",
@@ -1980,7 +1985,12 @@
     "youtube": "2027-01-09",
     "instagram": "2027-01-15"
    },
-   "source": "마케팅팀 · 직군별 AI 쇼츠 2편 (2026-12-25 세운 「시리즈별로 제작」)"
+   "source": "마케팅팀 · 직군별 AI 쇼츠 2편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-accounting"
+   }
   },
   {
    "slug": "office-role-marketing",
