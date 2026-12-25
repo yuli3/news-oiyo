@@ -73,6 +73,20 @@ test("movedYoutube: 날짜가 바뀐 미래 예약만 옮긴다", async () => {
   assert.deepEqual(movedYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["a"]);
 });
 
+test("유튜브: metaRev 를 올린, 이미 올라간 영상만 설명을 고친다", async () => {
+  const { staleMetaYoutube } = await load();
+  const dates = { youtube: "2027-01-10" };
+  const queue = { items: [
+    { slug: "fix", dates, metaRev: 2 }, { slug: "done", dates, metaRev: 2 }, { slug: "same", dates },
+    { slug: "new", dates, metaRev: 2 }, { slug: "down", dates, metaRev: 2 },
+  ] };
+  const state = { youtube: {
+    "fix@oiyo": { id: "A" }, "done@oiyo": { id: "B", metaRev: 2 }, "same@oiyo": { id: "C" },
+    "down@oiyo": { id: "D", withdrawnAt: "2026-12-21T00:00:00Z" },
+  } };
+  assert.deepEqual(staleMetaYoutube(queue, state).map((i: { slug: string }) => i.slug), ["fix"]);
+});
+
 test("유튜브: 큐에서 빠지거나 채널을 옮긴 예약은 비공개로 내릴 대상, 지난 것·이미 내린 것은 제외", async () => {
   const { orphanedYoutube } = await load();
   const queue = { items: [{ ...item, slug: "t", ytChannel: "giun" }, item] };
