@@ -1750,7 +1750,8 @@
    "dates": {
     "youtube": "2027-01-03"
    },
-   "source": "12-25 세운 「하나 더 만들어 기술적으로 이런 게 가능하다 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터 소미 2번째 편, 원본 /mnt/project-files/dance-test-2026-12-23/somi-mv-2scenes.mp4. 품질 게이트 채점 대기"
+   "source": "12-25 세운 「하나 더 만들어 기술적으로 이런 게 가능하다 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터 소미 2번째 편, 원본 /mnt/project-files/dance-test-2026-12-23/somi-mv-2scenes.mp4. 품질 게이트 2회차 85.5 합격",
+   "quality": {"verdict": "pass", "score": 85.5, "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-dance-somi-mv-2027-01"}
   }
  ]
 }
