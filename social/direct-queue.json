@@ -2003,7 +2003,12 @@
     "youtube": "2027-01-12",
     "instagram": "2027-01-18"
    },
-   "source": "마케팅팀 · 직군별 AI 쇼츠 3편 (2026-12-25 세운 「시리즈별로 제작」)"
+   "source": "마케팅팀 · 직군별 AI 쇼츠 3편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-marketing"
+   }
   },
   {
    "slug": "office-role-management",
@@ -2026,7 +2031,12 @@
     "youtube": "2027-01-14",
     "instagram": "2027-01-21"
    },
-   "source": "마케팅팀 · 직군별 AI 쇼츠 4편 (2026-12-25 세운 「시리즈별로 제작」)"
+   "source": "마케팅팀 · 직군별 AI 쇼츠 4편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-management"
+   }
   }
  ]
 }
