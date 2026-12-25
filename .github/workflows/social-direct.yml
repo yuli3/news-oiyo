@@ -11,7 +11,9 @@ on:
     paths: [social/direct-queue.json, scripts/social-direct.mjs]
   schedule:
     - cron: "10 1 * * *"   # 유튜브 10:10 KST
+    - cron: "20 3 * * *"   # 인스타 12:20 KST (하루 여러 편인 날의 낮 편)
     - cron: "20 10 * * *"  # 인스타 19:20 KST (대비용)
+    - cron: "20 12 * * *"  # 인스타 21:20 KST (밤 편)
     - cron: "40 22 * * *"  # 통계 07:40 KST (늦게 돌아도 괜찮음)
   workflow_dispatch:
     inputs:
@@ -43,7 +45,7 @@ jobs:
         run: |
           T="${{ inputs.target }}"
           if [ -z "$T" ]; then
-            case "${{ github.event.schedule }}" in "20 10 * * *") T=instagram ;; "40 22 * * *") T=stats ;; *) T=youtube ;; esac
+            case "${{ github.event.schedule }}" in "20 3 * * *"|"20 10 * * *"|"20 12 * * *") T=instagram ;; "40 22 * * *") T=stats ;; *) T=youtube ;; esac
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
       - name: Load state (social-direct-log branch)
