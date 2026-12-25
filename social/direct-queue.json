@@ -2318,6 +2318,33 @@
     "score": 86.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-e-duck-dance-class"
    }
+  },
+  {
+   "slug": "animal-explainer-n-wombat-cube-poop",
+   "title": "웜뱃 똥은 왜 네모일까",
+   "text": "바위 위 네모난 덩어리의 정체는 웜뱃 똥.",
+   "tags": "#알고보면신기한동물 #웜뱃 #동물상식 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-n-wombat-cube-poop.mp4",
+   "youtube": {
+    "title": "웜뱃 똥은 왜 네모일까? #shorts",
+    "description": "바위 위 네모난 덩어리의 정체는 웜뱃 똥이에요. 장의 마지막 17% 구간에서 단단한 곳과 말랑한 곳이 번갈아 있어 모서리가 생기고, 웜뱃은 이걸 눈에 띄는 바위·통나무 위에 두어 서로 신호를 보낸대요.\n\n출처: 태즈메이니아대 보도 https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery/ · Soft Matter 2021 17권 3호 https://pubs.rsc.org/en/Content/ArticleLanding/2021/SM/D0SM01230K\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=n-wombat-cube-poop\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 웜뱃이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #웜뱃 #동물상식 #AI영상 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-26"
+   },
+   "times": {
+    "youtube": "20:00"
+   },
+   "utm_campaign": "animal_explainer",
+   "source": "12-25 19:29 세운 「호박벌처럼 설명해주는 실사 느낌 콘텐츠도」 → 3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u, 코디네이터가 웜뱃부터 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-n-wombat-cube-poop"
+   }
   }
  ]
 }
