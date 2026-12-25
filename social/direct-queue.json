@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -43,7 +43,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/cotton-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/cotton-1426.mp4",
    "dates": {
-    "instagram": "2027-01-09",
+    "instagram": "2027-01-02",
     "youtube": "2026-12-25"
    },
    "youtube": {
@@ -51,7 +51,11 @@
     "description": "1426년 한양이라면 내 월급은 면포 몇 필일까? 면포·쌀·저화·동전으로 바꾸고 세종실록 속 말값·포상금과 견줘 봐요.\n\n조선 타임슬립: https://oiyo.net/ko/cotton-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=timeslip&utm_content=cotton1426\n#타임슬립 #조선 #세종 #shorts",
     "categoryId": "27",
     "containsSyntheticMedia": true
-   }
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "calendar-2027",
@@ -73,7 +77,7 @@
    "url": "https://line.me/S/sticker/38574446",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-06-newyear.mp4",
    "dates": {
-    "instagram": "2026-12-26"
+    "instagram": "2026-12-28"
    },
    "source": "12-15 코디네이터(세운 1분기 추천 2번 새해 이모티콘 노출). 12-31 전에 꼭 나가야 해서 맨 앞. oiyo-astro #178 머지 뒤에만 예약(그 전엔 raw 주소 404 → 건너뛰고 다음). 약 10.5초 IG 전용, 캡션 링크는 프로필 링크용. 마케팅팀 스레드 cmsg_01CcwSx2tCLPL11B9nxbWcW69PFZnnBHXtFsdbeNdeqX7m."
   },
@@ -86,8 +90,12 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/joseon-time.mp4",
    "dates": {
     "youtube": "2026-12-26",
-    "instagram": "2027-01-11"
-   }
+    "instagram": "2026-12-31"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "new-year-2027",
@@ -103,14 +111,35 @@
   },
   {
    "slug": "hanyang-fire-1426",
-   "title": "1426 한양 대화재, 내가 대책을 낸다면?",
-   "text": "1426년 2월 15일 한양 대화재로 돌아가 불 대책 5가지를 골라 보세요. 세종 조정이 실제로 정한 대책과 맞춰 봐요.",
-   "tags": "#타임슬립 #조선 #세종",
-   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/hanyang-fire-1426.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/hanyang-fire-1426.mp4",
+   "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다",
+   "text": "1426년 2월 15일 한양 대화재. 하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었어요.",
+   "tags": "#한양대화재 #세종 #조선왕조실록 #오이요",
+   "url": "https://oiyo.net/ko/hanyang-fire-1426/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "youtube": {
+    "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다 #조선 #shorts",
+    "description": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=instagram&utm_medium=reel&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요"
+   },
+   "source": "조선왕조실록 세종 8년 2월 15·16·26일",
+   "utm_campaign": "hanyang-fire-1426-v2",
+   "rev": 2,
    "dates": {
     "youtube": "2026-12-27",
-    "instagram": "2027-01-14"
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#hanyang-fire-1426-v2"
    }
   },
   {
@@ -121,9 +150,13 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-04-morning.mp4",
    "dates": {
-    "instagram": "2026-12-28"
+    "instagram": "2026-12-30"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "snowman-stack",
@@ -136,19 +169,11 @@
    "dates": {
     "youtube": "2026-12-28",
     "instagram": "2027-01-02"
-   }
-  },
-  {
-   "slug": "quiz-reincarnation-1",
-   "title": "지금 다시 태어나면 가장 확률 높은 나라는?",
-   "text": "지금 다시 태어나면 가장 확률 높은 나라는?\n\n정답: 인도 (17.5%)\n신생아 6명 중 1명은 인도에서 태어나요. 중국은 6.7%\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-1.mp4",
-   "dates": {
-    "instagram": "2026-12-29"
    },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "future-2626",
@@ -158,9 +183,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/future-2626.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/future-2626.mp4",
    "dates": {
-    "youtube": "2027-01-10",
-    "instagram": "2027-01-17"
-   }
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-05-night",
@@ -170,9 +200,13 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-05-night.mp4",
    "dates": {
-    "instagram": "2027-02-02"
+    "instagram": "2027-01-10"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sillok-name-hanja",
@@ -182,9 +216,13 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sillok-name-hanja.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sillok-name-hanja.mp4",
    "dates": {
-    "youtube": "2027-01-11",
-    "instagram": "2027-01-21"
-   }
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-10"
+   },
+   "times": {
+    "youtube": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-minwage2027",
@@ -225,9 +263,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/night-sky-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/night-sky-1426.mp4",
    "dates": {
-    "youtube": "2027-01-02",
-    "instagram": "2027-01-23"
-   }
+    "youtube": "2026-12-26",
+    "instagram": "2026-12-30"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-vs-01-monday",
@@ -239,7 +282,11 @@
    "dates": {
     "instagram": "2027-01-03"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "gyeonggongjang",
@@ -249,49 +296,70 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/gyeonggongjang.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/gyeonggongjang.mp4",
    "dates": {
-    "youtube": "2027-01-03",
-    "instagram": "2027-01-24"
-   }
-  },
-  {
-   "slug": "quiz-reincarnation-2",
-   "title": "한국에서 다시 태어날 확률은?",
-   "text": "한국에서 다시 태어날 확률은?\n\n정답: 549명 중 1명 (0.18%)\n217개 나라 중 81위예요. 한 해 신생아 약 24만 명\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-2.mp4",
-   "dates": {
-    "instagram": "2027-01-04"
+    "youtube": "2026-12-27",
+    "instagram": "2027-01-05"
    },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
-   "slug": "son-eomneun-nal-2027",
-   "title": "2027년 이사, 손 없는 날 주말은 며칠?",
-   "text": "2027년 손 없는 날은 68일, 그중 토·일요일은 17일이에요. 월별 손 없는 날과 날짜별 손 방향을 확인하세요.",
-   "tags": "#손없는날 #이사 #2027",
+   "slug": "son-eomneun-nal-2027-v2",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#son-eomneun-nal-2027-v2"
+   },
+   "title": "2027년 손 없는 날, 주말은 딱 17일 (이사 날짜 저장)",
+   "text": "2027년 손 없는 날은 68일, 그중 토·일요일은 17일뿐이에요. 화면을 저장해 두고 이사 날짜 잡을 때 보세요.\n\n1월 16일(토)·17일(일)\n2월 6일(토, 설 연휴)\n3월 7일(일)·27일(토)\n4월 25일(일)\n5월 15일(토)\n6월 13일(일)\n7월 3일(토)\n8월 1일(일)·21일(토)\n9월 19일(일)\n10월 9일(토)\n11월 6일(토)·7일(일)·27일(토)\n12월 26일(일)\n\n'손'은 날짜에 따라 동서남북을 옮겨 다닌다고 여긴 귀신이에요. 음력 끝자리가 9와 0인 날은 하늘로 올라가 없다고 봤어요. 예부터 내려온 풍습이라 재미로 참고하세요.",
+   "tags": "#손없는날 #이사 #이사날짜 #2027년 #2027달력",
    "url": "https://oiyo.net/ko/son-eomneun-nal-2027/",
-   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/son-eomneun-nal-2027.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/son-eomneun-nal-2027.mp4",
+   "utm_campaign": "season_2027",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/son-eomneun-nal-2027-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/son-eomneun-nal-2027-v2.mp4",
+   "youtube": {
+    "title": "2027년 손 없는 날, 주말은 딱 17일! 이사 날짜 저장 #shorts",
+    "description": "2027 손 없는 날 전체 달력: https://oiyo.net/ko/son-eomneun-nal-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=season_2027&utm_content=son-eomneun-nal-2027-v2\n\n2027년 손 없는 날은 68일, 그중 토·일요일은 17일뿐이에요. 화면을 저장해 두고 이사 날짜 잡을 때 보세요.\n\n1월 16일(토)·17일(일)\n2월 6일(토, 설 연휴)\n3월 7일(일)·27일(토)\n4월 25일(일)\n5월 15일(토)\n6월 13일(일)\n7월 3일(토)\n8월 1일(일)·21일(토)\n9월 19일(일)\n10월 9일(토)\n11월 6일(토)·7일(일)·27일(토)\n12월 26일(일)\n\n'손'은 날짜에 따라 동서남북을 옮겨 다닌다고 여긴 귀신이에요. 음력 끝자리가 9와 0인 날은 하늘로 올라가 없다고 봤어요. 예부터 내려온 풍습이라 재미로 참고하세요.\n\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#손없는날 #이사 #이사날짜 #2027년 #2027달력 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "2027년 손 없는 날, 주말은 딱 17일뿐이에요\n\n👉 프로필 링크 → oiyo.net/ko/son-eomneun-nal-2027/?utm_source=instagram&utm_medium=reels&utm_campaign=season_2027&utm_content=son-eomneun-nal-2027-v2\n\n2027년 손 없는 날은 68일, 그중 토·일요일은 17일뿐이에요. 화면을 저장해 두고 이사 날짜 잡을 때 보세요.\n\n1월 16일(토)·17일(일)\n2월 6일(토, 설 연휴)\n3월 7일(일)·27일(토)\n4월 25일(일)\n5월 15일(토)\n6월 13일(일)\n7월 3일(토)\n8월 1일(일)·21일(토)\n9월 19일(일)\n10월 9일(토)\n11월 6일(토)·7일(일)·27일(토)\n12월 26일(일)\n\n'손'은 날짜에 따라 동서남북을 옮겨 다닌다고 여긴 귀신이에요. 음력 끝자리가 9와 0인 날은 하늘로 올라가 없다고 봤어요. 예부터 내려온 풍습이라 재미로 참고하세요.\n\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#손없는날 #이사 #이사날짜 #2027년 #2027달력"
+   },
    "dates": {
     "youtube": "2027-01-04",
     "instagram": "2027-01-06"
-   }
+   },
+   "source": "12-25 미달이던 편(son-eomneun-nal-2027)을 다시 만든 것. 재료 /mnt/project-files/two-shorts-remake-2026-12-25/son/"
   },
   {
-   "slug": "one-minute-tool-taxseason",
-   "title": "사장님, 1~3월 세금 마감 내 건 언제? (오이요 1분 도구 #12)",
-   "text": "부가세 2기 확정 1월 25일, 사업장현황신고 2월 10일, 법인세 3월 31일. 내 상황(근로자·사업주·개인사업자·법인)을 고르면 할 일을 기한 순서로 보여 줘요. 마감 하나 놓치면 가산세, 달력에 먼저 적어요.\n\n세무 시즌 점검표(가입 없이 무료)",
-   "tags": "#부가세 #종합소득세 #사업자 #세금신고 #오이요",
-   "url": "https://tools.oiyo.net/ko/tax-season-checklist-2027/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/taxseason.mp4",
+   "slug": "vat-deadline-2027-01",
+   "title": "부가세 놓쳤다면 일주일 안에: 하루 차이로 가산세 약 2배",
+   "text": "부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.",
+   "tags": "#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님",
+   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
    "utm_campaign": "cal_2027_jan",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/vat-deadline-2027-01.mp4",
+   "youtube": {
+    "title": "부가세 놓쳤다면 일주일 안에! 하루 차이로 가산세 약 2배 #shorts",
+    "description": "내 가산세 계산하기(무료): https://tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "부가세 신고 놓쳤다면, 일주일 안에 하세요\n\n👉 프로필 링크 → tools.oiyo.net/ko/vat-penalty-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=vat-deadline-2027-01\n\n부가세 신고를 놓쳤다면 일주일 안에 하세요. 2027년 1월 1일부터 규정이 바뀌어, 하루 차이로 가산세가 두 배 가까이 달라져요.\n\n부가세 2기 확정신고 마감은 2027년 1월 25일(월). 낼 세액 300만 원으로 계산하면:\n• 일주일째 신고·납부(2/1): 154,620원 (무신고가산세 75% 감면)\n• 8일째 신고·납부(2/2): 305,280원 (감면이 50%로 줄어요)\n• 신고는 제때, 납부만 늦으면: 하루 660원 (300만 원 × 0.022%)\n\n돈이 없어도 신고는 기한 안에 먼저 하세요. 세무서 납부고지서를 받고도 기한까지 안 내면 3%가 더 붙어요.\n\n근거: 국세기본법 제47조의2(무신고 20%), 제47조의4(납부지연), 제48조 제2항 제2호(기한 후 신고 감면). 법률 제22143호, 2027.1.1 시행\n법령 원문: https://www.law.go.kr/법령/국세기본법\n예시 금액이고, 실제 신고는 홈택스나 세무 전문가에게 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#부가세 #부가세신고 #가산세 #개인사업자 #자영업자 #사장님"
+   },
    "dates": {
     "youtube": "2027-01-05",
     "instagram": "2027-01-05"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+   "source": "12-25 미달이던 세무 시즌 점검표 편(one-minute-tool-taxseason)을 다시 만든 것. 재료 /mnt/project-files/vat-deadline-short-2026-12-24/",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#vat-deadline-2027-01"
+   }
   },
   {
    "slug": "sejong-birthdays",
@@ -301,9 +369,13 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sejong-birthdays.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sejong-birthdays.mp4",
    "dates": {
-    "youtube": "2027-01-06",
-    "instagram": "2027-01-25"
-   }
+    "youtube": "2026-12-30",
+    "instagram": "2027-01-07"
+   },
+   "times": {
+    "youtube": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-vs-02-goodnight",
@@ -315,7 +387,11 @@
    "dates": {
     "instagram": "2027-01-07"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "silla-golpum",
@@ -325,21 +401,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/silla-golpum.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/silla-golpum.mp4",
    "dates": {
-    "youtube": "2027-01-07",
-    "instagram": "2027-01-26"
-   }
-  },
-  {
-   "slug": "quiz-reincarnation-3",
-   "title": "다시 태어나면 아프리카일 확률은?",
-   "text": "다시 태어나면 아프리카일 확률은?\n\n정답: 약 35% (35.2%)\n아시아 49.4%, 유럽은 4.7%뿐이에요\n출처: UN 세계인구전망 2024, 2024년 신생아 수\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-3.mp4",
-   "dates": {
+    "youtube": "2026-12-31",
     "instagram": "2027-01-08"
    },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "parallel-lives",
@@ -349,9 +418,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/parallel-lives.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/parallel-lives.mp4",
    "dates": {
-    "youtube": "2027-01-08",
-    "instagram": "2027-01-27"
-   }
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-01-boss",
@@ -361,9 +435,13 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-01-boss.mp4",
    "dates": {
-    "instagram": "2027-01-10"
+    "instagram": "2027-01-05"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-vatchoice",
@@ -375,22 +453,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatchoice.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-12",
-    "instagram": "2027-01-12"
+    "youtube": "2026-12-29",
+    "instagram": "2027-01-07"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
-  },
-  {
-   "slug": "quiz-reincarnation-4",
-   "title": "2050년, 신생아가 두 번째로 많은 나라는?",
-   "text": "2050년, 신생아가 두 번째로 많은 나라는?\n\n정답: 나이지리아 (6.1%)\n1위는 여전히 인도. 중국은 5.6%로 4위 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-4.mp4",
-   "dates": {
-    "instagram": "2027-01-13"
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-02-friend",
@@ -400,36 +471,45 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-02-friend.mp4",
    "dates": {
-    "instagram": "2027-01-15"
+    "instagram": "2027-01-01"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
-   "slug": "one-minute-tool-hidependent",
-   "title": "부모님 건강보험, 내 밑으로 계속 올릴 수 있을까? (오이요 1분 도구 #14)",
-   "text": "부모님 건강보험 피부양자, 연 소득 2천만 원과 재산세 과세표준이 기준선이에요. 관계·동거부터 소득·재산까지 한 번에 점검해요. 연금이 오르면 기준선을 넘을 수 있어요, 해마다 확인해요.\n\n건강보험 피부양자 점검(가입 없이 무료, 일반 정보)",
-   "tags": "#건강보험 #피부양자 #부모님 #건보료 #오이요",
+   "slug": "health-dependent-2027-01",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#health-dependent-2027-01"
+   },
+   "title": "부모님 연금 월 167만 원이면 건강보험 피부양자에서 빠질까?",
+   "text": "부모님 국민연금이 한 달 167만 원이면 1년에 2,004만 원이에요. 건강보험 피부양자 소득 기준(연 2천만 원 이하)을 넘어서 피부양자에서 빠질 수 있어요.\n\n확인할 것 세 가지\n• 소득: 연 2천만 원 이하. 국민연금 같은 공적연금은 받은 돈 전부를 셉니다. 유족연금·장애연금처럼 비과세인 연금은 빼요. 이자·배당은 합쳐 1천만 원을 넘을 때만 더해요.\n• 부부: 기혼이면 부부 모두 소득 기준을 지켜야 해요. 한 사람만 넘어도 두 사람 모두 빠져요.\n• 재산: 재산세 과세표준 합계 5억 4천만 원 이하. 5억 4천만 원을 넘고 9억 원 이하면 소득이 연 1천만 원 이하여야 해요. 형제자매는 1억 8천만 원 이하예요.\n\n사업소득은 기준이 따로 있어요(사업자등록이 없으면 연 500만 원까지). 아래 점검표에서 같이 확인하세요.\n\n근거: 국민건강보험법 시행령 제41조, 시행규칙 제44조·별표 1의2 (2026년 12월 25일 확인)\n법령 원문: https://www.law.go.kr/법령/국민건강보험법시행규칙\n일반 정보예요. 자격은 국민건강보험공단(1577-1000)이 확인해요.",
+   "tags": "#건강보험 #피부양자 #국민연금 #부모님 #건보료",
    "url": "https://tools.oiyo.net/ko/health-insurance-dependent-checker/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/hidependent.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/hidependent.mp4",
    "utm_campaign": "cal_2027_jan",
-   "dates": {
-    "youtube": "2027-01-16",
-    "instagram": "2027-01-16"
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/health-dependent-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/health-dependent-2027-01.mp4",
+   "youtube": {
+    "title": "부모님 연금 월 167만 원, 건강보험 피부양자 탈락? #shorts",
+    "description": "피부양자 자격 점검하기(무료): https://tools.oiyo.net/ko/health-insurance-dependent-checker/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=health-dependent-2027-01\n\n부모님 국민연금이 한 달 167만 원이면 1년에 2,004만 원이에요. 건강보험 피부양자 소득 기준(연 2천만 원 이하)을 넘어서 피부양자에서 빠질 수 있어요.\n\n확인할 것 세 가지\n• 소득: 연 2천만 원 이하. 국민연금 같은 공적연금은 받은 돈 전부를 셉니다. 유족연금·장애연금처럼 비과세인 연금은 빼요. 이자·배당은 합쳐 1천만 원을 넘을 때만 더해요.\n• 부부: 기혼이면 부부 모두 소득 기준을 지켜야 해요. 한 사람만 넘어도 두 사람 모두 빠져요.\n• 재산: 재산세 과세표준 합계 5억 4천만 원 이하. 5억 4천만 원을 넘고 9억 원 이하면 소득이 연 1천만 원 이하여야 해요. 형제자매는 1억 8천만 원 이하예요.\n\n사업소득은 기준이 따로 있어요(사업자등록이 없으면 연 500만 원까지). 아래 점검표에서 같이 확인하세요.\n\n근거: 국민건강보험법 시행령 제41조, 시행규칙 제44조·별표 1의2 (2026년 12월 25일 확인)\n법령 원문: https://www.law.go.kr/법령/국민건강보험법시행규칙\n일반 정보예요. 자격은 국민건강보험공단(1577-1000)이 확인해요.\n\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#건강보험 #피부양자 #국민연금 #부모님 #건보료 #shorts",
+    "categoryId": "27"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
-  },
-  {
-   "slug": "quiz-reincarnation-5",
-   "title": "1950년보다 지금 한국 아기는 몇 명?",
-   "text": "1950년보다 지금 한국 아기는 몇 명?\n\n정답: 3분의 1쯤 (78만 → 24만)\n한 해 신생아가 1950년의 31%예요. 2050년엔 약 21만 전망\n출처: UN 세계인구전망 2024 (2050년은 전망)\n\n내 다음 생 나라 뽑기: https://oiyo.net/ko/reincarnation-country/\n배경음: 직접 합성한 원곡",
-   "tags": "#환생 #퀴즈 #세계인구 #오이요",
-   "url": "https://oiyo.net/ko/reincarnation-country/",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/reincarnation-quiz-5.mp4",
-   "dates": {
-    "instagram": "2027-01-18"
+   "instagram": {
+    "caption": "부모님 연금이 한 달 167만 원이면, 피부양자에서 빠질 수 있어요\n\n👉 프로필 링크 → tools.oiyo.net/ko/health-insurance-dependent-checker/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=health-dependent-2027-01\n\n부모님 국민연금이 한 달 167만 원이면 1년에 2,004만 원이에요. 건강보험 피부양자 소득 기준(연 2천만 원 이하)을 넘어서 피부양자에서 빠질 수 있어요.\n\n확인할 것 세 가지\n• 소득: 연 2천만 원 이하. 국민연금 같은 공적연금은 받은 돈 전부를 셉니다. 유족연금·장애연금처럼 비과세인 연금은 빼요. 이자·배당은 합쳐 1천만 원을 넘을 때만 더해요.\n• 부부: 기혼이면 부부 모두 소득 기준을 지켜야 해요. 한 사람만 넘어도 두 사람 모두 빠져요.\n• 재산: 재산세 과세표준 합계 5억 4천만 원 이하. 5억 4천만 원을 넘고 9억 원 이하면 소득이 연 1천만 원 이하여야 해요. 형제자매는 1억 8천만 원 이하예요.\n\n사업소득은 기준이 따로 있어요(사업자등록이 없으면 연 500만 원까지). 아래 점검표에서 같이 확인하세요.\n\n근거: 국민건강보험법 시행령 제41조, 시행규칙 제44조·별표 1의2 (2026년 12월 25일 확인)\n법령 원문: https://www.law.go.kr/법령/국민건강보험법시행규칙\n일반 정보예요. 자격은 국민건강보험공단(1577-1000)이 확인해요.\n\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#건강보험 #피부양자 #국민연금 #부모님 #건보료"
    },
-   "source": "쇼츠팀 「환생 확률 퀴즈」 연속물 (#168), 12.2초. IG 전용. 12/17 형식 비교용."
+   "dates": {
+    "youtube": "2026-12-28",
+    "instagram": "2026-12-28"
+   },
+   "source": "12-25 글자 틀 편(one-minute-tool-hidependent)을 다시 만든 것. 재료 /mnt/project-files/two-shorts-remake-2026-12-25/dep/",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "jeolgi-daehan-2027",
@@ -453,9 +533,13 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-03-mom.mp4",
    "dates": {
-    "instagram": "2027-01-20"
+    "instagram": "2027-01-08"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "birthday-calendars",
@@ -464,8 +548,12 @@
    "tags": "#타임슬립 #달력 #생일",
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/birthday-calendars.mp4",
    "dates": {
-    "instagram": "2027-01-22"
-   }
+    "instagram": "2027-01-06"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sebaetdon-2027",
@@ -554,10 +642,15 @@
     "caption": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #OIYO"
    },
    "dates": {
-    "youtube": "2027-01-09",
-    "instagram": "2027-01-28"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-11"
    },
-   "source": "도구팀 1분 도구 21편 (tools #357 머지)"
+   "source": "도구팀 1분 도구 21편 (tools #357 머지)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "dongji-2026",
@@ -707,10 +800,15 @@
    "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-29"
+    "youtube": "2026-12-29",
+    "instagram": "2027-01-03"
    },
-   "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
+   "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "neighborhood-3d-ch1",
@@ -721,10 +819,15 @@
    "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
    "dates": {
-    "youtube": "2027-01-30",
-    "instagram": "2027-02-07"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
    },
-   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)"
+   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "donghwa-last-letter-2026",
@@ -743,7 +846,16 @@
     "categoryId": "1"
    },
    "utm_campaign": "newyear2027",
-   "source": "12-21 제작법 「동화 등불 애니 (26년)」 첫 묶음 (company-brain projects/social/recipes/donghwa-deungbul-2026.md). CHOSEUN 12-21: 검사 기준 맞으면 직접 발행."
+   "source": "12-21 제작법 「동화 등불 애니 (26년)」 첫 묶음 (company-brain projects/social/recipes/donghwa-deungbul-2026.md). CHOSEUN 12-21: 검사 기준 맞으면 직접 발행. · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음, Flow Music 「Lantern Night」). 유튜브 예약본은 그대로",
+   "instagram": {
+    "caption": "섣달그믐 밤, 등불 배달부에게 마지막 편지 한 통이 남았어요. 받는 사람은 '올해의 나'. 언덕 위 우체통에서 열어 보니 올해의 작은 순간들이 떠올라요. 이번엔 '내년의 나'에게 답장을 써 봐요. 새해 복 많이 받으세요.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 음악은 Google Flow Music(AI), 효과음은 Mixkit 녹음 소리예요.\n\n👉 프로필 링크 → https://oiyo.net/ko/\n\n#새해 #새해인사 #2027 #동화 #애니메이션 #OIYO"
+   },
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/donghwa-last-letter-2026-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#donghwa-last-letter-2026"
+   }
   },
   {
    "slug": "pro-office-github-mcp-10",
@@ -762,54 +874,14 @@
     "caption": "사무소 AI 세팅, 깃허브·공식 MCP 10선 (회계·세무·법무·법률)\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=pro-office-github-mcp-10\n\n공식 MCP·플러그인\n법제처 OPEN LAW MCP (공식): https://open.law.go.kr/LSO/mcp/mcpConnectGuide.do\n[저희가 만든 것] OIYO 계산 MCP: https://api.oiyo.net/mcp\nAnthropic knowledge-work-plugins (공식): https://github.com/anthropics/knowledge-work-plugins\n[저희가 만든 것] 법령 길잡이 스킬: https://github.com/yuli3/oiyo-skills\n\n깃허브 인기 저장소\nMarkItDown (Microsoft): https://github.com/microsoft/markitdown\nStirling PDF: https://github.com/Stirling-Tools/Stirling-PDF\n[저희가 만든 것] 세무 자문 보조 스킬: https://github.com/yuli3/oiyo-skills\nPaperless-ngx: https://github.com/paperless-ngx/paperless-ngx\nkorean-law-mcp (커뮤니티, 정부 공식 아님): https://github.com/chrisryugj/korean-law-mcp\n[저희가 만든 것] 세법 리서치 스킬: https://github.com/yuli3/oiyo-skills\n\n[저희가 만든 것] 표시는 OIYO가 무료로 공개한 작업물이에요. 별 수는 2026-12-22 기준.\n고객 주민번호·계좌·홈택스 비밀번호는 AI에 넣지 마세요. AI 결과는 검토용 초안이고, 최종 판단은 자격사가 해요.\n\n#세무사무소 #회계사무소 #법무사무소 #법률사무소 #MCP #깃허브 #OIYO"
    },
    "dates": {
-    "youtube": "2027-01-14",
-    "instagram": "2027-01-30"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-11"
    },
-   "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)"
-  },
-  {
-   "slug": "tax-office-free-mcp",
-   "title": "세무사무소용 무료 계산 MCP: 가산세를 근거 조문까지",
-   "text": "AI에 물으면 가산세를 근거 조문까지 붙여 계산해 주는 무료 MCP. 부가세 기한후 신고와 지급명세서 예시.",
-   "tags": "#세무사무소 #가산세 #MCP #클로드 #세무",
-   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
-   "utm_campaign": "tax_season_2027",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tax-office-free-mcp.mp4",
-   "youtube": {
-    "title": "가산세, 아직 계산기로 두드리세요? 무료 계산 MCP #shorts",
-    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #shorts",
-    "categoryId": "27"
+   "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)",
+   "times": {
+    "youtube": "12:00"
    },
-   "instagram": {
-    "caption": "가산세, 아직 계산기로 두드리세요? 근거 조문까지 붙여 주는 무료 계산 MCP\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=tax-office-free-mcp\n\n예시 1: 부가세 2기 확정신고(1/25)를 2/1에 낸 경우, 세액 300만 원 → 가산세 303,960원(2026년 7월 개정: 납부지연은 납부일 전날까지) (국세기본법 제47조의2·제47조의4·제48조)\n예시 2: 근로 지급명세서 1억 2천만 원분을 3/20에 낸 경우 → 0.5%, 60만 원 (소득세법 제164조·제81조의11)\nOIYO 계산 MCP로 계산하고 법제처 OPEN LAW MCP로 조문을 대조했어요(2026-12-22, 예시 숫자).\n\n연결: Claude 설정 → 커넥터 → 커스텀 커넥터 추가 → https://api.oiyo.net/mcp (로그인 없음)\n설치법 공식 문서: https://claude.com/docs/connectors/custom/remote-mcp\n\n저희가 만든 무료 도구예요. 고객 주민번호·계좌·홈택스 비밀번호는 넣지 마세요. 결과는 검토용 어림이고, 신고와 최종 판단은 자격사의 일이에요.\n\n#세무사무소 #가산세 #MCP #클로드 #세무 #OIYO"
-   },
-   "dates": {
-    "youtube": "2027-01-20",
-    "instagram": "2027-01-31"
-   },
-   "source": "마케팅팀 · 전문직 사무소용 쇼츠 2편 (2026-12-22, 링크 분석 제안 세운 승인)"
-  },
-  {
-   "slug": "office-ai-workflow",
-   "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 (도구 4개 실제 실행)",
-   "text": "MarkItDown·OIYO 계산 MCP·법제처 OPEN LAW MCP·문서 스킬로 가상 거래처 가산세 검토서를 만들고, AI의 첫 답을 원문 조문으로 바로잡은 과정.",
-   "tags": "#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처",
-   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
-   "utm_campaign": "tax_season_2027",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-ai-workflow.mp4",
-   "youtube": {
-    "title": "거래처 엑셀에서 검토서까지, AI로 한 바퀴 #shorts",
-    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n따라 하기 글(흐름도·예시 파일): 위 링크\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #shorts",
-    "categoryId": "27"
-   },
-   "instagram": {
-    "caption": "거래처 엑셀에서 검토서까지, AI로 한 바퀴\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=office-ai-workflow\n\n가상 거래처의 매출·매입 엑셀에서 가산세 검토서까지, 도구 4개를 실제로 돌려 봤어요.\n\n1) MarkItDown (Microsoft 오픈소스): 엑셀·워드를 AI가 읽는 글로 https://github.com/microsoft/markitdown\n2) OIYO 계산 MCP (저희가 만든 것): 가산세 계산 https://api.oiyo.net/mcp\n3) 법제처 OPEN LAW MCP (공식): 조문 원문 대조 https://www.law.go.kr/lawmcp\n4) Anthropic 문서 스킬: 워드 검토서·엑셀 계산표 https://github.com/anthropics/skills\n\n계산 MCP의 첫 답은 7일·304,620원이었어요. 법제처 MCP로 국세기본법 제47조의4를 대조하니 2026년 7월 개정으로 납부지연은 '납부일의 전날까지'라 6일·303,960원이 맞았어요. 저희 계산기도 고쳤어요.\n(예시: 부가세 300만 원, 기한 1/25, 2/1 기한후신고 · 국세기본법 제47조의2·제47조의4·제48조, 시행령 제27조의4 · 2026-12-22 실행)\n\n거래처 이름·주민번호·계좌는 지우고 넣으세요. AI 계산은 원문으로 한 번 더 확인하고, 신고와 최종 판단은 자격사의 일이에요.\n\n음악은 직접 만들었어요.\n\n#세무사무소 #가산세 #MCP #클로드 #마크잇다운 #법제처 #OIYO"
-   },
-   "dates": {
-    "youtube": "2027-01-22",
-    "instagram": "2027-02-06"
-   },
-   "source": "마케팅팀 · 전문직 사무소용 쇼츠 3편 (2026-12-22, 세운 「쇼츠와 따라 하기 글」 선택)"
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "haetae-giant-howto",
@@ -826,27 +898,40 @@
     "containsSyntheticMedia": true
    },
    "instagram": {
-    "caption": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 음악 박자에 맞춰 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음 MOSS-SoundEffect, 내레이션 Qwen3-TTS(합성 음성), 음악은 직접 만들었어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #해태 #한강 #프롬프트 #OIYO"
+    "caption": "한강에 150m 해태가 걷는다면 🌫️\n\n이 장면, 이렇게 만들었어요 👇\n1) 기준 그림: Google Flow의 Nano Banana 3로 9:16 한 장\n2) 움직임: 그 그림을 첫 프레임으로 Omni 1.2 Flash 8초 클립 3개\n3) 편집: 클립마다 제일 센 2~4초만 골라 이어 붙이기\n\n📌 프롬프트 전문 (저장해 두고 바꿔 써 보세요)\n[그림] 9:16, 거대한 해태(궁궐 해태상에서 영감받은 오리지널: 사자 같은 몸, 곱슬 갈기, 이마에 짧은 뿔, 이끼 낀 화강암 피부에 금빛 비늘). 카메라는 강 건너 2km 아파트 옥상에서 망원렌즈. 화면 아래 1/3은 강변 도로·자동차 불빛·아파트 지붕, 위 2/3는 해태. 머리가 구름 높이, 한강 다리가 발목 높이. 아침 해가 뒤에서 떠 갈기 윤곽이 금빛, 몸 아래는 짙은 안개. 살아 있는 생물, 걷는 중. 시네마틱 실사, 대기 원근.\n[영상] 9:16, 8초, 컷 없음, 대사·글자 없음. 해태가 무겁고 느리게 두 걸음 걷고 발이 닿을 때마다 물보라와 안개가 퍼진다. 카메라는 망원으로 고정, 아주 미세한 흔들림.\n\n크기감 꿀팁: '크게' 대신 비교 대상을 적으세요(다리가 발목 높이, 사람이 손톱만큼).\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 3 · Omni 1.2 Flash). 효과음은 Mixkit 녹음 소리예요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #해태 #한강 #프롬프트 #OIYO"
    },
    "dates": {
     "youtube": "2026-12-24",
-    "instagram": "2026-12-30"
+    "instagram": "2026-12-26"
    },
-   "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md"
+   "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/haetae-giant-howto-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#haetae-giant-howto"
+   },
+   "times": {
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "one-minute-tool-refundday",
    "title": "연말정산 환급, 언제 얼마나 들어올까? (오이요 1분 도구 #17)",
    "text": "1월 15일 간소화 자료가 열리면 회사에 내고, 더 낸 세금은 대개 2월분 월급에서 돌려받아요. 들어오는 달은 회사 급여일마다 달라요. 내 예상 환급액을 1분 만에 미리 봐요.\n\n연말정산 계산기(가입 없이 무료, 2026년 귀속 추정)",
    "tags": "#연말정산 #환급 #13월의월급 #직장인 #오이요",
-   "url": "https://tools.oiyo.net/ko/year-end-settlement-calculator/",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-preview-2026/",
    "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/refundday.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/refundday.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
     "youtube": "2027-01-15"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "youtube": {
+    "description": "연말정산 일정·바뀐 공제·계산기 한곳에 → https://tools.oiyo.net/ko/year-end-settlement-preview-2026/\n\n1월 15일 간소화 자료가 열리면 회사에 내고, 더 낸 세금은 대개 2월분 월급에서 돌려받아요. 들어오는 달은 회사 급여일마다 달라요. 내 예상 환급액을 1분 만에 미리 봐요.\n\n연말정산 계산기(가입 없이 무료, 2026년 귀속 추정)\n이 영상의 계산기 → https://tools.oiyo.net/ko/year-end-settlement-calculator/\n\n#연말정산 #환급 #13월의월급 #직장인 #오이요 #shorts"
+   },
+   "metaRev": 2
   },
   {
    "slug": "one-minute-tool-subpoints",
@@ -858,10 +943,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/subpoints.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-02-04"
+    "youtube": "2026-12-30",
+    "instagram": "2026-12-31"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-tukgong",
@@ -873,24 +963,33 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/tukgong.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-18",
-    "instagram": "2027-02-05"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-04"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-withhold120",
    "title": "매달 떼는 소득세, 80%·120%로 바꿀 수 있다? (오이요 1분 도구 #19)",
    "text": "회사에 신청하면 매달 떼는 근로소득세를 간이세액표의 80%·100%·120% 중에서 고를 수 있어요. 1년 세금은 같고, 미리 떼느냐 연말정산 때 내느냐만 달라요.\n\n간이세액표 계산기(가입 없이 무료, 소득세법 시행령 제194조)",
    "tags": "#원천징수 #간이세액표 #월급 #연말정산 #오이요",
-   "url": "https://tools.oiyo.net/ko/simplified-withholding-tax-calculator/",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-preview-2026/",
    "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/withhold120.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/withhold120.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-21"
+    "youtube": "2027-01-03"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "youtube": {
+    "description": "연말정산 일정·바뀐 공제·계산기 한곳에 → https://tools.oiyo.net/ko/year-end-settlement-preview-2026/\n\n회사에 신청하면 매달 떼는 근로소득세를 간이세액표의 80%·100%·120% 중에서 고를 수 있어요. 1년 세금은 같고, 미리 떼느냐 연말정산 때 내느냐만 달라요.\n\n간이세액표 계산기(가입 없이 무료, 소득세법 시행령 제194조)\n이 영상의 계산기 → https://tools.oiyo.net/ko/simplified-withholding-tax-calculator/\n\n#원천징수 #간이세액표 #월급 #연말정산 #오이요 #shorts"
+   },
+   "metaRev": 2
   },
   {
    "slug": "one-minute-tool-seolleave",
@@ -907,20 +1006,6 @@
    "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
   },
   {
-   "slug": "one-minute-tool-vatpenalty",
-   "title": "부가세 1월 25일 마감, 일주일 늦으면 가산세 얼마? (오이요 1분 도구 #22)",
-   "text": "부가세 신고를 놓치면 무신고 가산세 20%가 붙지만, 1개월 안에 기한후신고하면 절반이 깎여요. 납부지연은 하루 0.022%, 2026년 7월부터 낸 날은 빼고 세요.\n\n부가세 가산세 계산기(가입 없이 무료, 국세기본법 제47조의2·제47조의4·제48조)",
-   "tags": "#부가세 #부가세신고 #가산세 #사장님 #오이요",
-   "url": "https://tools.oiyo.net/ko/vat-penalty-calculator/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatpenalty.mp4",
-   "utm_campaign": "cal_2027_jan",
-   "dates": {
-    "youtube": "2027-01-24"
-   },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
-  },
-  {
    "slug": "one-minute-tool-annualleave",
    "title": "작년에 못 쓴 연차, 남은 7일이면 수당 얼마? (오이요 1분 도구 #23)",
    "text": "남은 연차 × 하루 통상임금이 미사용 연차수당이에요. 회사가 사용촉진을 제대로 했다면 수당이 없을 수도 있어요. 1월 월급명세서에서 확인해요.\n\n연차 계산기(가입 없이 무료, 근로기준법 제60조·제61조)",
@@ -930,10 +1015,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/annualleave.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-25",
-    "instagram": "2027-02-14"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-09"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-silson",
@@ -945,10 +1034,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/silson.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-26",
-    "instagram": "2027-02-10"
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-02"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-isapension",
@@ -960,10 +1053,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/isapension.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-27",
-    "instagram": "2027-02-11"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-06"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-jeonse",
@@ -975,10 +1072,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/jeonse.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-28",
-    "instagram": "2027-02-12"
+    "youtube": "2026-12-27",
+    "instagram": "2026-12-29"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-retiretax",
@@ -990,10 +1092,1710 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/retiretax.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-02-13"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-10"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
+  },
+  {
+   "slug": "ai-wow-2026-W52",
+   "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일) #shorts",
+   "text": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일)\n\n1. 여든 살에 아이패드로 클로드와 대화하며 '지혜의 식탁'을 만들었어요 — pmandelstein(HN)\n2. 세 살·다섯 살 아이가 말로 설계한 크리스마스 게임 두 편 — xiaojenna(HN)\n3. 회로 설계 경험 없이 AI와 선전에서 보름 만에 만든 공기질 측정기 — Thibault Mathian(Blog)\n4. GPT-Astra 6.3에게 실시간 전략 멀티플레이 게임을 통째로 맡겼어요 — nickandbro(HN)\n5. 아들을 위해 클로드 코드로 만든 초등학생 파이썬 모험 — sguys99(GeekNews)\n6. 동네 성탄 장식 5천여 집을 찍고 클로드가 화려함 점수를 매긴 지도 — tim-fan(HN)\n7. 직접 만든 신시사이저로 AI 모델 9가지에게 같은 곡을 작곡시켰어요 — jeilers(HN)\n\n원문 링크 전부: news.oiyo.net/ai/wow/2026-W52\n#AI #클로드코드 #바이브코딩 #AI활용 #개발자",
+   "url": "https://news.oiyo.net/ai/wow/2026-W52/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/ai-wow-shorts/2026-W52.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 14~20일) #shorts",
+    "description": "12월 14~20일 사람들이 AI로 처음 해 본 일 7가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.\n\n1. 여든 살에 아이패드로 클로드와 대화하며 '지혜의 식탁'을 만들었어요\n   만든 사람: pmandelstein(HN) · Hacker News Show HN\n   원문: https://wisdomtable.ai/\n2. 세 살·다섯 살 아이가 말로 설계한 크리스마스 게임 두 편\n   만든 사람: xiaojenna(HN) · Hacker News Show HN\n   원문: https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi\n3. 회로 설계 경험 없이 AI와 선전에서 보름 만에 만든 공기질 측정기\n   만든 사람: Thibault Mathian(Blog) · GeekNews\n   원문: https://livingmechanisms.com/blog/piaf-in-shenzhen\n4. GPT-Astra 6.3에게 실시간 전략 멀티플레이 게임을 통째로 맡겼어요\n   만든 사람: nickandbro(HN) · Hacker News Show HN\n   원문: https://rtsonline.io/\n5. 아들을 위해 클로드 코드로 만든 초등학생 파이썬 모험\n   만든 사람: sguys99(GeekNews) · GeekNews Show GN\n   원문: https://jarangter.co.kr/post/b02ed74c-094a-4ea0-9bc5-c2f92a01c85d\n6. 동네 성탄 장식 5천여 집을 찍고 클로드가 화려함 점수를 매긴 지도\n   만든 사람: tim-fan(HN) · Hacker News Ask HN (2026년 12월)\n   원문: https://festivity.tim-fan.xyz/2026/rancho-penasquitos/\n7. 직접 만든 신시사이저로 AI 모델 9가지에게 같은 곡을 작곡시켰어요\n   만든 사람: jeilers(HN) · Hacker News Show HN\n   원문: https://jwaschkau.github.io/music-demo/\n\n전체 8선과 자세한 설명: https://news.oiyo.net/ai/wow/2026-W52/\n조회수·비용·시간은 게시자 주장이에요.\n\n#AI #클로드코드 #바이브코딩 #AI활용"
+   },
+   "dates": {
+    "youtube": "2026-12-25",
+    "instagram": "2026-12-26"
+   },
+   "source": "주간 AI로 만든 놀라운 것 루틴 12-23 (news #227, 쇼츠 run 51219291231)"
+  },
+  {
+   "slug": "zero-won-shorts-factory",
+   "title": "쇼츠 한 편, 새로 낸 돈 0원. 맥 한 대로 재 봤습니다 #shorts",
+   "tags": "#AI영상 #맥미니 #쇼츠제작",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/zero-won-shorts-2026-12-28.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "쇼츠 한 편, 새로 낸 돈 0원. 맥 한 대로 재 봤습니다 #shorts",
+    "description": "48초짜리 쇼츠 한 편을 맥 미니(M6, 메모리 16GB) 한 대로 만들며 단계마다 시간을 쟀습니다. 2026-12-23 측정.\n\n목소리 Qwen3-TTS 22초\n음악 ACE-Step 1.5 3분 19초\n화면 HyperFrames 렌더 21초\n합치기 ffmpeg 1초\n합계 243초\n\n합계에 없는 것: 화면 구성을 AI가 짠 71초, 대본 쓰기, 처음 모델 내려받기, 맥 값, 전기료, AI 구독료.\n\n클라우드 월 결제 요금(2026년 12월 확인)\nElevenLabs Starter $6: https://elevenlabs.io/pricing\nSuno Pro $10: https://suno.com/pricing\nCreatomate Essential $54: https://creatomate.com/pricing\n더 싼 조합도 있고, 결과물 품질은 비교하지 않았습니다.\n\n쓴 도구\nQwen3-TTS: https://github.com/QwenLM/Qwen3-TTS\nACE-Step 1.5: https://github.com/ace-step/ACE-Step-1.5\nHyperFrames: https://github.com/heygen-com/hyperframes\n\nAI 음성과 AI 음악을 썼습니다.\n\n#AI영상 #맥미니 #쇼츠제작",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-28"
+   }
+  },
+  {
+   "slug": "one-person-company-30days",
+   "title": "AI로 굴린 1인 회사 30일, 실패 기록과 수익까지 공개",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/one-person-company-2026-12-30.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/one-person-company-2026-12-30.jpg",
+   "ytChannel": "tech",
+   "time": "12:00",
+   "youtube": {
+    "longform": true,
+    "title": "AI로 굴린 1인 회사 30일, 실패 기록과 수익까지 공개",
+    "description": "사이트 9곳을 한 사람과 AI가 굴립니다. 2026년 11월 23일부터 12월 22일까지, 무엇이 돌았고 무엇이 망가졌는지 기록에서 세어 봤습니다.\n\n0:00 결과 먼저\n0:30 누가 무슨 일을 하나\n1:09 하루 시간표\n1:44 실패 다섯 가지\n3:07 사람이 아직 하는 일\n3:22 돈\n3:47 오늘의 요약\n\n숫자를 센 방법\n깃허브 자동 실행: 저장소 9개의 Actions 기록. 성공 2,689, 실패 100, 취소 109\n합쳐진 수정 889건: 일한 양이고 성과가 아닙니다\n예약 작업: 맥 미니의 실행 기록 11월 24일~12월 22일. 일부 작업은 옛 결과가 지워져 실패가 실제보다 적게 잡혔을 수 있습니다\n광고 수익 $5.95: 애드센스 총액, 12월 1~21일. 구독료 $140은 한 달 기준입니다\n\n사이트: https://oiyo.net/?utm_source=youtube&utm_medium=longform&utm_campaign=tech&utm_content=one-person-company-30days\n\nAI 음성과 AI 음악을 썼습니다.\n\n#1인회사 #AI에이전트 #자동화",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-30"
+   }
+  },
+  {
+   "slug": "contest-woholmate",
+   "title": "워홀메이트 홍보영상 공모전 출품작",
+   "text": "가방은 벌써 다 쌌는데, 아직 나라를 못 정했다면? 🧳\n다섯 가지 조건으로 후보 두 곳을 좁혀 보고, 멜버른 4주 예산도 미리 계산해 봤어요. 로그인 없이 시작할 수 있어요.\n👉 woholmate.com\n(화면 속 금액과 공고 수는 2026.12.23 기준 예시예요. AI로 만든 영상이에요.)\n#워홀메이트 #워홀메이트공모전 #워킹홀리데이 #워홀 #호주워홀",
+   "url": "https://woholmate.com",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/abfeb5176407685f0c3a5ace14a9d030598e994e/contest-tmp/final/woholmate-reel.mp4",
+   "igAccount": "oiyo",
+   "instagram": {
+    "caption": "가방은 벌써 다 쌌는데, 아직 나라를 못 정했다면? 🧳\n다섯 가지 조건으로 후보 두 곳을 좁혀 보고, 멜버른 4주 예산도 미리 계산해 봤어요. 로그인 없이 시작할 수 있어요.\n👉 woholmate.com\n(화면 속 금액과 공고 수는 2026.12.23 기준 예시예요. AI로 만든 영상이에요.)\n#워홀메이트 #워홀메이트공모전 #워킹홀리데이 #워홀 #호주워홀"
+   },
+   "dates": {
+    "instagram": "2026-12-29"
+   },
+   "source": "공모전 출품작(12-31 23:59 마감). 캡션 글자·해시태그를 바꾸지 말 것. 심사가 끝날 때까지 지우거나 비공개로 돌리지 말 것. 상금헌터 스레드"
+  },
+  {
+   "slug": "contest-bomnaln",
+   "title": "봄날엔 AI 디저트 공모전 출품작 「달뜨는 바다떡」",
+   "text": "메뉴명: 달뜨는 바다떡 🌕\n여수 밤바다를 닮은 짙푸른 블루베리 쫀득떡에 다크초콜릿 물결과 바다소금 한 꼬집. 반으로 가르면 유자 크림 보름달이 떠올라요. 한 상자 여섯 개는 초승달부터 보름달까지!\n(AI로 상상한 디저트예요.)\n@bomnaln_official @yeosu.unnie\n#AI런맛어때_상상해봄 #봄날엔 #봄날엔AI공모전",
+   "url": "https://www.instagram.com/bomnaln_official/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/abfeb5176407685f0c3a5ace14a9d030598e994e/contest-tmp/final/bomnaln-reel.mp4",
+   "igAccount": "oiyo",
+   "instagram": {
+    "caption": "메뉴명: 달뜨는 바다떡 🌕\n여수 밤바다를 닮은 짙푸른 블루베리 쫀득떡에 다크초콜릿 물결과 바다소금 한 꼬집. 반으로 가르면 유자 크림 보름달이 떠올라요. 한 상자 여섯 개는 초승달부터 보름달까지!\n(AI로 상상한 디저트예요.)\n@bomnaln_official @yeosu.unnie\n#AI런맛어때_상상해봄 #봄날엔 #봄날엔AI공모전"
+   },
+   "dates": {
+    "instagram": "2026-12-30"
+   },
+   "source": "공모전 출품작(12-31 23:59 마감). 캡션 글자·해시태그를 바꾸지 말 것. 심사가 끝날 때까지 지우거나 비공개로 돌리지 말 것. 상금헌터 스레드"
+  },
+  {
+   "slug": "giant-imugi-lookup",
+   "title": "비 오는 서울에 이무기가 내려왔다: 거대해 보이는 비결 1",
+   "text": "비 오는 서울에 이무기가 내려왔다 🌧️\n\n거대해 보이는 비결 1. 카메라를 바닥에 눕히기\n거대한 건 '크게'라고 쓴다고 커지지 않아요. 젖은 도로에 누운 카메라로 거의 수직으로 올려다보게 하면, 건물 사이가 전부 이무기로 찹니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the wet asphalt of a Seoul avenue in heavy rain, tilted almost straight up, 14mm ultra-wide lens. A colossal Imugi, the legendary Korean giant serpent (no legs, no horns), wound between the glass towers, its body thicker than an office building. Head descends from storm clouds, looking down at the camera. At the bottom edge, a tiny person with a red umbrella and a bus. Clouds drift across its upper body so it fades with height.\n\n[영상] One single continuous shot, no cuts. The serpent moves extremely slowly and heavily, rainwater pours off its belly like waterfalls, its head sinks closer. It keeps the same size, shape and anatomy. Sound: heavy rain, deep low rumble. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.",
+   "tags": "#AI영상 #AI활용법 #구글플로우 #나노바나나 #이무기 #거대생물 #프롬프트",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-imugi-lookup.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "비 오는 서울에 이무기가 내려왔다 | AI 거대 생물 영상 비결 1 #shorts",
+    "description": "비 오는 서울에 이무기가 내려왔다 🌧️\n\n거대해 보이는 비결 1. 카메라를 바닥에 눕히기\n거대한 건 '크게'라고 쓴다고 커지지 않아요. 젖은 도로에 누운 카메라로 거의 수직으로 올려다보게 하면, 건물 사이가 전부 이무기로 찹니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the wet asphalt of a Seoul avenue in heavy rain, tilted almost straight up, 14mm ultra-wide lens. A colossal Imugi, the legendary Korean giant serpent (no legs, no horns), wound between the glass towers, its body thicker than an office building. Head descends from storm clouds, looking down at the camera. At the bottom edge, a tiny person with a red umbrella and a bus. Clouds drift across its upper body so it fades with height.\n\n[영상] One single continuous shot, no cuts. The serpent moves extremely slowly and heavily, rainwater pours off its belly like waterfalls, its head sinks closer. It keeps the same size, shape and anatomy. Sound: heavy rain, deep low rumble. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #이무기 #거대생물 #프롬프트",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "비 오는 서울에 이무기가 내려왔다 🌧️\n\n거대해 보이는 비결 1. 카메라를 바닥에 눕히기\n거대한 건 '크게'라고 쓴다고 커지지 않아요. 젖은 도로에 누운 카메라로 거의 수직으로 올려다보게 하면, 건물 사이가 전부 이무기로 찹니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the wet asphalt of a Seoul avenue in heavy rain, tilted almost straight up, 14mm ultra-wide lens. A colossal Imugi, the legendary Korean giant serpent (no legs, no horns), wound between the glass towers, its body thicker than an office building. Head descends from storm clouds, looking down at the camera. At the bottom edge, a tiny person with a red umbrella and a bus. Clouds drift across its upper body so it fades with height.\n\n[영상] One single continuous shot, no cuts. The serpent moves extremely slowly and heavily, rainwater pours off its belly like waterfalls, its head sinks closer. It keeps the same size, shape and anatomy. Sound: heavy rain, deep low rumble. No music, no voice.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 효과음은 Mixkit 녹음 소리예요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #이무기 #거대생물 #프롬프트 #OIYO"
+   },
+   "dates": {
+    "youtube": "2026-12-27",
+    "instagram": "2026-12-27"
+   },
+   "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-imugi-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-imugi-lookup"
+   },
+   "times": {
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "giant-bear-lookup",
+   "title": "눈 오는 한옥마을에 반달곰이 지나간다: 거대해 보이는 비결 2",
+   "text": "눈 오는 한옥마을에 반달곰이 지나간다 ❄️\n\n거대해 보이는 비결 2. 작은 사람을 발밑에 두기\n화면 맨 아래에 뒷모습의 작은 사람을 두고 '발톱 끝만 하게'라고 적어 보세요. 비교할 것이 있어야 크기가 보입니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the snow of a small hanok village at night, pointing almost straight up, 14mm ultra-wide lens. A colossal moon bear is stepping over the village: one gigantic paw raised overhead fills the upper half, snow stuck between the toes. Much higher and paler in the snowy mist, its chest with the white crescent mark. At the bottom, three tiny villagers with a lantern, as small as one claw tip.\n\n[영상] One single continuous shot, no cuts. The raised paw comes down toward us extremely slowly, clumps of snow fall toward the lens, wind blows snow across the square, the villagers stay tiny. Same anatomy, houses stay rigid. Sound: low wind pressure, creaking roof timbers. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.",
+   "tags": "#AI영상 #AI활용법 #구글플로우 #나노바나나 #반달곰 #거대생물 #프롬프트",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-bear-lookup.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "눈 오는 한옥마을에 반달곰이 지나간다 | AI 거대 생물 영상 비결 2 #shorts",
+    "description": "눈 오는 한옥마을에 반달곰이 지나간다 ❄️\n\n거대해 보이는 비결 2. 작은 사람을 발밑에 두기\n화면 맨 아래에 뒷모습의 작은 사람을 두고 '발톱 끝만 하게'라고 적어 보세요. 비교할 것이 있어야 크기가 보입니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the snow of a small hanok village at night, pointing almost straight up, 14mm ultra-wide lens. A colossal moon bear is stepping over the village: one gigantic paw raised overhead fills the upper half, snow stuck between the toes. Much higher and paler in the snowy mist, its chest with the white crescent mark. At the bottom, three tiny villagers with a lantern, as small as one claw tip.\n\n[영상] One single continuous shot, no cuts. The raised paw comes down toward us extremely slowly, clumps of snow fall toward the lens, wind blows snow across the square, the villagers stay tiny. Same anatomy, houses stay rigid. Sound: low wind pressure, creaking roof timbers. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #반달곰 #거대생물 #프롬프트",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "눈 오는 한옥마을에 반달곰이 지나간다 ❄️\n\n거대해 보이는 비결 2. 작은 사람을 발밑에 두기\n화면 맨 아래에 뒷모습의 작은 사람을 두고 '발톱 끝만 하게'라고 적어 보세요. 비교할 것이 있어야 크기가 보입니다.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic film still, extreme worm's-eye view: camera lying on the snow of a small hanok village at night, pointing almost straight up, 14mm ultra-wide lens. A colossal moon bear is stepping over the village: one gigantic paw raised overhead fills the upper half, snow stuck between the toes. Much higher and paler in the snowy mist, its chest with the white crescent mark. At the bottom, three tiny villagers with a lantern, as small as one claw tip.\n\n[영상] One single continuous shot, no cuts. The raised paw comes down toward us extremely slowly, clumps of snow fall toward the lens, wind blows snow across the square, the villagers stay tiny. Same anatomy, houses stay rigid. Sound: low wind pressure, creaking roof timbers. No music, no voice.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 효과음은 Mixkit 녹음 소리예요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #반달곰 #거대생물 #프롬프트 #OIYO"
+   },
+   "dates": {
+    "youtube": "2026-12-29",
+    "instagram": "2026-12-27"
+   },
+   "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-bear-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-bear-lookup"
+   },
+   "times": {
+    "instagram": "21:00"
+   }
+  },
+  {
+   "slug": "giant-whale-lookup",
+   "title": "해녀 머리 위로 고래가 지나간다: 거대해 보이는 비결 3",
+   "text": "해녀 머리 위로 고래가 지나간다 🌊\n\n거대해 보이는 비결 3. 느리게, 멀수록 흐리게\n거대한 것은 느리게 움직이고, 먼 부분은 뿌옇게 보입니다. 그래서 'extremely slowly'와 'haze'를 꼭 넣어요. 몸이 화면 밖으로 넘치게 하는 것도 비결이에요.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic underwater documentary still, extreme low angle from the seabed looking up toward the surface, 14mm ultra-wide lens. An impossibly colossal humpback whale glides overhead, so huge its body does not fit in the frame; the far parts fade into blue haze. It eclipses the sun. One tiny Korean haenyeo diver with an orange float looks up at it. Dark volcanic Jeju rocks and kelp in the foreground, out of focus.\n\n[영상] One single continuous shot, no cuts. The whale slowly sinks toward the camera, never turning, until its throat fills the frame and blocks the sunlight. The diver stays tiny, kelp bends in the pressure wave. Same whale, same orientation from first to last frame. Sound: deep underwater ambience, low whale groan. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.",
+   "tags": "#AI영상 #AI활용법 #구글플로우 #나노바나나 #고래 #거대생물 #프롬프트",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-whale-lookup.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "해녀 머리 위로 고래가 지나간다 | AI 거대 생물 영상 비결 3 #shorts",
+    "description": "해녀 머리 위로 고래가 지나간다 🌊\n\n거대해 보이는 비결 3. 느리게, 멀수록 흐리게\n거대한 것은 느리게 움직이고, 먼 부분은 뿌옇게 보입니다. 그래서 'extremely slowly'와 'haze'를 꼭 넣어요. 몸이 화면 밖으로 넘치게 하는 것도 비결이에요.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic underwater documentary still, extreme low angle from the seabed looking up toward the surface, 14mm ultra-wide lens. An impossibly colossal humpback whale glides overhead, so huge its body does not fit in the frame; the far parts fade into blue haze. It eclipses the sun. One tiny Korean haenyeo diver with an orange float looks up at it. Dark volcanic Jeju rocks and kelp in the foreground, out of focus.\n\n[영상] One single continuous shot, no cuts. The whale slowly sinks toward the camera, never turning, until its throat fills the frame and blocks the sunlight. The diver stays tiny, kelp bends in the pressure wave. Same whale, same orientation from first to last frame. Sound: deep underwater ambience, low whale groan. No music, no voice.\n\n그림·영상·현장음은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 저음은 직접 합성했어요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #고래 #거대생물 #프롬프트",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "해녀 머리 위로 고래가 지나간다 🌊\n\n거대해 보이는 비결 3. 느리게, 멀수록 흐리게\n거대한 것은 느리게 움직이고, 먼 부분은 뿌옇게 보입니다. 그래서 'extremely slowly'와 'haze'를 꼭 넣어요. 몸이 화면 밖으로 넘치게 하는 것도 비결이에요.\n\n📌 프롬프트 (저장해 두고 생물만 바꿔 보세요)\n[그림] Photorealistic underwater documentary still, extreme low angle from the seabed looking up toward the surface, 14mm ultra-wide lens. An impossibly colossal humpback whale glides overhead, so huge its body does not fit in the frame; the far parts fade into blue haze. It eclipses the sun. One tiny Korean haenyeo diver with an orange float looks up at it. Dark volcanic Jeju rocks and kelp in the foreground, out of focus.\n\n[영상] One single continuous shot, no cuts. The whale slowly sinks toward the camera, never turning, until its throat fills the frame and blocks the sunlight. The diver stays tiny, kelp bends in the pressure wave. Same whale, same orientation from first to last frame. Sound: deep underwater ambience, low whale groan. No music, no voice.\n\n그림·영상은 AI로 만들었어요(Google Flow · Nano Banana 2.1 · Omni 1.2 Flash). 효과음은 Mixkit 녹음 소리예요.\n\n#AI영상 #AI활용법 #구글플로우 #나노바나나 #고래 #거대생물 #프롬프트 #OIYO"
+   },
+   "dates": {
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-28"
+   },
+   "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-whale-lookup-snd2.mp4",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-whale-lookup"
+   },
+   "times": {
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "engine-4stroke-3d",
+   "title": "엔진은 어떻게 움직일까? 4행정을 3D로 천천히",
+   "text": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.",
+   "tags": "#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/engine-4stroke-3d.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "엔진 속에서 1초에 25번 일어나는 일 | 4행정 3D로 천천히 #shorts",
+    "description": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.\n\n#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "엔진 속에서는 1초에도 수십 번씩 폭발이 일어나요. 아주 천천히 돌려 보면 딱 네 단계예요.\n\n① 흡입: 피스톤이 내려가며 공기와 연료를 빨아들여요\n② 압축: 밸브가 닫히고 부피를 10분의 1로 꽉 눌러요\n③ 폭발: 점화 플러그 불꽃으로 터지는 힘이 피스톤을 밀어내요(힘을 만드는 건 이 한 번뿐)\n④ 배기: 다 탄 가스를 밖으로 밀어내요\n\n크랭크축 두 바퀴에 한 사이클. 분당 3,000번 돌면 실린더 하나가 1초에 25번 반복해요.\n\n단순화한 모형이에요(실린더 1개, 압축비 10:1, 점화는 윗점 15° 전). 3D는 코드로 그렸고(three.js, Inkworks 키트 MIT), 목소리는 AI(Qwen3-TTS), 음악도 AI(ACE-Step)로 만들었어요.\n\n#작동원리 #엔진 #4행정 #자동차 #과학 #3D #shorts #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2026-12-29"
+   },
+   "source": "12-24 마케팅팀 · 엔진 작동 원리 3D 쇼츠 (세운 「전부 진행해봄」 12-24, 시험 1편). 원본 /mnt/project-files/engine-4stroke-3d-2026-12-24/",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
+  },
+  {
+   "slug": "expert-review-llm-sohee-2026-12",
+   "title": "단가는 같은데 과제당 비용은 7배? 공식 화면으로 본 AI 가격 (2026년 12월) #shorts",
+   "tags": "#AI모델비교 #AI가격 #전문가리뷰",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/expert-review-llm-sohee-2027-01-01.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "단가는 같은데 과제당 비용은 7배? 공식 화면으로 본 AI 가격 (2026년 12월) #shorts",
+    "description": "GPT-6.2 Sol과 Claude Sonnet 5.6은 100만 토큰 단가가 입력 $2, 출력 $10로 같습니다. 그런데 평가 과제 하나당 든 돈은 $1.14와 $7.89입니다. 점수는 Sonnet 59, Sol 54입니다.\n\nClaude Haiku 5.5는 출력 단가가 $0.50(입력 10만 토큰 이하)로 Sol의 20분의 1이지만, 과제당 비용은 $2.28로 Sol의 2배입니다.\n\n지능 지수 상위 5 (점수 / 출력 단가 / 과제당 비용)\nClaude Opus 5.6: 65 / $20 / $11.56\nClaude Fable 5.2: 62 / $40 / $32.63\nGPT-6.3 Astra: 61 / $40 / $8.06\nClaude Sonnet 5.6: 59 / $10 / $7.89\nGemini 4 Neon: 59 / $15 / $7.52\n\n과제당 비용은 Artificial Analysis가 모델마다 가장 높은 생각 단계로 잰 값입니다. 단가는 개발자용 API 기본 요금이고 월 구독료와 다릅니다. 확인일 2026-12-24.\n\n14종 전체 표와 장단점: https://news.oiyo.net/expert-review/llm-api-2026-12/\n화면 출처 (2026-12-24 캡처)\nhttps://artificialanalysis.ai/leaderboards/models\nhttps://developers.openai.com/api/docs/pricing\nhttps://claude.com/pricing\n\n설명 목소리와 음악은 AI로 만들었습니다.\n\n#AI모델비교 #AI가격 #전문가리뷰",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-01"
+   }
+  },
+  {
+   "slug": "pet-cat-tail-quiver",
+   "rev": 2,
+   "title": "꼬리를 바르르 떠는 고양이 | 집사 공감툰",
+   "text": "꼬리를 세우고 떨면, 반갑다는 뜻\n꼬리를 곧게 세우고 끝을 바르르 떠는 건 반가움·기대처럼 들뜬 마음일 때가 많아요.\n중성화하지 않은 고양이는 영역 표시(스프레이) 직전에도 이렇게 떨 수 있어요.\n\n참고: International Cat Care 고양이 몸짓 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이꼬리 #고양이행동 #집사",
+   "tags": "#고양이 #고양이꼬리 #고양이행동 #집사 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-tail-quiver.mp4",
+   "dates": {
+    "youtube": "2026-12-26"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "꼬리를 바르르 떠는 고양이 | 집사 공감툰 #shorts",
+    "description": "꼬리를 세우고 떨면, 반갑다는 뜻\n꼬리를 곧게 세우고 끝을 바르르 떠는 건 반가움·기대처럼 들뜬 마음일 때가 많아요.\n중성화하지 않은 고양이는 영역 표시(스프레이) 직전에도 이렇게 떨 수 있어요.\n\n참고: International Cat Care 고양이 몸짓 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이꼬리 #고양이행동 #집사"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-tail-quiver"
+   }
+  },
+  {
+   "slug": "pet-cat-leg-rub",
+   "title": "다리에 몸을 비비는 고양이 | 집사 공감툰",
+   "text": "비비기는 냄새로 하는 인사\n고양이 얼굴·옆구리에는 냄새샘이 있어서, 몸을 비비면 집사에게 자기 냄새를 묻혀요.\n친한 고양이끼리도 서로 비벼요. 밥 때만이 아니라 '우리 편'이라는 인사이기도 해요.\n\n참고: International Cat Care · Crowell-Davis 외 (2004), 고양이 사회 행동 연구\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이행동 #냄새표시 #집사",
+   "tags": "#고양이 #고양이행동 #냄새표시 #집사 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-leg-rub.mp4",
+   "dates": {
+    "youtube": "2026-12-28"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "다리에 몸을 비비는 고양이 | 집사 공감툰 #shorts",
+    "description": "비비기는 냄새로 하는 인사\n고양이 얼굴·옆구리에는 냄새샘이 있어서, 몸을 비비면 집사에게 자기 냄새를 묻혀요.\n친한 고양이끼리도 서로 비벼요. 밥 때만이 아니라 '우리 편'이라는 인사이기도 해요.\n\n참고: International Cat Care · Crowell-Davis 외 (2004), 고양이 사회 행동 연구\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이행동 #냄새표시 #집사"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-leg-rub"
+   }
+  },
+  {
+   "slug": "PET-261222-BOX01",
+   "title": "선물보다 상자가 먼저인 고양이 | 집사 공감툰",
+   "text": "상자는 고양이의 안심 공간\n숨을 상자를 준 보호소 고양이가 그렇지 않은 고양이보다 새 환경에 더 빨리 적응했다는 연구가 있어요.\n좁고 가려진 곳은 고양이에게 안전한 쉼터예요. 상자 하나쯤 남겨 두세요.\n\n참고: Vinke 외 (2014), Applied Animal Behaviour Science\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이상자 #고양이행동 #집사",
+   "tags": "#고양이 #고양이상자 #고양이행동 #집사 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/PET-261222-BOX01.mp4",
+   "dates": {
+    "youtube": "2026-12-30"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "선물보다 상자가 먼저인 고양이 | 집사 공감툰 #shorts",
+    "description": "상자는 고양이의 안심 공간\n숨을 상자를 준 보호소 고양이가 그렇지 않은 고양이보다 새 환경에 더 빨리 적응했다는 연구가 있어요.\n좁고 가려진 곳은 고양이에게 안전한 쉼터예요. 상자 하나쯤 남겨 두세요.\n\n참고: Vinke 외 (2014), Applied Animal Behaviour Science\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #고양이상자 #고양이행동 #집사"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#PET-261222-BOX01"
+   }
+  },
+  {
+   "slug": "pet-cat-zoomies-night",
+   "title": "밤 10시 우다다, 왜 그 시간일까? | 집사 공감툰",
+   "text": "고양이는 해 질 녘·새벽에 바빠요\n고양이는 원래 어스름한 저녁과 새벽에 가장 활발해요. 낮에 쌓인 힘을 밤에 몰아서 쓰기도 해요.\n자기 전에 사냥 놀이를 하고 밥을 주면, 밤 우다다가 줄어드는 경우가 많아요. 놀고 난 끈은 꼭 치워 두세요.\n\n참고: International Cat Care 고양이 놀이·행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #우다다 #고양이행동 #집사",
+   "tags": "#고양이 #우다다 #고양이행동 #집사 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-zoomies-night.mp4",
+   "dates": {
+    "youtube": "2027-01-01"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "밤 10시 우다다, 왜 그 시간일까? | 집사 공감툰 #shorts",
+    "description": "고양이는 해 질 녘·새벽에 바빠요\n고양이는 원래 어스름한 저녁과 새벽에 가장 활발해요. 낮에 쌓인 힘을 밤에 몰아서 쓰기도 해요.\n자기 전에 사냥 놀이를 하고 밥을 주면, 밤 우다다가 줄어드는 경우가 많아요. 놀고 난 끈은 꼭 치워 두세요.\n\n참고: International Cat Care 고양이 놀이·행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #우다다 #고양이행동 #집사"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-zoomies-night"
+   }
+  },
+  {
+   "slug": "pet-dog-walk-stop",
+   "rev": 2,
+   "title": "산책 중 갑자기 멈춰 버티는 강아지 | 집사 공감툰",
+   "text": "멈추는 데는 이유가 있어요\n냄새를 더 맡고 싶거나, 무서운 소리·물건이 있거나, 지쳤거나, 발이 아플 때 강아지가 버틸 수 있어요.\n줄을 세게 당기지 말고 발바닥과 주변을 먼저 봐 주세요. 자주 절거나 아파하면 동물병원에 연락하세요.\n\n참고: 미국켄넬클럽(AKC) 산책 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지산책 #반려견 #견주",
+   "tags": "#강아지 #강아지산책 #반려견 #견주 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-walk-stop.mp4",
+   "dates": {
+    "youtube": "2026-12-27"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "산책 중 갑자기 멈춰 버티는 강아지 | 집사 공감툰 #shorts",
+    "description": "멈추는 데는 이유가 있어요\n냄새를 더 맡고 싶거나, 무서운 소리·물건이 있거나, 지쳤거나, 발이 아플 때 강아지가 버틸 수 있어요.\n줄을 세게 당기지 말고 발바닥과 주변을 먼저 봐 주세요. 자주 절거나 아파하면 동물병원에 연락하세요.\n\n참고: 미국켄넬클럽(AKC) 산책 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지산책 #반려견 #견주"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-walk-stop"
+   }
+  },
+  {
+   "slug": "pet-dog-toy-greet",
+   "title": "집에 오면 장난감부터 물고 오는 강아지 | 집사 공감툰",
+   "text": "들뜬 마음을 장난감에 담아요\n반가운 마음이 너무 클 때, 입에 뭔가를 물면 흥분이 조금 가라앉아요.\n장난감을 물고 왔을 때 칭찬해 주면 같이 놀자는 신호로 굳어지기도 해요. 뛰어오르기 대신 좋은 인사법이에요.\n\n참고: 미국켄넬클럽(AKC) 반려견 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지행동 #반려견 #견주",
+   "tags": "#강아지 #강아지행동 #반려견 #견주 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-toy-greet.mp4",
+   "dates": {
+    "youtube": "2026-12-29"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "집에 오면 장난감부터 물고 오는 강아지 | 집사 공감툰 #shorts",
+    "description": "들뜬 마음을 장난감에 담아요\n반가운 마음이 너무 클 때, 입에 뭔가를 물면 흥분이 조금 가라앉아요.\n장난감을 물고 왔을 때 칭찬해 주면 같이 놀자는 신호로 굳어지기도 해요. 뛰어오르기 대신 좋은 인사법이에요.\n\n참고: 미국켄넬클럽(AKC) 반려견 행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지행동 #반려견 #견주"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-toy-greet"
+   }
+  },
+  {
+   "slug": "pet-dog-back-sleep",
+   "title": "잘 때 등을 딱 붙이고 자는 강아지 | 집사 공감툰",
+   "text": "등을 맡긴다는 건 믿는다는 뜻\n잘 때 등을 붙이는 건 따뜻함과 안심을 찾는 행동이에요. 무리 지어 사는 개들도 서로 붙어서 자요.\n잘 때는 가장 약한 순간이라, 등을 내준 상대를 믿고 있다고 볼 수 있어요.\n\n참고: 미국켄넬클럽(AKC) 강아지 잠자는 자세 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지잠 #반려견 #견주",
+   "tags": "#강아지 #강아지잠 #반려견 #견주 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-back-sleep.mp4",
+   "dates": {
+    "youtube": "2026-12-31"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "잘 때 등을 딱 붙이고 자는 강아지 | 집사 공감툰 #shorts",
+    "description": "등을 맡긴다는 건 믿는다는 뜻\n잘 때 등을 붙이는 건 따뜻함과 안심을 찾는 행동이에요. 무리 지어 사는 개들도 서로 붙어서 자요.\n잘 때는 가장 약한 순간이라, 등을 내준 상대를 믿고 있다고 볼 수 있어요.\n\n참고: 미국켄넬클럽(AKC) 강아지 잠자는 자세 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지잠 #반려견 #견주"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-back-sleep"
+   }
+  },
+  {
+   "slug": "pet-dog-grass",
+   "title": "산책길에 풀 뜯는 강아지, 괜찮을까? | 집사 공감툰",
+   "text": "풀 뜯기, 대부분은 흔한 행동\n반려견 보호자 설문에서 풀을 먹는 개는 흔했고, 먹기 전에 아파 보인 경우는 적었어요.\n다만 제초제·농약 뿌린 풀은 피하고, 자주 토하거나 기운이 없으면 동물병원에 연락하세요.\n\n참고: Sueda 외 (2008), Applied Animal Behaviour Science · AKC\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #풀먹는강아지 #강아지산책 #견주",
+   "tags": "#강아지 #풀먹는강아지 #강아지산책 #견주 #집사공감툰 #반려동물 #웹툰",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-grass.mp4",
+   "dates": {
+    "youtube": "2027-01-02"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "산책길에 풀 뜯는 강아지, 괜찮을까? | 집사 공감툰 #shorts",
+    "description": "풀 뜯기, 대부분은 흔한 행동\n반려견 보호자 설문에서 풀을 먹는 개는 흔했고, 먹기 전에 아파 보인 경우는 적었어요.\n다만 제초제·농약 뿌린 풀은 피하고, 자주 토하거나 기운이 없으면 동물병원에 연락하세요.\n\n참고: Sueda 외 (2008), Applied Animal Behaviour Science · AKC\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #풀먹는강아지 #강아지산책 #견주"
+   },
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · 수채화 컷(Gemini, 12-24 세운 선택) + pet-webtoon render.mjs. 인스타 @jipsa_toon 은 대기열 계정이 아니라 배포 담당 몫(같은 파일, 기획 날짜 다음 날)",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-grass"
+   }
+  },
+  {
+   "slug": "gi-tti-rat-2027",
+   "rev": 2,
+   "title": "쥐띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 쥐띠(1984 · 1996 · 2008년생)의 한 단어는 「원진」. 가까운 사람과 말이 엇갈리기 쉬운 해. 쥐(子)와 양(未)은 전통적으로 원진 관계예요. 서로 나쁜 뜻이 없어도 말끝 하나에 서운해지기 쉬워요. 올해 한 줄: 중요한 약속은 말보다 글로 남기세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/rat/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-rat-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#쥐띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/rat/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rat-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rat-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rat-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "gi-tti-ox-2027",
+   "rev": 2,
+   "title": "소띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 소띠(1985 · 1997 · 2009년생)의 한 단어는 「충」. 자리가 흔들리고 움직임이 생기는 해. 소(丑)와 양(未)은 정면으로 부딪히는 충이에요. 이사·이직·부서 이동처럼 바뀌는 일이 들어오기 쉬워요. 올해 한 줄: 피하기보다 바꿀 것을 먼저 고르면 덜 흔들려요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/ox/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-ox-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#소띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/ox/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-ox-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-ox-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-ox-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "gi-tti-tiger-2027",
+   "title": "호랑이띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 호랑이띠(1986 · 1998 · 2010년생)의 한 단어는 「무난」. 큰 충돌도 큰 도움도 없는, 내 페이스의 해. 호랑이(寅)와 양(未)은 특별히 묶이지 않아요. 남의 기운에 휘둘리지 않으니 계획대로 밀기 좋아요. 올해 한 줄: 올해는 내가 정한 속도가 정답이에요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/tiger/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-tiger-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#호랑이띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/tiger/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-tiger-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-tiger-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-tiger-2027"
+   }
+  },
+  {
+   "slug": "gi-tti-rabbit-2027",
+   "title": "토끼띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 토끼띠(1987 · 1999 · 2011년생)의 한 단어는 「삼합」. 손잡을 사람이 나타나는 해. 토끼(卯)는 돼지·양과 함께 해묘미 삼합이에요. 혼자보다 같이 할 때 일이 커지는 흐름이에요. 올해 한 줄: 같이 하자는 제안을 바로 거절하지 마세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/rabbit/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-rabbit-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#토끼띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/rabbit/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rabbit-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rabbit-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rabbit-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "gi-tti-dragon-2027",
+   "title": "용띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 용띠(1988 · 2000 · 2012년생)의 한 단어는 「무난」. 조용히 기반을 다지기 좋은 해. 용(辰)과 양(未)은 같은 흙 기운이지만 따로 묶이지 않아요. 눈에 띄는 변화보다 쌓아 두는 일이 남는 해예요. 올해 한 줄: 자격증·저축처럼 오래 가는 것에 시간을 쓰세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/dragon/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-dragon-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#용띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/dragon/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dragon-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dragon-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-dragon-2027"
+   }
+  },
+  {
+   "slug": "gi-tti-snake-2027",
+   "title": "뱀띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 뱀띠(1989 · 2001 · 2013년생)의 한 단어는 「같은 계절」. 익숙한 무대에서 힘이 붙는 해. 뱀(巳)·말(午)·양(未)은 여름 기운을 함께 이루는 사이예요. 해 오던 일에서 인정받기 쉬운 흐름이에요. 올해 한 줄: 새 판보다 지금 판에서 한 단계 올라가세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/snake/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-snake-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#뱀띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/snake/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-snake-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-snake-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-snake-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "gi-tti-horse-2027",
+   "title": "말띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 말띠(1990 · 2002 · 2014년생)의 한 단어는 「육합」. 짝이 맞는 사람을 만나는 해. 말(午)과 양(未)은 서로 끌어당기는 육합이에요. 연애·동업처럼 둘이 하는 일에 좋은 흐름이에요. 올해 한 줄: 고마운 사람에게 먼저 연락해 보세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/horse/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-horse-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#말띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/horse/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-horse-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-horse-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-horse-2027"
+   }
+  },
+  {
+   "slug": "gi-tti-sheep-2027",
+   "title": "양띠, 2027년 한 단어는?",
+   "text": "2027 정미년(丁未), 양띠(1991 · 2003 · 2015년생)의 한 단어는 「본명년」. 12년 만에 내 해가 돌아왔어요. 태어난 해와 같은 띠가 돌아오는 해를 본명년이라고 해요. 주목받는 만큼 책임도 같이 늘어나는 해예요. 올해 한 줄: 벌이는 일을 세 개에서 두 개로 줄이세요.\n👉 자세히 보기: https://oiyo.net/ko/chinese-zodiac/goat/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-sheep-2027\n띠만 보는 전통 상징 해석이에요. 생년월일로 보는 신년운세는 oiyo.net 에서.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#양띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "url": "https://oiyo.net/ko/chinese-zodiac/goat/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-sheep-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-sheep-2027.mp4",
+   "dates": {
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-sheep-2027"
+   }
+  },
+  {
+   "slug": "gi-q-01",
+   "rev": 2,
+   "title": "오늘의 질문 하나 #1",
+   "text": "오늘의 질문 하나 #1: 새해 첫 아침, 창문을 열면 보이는 건?\n👉 자세히 보기: https://oiyo.net/ko/fortune/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-01\nA 눈 덮인 먼 산 — 멀리 보는 사람. 올해 큰 그림을 먼저 그리면 마음이 편해져요.\nB 막 떠오른 붉은 해 — 시작이 힘인 사람. 첫 2주에 하나만 시작해 보세요.\nC 김 서린 찻잔 — 곁을 챙기는 사람. 가까운 사람과의 약속이 올해의 연료예요.\n재미로 하는 고르기 놀이예요. 댓글로 A·B·C 남겨 주세요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#오늘의질문 #심리테스트 #오늘의기운 #고르기",
+   "url": "https://oiyo.net/ko/fortune/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-01.mp4",
+   "dates": {
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-01"
+   },
+   "times": {
+    "youtube": "09:00",
+    "instagram": "09:00"
+   }
+  },
+  {
+   "slug": "gi-q-02",
+   "title": "오늘의 질문 하나 #2",
+   "text": "오늘의 질문 하나 #2: 가방에 딱 하나만 더 넣을 수 있다면?\n👉 자세히 보기: https://oiyo.net/ko/fortune/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-02\nA 작은 노트 — 정리하는 사람. 적어 두면 걱정이 절반으로 줄어요.\nB 좋아하는 간식 — 나를 달래는 사람. 오늘은 쉬는 것도 일이에요.\nC 접이식 우산 — 미리 챙기는 사람. 그 준비성 덕분에 누군가 도움을 받아요.\n재미로 하는 고르기 놀이예요. 댓글로 A·B·C 남겨 주세요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#오늘의질문 #심리테스트 #오늘의기운 #고르기",
+   "url": "https://oiyo.net/ko/fortune/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-02.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-02.mp4",
+   "dates": {
+    "youtube": "2026-12-28",
+    "instagram": "2026-12-28"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-02"
+   }
+  },
+  {
+   "slug": "gi-q-03",
+   "title": "오늘의 질문 하나 #3",
+   "text": "오늘의 질문 하나 #3: 1월이 끝나기 전 꼭 하고 싶은 건?\n👉 자세히 보기: https://oiyo.net/ko/fortune/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-03\nA 방 정리 — 비우는 사람. 하나 버리면 하나가 들어올 자리가 생겨요.\nB 짧은 여행 — 움직이는 사람. 낯선 길에서 답이 먼저 보여요.\nC 보고 싶던 사람 만나기 — 잇는 사람. 먼저 건넨 연락이 오래 남아요.\n재미로 하는 고르기 놀이예요. 댓글로 A·B·C 남겨 주세요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#오늘의질문 #심리테스트 #오늘의기운 #고르기",
+   "url": "https://oiyo.net/ko/fortune/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-03.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-03.mp4",
+   "dates": {
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-03"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
+  },
+  {
+   "slug": "gi-jeolgi-sohan",
+   "rev": 2,
+   "title": "소한, 가장 추운 날의 물 기운",
+   "text": "소한(小寒), 2027년 1월 5일 23:10(KST)에 들어요. 이름은 '작은 추위'지만, 한반도에서는 대한보다 소한 무렵이 더 추운 해가 많아요. \"대한이 소한 집에 가서 얼어 죽는다\"는 속담이 그 말이에요.\n👉 자세히 보기: https://oiyo.net/ko/jeolgi/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-sohan\n겨울은 물(水)의 계절. 물은 낮은 곳에 고여 힘을 모아요. 새로 벌이기보다 채우고 쉬는 날로 쓰세요.\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 전통 상징 해석이에요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#소한 #24절기 #절기 #오늘의기운 #겨울",
+   "url": "https://oiyo.net/ko/jeolgi/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-sohan.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-sohan.mp4",
+   "dates": {
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-jeolgi-sohan"
+   }
+  },
+  {
+   "slug": "gi-jeolgi-daehan",
+   "title": "대한, 겨울 끝의 기운",
+   "text": "대한(大寒), 2027년 1월 20일 16:30(KST)에 들어요. 대한은 24절기의 마지막이에요. 다음 절기가 입춘이라, 절기의 한 바퀴가 여기서 끝나고 다시 시작돼요.\n👉 자세히 보기: https://oiyo.net/ko/jeolgi/daehan/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-daehan\n깊어진 물 기운이 봄의 나무(木) 기운으로 넘어가기 직전이에요. 끝낼 일 하나를 골라 이번 주에 마무리하세요.\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 전통 상징 해석이에요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
+   "tags": "#대한 #24절기 #절기 #오늘의기운 #겨울",
+   "url": "https://oiyo.net/ko/jeolgi/daehan/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan.mp4",
+   "dates": {
+    "youtube": "2027-01-20",
+    "instagram": "2027-01-20"
+   },
+   "time": "18:30",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-jeolgi-daehan"
+   }
+  },
+  {
+   "slug": "ai-company-30days-2026-12",
+   "title": "AI 에이전트를 늘리지 않고 회사 굴리는 4단계 (30일 실측) #shorts",
+   "tags": "#AI에이전트 #업무자동화 #AI활용",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-company-30days-2027-01-05.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "AI 에이전트를 늘리지 않고 회사 굴리는 4단계 (30일 실측) #shorts",
+    "description": "AI로 회사를 굴리는 실제 파일을 열어 봤습니다. 역할마다 에이전트를 늘리는 대신 네 가지를 정했습니다.\n\n1. 규칙은 한 장 (지금 60줄, 80줄을 넘으면 검사가 막음)\n2. 반복하는 일은 스킬로, 우리만 아는 것만 적기\n3. 실패할 수 있는 검사 만들기\n4. 틀리면 대화가 아니라 규칙이나 검사를 고치기\n\n내 일에 맞추는 질문 4개 (복사해서 쓰는 AI에 붙여 넣으세요)\n\n① 내 일 하나를 맡기려고 해. 한 번에 하나씩 질문해서, 나 없이도 따라 할 수 있는 작업 규칙을 60줄 이하로 정리해 줘. 마지막에 '사람이 정할 일' 칸을 따로 만들어 줘.\n\n② 이 규칙에서 반복되는 일을 골라 일마다 한 장으로 나눠 줘. 네가 이미 아는 일반 절차는 빼고, 우리만 아는 파일 위치, 결정, 숫자만 남겨 줘.\n\n③ 이 일이 실패했는데 성공처럼 보일 수 있는 경우를 5개 찾아 줘. 각각 결과물만 보고 통과와 실패를 가를 검사를 하나씩 만들고, 실패하는 예도 하나씩 보여 줘.\n\n④ 방금 틀린 점을 대화에서만 고치지 말고, 규칙이나 검사 중 어디를 고칠지 정해서 고친 문장을 보여 줘. 하나를 넣으면 겹치는 줄 하나를 빼 줘.\n\n가게에 맞춘 AI 회사 설계도: https://tools.oiyo.net/ko/ai-company-blueprint/\n\n숫자 기준: 2026년 11월 23일부터 12월 22일까지 저장소 9개의 깃허브 자동 실행 2,898번. 성공 2,689, 실패 100, 취소 109. 화면 속 규칙은 2026-12-24 파일이며 일부 용어를 줄여 옮겼습니다.\n\n설명 목소리와 음악은 AI로 만들었습니다.\n\n#AI에이전트 #업무자동화 #AI활용",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-05"
+   },
+   "source": "12-24 세운 카드 「둘 다」: AI 하나로 회사 굴리는 실제 구조 1편. 숫자 출처 company-brain AGENTS.md·ops 기록"
+  },
+  {
+   "slug": "gi-color-water",
+   "title": "물 기운 3색 코디, 실패 없는 조합 6가지 #shorts",
+   "text": "겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n그림과 목소리, 음악은 AI로 만들었어요.",
+   "tags": "#겨울코디 #색조합 #오행",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/gi-color-water-2027-01-07.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/gi-color-water-2027-01-07-v3.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "물 기운 3색 코디, 실패 없는 조합 6가지 #shorts",
+    "description": "겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n그림과 목소리, 음악은 AI로 만들었어요.\n\n#겨울코디 #색조합 #오행",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-27",
+    "instagram": "2026-12-27"
+   },
+   "source": "12-24 세운 카드 「둘 다」: 오행별 3색 코디 1편(물) · 12-24 품질 게이트 1회차 79.2·2회차 84.8 미달 → 인스타용 v3(가까이 보는 컷 추가, 첫 장면 질문, 곡·효과음 출처, 링크). 유튜브 예약본은 그대로",
+   "url": "https://oiyo.net/ko/fortune/",
+   "instagram": {
+    "caption": "어두운 겨울옷에 한 색만 더한다면? 🧣\n\n겨울은 오행으로 물, 물의 색은 검정과 남색이에요. 어두운 바탕에 한 색만 더해 봤어요.\n\n검정 + 회색 + 버건디: 따뜻하게\n남색 + 흰색 + 카멜: 부드럽게\n검정 + 베이지 + 올리브: 깊게\n남색 + 회색 + 겨자: 환하게\n검정 + 흰색 + 하늘: 편안하게\n남색 + 크림 + 연보라: 산뜻하게\n\n오행 색은 재미로 보는 이야기예요. 다음 편은 나무 기운이에요.\n\n👉 오늘의 운세는 프로필 링크 → https://oiyo.net/ko/fortune/\n\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#겨울코디 #색조합 #오행 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-color-water"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   }
+  },
+  {
+   "slug": "ai-dance-somi-2026-12",
+   "title": "그림 한 장이 춤춘다, AI로 이것까지 돼요 #shorts",
+   "tags": "#AI영상 #AI애니메이션 #Gemini",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-dance-somi-2026-12-26.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "그림 한 장이 춤춘다, AI로 이것까지 돼요 #shorts",
+    "description": "그림 한 장과 노래 한 곡으로 만든 10초 춤 영상이에요. 사람이 그린 장면은 없어요.\n\n만든 순서\n1. Gemini로 캐릭터 그림 한 장 (털모자 공주 소미, 우리 원작 캐릭터)\n2. 같은 채팅에서 '이 그림을 첫 장면으로' 춤 영상 요청 (Veo, 10초)\n3. 지시문에 컷 순서까지 적기: 전신 → 얼굴 클로즈업 → 다시 전신\n4. Gemini로 만든 K팝풍 노래를 깔고, 클로즈업으로 바뀌는 순간에 노래 드롭이 오도록 맞추기\n\n비용은 0원, Google AI Pro 구독 안에서 했어요.\n\n그림·영상(Gemini, Veo)과 음악(Gemini)은 모두 AI로 만들었어요.\n\n#AI영상 #AI애니메이션 #Gemini",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-26"
+   },
+   "source": "12-25 세운 「AI로 이런 것도 만들 수 있어요! 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터, 개드립 740305976 연출 구조만 참고"
+  },
+  {
+   "slug": "ai-dance-somi-mv-2027-01",
+   "title": "그림 2장으로 뮤직비디오를? AI가 카메라까지 돌려요 #shorts",
+   "text": "그림 2장 + 노래 1곡 = 20초 뮤직비디오 🎥\n\n카메라가 돌고, 클로즈업으로 붙고, 관객 뒤에서 넓게 잡는 것까지 AI가 찍었어요. 같은 채팅에서 \"같은 소녀, 새 장면\"을 부탁하면 캐릭터가 그대로 이어져요.\n\n그림·영상(Gemini, Veo)과 음악(Gemini)은 모두 AI로 만들었어요. 원작 캐릭터 「털모자 공주 소미」.\n\n👉 https://oiyo.net/?utm_source=x&utm_medium=social&utm_campaign=tech&utm_content=ai-dance-somi-mv",
+   "url": "https://oiyo.net/",
+   "tags": "#AI영상 #AI뮤직비디오 #Gemini #Veo",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-dance-somi-mv-2027-01-03.mp4",
+   "ytChannel": "tech",
+   "youtube": {
+    "title": "그림 2장으로 뮤직비디오를? AI가 카메라까지 돌려요 #shorts",
+    "description": "그림 두 장과 노래 한 곡으로 만든 20초 뮤직비디오예요. 카메라가 돌고, 클로즈업으로 붙고, 관객 뒤에서 다시 넓게 잡는 것까지 전부 AI가 찍었어요.\n\n만든 순서\n1. Gemini로 캐릭터 그림 한 장 (털모자 공주 소미, 우리 원작 캐릭터)\n2. 같은 채팅에서 \"같은 소녀, 새 장면\" 그림 한 장 더 (눈 내리는 옥상 무대) → 캐릭터가 그대로 이어져요\n3. 그림마다 '이 그림을 첫 장면으로' 영상 요청 (Veo, 10초씩)\n4. 지시문에 뮤비 카메라를 적기: 낮은 앵글로 돌며 찍기 → 손 내미는 클로즈업 → 관객 뒤에서 넓게\n5. Gemini로 만든 120BPM 노래를 깔고, 컷이 바뀌는 순간이 박자와 드롭에 오도록 맞춰 이어 붙이기\n\n📌 영상 지시문 (캐릭터만 바꿔 써 보세요)\nShoot it like a K-pop music video: the camera slowly orbits around her from a low angle while she dances; then a quick cut to a close-up as she leans into the lens and reaches one hand toward the camera; then cut to a wide shot from behind the cheering crowd as she spins and freezes in a cute ending pose. Smooth gimbal camera moves, cuts on the beat. No text.\n\n👉 AI로 만든 도구·영상 더 보기: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=tech&utm_content=ai-dance-somi-mv\n\n비용은 0원, Google AI Pro 구독 안에서 했어요.\n\n그림·영상(Gemini, Veo)과 음악(Gemini)은 모두 AI로 만들었어요.\n\n#AI영상 #AI뮤직비디오 #AI애니메이션 #Gemini #Veo",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "source": "12-25 세운 「하나 더 만들어 기술적으로 이런 게 가능하다 자랑」 (thread 마케팅팀 · 개드립 애니메이션 기술 배우기). 원작 캐릭터 소미 2번째 편, 원본 /mnt/project-files/dance-test-2026-12-23/somi-mv-2scenes.mp4. 품질 게이트 2회차 85.5 합격",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-dance-somi-mv-2027-01"
+   }
+  },
+  {
+   "slug": "reincarnation-odds-2027-01",
+   "title": "지금 다시 태어난다면 어느 나라? 한국은 549명 중 1명",
+   "text": "지금 다시 태어난다면 어느 나라일까요? 인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.",
+   "tags": "#환생 #세계인구 #통계 #오이요",
+   "url": "https://oiyo.net/ko/reincarnation-country/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/reincarnation-odds-2027-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/reincarnation-odds-2027-01.mp4",
+   "youtube": {
+    "title": "다시 태어나면 한국일 확률, 549명 중 1명 #환생 #shorts",
+    "description": "지금 다시 태어난다면 어느 나라일까요? 2024년에 태어난 아기 비율로 계산해 봤어요.\n인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.\n내 다음 생 뽑아 보기: https://oiyo.net/ko/reincarnation-country/?utm_source=youtube&utm_medium=shorts&utm_campaign=reincarnation-odds-2027-01\n자료: 유엔 세계인구전망 2024 https://population.un.org/wpp/ (출생아 수, 중위 시나리오. 2050년은 전망치)\n재미로 보는 통계예요. 여러분은 어느 나라가 나왔나요?\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#환생 #세계인구 #통계 #오이요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "지금 다시 태어난다면 어느 나라일까요? 2024년에 태어난 아기 비율로 계산해 봤어요.\n인도 17.5%, 한국은 549명 중 1명(217곳 중 81위)이에요.\n내 다음 생 뽑아 보기: https://oiyo.net/ko/reincarnation-country/?utm_source=instagram&utm_medium=reel&utm_campaign=reincarnation-odds-2027-01\n자료: 유엔 세계인구전망 2024 https://population.un.org/wpp/ (출생아 수, 중위 시나리오. 2050년은 전망치)\n재미로 보는 통계예요. 여러분은 어느 나라가 나왔나요?\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#환생 #세계인구 #통계 #오이요"
+   },
+   "dates": {
+    "youtube": "2026-12-26",
+    "instagram": "2026-12-26"
+   },
+   "source": "UN World Population Prospects 2024",
+   "utm_campaign": "reincarnation-odds-2027-01",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#reincarnation-odds-2027-01"
+   },
+   "time": "12:00"
+  },
+  {
+   "slug": "office-role-excel",
+   "title": "엑셀 쓰는 직장인 AI 필수 4가지 (직군별 AI 필수템 1편)",
+   "text": "엑셀용 공식 AI 앱·스킬·깃허브 MCP를 별 수와 실제 실행 화면으로 소개하는 직군별 시리즈 1편.",
+   "tags": "#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화",
+   "url": "https://tools.oiyo.net/ko/office-ai-workflow/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-excel.mp4",
+   "youtube": {
+    "title": "엑셀 쓰는 직장인, 이 4개 모르면 손해예요 #shorts",
+    "description": "https://tools.oiyo.net/ko/office-ai-workflow/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-excel\n\n엑셀 쓰는 직장인 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인: 엑셀 버전. Claude in Excel은 Microsoft 365(윈도우·맥 16.46+·웹)에서 돼요. Excel 2016·2019 영구판, VBA는 안 돼요. https://claude.com/docs/office-agents/excel\n✔ 필수 앱(공식): Claude in Excel, Pro 요금제부터. Microsoft도 Excel 에이전트 모드를 공식으로 냈어요.\n✔ 필수 깃허브: haris-musa/excel-mcp-server ★4,439 (MIT, 도구 46개, 엑셀 없이 차트·피벗·수식) https://github.com/haris-musa/excel-mcp-server\n✔ 필수 스킬: anthropics/skills의 xlsx ★21만 (수식이 살아 있는 계산표) https://github.com/anthropics/skills\n➕ microsoft/markitdown ★20만 (엑셀·워드·PDF → AI가 읽는 글) https://github.com/microsoft/markitdown\n\n영상 속 표와 차트는 가상 빵집 자료로 excel-mcp-server를 실제로 돌린 결과예요.\n고객·직원 개인정보는 지우고 넣고, AI가 만든 수식은 한 번 확인하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이고, 음악 Google Flow Music, 효과음 Mixkit. 다음 편: 회계팀 필수 도구.\n\n#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "엑셀 쓰는 직장인, 이 4개 모르면 손해예요\n\n👉 프로필 링크 → tools.oiyo.net/ko/office-ai-workflow/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-excel\n\n엑셀 쓰는 직장인 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인: 엑셀 버전. Claude in Excel은 Microsoft 365(윈도우·맥 16.46+·웹)에서 돼요. Excel 2016·2019 영구판, VBA는 안 돼요. https://claude.com/docs/office-agents/excel\n✔ 필수 앱(공식): Claude in Excel, Pro 요금제부터. Microsoft도 Excel 에이전트 모드를 공식으로 냈어요.\n✔ 필수 깃허브: haris-musa/excel-mcp-server ★4,439 (MIT, 도구 46개, 엑셀 없이 차트·피벗·수식) https://github.com/haris-musa/excel-mcp-server\n✔ 필수 스킬: anthropics/skills의 xlsx ★21만 (수식이 살아 있는 계산표) https://github.com/anthropics/skills\n➕ microsoft/markitdown ★20만 (엑셀·워드·PDF → AI가 읽는 글) https://github.com/microsoft/markitdown\n\n영상 속 표와 차트는 가상 빵집 자료로 excel-mcp-server를 실제로 돌린 결과예요.\n고객·직원 개인정보는 지우고 넣고, AI가 만든 수식은 한 번 확인하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이고, 음악 Google Flow Music, 효과음 Mixkit. 다음 편: 회계팀 필수 도구.\n\n#엑셀 #AI활용 #직장인 #클로드 #MCP #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-12"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 1편 엑셀 (2026-12-22 세운 요청, 12-25 「예제는 배포」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-excel"
+   }
+  },
+  {
+   "slug": "office-role-accounting",
+   "title": "회계팀 AI 필수 4가지 (직군별 AI 필수템 2편)",
+   "text": "회계팀용 공식 출처·Anthropic 재무 플러그인·ERPNext·우리 회계팀 스킬을 실제 실행 화면으로 소개.",
+   "tags": "#회계 #경리 #AI활용 #클로드 #세무 #업무자동화",
+   "url": "https://tools.oiyo.net/ko/tax-office-ai-kit/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-accounting.mp4",
+   "youtube": {
+    "title": "회계팀이라면, 이 4개는 깔고 시작하세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-accounting\n\n회계팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 세율은 원문으로. 국가법령정보센터 https://www.law.go.kr · 국세청 https://www.nts.go.kr · 홈택스 https://www.hometax.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins finance ★38,592 — 분개·결산·대사·SOX. 가상 빵집 통장↔장부 대사를 돌려 차액 0원까지 맞춤. https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: frappe/erpnext ★42,458 (GPL-3.0, 회계·재고·급여) https://github.com/frappe/erpnext\n✔ 저희가 만든 회계팀 스킬 open-accounting-team: 가결산으로 올해 세금 미리 보기(가상 빵집 약 945만 원, 노란우산 500만 → 세금 −132만·현금 −368만) https://github.com/yuli3/oiyo-skills\n➕ 저희가 만든 국세청 자료 MCP(국세청 공식 서버 아님): 질의회신·판례·집행기준 검색 https://nts.oiyo.net/mcp\n\n계산은 어림이고 신고서가 아니에요. 신고는 본인이나 세무대리인이 하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#회계 #경리 #AI활용 #클로드 #세무 #업무자동화 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "회계팀이라면, 이 4개는 깔고 시작하세요\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-accounting\n\n회계팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 세율은 원문으로. 국가법령정보센터 https://www.law.go.kr · 국세청 https://www.nts.go.kr · 홈택스 https://www.hometax.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins finance ★38,592 — 분개·결산·대사·SOX. 가상 빵집 통장↔장부 대사를 돌려 차액 0원까지 맞춤. https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: frappe/erpnext ★42,458 (GPL-3.0, 회계·재고·급여) https://github.com/frappe/erpnext\n✔ 저희가 만든 회계팀 스킬 open-accounting-team: 가결산으로 올해 세금 미리 보기(가상 빵집 약 945만 원, 노란우산 500만 → 세금 −132만·현금 −368만) https://github.com/yuli3/oiyo-skills\n➕ 저희가 만든 국세청 자료 MCP(국세청 공식 서버 아님): 질의회신·판례·집행기준 검색 https://nts.oiyo.net/mcp\n\n계산은 어림이고 신고서가 아니에요. 신고는 본인이나 세무대리인이 하세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#회계 #경리 #AI활용 #클로드 #세무 #업무자동화 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-15"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 2편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-accounting"
+   }
+  },
+  {
+   "slug": "office-role-marketing",
+   "title": "마케팅팀 AI 필수 4가지 (직군별 AI 필수템 3편)",
+   "text": "마케팅팀용 공정위 지침·Anthropic 마케팅 플러그인·marketingskills·Postiz·우리 협찬 계산기를 실제 화면으로 소개.",
+   "tags": "#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅",
+   "url": "https://tools.oiyo.net/ko/influencer-deal-calculator/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-marketing.mp4",
+   "youtube": {
+    "title": "마케팅팀이라면, 협찬 계약 전에 이 4개부터 #shorts",
+    "description": "https://tools.oiyo.net/ko/influencer-deal-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-marketing\n\n마케팅팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 협찬 글은 첫머리에 「광고」. 공정거래위원회 추천·보증 등에 관한 표시·광고 심사지침 https://www.ftc.go.kr/www/selectCmitJrsdLawordList.do?key=302&searchLawordClCd=04\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins marketing — 캠페인 계획·SEO 점검·성과 보고서 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: coreyhaines31/marketingskills ★68,309 (MIT, 3일 새 +580) https://github.com/coreyhaines31/marketingskills\n➕ gitroomhq/postiz-app ★44,464 (AGPL-3.0, SNS 예약 게시 직접 설치) https://github.com/gitroomhq/postiz-app\n✔ 저희가 만든 협찬 계산기(MCP evaluate_influencer_deal): 150만 원·조회 8만이면 예상 주문 38건, 본전 104건, ROAS 0.82 → 약 94만 원 손해.\n\n숫자는 예상치예요. 실제 전환율로 다시 넣어 보세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "마케팅팀이라면, 협찬 계약 전에 이 4개부터\n\n👉 프로필 링크 → tools.oiyo.net/ko/influencer-deal-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-marketing\n\n마케팅팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 협찬 글은 첫머리에 「광고」. 공정거래위원회 추천·보증 등에 관한 표시·광고 심사지침 https://www.ftc.go.kr/www/selectCmitJrsdLawordList.do?key=302&searchLawordClCd=04\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins marketing — 캠페인 계획·SEO 점검·성과 보고서 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: coreyhaines31/marketingskills ★68,309 (MIT, 3일 새 +580) https://github.com/coreyhaines31/marketingskills\n➕ gitroomhq/postiz-app ★44,464 (AGPL-3.0, SNS 예약 게시 직접 설치) https://github.com/gitroomhq/postiz-app\n✔ 저희가 만든 협찬 계산기(MCP evaluate_influencer_deal): 150만 원·조회 8만이면 예상 주문 38건, 본전 104건, ROAS 0.82 → 약 94만 원 손해.\n\n숫자는 예상치예요. 실제 전환율로 다시 넣어 보세요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#마케팅 #인플루언서마케팅 #협찬 #AI활용 #클로드 #SNS마케팅 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-18"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 3편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-marketing"
+   }
+  },
+  {
+   "slug": "office-role-management",
+   "title": "경영팀 AI 필수 4가지 (직군별 AI 필수템 4편)",
+   "text": "경영팀용 기업마당·Anthropic 스몰비즈니스 플러그인·Odoo·우리 런웨이 계산과 회의 한 장을 실제 화면으로 소개.",
+   "tags": "#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업",
+   "url": "https://tools.oiyo.net/ko/unit-economics-runway-calculator/",
+   "utm_campaign": "office_role_ai",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/office-role-management.mp4",
+   "youtube": {
+    "title": "경영팀이라면, 회사 숫자부터 이 4개로 #shorts",
+    "description": "https://tools.oiyo.net/ko/unit-economics-runway-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=office_role_ai&utm_content=office-role-management\n\n경영팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 정부 지원사업은 기업마당 공고 원문으로 https://www.bizinfo.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins small-business — 스킬 44개(재무·영업·마케팅·운영·채용), 보내기·결제 전엔 확인 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: odoo/odoo ★56,667 (Community LGPL-3.0, 회계·CRM·재고) https://github.com/odoo/odoo\n✔ 저희가 만든 경영팀 스킬 open-management-team + 런웨이 계산(MCP): 현금 6천만·월 500만 적자면 그대로 12개월, 매출이 매달 3% 늘면 8개월째 흑자. 경영 회의는 결론·숫자·다음 행동 한 장으로. https://github.com/yuli3/oiyo-skills\n\n계산은 넣은 숫자만큼만 맞아요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "경영팀이라면, 회사 숫자부터 이 4개로\n\n👉 프로필 링크 → tools.oiyo.net/ko/unit-economics-runway-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=office_role_ai&utm_content=office-role-management\n\n경영팀 AI 필수 4가지 (별 수 2026-12-25 기준)\n\n✔ 필수 확인(공식): 정부 지원사업은 기업마당 공고 원문으로 https://www.bizinfo.go.kr\n✔ 필수 플러그인(Anthropic 공식): knowledge-work-plugins small-business — 스킬 44개(재무·영업·마케팅·운영·채용), 보내기·결제 전엔 확인 https://github.com/anthropics/knowledge-work-plugins\n✔ 필수 깃허브: odoo/odoo ★56,667 (Community LGPL-3.0, 회계·CRM·재고) https://github.com/odoo/odoo\n✔ 저희가 만든 경영팀 스킬 open-management-team + 런웨이 계산(MCP): 현금 6천만·월 500만 적자면 그대로 12개월, 매출이 매달 3% 늘면 8개월째 흑자. 경영 회의는 결론·숫자·다음 행동 한 장으로. https://github.com/yuli3/oiyo-skills\n\n계산은 넣은 숫자만큼만 맞아요.\n\n내레이션은 AI 합성 음성(Qwen3-TTS)이에요. 음악 Google Flow Music, 효과음 Mixkit.\n\n#경영 #사장님 #스타트업 #AI활용 #클로드 #정부지원사업 #OIYO"
+   },
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-21"
+   },
+   "source": "마케팅팀 · 직군별 AI 쇼츠 4편 (2026-12-25 세운 「시리즈별로 제작」)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-management"
+   }
+  },
+  {
+   "slug": "gi-cheobang-01",
+   "title": "계획은 완벽한데 시작이 늦다면? | 기운 처방 #shorts",
+   "text": "계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #미루기 #습관 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-01.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "계획은 완벽한데 시작이 늦다면? | 기운 처방 #shorts",
+    "description": "계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #미루기 #습관 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-08"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「오늘의 기운 컨텐츠 하나 더」 → 새 시리즈 기운 처방 1편. 소재 /mnt/project-files/giun-cheobang-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "계획은 완벽한데, 시작은 내일? 🔥\n\n계획은 잘 세우는데 시작이 늦다면? 오행으로 보면 나무 기운은 넉넉하고 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-cheobang-01\n\n① 언제·어디서 정하기: '커피를 내리면 바로 첫 줄을 쓴다'처럼요. 실행 의도 연구 94개를 모은 메타분석에서 실천 효과가 중간~큰 편이었어요.\n② 첫 동작은 2분짜리로: 파일 열기, 운동화 신기까지만.\n\n당신의 불씨는 뭔가요? 댓글로 알려 주세요. 다음 편은 시작은 빠른데 끝내기 어려운 사람이에요.\n\n출처: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology 38, 69-119. doi.org/10.1016/S0065-2601(06)38002-1\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #미루기 #습관 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-01"
+   }
+  },
+  {
+   "slug": "gi-tti-monkey-2027",
+   "title": "원숭이띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+   "text": "2027 정미년(丁未), 원숭이띠(1992 · 2004 · 2016년생)의 한 단어는 「무난」. 원숭이(申)와 양(未)은 서로 따로 묶이지 않아서 큰 부딪힘도 큰 기댐도 없는 해예요. 부담이 적은 해라 새 재주를 넓히기 좋아요.\n올해 한 줄: 작은 부업이나 취미를 하나 시험해 보세요.\n👉 원숭이띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/monkey/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-monkey-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#원숭이띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-monkey-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-monkey-2027.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "원숭이띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+    "description": "2027 정미년(丁未), 원숭이띠(1992 · 2004 · 2016년생)의 한 단어는 「무난」. 원숭이(申)와 양(未)은 서로 따로 묶이지 않아서 큰 부딪힘도 큰 기댐도 없는 해예요. 부담이 적은 해라 새 재주를 넓히기 좋아요.\n올해 한 줄: 작은 부업이나 취미를 하나 시험해 보세요.\n👉 원숭이띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/monkey/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-monkey-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#원숭이띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-10",
+    "instagram": "2027-01-10"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/chinese-zodiac/monkey/",
+   "instagram": {
+    "caption": "원숭이띠, 올해 한 단어는 「무난」 🐒\n\n2027 정미년(丁未), 원숭이띠(1992 · 2004 · 2016년생)의 한 단어는 「무난」. 원숭이(申)와 양(未)은 서로 따로 묶이지 않아서 큰 부딪힘도 큰 기댐도 없는 해예요. 부담이 적은 해라 새 재주를 넓히기 좋아요.\n올해 한 줄: 작은 부업이나 취미를 하나 시험해 보세요.\n👉 원숭이띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/monkey/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-tti-monkey-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#원숭이띠 #2027운세 #정미년 #띠별운세 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-monkey-2027"
+   }
+  },
+  {
+   "slug": "gi-cheobang-02",
+   "title": "시작은 빠른데 끝내기 어렵다면? | 기운 처방 #shorts",
+   "text": "시작은 빠른데 끝내기가 어렵다면? 오행으로 보면 불 기운은 활활 타는데 쇠 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-02\n\n① 끝 기준을 먼저 적기: '최선을 다하자' 대신 '슬라이드 10장'처럼요. 목표 설정 연구에서 구체적이고 어려운 목표가 '최선을 다하자'보다 성과가 높았어요.\n② 마감 쪼개기: 먼 목표 하나만 둔 쪽보다 가까운 중간 목표를 여러 개 둔 쪽이 더 빨리, 더 끝까지 해냈다는 실험이 있어요.\n\n당신이 못 끝낸 일은 뭔가요? 댓글로 알려 주세요. 다음 편은 걱정 때문에 잠 못 드는 사람이에요.\n\n출처: Locke & Latham (2002), American Psychologist 57(9), 705-717. doi.org/10.1037/0003-066X.57.9.705 · Bandura & Schunk (1981), Journal of Personality and Social Psychology 41(3), 586-598. doi.org/10.1037/0022-3514.41.3.586\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #마무리 #습관 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-02.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-02.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "시작은 빠른데 끝내기 어렵다면? | 기운 처방 #shorts",
+    "description": "시작은 빠른데 끝내기가 어렵다면? 오행으로 보면 불 기운은 활활 타는데 쇠 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-02\n\n① 끝 기준을 먼저 적기: '최선을 다하자' 대신 '슬라이드 10장'처럼요. 목표 설정 연구에서 구체적이고 어려운 목표가 '최선을 다하자'보다 성과가 높았어요.\n② 마감 쪼개기: 먼 목표 하나만 둔 쪽보다 가까운 중간 목표를 여러 개 둔 쪽이 더 빨리, 더 끝까지 해냈다는 실험이 있어요.\n\n당신이 못 끝낸 일은 뭔가요? 댓글로 알려 주세요. 다음 편은 걱정 때문에 잠 못 드는 사람이에요.\n\n출처: Locke & Latham (2002), American Psychologist 57(9), 705-717. doi.org/10.1037/0003-066X.57.9.705 · Bandura & Schunk (1981), Journal of Personality and Social Psychology 41(3), 586-598. doi.org/10.1037/0022-3514.41.3.586\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #마무리 #습관 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-11"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "시작은 빠름, 끝은 아직? ✂️\n\n시작은 빠른데 끝내기가 어렵다면? 오행으로 보면 불 기운은 활활 타는데 쇠 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-cheobang-02\n\n① 끝 기준을 먼저 적기: '최선을 다하자' 대신 '슬라이드 10장'처럼요. 목표 설정 연구에서 구체적이고 어려운 목표가 '최선을 다하자'보다 성과가 높았어요.\n② 마감 쪼개기: 먼 목표 하나만 둔 쪽보다 가까운 중간 목표를 여러 개 둔 쪽이 더 빨리, 더 끝까지 해냈다는 실험이 있어요.\n\n당신이 못 끝낸 일은 뭔가요? 댓글로 알려 주세요. 다음 편은 걱정 때문에 잠 못 드는 사람이에요.\n\n출처: Locke & Latham (2002), American Psychologist 57(9), 705-717. doi.org/10.1037/0003-066X.57.9.705 · Bandura & Schunk (1981), Journal of Personality and Social Psychology 41(3), 586-598. doi.org/10.1037/0022-3514.41.3.586\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #마무리 #습관 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-02"
+   }
+  },
+  {
+   "slug": "gi-ohaeng-metal",
+   "title": "쇠(金) 기운 없는 사람 특징 #shorts",
+   "text": "쇠(金) 기운이 없는 사람의 특징, 재미로 보는 오행 이야기예요.\n① 거절을 못 해서 일정표가 남의 일로 꽉 차요.\n② 버릴 물건을 따로 모아 두는 상자가 있어요.\n③ 점심 메뉴도 투표로 정하고 싶어요.\n쇠는 자르고 정리하는 기운이에요. 오늘 하나만 끊어 보세요: 안 입는 옷 한 벌, 안 보는 구독 하나.\n👉 내 사주에 비어 있는 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-ohaeng-metal\n\n재미로 보는 이야기예요. 사주는 과학적으로 검증된 성격 검사나 미래 예측이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #쇠기운 #사주 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-ohaeng-metal.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-ohaeng-metal.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "쇠(金) 기운 없는 사람 특징 #shorts",
+    "description": "쇠(金) 기운이 없는 사람의 특징, 재미로 보는 오행 이야기예요.\n① 거절을 못 해서 일정표가 남의 일로 꽉 차요.\n② 버릴 물건을 따로 모아 두는 상자가 있어요.\n③ 점심 메뉴도 투표로 정하고 싶어요.\n쇠는 자르고 정리하는 기운이에요. 오늘 하나만 끊어 보세요: 안 입는 옷 한 벌, 안 보는 구독 하나.\n👉 내 사주에 비어 있는 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-ohaeng-metal\n\n재미로 보는 이야기예요. 사주는 과학적으로 검증된 성격 검사나 미래 예측이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #쇠기운 #사주 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-13"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "쇠 기운 없는 사람, 이런 특징 있대요 ✂️\n\n쇠(金) 기운이 없는 사람의 특징, 재미로 보는 오행 이야기예요.\n① 거절을 못 해서 일정표가 남의 일로 꽉 차요.\n② 버릴 물건을 따로 모아 두는 상자가 있어요.\n③ 점심 메뉴도 투표로 정하고 싶어요.\n쇠는 자르고 정리하는 기운이에요. 오늘 하나만 끊어 보세요: 안 입는 옷 한 벌, 안 보는 구독 하나.\n👉 내 사주에 비어 있는 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-ohaeng-metal\n\n재미로 보는 이야기예요. 사주는 과학적으로 검증된 성격 검사나 미래 예측이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #쇠기운 #사주 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-ohaeng-metal"
+   }
+  },
+  {
+   "slug": "animal-theater-b-jindo-first-day",
+   "title": "알바 첫날 깍두기를 떨어뜨린 진돗개, 할머니의 한마디",
+   "text": "알바 첫날 깍두기를 떨어뜨린 진돗개 복실이. 단골 할머니의 한마디는?",
+   "tags": "#실사동물극장 #알바첫날 #진돗개 #국밥집 #AI영상",
+   "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-b-jindo-first-day.mp4",
+   "youtube": {
+    "title": "알바 첫날 깍두기를 떨어뜨린 진돗개, 할머니의 한마디 #shorts",
+    "description": "알바 첫날 깍두기를 떨어뜨린 진돗개 복실이. 단골 할머니의 한마디는?\n\n알바 첫날이라면 주휴수당부터 확인하세요: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=b-jindo-first-day\n(근거: 근로기준법 제55조, 고용노동부)\n\n영상은 Google Veo 3.1, 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#실사동물극장 #알바첫날 #진돗개 #국밥집 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다. 셋다 한번에」 (thread 마케팅팀 · 실사 느낌 동물 쇼츠 트렌드 조사). 원작 이야기, 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-b-jindo-first-day"
+   },
+   "times": {
+    "youtube": "20:00"
+   }
+  },
+  {
+   "slug": "animal-theater-d-kimchi-bear",
+   "title": "김장날 몰래 김치 먹은 범인은 아기곰이 아니었다",
+   "text": "김장날, 몰래 김치를 먹은 건 아기곰이 아니었다.",
+   "tags": "#실사동물극장 #김장 #반달가슴곰 #가족 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-d-kimchi-bear.mp4",
+   "youtube": {
+    "title": "김장날 몰래 김치 먹은 범인은 아기곰이 아니었다 #shorts",
+    "description": "김장날, 몰래 김치를 먹은 건 아기곰이 아니었다.\n\n실사 동물 극장 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=d-kimchi-bear\n\n영상은 Google Veo 3.1, 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#실사동물극장 #김장 #반달가슴곰 #가족 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다. 셋다 한번에」 (thread 마케팅팀 · 실사 느낌 동물 쇼츠 트렌드 조사). 원작 이야기, 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-d-kimchi-bear"
+   },
+   "times": {
+    "youtube": "20:10"
+   }
+  },
+  {
+   "slug": "animal-theater-f-interview-penguin",
+   "title": "최종 면접에서 미끄러진 펭귄, 면접관들의 반응",
+   "text": "열정 넘치는 펭귄 지원자, 인사하다 쭈욱. 면접관들의 반응은?",
+   "tags": "#실사동물극장 #면접 #취준생 #펭귄 #AI영상",
+   "url": "https://tools.oiyo.net/ko/salary-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-f-interview-penguin.mp4",
+   "youtube": {
+    "title": "최종 면접에서 미끄러진 펭귄, 면접관들의 반응 #shorts",
+    "description": "열정 넘치는 펭귄 지원자, 인사하다 쭈욱. 면접관들의 반응은?\n\n합격하면 첫 월급 실수령액은? https://tools.oiyo.net/ko/salary-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=f-interview-penguin\n(4대 보험·소득세 2026년 기준, 국세청·국민연금공단)\n\n영상은 Google Veo 3.1, 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#실사동물극장 #면접 #취준생 #펭귄 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다. 셋다 한번에」 (thread 마케팅팀 · 실사 느낌 동물 쇼츠 트렌드 조사). 원작 이야기, 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-f-interview-penguin"
+   },
+   "times": {
+    "youtube": "20:20"
+   }
+  },
+  {
+   "slug": "animal-theater-c-subway-seat-cats",
+   "title": "퇴근길 빈자리 하나, 고양이 넷의 눈치 게임",
+   "text": "빈자리 하나를 두고 고양이 넷이 눈치 게임. 오늘의 승자는?",
+   "tags": "#실사동물극장 #지하철 #자리양보 #고양이 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-c-subway-seat-cats.mp4",
+   "youtube": {
+    "title": "퇴근길 빈자리 하나, 고양이 넷의 눈치 게임 #shorts",
+    "description": "빈자리 하나를 두고 고양이 넷이 눈치 게임. 오늘의 승자는?\n\n실사 동물 극장 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=c-subway-seat-cats\n\n영상은 Google Veo 3.1과 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit 무료 효과음이에요.\n\n#실사동물극장 #지하철 #자리양보 #고양이 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "times": {
+    "youtube": "20:30"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다」(09:37 「최대한 올릴 수 있는 건 다 올리고」), 코디네이터가 20:30·20:40 예약 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-c-subway-seat-cats"
+   }
+  },
+  {
+   "slug": "animal-theater-e-duck-dance-class",
+   "title": "경로당 댄스 교실, 꽈당한 막내 오리의 반전",
+   "text": "언니들 칼군무 사이에서 꽈당한 막내 오리의 반전.",
+   "tags": "#실사동물극장 #경로당 #댄스 #오리 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-e-duck-dance-class.mp4",
+   "youtube": {
+    "title": "경로당 댄스 교실, 꽈당한 막내 오리의 반전 #shorts",
+    "description": "언니들 칼군무 사이에서 꽈당한 막내 오리의 반전.\n\n실사 동물 극장 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=e-duck-dance-class\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit 무료 효과음이에요.\n\n#실사동물극장 #경로당 #댄스 #오리 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "times": {
+    "youtube": "20:40"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다」(09:37 「최대한 올릴 수 있는 건 다 올리고」), 코디네이터가 20:30·20:40 예약 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-e-duck-dance-class"
+   }
+  },
+  {
+   "slug": "animal-explainer-n-wombat-cube-poop",
+   "title": "웜뱃 똥은 왜 네모일까",
+   "text": "바위 위 네모난 덩어리의 정체는 웜뱃 똥.",
+   "tags": "#알고보면신기한동물 #웜뱃 #동물상식 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-n-wombat-cube-poop.mp4",
+   "youtube": {
+    "title": "웜뱃 똥은 왜 네모일까? #shorts",
+    "description": "바위 위 네모난 덩어리의 정체는 웜뱃 똥이에요. 장의 마지막 17% 구간에서 단단한 곳과 말랑한 곳이 번갈아 있어 모서리가 생기고, 웜뱃은 이걸 눈에 띄는 바위·통나무 위에 두어 서로 신호를 보낸대요.\n\n출처: 태즈메이니아대 보도 https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery/ · Soft Matter 2021 17권 3호 https://pubs.rsc.org/en/Content/ArticleLanding/2021/SM/D0SM01230K\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=n-wombat-cube-poop\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 웜뱃이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #웜뱃 #동물상식 #AI영상 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-26"
+   },
+   "times": {
+    "youtube": "20:00"
+   },
+   "utm_campaign": "animal_explainer",
+   "source": "12-25 19:29 세운 「호박벌처럼 설명해주는 실사 느낌 콘텐츠도」 → 3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u, 코디네이터가 웜뱃부터 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-n-wombat-cube-poop"
+   }
+  },
+  {
+   "slug": "animal-explainer-m-otter-armpit-pocket",
+   "title": "해달은 조개를 어떻게 깰까",
+   "text": "배 위 돌로 조개 깨기, 돌은 겨드랑이 주머니에.",
+   "tags": "#알고보면신기한동물 #해달 #동물상식 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-m-otter-armpit-pocket.mp4",
+   "youtube": {
+    "title": "해달은 조개를 어떻게 깰까? #shorts",
+    "description": "해달은 배 위에 돌을 올려 조개를 깨요. 그 돌과 먹이는 앞다리 밑 피부 주머니에 넣어 두고, 차가운 바다는 1제곱인치에 최대 100만 가닥인 촘촘한 털로 버텨요. 쉴 때는 무리 지어 떠 있고, 해초를 몸에 감기도 해요.\n\n출처: 조지아 수족관 · 남방해달 https://www.georgiaaquarium.org/animal/southern-sea-otter/\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=m-otter-armpit-pocket\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 해달이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #해달 #동물상식 #AI영상 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-27"
+   },
+   "times": {
+    "youtube": "20:00"
+   },
+   "utm_campaign": "animal_explainer",
+   "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u M편, 코디네이터가 이어서 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-m-otter-armpit-pocket"
+   }
+  },
+  {
+   "slug": "kkok-s1-youth-future-savings",
+   "title": "월급 많아도 들 수 있게 바뀔 예정 · 2027 청년미래적금",
+   "text": "2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 소득 상관없이 만 19~34세 (정부 계획, 1분기 모집 예정)\n· 월 50만 원까지 3년, 정부 매칭 최소 6% · 중소기업 15% · 지방 중소기업 25%\n· 문의 서민금융진흥원 1397\n기준일 2026-12-25. 모집 공고가 나오면 금액·조건이 달라질 수 있어요.\n\n출처: 금융위원회 보도자료 2026-09-16 https://www.fsc.go.kr/no010101/87726 · SBS Biz 2026-12-22\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.",
+   "tags": "#청년미래적금 #청년혜택 #2027달라지는것 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_s1",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s1-youth-future-savings-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s1-youth-future-savings-v2.mp4",
+   "youtube": {
+    "title": "월급 많아도 들 수 있게 바뀔 예정 · 2027 청년미래적금 #꼭챙기세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/kkok-2027-youth/?utm_source=youtube&utm_medium=shorts&utm_campaign=kkok_s1&utm_content=kkok-s1-youth-future-savings\n2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 소득 상관없이 만 19~34세 (정부 계획, 1분기 모집 예정)\n· 월 50만 원까지 3년, 정부 매칭 최소 6% · 중소기업 15% · 지방 중소기업 25%\n· 문의 서민금융진흥원 1397\n기준일 2026-12-25. 모집 공고가 나오면 금액·조건이 달라질 수 있어요.\n\n출처: 금융위원회 보도자료 2026-09-16 https://www.fsc.go.kr/no010101/87726 · SBS Biz 2026-12-22\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#청년미래적금 #청년혜택 #2027달라지는것 #꼭챙기세요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "월급 많아도 들 수 있게 바뀔 예정 · 2027 청년미래적금\n\n👉 프로필 링크 → tools.oiyo.net/ko/kkok-2027-youth/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s1&utm_content=kkok-s1-youth-future-savings\n2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 소득 상관없이 만 19~34세 (정부 계획, 1분기 모집 예정)\n· 월 50만 원까지 3년, 정부 매칭 최소 6% · 중소기업 15% · 지방 중소기업 25%\n· 문의 서민금융진흥원 1397\n기준일 2026-12-25. 모집 공고가 나오면 금액·조건이 달라질 수 있어요.\n\n출처: 금융위원회 보도자료 2026-09-16 https://www.fsc.go.kr/no010101/87726 · SBS Biz 2026-12-22\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#청년미래적금 #청년혜택 #2027달라지는것 #꼭챙기세요"
+   },
+   "dates": {
+    "youtube": "2026-12-28",
+    "instagram": "2027-01-03"
+   },
+   "times": {
+    "youtube": "20:00",
+    "instagram": "19:00"
+   },
+   "source": "「꼭 챙기세요」 S1. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s1/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s1-youth-future-savings"
+   }
+  },
+  {
+   "slug": "jipsa-water-watercolor",
+   "title": "새벽 4시, 고양이가 원한 것 | 집사 공감툰",
+   "text": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-watercolor\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n그림은 AI(Gemini)로 그린 수채화 일러스트, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰 #shorts",
+   "tags": "#고양이 #집사 #고양이물 #집사공감툰 #반려동물 #AI창작",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-watercolor",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-water-watercolor.mp4",
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "새벽 4시, 고양이가 원한 것 | 집사 공감툰 #shorts",
+    "description": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-watercolor\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n그림은 AI(Gemini)로 그린 수채화 일러스트, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰 #shorts",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "12-25 세운 카드 「실사로, 집사는 1편 비교 후」: 물그릇 편 실사·수채화 두 판 조회 비교. 수채화 4장(Gemini) 컷 움직임 편집. 제작 기록 맥 _scratch/jipsa-water-2026-12-25 (render.py·mix.sh·list.md)",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-water-watercolor"
+   }
+  },
+  {
+   "slug": "jipsa-water-real",
+   "title": "새벽 4시, 고양이가 원한 것 | 집사 공감툰",
+   "text": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-real\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n영상은 AI(Gemini Veo)로 만든 실사풍 영상, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)·Freesound 녹음(CC0)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰 #shorts",
+   "tags": "#고양이 #집사 #고양이물 #집사공감툰 #반려동물 #AI창작",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-real",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-water-real.mp4",
+   "dates": {
+    "youtube": "2027-01-06"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "새벽 4시, 고양이가 원한 것 | 집사 공감툰 #shorts",
+    "description": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-real\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n영상은 AI(Gemini Veo)로 만든 실사풍 영상, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)·Freesound 녹음(CC0)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰 #shorts",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "12-25 세운 카드 「실사로, 집사는 1편 비교 후」: 물그릇 편 실사·수채화 두 판 조회 비교. Gemini(Veo) 실사 20초 클립 12컷 재편집. 제작 기록 맥 _scratch/jipsa-water-2026-12-25 (render.py·mix.sh·list.md)",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-water-real"
+   }
+  },
+  {
+   "slug": "kkok-s2-baby-welcome-grant",
+   "title": "같은 날 태어나도 500만 원 차이 · 2027 아이맞이지원금",
+   "text": "2027년 달라지는 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 1월 출생아부터\n· 첫째 1,000만 · 둘째 1,200만 · 셋째부터 1,500만 원, 우대지역 +500만 원 (최대 2,000만 원)\n· 금액은 2027 예산 확정. 7월부터 분기마다 나눠 주는 지급 방식과 우대지역은 지침·공고가 나오면 다시 알려 드려요\n· 문의 보건복지상담센터 129 · 복지로 https://www.bokjiro.go.kr\n기준일 2026-12-25.\n\n출처: 정책브리핑, 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.",
+   "tags": "#아이맞이지원금 #출산지원금 #2027달라지는것 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_s2",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s2-baby-welcome-grant.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s2-baby-welcome-grant.mp4",
+   "youtube": {
+    "title": "같은 날 태어나도 500만 원 차이 · 2027 아이맞이지원금 #꼭챙기세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/kkok-2027-youth/?utm_source=youtube&utm_medium=shorts&utm_campaign=kkok_s2&utm_content=kkok-s2-baby-welcome-grant\n2027년 달라지는 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 1월 출생아부터\n· 첫째 1,000만 · 둘째 1,200만 · 셋째부터 1,500만 원, 우대지역 +500만 원 (최대 2,000만 원)\n· 금액은 2027 예산 확정. 7월부터 분기마다 나눠 주는 지급 방식과 우대지역은 지침·공고가 나오면 다시 알려 드려요\n· 문의 보건복지상담센터 129 · 복지로 https://www.bokjiro.go.kr\n기준일 2026-12-25.\n\n출처: 정책브리핑, 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#아이맞이지원금 #출산지원금 #2027달라지는것 #꼭챙기세요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "같은 날 태어나도 500만 원 차이 · 2027 아이맞이지원금\n\n👉 프로필 링크 → tools.oiyo.net/ko/kkok-2027-youth/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s2&utm_content=kkok-s2-baby-welcome-grant\n2027년 달라지는 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 1월 출생아부터\n· 첫째 1,000만 · 둘째 1,200만 · 셋째부터 1,500만 원, 우대지역 +500만 원 (최대 2,000만 원)\n· 금액은 2027 예산 확정. 7월부터 분기마다 나눠 주는 지급 방식과 우대지역은 지침·공고가 나오면 다시 알려 드려요\n· 문의 보건복지상담센터 129 · 복지로 https://www.bokjiro.go.kr\n기준일 2026-12-25.\n\n출처: 정책브리핑, 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#아이맞이지원금 #출산지원금 #2027달라지는것 #꼭챙기세요"
+   },
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "youtube": "20:00",
+    "instagram": "19:00"
+   },
+   "source": "「꼭 챙기세요」 S2. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s2/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s2-baby-welcome-grant"
+   }
+  },
+  {
+   "slug": "kkok-s3-moving-day-14-30-0",
+   "title": "이사 날 숫자 셋, 14 · 30 · 0 · 보증금 지키는 순서",
+   "text": "이사·출산·퇴사처럼 일이 생겼을 때 할 일을 순서대로 보여 드려요.\n\n· 14: 이사하고 14일 안에 전입신고 (주민등록법 제16조)\n· 30: 보증금 6천만 원 또는 월세 30만 원 초과 계약은 계약일부터 30일 안에 주택 임대차 신고. 수도권·광역시·세종·제주와 도의 시 지역 (부동산거래신고법 제6조의2)\n· 0: 확정일자는 법정 기한은 없지만 바로. 임대차 신고 때 계약서를 내면 확정일자도 함께 (부동산거래신고법 제6조의5)\n· 전입신고 + 입주(다음 날 대항력) + 확정일자 = 우선변제 순위 (주택임대차보호법 제3조·제3조의2)\n· 신고 정부24 https://www.gov.kr · 주민센터 / 보증금 상담 대한법률구조공단 132 https://www.klac.or.kr\n기준일 2026-12-25.\n\n출처:\nhttps://www.law.go.kr/법령/주민등록법/제16조\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의2\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의5\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조의2\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.",
+   "tags": "#전입신고 #확정일자 #임대차신고 #이사 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/life-event-navigator/",
+   "utm_campaign": "kkok_s3",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s3-moving-day-14-30-0.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s3-moving-day-14-30-0.mp4",
+   "youtube": {
+    "title": "이사 날 숫자 셋, 14 · 30 · 0 · 보증금 지키는 순서 #꼭챙기세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/life-event-navigator/?utm_source=youtube&utm_medium=shorts&utm_campaign=kkok_s3&utm_content=kkok-s3-moving-day-14-30-0\n이사·출산·퇴사처럼 일이 생겼을 때 할 일을 순서대로 보여 드려요.\n\n· 14: 이사하고 14일 안에 전입신고 (주민등록법 제16조)\n· 30: 보증금 6천만 원 또는 월세 30만 원 초과 계약은 계약일부터 30일 안에 주택 임대차 신고. 수도권·광역시·세종·제주와 도의 시 지역 (부동산거래신고법 제6조의2)\n· 0: 확정일자는 법정 기한은 없지만 바로. 임대차 신고 때 계약서를 내면 확정일자도 함께 (부동산거래신고법 제6조의5)\n· 전입신고 + 입주(다음 날 대항력) + 확정일자 = 우선변제 순위 (주택임대차보호법 제3조·제3조의2)\n· 신고 정부24 https://www.gov.kr · 주민센터 / 보증금 상담 대한법률구조공단 132 https://www.klac.or.kr\n기준일 2026-12-25.\n\n출처:\nhttps://www.law.go.kr/법령/주민등록법/제16조\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의2\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의5\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조의2\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#전입신고 #확정일자 #임대차신고 #이사 #꼭챙기세요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "이사 날 숫자 셋, 14 · 30 · 0 · 보증금 지키는 순서\n\n👉 프로필 링크 → tools.oiyo.net/ko/life-event-navigator/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s3&utm_content=kkok-s3-moving-day-14-30-0\n이사·출산·퇴사처럼 일이 생겼을 때 할 일을 순서대로 보여 드려요.\n\n· 14: 이사하고 14일 안에 전입신고 (주민등록법 제16조)\n· 30: 보증금 6천만 원 또는 월세 30만 원 초과 계약은 계약일부터 30일 안에 주택 임대차 신고. 수도권·광역시·세종·제주와 도의 시 지역 (부동산거래신고법 제6조의2)\n· 0: 확정일자는 법정 기한은 없지만 바로. 임대차 신고 때 계약서를 내면 확정일자도 함께 (부동산거래신고법 제6조의5)\n· 전입신고 + 입주(다음 날 대항력) + 확정일자 = 우선변제 순위 (주택임대차보호법 제3조·제3조의2)\n· 신고 정부24 https://www.gov.kr · 주민센터 / 보증금 상담 대한법률구조공단 132 https://www.klac.or.kr\n기준일 2026-12-25.\n\n출처:\nhttps://www.law.go.kr/법령/주민등록법/제16조\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의2\nhttps://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의5\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조\nhttps://www.law.go.kr/법령/주택임대차보호법/제3조의2\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#전입신고 #확정일자 #임대차신고 #이사 #꼭챙기세요"
+   },
+   "dates": {
+    "youtube": "2026-12-30",
+    "instagram": "2027-01-08"
+   },
+   "times": {
+    "youtube": "20:00",
+    "instagram": "19:00"
+   },
+   "source": "「꼭 챙기세요」 S3. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s3/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s3-moving-day-14-30-0"
+   }
+  },
+  {
+   "slug": "gi-q-04",
+   "title": "잠들기 전 마지막으로 하는 일은? | 오늘의 질문 #shorts",
+   "text": "오늘의 질문: 잠들기 전, 마지막으로 하는 일은?\n① 휴대폰 → 불 기운. 빛과 소식이 좋아 늦게까지 반짝이는 타입.\n② 책 몇 쪽 → 물 기운. 생각을 천천히 가라앉히며 하루를 닫는 타입.\n③ 내일 준비 → 흙 기운. 준비가 돼야 마음이 놓이는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-04\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오늘의질문 #오행 #심리테스트 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-04.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-04.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "잠들기 전 마지막으로 하는 일은? | 오늘의 질문 #shorts",
+    "description": "오늘의 질문: 잠들기 전, 마지막으로 하는 일은?\n① 휴대폰 → 불 기운. 빛과 소식이 좋아 늦게까지 반짝이는 타입.\n② 책 몇 쪽 → 물 기운. 생각을 천천히 가라앉히며 하루를 닫는 타입.\n③ 내일 준비 → 흙 기운. 준비가 돼야 마음이 놓이는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-04\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오늘의질문 #오행 #심리테스트 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-07"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "잠들기 전 마지막으로 하는 일, 몇 번? 🌙\n\n오늘의 질문: 잠들기 전, 마지막으로 하는 일은?\n① 휴대폰 → 불 기운. 빛과 소식이 좋아 늦게까지 반짝이는 타입.\n② 책 몇 쪽 → 물 기운. 생각을 천천히 가라앉히며 하루를 닫는 타입.\n③ 내일 준비 → 흙 기운. 준비가 돼야 마음이 놓이는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-q-04\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오늘의질문 #오행 #심리테스트 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-04"
+   }
+  },
+  {
+   "slug": "gi-tti-rooster-2027",
+   "title": "닭띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+   "text": "2027 정미년(丁未), 닭띠(1993 · 2005 · 2017년생)의 한 단어는 「무난」. 닭(酉)과 양(未)은 특별히 부딪히지 않아요. 밀린 일을 끝내고 주변을 정돈하기 좋은 흐름이에요.\n올해 한 줄: 안 쓰는 구독과 물건부터 정리하세요.\n👉 닭띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/rooster/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-rooster-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#닭띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rooster-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rooster-2027.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "닭띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+    "description": "2027 정미년(丁未), 닭띠(1993 · 2005 · 2017년생)의 한 단어는 「무난」. 닭(酉)과 양(未)은 특별히 부딪히지 않아요. 밀린 일을 끝내고 주변을 정돈하기 좋은 흐름이에요.\n올해 한 줄: 안 쓰는 구독과 물건부터 정리하세요.\n👉 닭띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/rooster/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-rooster-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#닭띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/chinese-zodiac/rooster/",
+   "instagram": {
+    "caption": "닭띠, 올해 한 단어는 「무난」 🐓\n\n2027 정미년(丁未), 닭띠(1993 · 2005 · 2017년생)의 한 단어는 「무난」. 닭(酉)과 양(未)은 특별히 부딪히지 않아요. 밀린 일을 끝내고 주변을 정돈하기 좋은 흐름이에요.\n올해 한 줄: 안 쓰는 구독과 물건부터 정리하세요.\n👉 닭띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/rooster/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-tti-rooster-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#닭띠 #2027운세 #정미년 #띠별운세 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rooster-2027"
+   }
+  },
+  {
+   "slug": "gi-tti-dog-2027",
+   "title": "개띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+   "text": "2027 정미년(丁未), 개띠(1994 · 2006 · 2018년생)의 한 단어는 「형」. 개(戌)와 양(未)은 전통적으로 형(刑) 관계예요. 내 말이 맞아도 고집으로 보이기 쉬운 해, 한 박자 쉬면 오히려 편해져요.\n올해 한 줄: 이기는 것보다 끝내는 것을 목표로 하세요.\n👉 개띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/dog/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-dog-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#개띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dog-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dog-2027.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "개띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+    "description": "2027 정미년(丁未), 개띠(1994 · 2006 · 2018년생)의 한 단어는 「형」. 개(戌)와 양(未)은 전통적으로 형(刑) 관계예요. 내 말이 맞아도 고집으로 보이기 쉬운 해, 한 박자 쉬면 오히려 편해져요.\n올해 한 줄: 이기는 것보다 끝내는 것을 목표로 하세요.\n👉 개띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/dog/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-dog-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#개띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-12"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/chinese-zodiac/dog/",
+   "instagram": {
+    "caption": "개띠, 올해 한 단어는 「형」 🐕\n\n2027 정미년(丁未), 개띠(1994 · 2006 · 2018년생)의 한 단어는 「형」. 개(戌)와 양(未)은 전통적으로 형(刑) 관계예요. 내 말이 맞아도 고집으로 보이기 쉬운 해, 한 박자 쉬면 오히려 편해져요.\n올해 한 줄: 이기는 것보다 끝내는 것을 목표로 하세요.\n👉 개띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/dog/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-tti-dog-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#개띠 #2027운세 #정미년 #띠별운세 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-dog-2027"
+   }
+  },
+  {
+   "slug": "gi-tti-pig-2027",
+   "title": "돼지띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+   "text": "2027 정미년(丁未), 돼지띠(1995 · 2007 · 2019년생)의 한 단어는 「삼합」. 돼지(亥)는 토끼·양과 함께 해묘미 삼합이에요. 도와주는 사람이 늘고 모임에서 기회가 생기는 해예요.\n올해 한 줄: 부르는 자리에 한 번 더 나가 보세요.\n👉 돼지띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/pig/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-pig-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#돼지띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-pig-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-pig-2027.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "돼지띠, 2027년 한 단어는? | 띠별 운세 #shorts",
+    "description": "2027 정미년(丁未), 돼지띠(1995 · 2007 · 2019년생)의 한 단어는 「삼합」. 돼지(亥)는 토끼·양과 함께 해묘미 삼합이에요. 도와주는 사람이 늘고 모임에서 기회가 생기는 해예요.\n올해 한 줄: 부르는 자리에 한 번 더 나가 보세요.\n👉 돼지띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/pig/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-tti-pig-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#돼지띠 #2027운세 #정미년 #띠별운세 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-14"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/chinese-zodiac/pig/",
+   "instagram": {
+    "caption": "돼지띠, 올해 한 단어는 「삼합」 🐖\n\n2027 정미년(丁未), 돼지띠(1995 · 2007 · 2019년생)의 한 단어는 「삼합」. 돼지(亥)는 토끼·양과 함께 해묘미 삼합이에요. 도와주는 사람이 늘고 모임에서 기회가 생기는 해예요.\n올해 한 줄: 부르는 자리에 한 번 더 나가 보세요.\n👉 돼지띠 2027 자세히: https://oiyo.net/ko/chinese-zodiac/pig/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-tti-pig-2027\n\n띠만 보는 전통 상징 해석이에요. 1~2월생은 입춘(2월 4일) 전이면 앞 띠예요. 생년월일로 보는 신년운세는 oiyo.net/ko/new-year-2027/ 에서.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#돼지띠 #2027운세 #정미년 #띠별운세 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-pig-2027"
+   }
+  },
+  {
+   "slug": "gi-cheobang-03",
+   "title": "누우면 걱정이 줄줄이 떠오른다면? | 기운 처방 #shorts",
+   "text": "누우면 걱정이 줄줄이 떠오른다면? 오행으로 보면 물 기운은 넘치는데 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-03\n\n① 걱정 시간 따로 정하기: 저녁에 15분, 걱정과 다음 한 걸음을 적어 두기. 잠을 설치던 사람들이 이렇게 했더니 잠자리에서 머릿속이 덜 시끄러웠어요.\n② 자기 전 5분, 내일 할 일 적기: 한 수면 실험에서 할 일을 적은 사람이 끝낸 일을 적은 사람보다 더 빨리 잠들었어요.\n\n당신을 깨우는 걱정은 뭔가요? 댓글로 알려 주세요. 다음 편은 부탁을 거절 못 하는 사람이에요.\n\n출처: Carney & Waters (2006), Behavioral Sleep Medicine 4(1), 13-28. doi.org/10.1207/s15402010bsm0401_2 · Scullin 외 (2018), Journal of Experimental Psychology: General 147(1), 139-146. doi.org/10.1037/xge0000374\n오행 풀이는 재미로 보는 전통 상징 해석이에요. 잠 문제가 오래가면 전문가와 상담하세요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #걱정 #잠 #습관 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-03.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-03.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "누우면 걱정이 줄줄이 떠오른다면? | 기운 처방 #shorts",
+    "description": "누우면 걱정이 줄줄이 떠오른다면? 오행으로 보면 물 기운은 넘치는데 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-03\n\n① 걱정 시간 따로 정하기: 저녁에 15분, 걱정과 다음 한 걸음을 적어 두기. 잠을 설치던 사람들이 이렇게 했더니 잠자리에서 머릿속이 덜 시끄러웠어요.\n② 자기 전 5분, 내일 할 일 적기: 한 수면 실험에서 할 일을 적은 사람이 끝낸 일을 적은 사람보다 더 빨리 잠들었어요.\n\n당신을 깨우는 걱정은 뭔가요? 댓글로 알려 주세요. 다음 편은 부탁을 거절 못 하는 사람이에요.\n\n출처: Carney & Waters (2006), Behavioral Sleep Medicine 4(1), 13-28. doi.org/10.1207/s15402010bsm0401_2 · Scullin 외 (2018), Journal of Experimental Psychology: General 147(1), 139-146. doi.org/10.1037/xge0000374\n오행 풀이는 재미로 보는 전통 상징 해석이에요. 잠 문제가 오래가면 전문가와 상담하세요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #걱정 #잠 #습관 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-15",
+    "instagram": "2027-01-15"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0115-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "누우면 걱정 재생 시작? 🌊\n\n누우면 걱정이 줄줄이 떠오른다면? 오행으로 보면 물 기운은 넘치는데 불 기운이 조금 약한 타입이에요(재미로 보는 비유).\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-cheobang-03\n\n① 걱정 시간 따로 정하기: 저녁에 15분, 걱정과 다음 한 걸음을 적어 두기. 잠을 설치던 사람들이 이렇게 했더니 잠자리에서 머릿속이 덜 시끄러웠어요.\n② 자기 전 5분, 내일 할 일 적기: 한 수면 실험에서 할 일을 적은 사람이 끝낸 일을 적은 사람보다 더 빨리 잠들었어요.\n\n당신을 깨우는 걱정은 뭔가요? 댓글로 알려 주세요. 다음 편은 부탁을 거절 못 하는 사람이에요.\n\n출처: Carney & Waters (2006), Behavioral Sleep Medicine 4(1), 13-28. doi.org/10.1207/s15402010bsm0401_2 · Scullin 외 (2018), Journal of Experimental Psychology: General 147(1), 139-146. doi.org/10.1037/xge0000374\n오행 풀이는 재미로 보는 전통 상징 해석이에요. 잠 문제가 오래가면 전문가와 상담하세요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #걱정 #잠 #습관 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.9,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-03"
+   }
+  },
+  {
+   "slug": "one-minute-tool-thirteenth",
+   "title": "13월의 월급인 줄 알았는데 추가 납부?! 뗀 세금 칸에 내 숫자를 넣었더니 (오이요 1분 도구 #28)",
+   "text": "연봉 4,000만 원을 넣었더니 연말정산 「약 80,300원 더 내야 해요」. 그런데 회사가 뗀 세금 칸은 비워 두면 연봉으로 어림한 값이에요.\n매달 120%로 떼 왔다면 원천징수영수증의 기납부세액(예: 1,515,000원)을 넣었을 때 「약 197,500원 돌려받아요」로 뒤집혀요. 미리 더 낸 내 세금이 돌아오는 거예요.\n100%로 뗐다면 약 80,300원 추가 납부는 그대로예요. 그래서 내 영수증의 진짜 숫자로 계산해야 해요.\n\n• 예시 값이고 추정이에요(2026년 귀속, 지방소득세 포함).\n• 뗀 세금은 원천징수영수증 「기납부세액」에서 확인하세요(회사 또는 홈택스).\n• 매달 떼는 세금은 근로자가 간이세액표의 80%·100%·120% 중 고를 수 있어요(소득세법 시행령 제194조 https://www.law.go.kr/법령/소득세법%20시행령/제194조).\n실제 정산 결과는 회사 연말정산과 홈택스 자료로 확인하세요.\n\n연말정산 계산기(가입 없이 무료, 추정)",
+   "tags": "#연말정산 #13월의월급 #원천징수영수증 #직장인 #환급 #오이요",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-calculator/",
+   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/thirteenth.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/thirteenth.mp4",
+   "utm_campaign": "cal_2027_jan",
+   "youtube": {
+    "title": "13월의 월급인 줄 알았는데 추가 납부?! 뗀 세금 칸에 내 숫자를 넣었더니 #shorts",
+    "description": "내 연말정산 계산하기(무료): https://tools.oiyo.net/ko/year-end-settlement-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=cal_2027_jan&utm_content=one-minute-tool-thirteenth\n\n연봉 4,000만 원을 넣었더니 연말정산 「약 80,300원 더 내야 해요」. 그런데 회사가 뗀 세금 칸은 비워 두면 연봉으로 어림한 값이에요.\n매달 120%로 떼 왔다면 원천징수영수증의 기납부세액(예: 1,515,000원)을 넣었을 때 「약 197,500원 돌려받아요」로 뒤집혀요. 미리 더 낸 내 세금이 돌아오는 거예요.\n100%로 뗐다면 약 80,300원 추가 납부는 그대로예요. 그래서 내 영수증의 진짜 숫자로 계산해야 해요.\n\n• 예시 값이고 추정이에요(2026년 귀속, 지방소득세 포함).\n• 뗀 세금은 원천징수영수증 「기납부세액」에서 확인하세요(회사 또는 홈택스).\n• 매달 떼는 세금은 근로자가 간이세액표의 80%·100%·120% 중 고를 수 있어요(소득세법 시행령 제194조 https://www.law.go.kr/법령/소득세법%20시행령/제194조).\n실제 정산 결과는 회사 연말정산과 홈택스 자료로 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요. 화면은 실제 계산기 녹화예요.\n\n#연말정산 #13월의월급 #원천징수영수증 #직장인 #환급 #오이요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "13월의 월급인 줄 알았는데 추가 납부?! 뗀 세금 칸에 내 숫자를 넣었더니\n\n👉 프로필 링크 → tools.oiyo.net/ko/year-end-settlement-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=one-minute-tool-thirteenth\n\n연봉 4,000만 원을 넣었더니 연말정산 「약 80,300원 더 내야 해요」. 그런데 회사가 뗀 세금 칸은 비워 두면 연봉으로 어림한 값이에요.\n매달 120%로 떼 왔다면 원천징수영수증의 기납부세액(예: 1,515,000원)을 넣었을 때 「약 197,500원 돌려받아요」로 뒤집혀요. 미리 더 낸 내 세금이 돌아오는 거예요.\n100%로 뗐다면 약 80,300원 추가 납부는 그대로예요. 그래서 내 영수증의 진짜 숫자로 계산해야 해요.\n\n• 예시 값이고 추정이에요(2026년 귀속, 지방소득세 포함).\n• 뗀 세금은 원천징수영수증 「기납부세액」에서 확인하세요(회사 또는 홈택스).\n• 매달 떼는 세금은 근로자가 간이세액표의 80%·100%·120% 중 고를 수 있어요(소득세법 시행령 제194조 https://www.law.go.kr/법령/소득세법%20시행령/제194조).\n실제 정산 결과는 회사 연말정산과 홈택스 자료로 확인하세요.\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요. 화면은 실제 계산기 녹화예요.\n\n#연말정산 #13월의월급 #원천징수영수증 #직장인 #환급 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-11"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "source": "12-25 기안서 14편 중 8번(세운 님 선택). tools-oiyo DEMOS.thirteenth, 소리 묶음 맥 _data/media/sfx/one-minute-tool-thirteenth-2026-12-25/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#one-minute-tool-thirteenth round 2 (2026-12-25T21:57:39+09:00)"
+   }
+  },
+  {
+   "slug": "gi-fire-water",
+   "title": "불 기운 팀장이 박수 친 이유 | 오늘의 기운 #shorts",
+   "text": "회의 40분째, 답장·보고·일정까지 불처럼 열변하는 팀장 앞에서 말없이 받아 적기만 하는 신입. 혼날 줄 알았는데 「셋 다 답장이 늦어서예요」 한 줄로 박수를 받았어요.\n오행으로 보면 불 기운은 밝히고 끌어올리는 힘, 물 기운은 듣고 모아서 흐르게 하는 힘이에요(재미로 보는 비유).\n말이 적다고 생각이 없는 게 아니에요. 듣고 모아서 한 줄로 정리하는 것도 기운이에요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-fire-water\n\n여러분은 회의에서 불 기운이에요, 물 기운이에요? 댓글로 알려 주세요.\n\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #오늘의기운 #회사생활 #회의 #신입",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-fire-water.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-fire-water.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "불 기운 팀장이 박수 친 이유 | 오늘의 기운 #shorts",
+    "description": "회의 40분째, 답장·보고·일정까지 불처럼 열변하는 팀장 앞에서 말없이 받아 적기만 하는 신입. 혼날 줄 알았는데 「셋 다 답장이 늦어서예요」 한 줄로 박수를 받았어요.\n오행으로 보면 불 기운은 밝히고 끌어올리는 힘, 물 기운은 듣고 모아서 흐르게 하는 힘이에요(재미로 보는 비유).\n말이 적다고 생각이 없는 게 아니에요. 듣고 모아서 한 줄로 정리하는 것도 기운이에요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-fire-water\n\n여러분은 회의에서 불 기운이에요, 물 기운이에요? 댓글로 알려 주세요.\n\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #오늘의기운 #회사생활 #회의 #신입",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-25 기안서 14편 중 5번(세운 님 선택). 소재 맥 ~/coding/_data/social-giun/gi-fire-water-2026-12-25/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "불 기운 팀장이 박수 친 이유 🔥💧\n\n회의 40분째, 답장·보고·일정까지 불처럼 열변하는 팀장 앞에서 말없이 받아 적기만 하는 신입. 혼날 줄 알았는데 「셋 다 답장이 늦어서예요」 한 줄로 박수를 받았어요.\n오행으로 보면 불 기운은 밝히고 끌어올리는 힘, 물 기운은 듣고 모아서 흐르게 하는 힘이에요(재미로 보는 비유).\n말이 적다고 생각이 없는 게 아니에요. 듣고 모아서 한 줄로 정리하는 것도 기운이에요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-fire-water\n\n여러분은 회의에서 불 기운이에요, 물 기운이에요? 댓글로 알려 주세요.\n\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #오늘의기운 #회사생활 #회의 #신입"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 85.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-fire-water round 3 (2026-12-25T22:28:41+09:00)"
+   }
+  },
+  {
+   "slug": "kkok-s4-year-end-tax-2026",
+   "title": "올해 연말정산, 바뀐 공제 셋 · 1월 15일 간소화 전에",
+   "text": "1월 일정 D-day와 환급·월세·의료비 계산기를 한곳에 모았어요.\n\n확정 (2026년 귀속부터)\n· 9세 미만 또는 초등 2학년 이하 자녀의 예능학원·체육시설 수강료(주 1회 이상, 월 단위)도 교육비 세액공제 15%. 학교 교육비와 합쳐 1명 연 300만 원 (소득세법 제59조의4)\n· 신용카드 등 소득공제 기본한도: 총급여 7천만 원 이하 자녀 1명 350만·2명 이상 400만 원, 7천만 원 초과 275만·300만 원 (조세특례제한법 제126조의2)\n· 사는 시·군·구가 다른 무주택 맞벌이 부부는 각자 월세액 세액공제(신청자 총급여 8천만 원 이하), 한도는 부부 합산 연 1천만 원. 무주택 세대·주택 규모 같은 기존 요건은 그대로 (조세특례제한법 제95조의2)\n\n일정\n· 1월 15일 간소화 서비스 개통 (예정, 국세청 발표)\n· 회사가 일괄제공을 쓰면 1월 19일까지 홈택스·손택스에서 동의 (회사 명단 등록은 1월 14일까지)\n· 빠뜨린 공제는 5월 31일까지 종합소득세 신고로 추가\n· 문의 국세청 상담센터 126 · 홈택스 https://www.hometax.go.kr\n기준일 2026-12-25.\n\n출처:\n국세청 보도자료 「연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요」 (2026-12-16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n정책브리핑 (2026-12-16) https://www.korea.kr/news/policyNewsView.do?newsId=148978036\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요. 세무 상담이 아닌 일반 정보예요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.",
+   "tags": "#연말정산 #13월의월급 #간소화서비스 #월세공제 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-preview-2026/",
+   "utm_campaign": "kkok_s4",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s4-year-end-tax-2026.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s4-year-end-tax-2026.mp4",
+   "youtube": {
+    "title": "올해 연말정산, 바뀐 공제 셋 · 1월 15일 간소화 전에 #꼭챙기세요 #shorts",
+    "description": "https://tools.oiyo.net/ko/year-end-settlement-preview-2026/?utm_source=youtube&utm_medium=shorts&utm_campaign=kkok_s4&utm_content=kkok-s4-year-end-tax-2026\n1월 일정 D-day와 환급·월세·의료비 계산기를 한곳에 모았어요.\n\n확정 (2026년 귀속부터)\n· 9세 미만 또는 초등 2학년 이하 자녀의 예능학원·체육시설 수강료(주 1회 이상, 월 단위)도 교육비 세액공제 15%. 학교 교육비와 합쳐 1명 연 300만 원 (소득세법 제59조의4)\n· 신용카드 등 소득공제 기본한도: 총급여 7천만 원 이하 자녀 1명 350만·2명 이상 400만 원, 7천만 원 초과 275만·300만 원 (조세특례제한법 제126조의2)\n· 사는 시·군·구가 다른 무주택 맞벌이 부부는 각자 월세액 세액공제(신청자 총급여 8천만 원 이하), 한도는 부부 합산 연 1천만 원. 무주택 세대·주택 규모 같은 기존 요건은 그대로 (조세특례제한법 제95조의2)\n\n일정\n· 1월 15일 간소화 서비스 개통 (예정, 국세청 발표)\n· 회사가 일괄제공을 쓰면 1월 19일까지 홈택스·손택스에서 동의 (회사 명단 등록은 1월 14일까지)\n· 빠뜨린 공제는 5월 31일까지 종합소득세 신고로 추가\n· 문의 국세청 상담센터 126 · 홈택스 https://www.hometax.go.kr\n기준일 2026-12-25.\n\n출처:\n국세청 보도자료 「연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요」 (2026-12-16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n정책브리핑 (2026-12-16) https://www.korea.kr/news/policyNewsView.do?newsId=148978036\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요. 세무 상담이 아닌 일반 정보예요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#연말정산 #13월의월급 #간소화서비스 #월세공제 #꼭챙기세요 #shorts",
+    "categoryId": "27"
+   },
+   "instagram": {
+    "caption": "올해 연말정산, 바뀐 공제 셋 · 1월 15일 간소화 전에\n\n👉 프로필 링크 → tools.oiyo.net/ko/year-end-settlement-preview-2026/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s4&utm_content=kkok-s4-year-end-tax-2026\n1월 일정 D-day와 환급·월세·의료비 계산기를 한곳에 모았어요.\n\n확정 (2026년 귀속부터)\n· 9세 미만 또는 초등 2학년 이하 자녀의 예능학원·체육시설 수강료(주 1회 이상, 월 단위)도 교육비 세액공제 15%. 학교 교육비와 합쳐 1명 연 300만 원 (소득세법 제59조의4)\n· 신용카드 등 소득공제 기본한도: 총급여 7천만 원 이하 자녀 1명 350만·2명 이상 400만 원, 7천만 원 초과 275만·300만 원 (조세특례제한법 제126조의2)\n· 사는 시·군·구가 다른 무주택 맞벌이 부부는 각자 월세액 세액공제(신청자 총급여 8천만 원 이하), 한도는 부부 합산 연 1천만 원. 무주택 세대·주택 규모 같은 기존 요건은 그대로 (조세특례제한법 제95조의2)\n\n일정\n· 1월 15일 간소화 서비스 개통 (예정, 국세청 발표)\n· 회사가 일괄제공을 쓰면 1월 19일까지 홈택스·손택스에서 동의 (회사 명단 등록은 1월 14일까지)\n· 빠뜨린 공제는 5월 31일까지 종합소득세 신고로 추가\n· 문의 국세청 상담센터 126 · 홈택스 https://www.hometax.go.kr\n기준일 2026-12-25.\n\n출처:\n국세청 보도자료 「연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요」 (2026-12-16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n정책브리핑 (2026-12-16) https://www.korea.kr/news/policyNewsView.do?newsId=148978036\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요. 세무 상담이 아닌 일반 정보예요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#연말정산 #13월의월급 #간소화서비스 #월세공제 #꼭챙기세요"
+   },
+   "dates": {
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-13"
+   },
+   "times": {
+    "youtube": "20:00",
+    "instagram": "19:00"
+   },
+   "source": "「꼭 챙기세요」 S4. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s4/",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s4-year-end-tax-2026"
+   }
   }
  ]
 }

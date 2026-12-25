@@ -31,12 +31,27 @@ export function withUtm(url, source, medium, campaign, content) {
   return u.toString();
 }
 
+// 손으로 쓴 설명·캡션 속 우리 사이트(*.oiyo.net) 링크에도 UTM을 붙인다(2026-12-23 채널 점검: 74편 중 UTM 30편).
+// 이미 utm_ 이 있는 링크, 메일 주소(@oiyo.net)는 건드리지 않는다. 주소 끝 마침표·괄호는 링크에서 뺀다.
+export function utmLinks(text, source, medium, campaign, content) {
+  if (!text) return text;
+  return text.replace(/(?<![@\w.])((?:https?:\/\/)?(?:[a-z0-9-]+\.)*oiyo\.net(?:\/[^\s)\]]*)?)/gi, (m, url, off, all) => {
+    const tail = (url.match(/[.,!?。]+$/) || [""])[0];
+    const core = tail ? url.slice(0, -tail.length) : url;
+    if (/utm_/.test(core)) return m;
+    if (!/^https?:\/\//i.test(core) && !core.includes("/")) return m; // "oiyo.net" 글자만 있으면 그대로
+    const scheme = /^https?:\/\//i.test(core);
+    const full = withUtm(scheme ? core : `https://${core}`, source, medium, campaign, content);
+    return (scheme ? full : full.replace(/^https:\/\//, "")) + tail;
+  });
+}
+
 const linkOf = (item) => item.url || `https://oiyo.net/ko/${item.slug}/`;
 
 export function youtubeMeta(item) {
   const link = withUtm(linkOf(item), "youtube", item.youtube?.longform ? "longform" : "shorts", item.utm_campaign, item.slug);
   const short = !item.youtube?.longform;
-  const description = item.youtube?.description
+  const description = utmLinks(item.youtube?.description, "youtube", short ? "shorts" : "longform", item.utm_campaign, item.slug)
     || [item.text, link, `${item.tags || ""}${short ? " #shorts" : ""}`.trim()].filter(Boolean).join("\n\n");
   const title = item.youtube?.title || `${item.title}${short ? " #Shorts" : ""}`;
   return {
@@ -49,15 +64,18 @@ export function youtubeMeta(item) {
 }
 
 export function instagramCaption(item) {
-  if (item.instagram?.caption) return item.instagram.caption;
+  if (item.instagram?.caption) return utmLinks(item.instagram.caption, "instagram", "reels", item.utm_campaign, item.slug);
   const link = withUtm(linkOf(item), "instagram", "reels", item.utm_campaign, item.slug).replace(/^https:\/\//, "");
   return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
 }
 
+// 게시 시각: 플랫폼마다 다르면 times.youtube·times.instagram, 같으면 time, 없으면 19:00.
+export const timeOf = (item, platform) => item.times?.[platform] || item.time || "19:00";
+
 // 유튜브 resource. 미래 시각이면 private + publishAt(유튜브 규칙), 지났으면 바로 public.
 export function youtubeResource(item, now = new Date()) {
   const m = youtubeMeta(item).youtube;
-  const at = new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`);
+  const at = new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`);
   const future = at.getTime() > now.getTime() + 15 * 60e3;
   return {
     snippet: { title: m.title.slice(0, 100), description: m.description.slice(0, 4900), categoryId: m.categoryId, defaultLanguage: "ko",
@@ -69,10 +87,36 @@ export function youtubeResource(item, now = new Date()) {
 
 const key = (item, platform) => `${item.slug}@${item[platform === "youtube" ? "ytChannel" : "igAccount"] || "oiyo"}`;
 
-// 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없음.
-export function pendingYoutube(queue, state) {
+// 품질 게이트 (세운 2026-12-24 「테스트를 통과한 작품만 내놓는다」). 게시일이 QUALITY_FROM 이후인 항목은
+// quality.verdict === "pass" 이고 점수가 합격선 이상이어야 올린다. 채점: company-brain scripts/quality-gate.py,
+// 기준표 projects/company-brain/quality-gate/rubrics.json. 이미 올린 항목(state 에 있음)은 건드리지 않는다.
+export const QUALITY_FROM = "2027-01-01";
+export const QUALITY_MIN = 85;
+export function qualityBlocked(item, platform) {
+  const d = item.dates?.[platform];
+  if (!d || d < QUALITY_FROM) return false;
+  const q = item.quality;
+  // 세운 2026-12-25 「올릴 수 있는 건 다 올리고 만들면서 연습」: 채점 기록이 없는 옛 재고만 practice(승인 메시지 id)로 통과. 미달(fail)은 그대로 막는다.
+  if (item.practice && !q) return false;
+  return !(q && q.verdict === "pass" && Number(q.score) >= QUALITY_MIN);
+}
+
+const replacedKey = (item, old) => `${item.slug}#rev${old.rev || 1}@${item.ytChannel || "oiyo"}`;
+
+// 새 판(rev): 예약까지 해 둔 영상을 새 파일로 바꿀 때 큐 항목에 rev 를 2, 3… 으로 올린다.
+// 옛 영상이 아직 공개 전일 때만 새로 올린다(이미 공개된 편은 다시 올리지 않는다).
+export function needsReupload(item, s, now = new Date()) {
+  return (item.rev || 1) > (s?.rev || 1) && !!s?.publishAt && new Date(s.publishAt).getTime() > now.getTime() + 15 * 60e3;
+}
+
+// 올릴 차례인 유튜브 항목: 날짜순, 아직 state 에 없거나 새 판으로 바꿔야 함.
+export function pendingYoutube(queue, state, now = new Date()) {
   return queue.items
-    .filter((i) => i.dates?.youtube && !state.youtube?.[key(i, "youtube")])
+    .filter((i) => {
+      const s = state.youtube?.[key(i, "youtube")];
+      return i.dates?.youtube && (!s || needsReupload(i, s, now));
+    })
+    .filter((i) => !qualityBlocked(i, "youtube"))
     .sort((a, b) => a.dates.youtube.localeCompare(b.dates.youtube));
 }
 
@@ -87,6 +131,15 @@ export function movedYoutube(queue, state, now = new Date()) {
   });
 }
 
+// 올린 뒤 제목·설명·태그만 고치기: 큐 항목을 고치고 metaRev 를 2, 3… 으로 올린다. 영상·공개 시각은 그대로 둔다.
+// 아직 안 올린 항목은 업로드 때 새 글로 올라가므로 여기 들어오지 않는다.
+export function staleMetaYoutube(queue, state) {
+  return queue.items.filter((i) => {
+    const s = i.dates?.youtube && state.youtube?.[key(i, "youtube")];
+    return s?.id && !s.withdrawnAt && (i.metaRev || 1) > (s.metaRev || 1);
+  });
+}
+
 // 이미 예약했는데 큐에서 빠졌거나 다른 채널로 옮겨 간 항목: 아직 공개 전이면 비공개로 내린다(지우지 않음).
 export function orphanedYoutube(queue, state, now = new Date()) {
   const keys = new Set(queue.items.filter((i) => i.dates?.youtube).map((i) => key(i, "youtube")));
@@ -94,6 +147,14 @@ export function orphanedYoutube(queue, state, now = new Date()) {
   return Object.entries(state.youtube || {})
     .filter(([k, s]) => !keys.has(k) && s.publishAt && !s.withdrawnAt && new Date(s.publishAt).getTime() > soon)
     .map(([k, s]) => ({ key: k, channel: k.split("@")[1] || "oiyo", s }));
+}
+
+// 맞춤 섬네일(item.thumbnail)이 있는데 아직 안 넣은 업로드. 이미 올라간 영상에도 나중에 넣을 수 있다.
+export function pendingThumbnails(queue, state) {
+  return queue.items.filter((i) => {
+    const s = i.thumbnail && state.youtube?.[key(i, "youtube")];
+    return s?.id && !s.withdrawnAt && s.thumbnail !== i.thumbnail;
+  });
 }
 
 // 채널마다 최근 24시간에 올린 개수. 유튜브 채널 하루 업로드 한도(12-21 실측: 미인증 OIYO가 24시간 10개째 다음에서 막힘)를 넘기지 않게 쓴다.
@@ -109,8 +170,9 @@ export function dueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
   const due = queue.items
     .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
-    .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && (i.time || "19:00") <= time))
-    .sort((a, b) => a.dates.instagram.localeCompare(b.dates.instagram));
+    .filter((i) => !qualityBlocked(i, "instagram"))
+    .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && timeOf(i, "instagram") <= time))
+    .sort((a, b) => `${a.dates.instagram} ${timeOf(a, "instagram")}`.localeCompare(`${b.dates.instagram} ${timeOf(b, "instagram")}`));
   const seen = new Set();
   return due.filter((i) => { const a = i.igAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; });
 }
@@ -141,8 +203,18 @@ async function channelToken(acct, tokens) {
   return tokens[acct.prefix];
 }
 
+// 보류 항목은 조용히 빠지지 않게 로그에 남긴다(배포 담당이 아침에 본다).
+export function heldForQuality(queue, state, platform) {
+  return queue.items.filter((i) => i.dates?.[platform] && !state[platform]?.[key(i, platform)] && qualityBlocked(i, platform));
+}
+function logHeld(queue, state, platform) {
+  const held = heldForQuality(queue, state, platform);
+  if (held.length) console.log(`품질 게이트 보류 ${platform} ${held.length}건(합격 기록 quality 없음): ${held.map((i) => `${i.slug}(${i.dates[platform]})`).join(", ")}`);
+}
+
 async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
+  logHeld(queue, state, "youtube");
   const tokens = {};
   let done = 0;
   for (const item of movedYoutube(queue, state)) {
@@ -152,6 +224,13 @@ async function youtube(queue, state, { dry, max }) {
     if (dry) { console.log(`[dry] 날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`); continue; }
     const access = acct && await channelToken(acct, tokens);
     if (!access) continue;
+    // 토큰 권한이 없는 채널(jipsa·giun·tech)은 스튜디오에서 손으로 옮긴다. 이미 새 시각이면 기록만 맞춘다.
+    const cur = (await getJson(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${s.id}`, { Authorization: `Bearer ${access}` })).items?.[0]?.status;
+    if (cur?.publishAt && new Date(cur.publishAt).getTime() === new Date(status.publishAt).getTime()) {
+      console.log(`이미 옮겨짐(기록만 맞춤) ${key(item, "youtube")} → ${status.publishAt}`);
+      s.publishAt = status.publishAt;
+      continue;
+    }
     const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
       headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
       body: JSON.stringify({ id: s.id, status }) });
@@ -159,6 +238,20 @@ async function youtube(queue, state, { dry, max }) {
     if (!r.ok) { console.log(`날짜 옮기기 실패(건너뜀) ${item.slug} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
     console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
     s.publishAt = status.publishAt;
+  }
+  for (const item of staleMetaYoutube(queue, state)) {
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const s = state.youtube[key(item, "youtube")];
+    const { snippet } = youtubeResource(item);
+    if (dry) { console.log(`[dry] 설명 고침 ${key(item, "youtube")} ${snippet.title}`); continue; }
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=snippet", { method: "PUT",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ id: s.id, snippet }) });
+    if (!r.ok) { console.log(`설명 고치기 실패(건너뜀) ${key(item, "youtube")} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`설명 고침 ${key(item, "youtube")} https://youtu.be/${s.id}`);
+    s.metaRev = item.metaRev;
   }
   for (const o of orphanedYoutube(queue, state)) {
     if (dry) { console.log(`[dry] 비공개로 내림 ${o.key} (${o.s.publishAt} 예약, 큐에 없음)`); continue; }
@@ -183,7 +276,7 @@ async function youtube(queue, state, { dry, max }) {
     const ch = item.ytChannel || "oiyo";
     const cap = acct.dailyMax || YT_DAILY_MAX;
     if (!dry && uploadsLast24h(state, ch) >= cap) {
-      const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+      const hours = (new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`).getTime() - Date.now()) / 3600e3;
       console.log(`24시간 ${cap}개 채움: ${ch} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
       limited.add(acct.prefix);
       continue;
@@ -204,7 +297,7 @@ async function youtube(queue, state, { dry, max }) {
     if (!init.ok || !location) {
       const text = await init.text();
       if (/uploadLimitExceeded/.test(text)) {
-        const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+        const hours = (new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`).getTime() - Date.now()) / 3600e3;
         console.log(`하루 업로드 한도: ${acct.prefix} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
         limited.add(acct.prefix);
         continue;
@@ -214,15 +307,39 @@ async function youtube(queue, state, { dry, max }) {
     const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(body.length) }, body });
     const v = await put.json();
     if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
-    state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString() };
-    console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${item.time || "19:00"} KST` : "바로 공개"})`);
+    const old = state.youtube[key(item, "youtube")];
+    state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString(),
+      ...(item.rev ? { rev: item.rev } : {}), ...(item.metaRev ? { metaRev: item.metaRev } : {}) };
+    // 옛 판은 큐에 없는 항목으로 남겨, 다음 실행의 orphanedYoutube 가 예약을 풀고 비공개로 내리게 한다.
+    if (old) {
+      state.youtube[replacedKey(item, old)] = old;
+      console.log(`새 판으로 바꿈 ${key(item, "youtube")}: 옛 판 ${old.url} 은 비공개로 내려야 함(토큰 권한이 없으면 스튜디오에서)`);
+    }
+    console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${timeOf(item, "youtube")} KST` : "바로 공개"})`);
     done++;
   }
   if (!done) console.log("유튜브: 올릴 항목 없음");
+  // 섬네일이 막혀도(채널 인증 등) 업로드 결과는 남긴다. 다음 실행에서 다시 시도한다.
+  for (const item of pendingThumbnails(queue, state)) {
+    if (dry) { console.log(`[dry] 섬네일 ${key(item, "youtube")}`); continue; }
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const s = state.youtube[key(item, "youtube")];
+    const img = await fetch(item.thumbnail);
+    if (!img.ok) { console.log(`섬네일 건너뜀 ${item.slug}: 주소 ${img.status}`); continue; }
+    const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${s.id}`, { method: "POST",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": item.thumbnail.endsWith(".png") ? "image/png" : "image/jpeg" },
+      body: Buffer.from(await img.arrayBuffer()) });
+    if (!r.ok) { console.log(`섬네일 실패(건너뜀) ${item.slug} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`섬네일 넣음 ${key(item, "youtube")} ${s.url}`);
+    s.thumbnail = item.thumbnail;
+  }
 }
 
 async function instagram(queue, state, { dry }) {
   state.instagram ||= {};
+  logHeld(queue, state, "instagram");
   const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
   for (const item of dueInstagram(queue, state)) {
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
@@ -282,7 +399,7 @@ async function ytStats(acct, tokens) {
   const ch = (await getJson(`${API}/channels?part=snippet,statistics,contentDetails&mine=true`, H)).items?.[0];
   if (!ch) return { error: "채널 못 찾음" };
   const st = ch.statistics;
-  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=15&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
+  const ids = ((await getJson(`${API}/playlistItems?part=contentDetails&maxResults=50&playlistId=${ch.contentDetails.relatedPlaylists.uploads}`, H)).items || []).map((i) => i.contentDetails.videoId);
   const vids = ids.length ? ((await getJson(`${API}/videos?part=snippet,statistics,status&id=${ids.join(",")}`, H)).items || []) : [];
   // 댓글: 댓글 있는 최근 영상 5편까지, 영상마다 최근 5개.
   const comments = [];
@@ -291,13 +408,22 @@ async function ytStats(acct, tokens) {
     if (r.error) { comments.push({ video: v.id, error: r.error }); continue; }
     for (const c of r.items || []) { const t = c.snippet.topLevelComment.snippet; comments.push({ video: v.id, author: t.authorDisplayName, text: t.textOriginal.slice(0, 200), at: t.publishedAt, replies: c.snippet.totalReplyCount }); }
   }
-  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost`, H);
+  const a = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${daysAgo(28)}&endDate=${daysAgo(1)}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost,likes,dislikes,shares,comments`, H);
   const last28 = a.rows?.[0] ? Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]])) : { error: a.error || "행 없음" };
+  // 영상별 누적 분석(2026-12-23 세운: 조회·좋아요·싫어요·댓글 등 모든 정보를 애널리틱스에서). 노출수·클릭률은 Analytics API 에 없음(Studio 전용).
+  const per = {};
+  if (ids.length) {
+    const pv = await getJson(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2020-01-01&endDate=${daysAgo(0)}&dimensions=video&filters=video==${ids.join(",")}&metrics=views,likes,dislikes,shares,comments,estimatedMinutesWatched,averageViewDuration,averageViewPercentage&maxResults=50`, H);
+    for (const row of pv.rows || []) per[row[0]] = Object.fromEntries(pv.columnHeaders.slice(1).map((h, i) => [h.name, row[i + 1]]));
+    if (pv.error) per._error = pv.error;
+  }
   return {
     channel: { id: ch.id, title: ch.snippet.title, subscribers: Number(st.subscriberCount), views: Number(st.viewCount), videos: Number(st.videoCount) },
     last28,
     recent: vids.map((v) => ({ id: v.id, title: v.snippet.title, publishedAt: v.status.publishAt || v.snippet.publishedAt, privacy: v.status.privacyStatus,
-      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0) })),
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0),
+      analytics: per[v.id] || null })),
+    analyticsError: per._error || null,
     comments,
   };
 }

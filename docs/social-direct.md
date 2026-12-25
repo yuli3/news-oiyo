@@ -9,8 +9,8 @@
 4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
 
 ## 항목
-`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
-`youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
+`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), times{youtube,instagram}(플랫폼마다 시각이 다를 때), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
+`youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 롱폼은 `thumbnail`(공개 이미지 주소, 1280×720 jpg·png, 2MB 이하)을 적으면 맞춤 섬네일도 넣는다. 이미 올라간 영상에도 된다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
 
 ## 비밀값 (Settings → Secrets → Actions)
 | 이름 | 무엇 | 받는 법 |
@@ -40,3 +40,25 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 - 그래서 스크립트는 채널마다 최근 24시간 8개(`YT_DAILY_MAX`, 계정별 `dailyMax` 로 바꿈)까지만 올리고 나머지는 다음 실행으로 넘긴다. 남은 2개는 스튜디오 수작업용 여유.
 - 막힌 항목의 공개가 30시간 안이면 로그에 「스튜디오 수작업 업로드 검토」가 찍힌다 → 배포 담당이 스튜디오에서 올리고 예약한다.
 - 12-22: OIYO 채널 전화 인증 완료(support@ 계정) → `accounts.youtube.oiyo.dailyMax` 20. 다른 채널은 기본 8.
+
+## 품질 게이트 (2026-12-24~)
+
+세운 12-24 「테스트를 통과한 작품만 내놓는다」. 게시일이 **2027-01-01 이후**인 항목은 `quality: {"verdict": "pass", "score": 85 이상, "ref": "<quality-scores.jsonl 시각>"}`이 있어야 올린다. 없으면 올리지 않고 실행 로그에 「품질 게이트 보류」로 남긴다. 이미 올린 항목은 건드리지 않는다. 채점은 company-brain `scripts/quality-gate.py score`, 기준표 `projects/company-brain/quality-gate/rubrics.json`.
+
+## 올린 유튜브 영상의 제목·설명만 바꾸기 (metaRev)
+
+대기열 항목의 글을 고치고 `"metaRev": 2`(다음엔 3)를 넣으면, 다음 유튜브 실행이 제목·설명·태그만 바꾼다. 영상과 공개 시각은 그대로다. OIYO 말고 다른 채널은 토큰 권한이 없어 스튜디오에서 손으로 고친다.
+
+## 예약해 둔 유튜브 영상을 새 파일로 바꾸기 (rev)
+
+대기열 항목에 `"rev": 2`(다음엔 3)를 넣으면, 옛 영상이 아직 공개 전일 때 새 파일을 같은 날짜로 다시 올린다. 옛 판은 상태 파일에 `<slug>#rev1@<채널>`로 남고, 다음 실행이 예약을 풀어 비공개로 내린다. OIYO 말고 다른 채널은 토큰 권한이 없어 403이 나므로 **배포 담당이 스튜디오에서 옛 판을 비공개로 내려야 한다**. 안 내리면 두 편이 같이 공개된다.
+
+### 연습 편 (2026-12-25~)
+
+세운 12-25 「올릴 수 있는 건 다 올리고 만들면서 연습」. 채점 기록이 없는 옛 재고는 `practice: "<승인 메시지 id>"`가 있으면 1월 1일 이후에도 올린다. `quality`가 미달이면 `practice`가 있어도 막는다. 새로 만드는 편에는 쓰지 않는다(채점받고 `quality`를 넣는다).
+
+인스타는 실행 한 번에 계정마다 한 편이라, 하루 여러 편이면 12:20·19:00(Hermes)·21:20 실행이 이른 것부터 하나씩 올린다.
+
+## 재생목록
+
+유튜브 업로드 뒤마다 `scripts/youtube-playlists.mjs`가 `social/playlists.json` 규칙(대기열 slug·영상 제목)으로 시리즈별 재생목록을 만들고 빠진 영상을 넣어요. 쇼츠와 롱폼을 함께 묶어요. 새 시리즈는 규칙 한 줄을 더하면 돼요. 어디에도 안 맞는 영상은 로그 「시리즈 없음」에 나와요. 쓰기에는 `youtube` 또는 `youtube.force-ssl` 범위 토큰이 필요해요(12-25 기준 OIYO만 있음, 나머지는 스튜디오에서).

@@ -65,7 +65,7 @@ jobs:
         run: node scripts/check-test-wiring.mjs
 
       - name: Collector, CLI, topic index and reactions unit tests
-        run: node --test scripts/test/collector-fetch.test.mjs scripts/test/indie-show-redirect.test.mjs scripts/test/raw-news-cli.test.mjs scripts/test/topic-index.test.mjs scripts/test/youtube-reactions.test.mjs
+        run: node --test scripts/test/collector-fetch.test.mjs scripts/test/indie-show-redirect.test.mjs scripts/test/raw-news-cli.test.mjs scripts/test/topic-index.test.mjs scripts/test/youtube-reactions.test.mjs scripts/test/insert-day.test.mjs
 
       - name: Build
         run: npm run build

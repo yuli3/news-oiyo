@@ -34,7 +34,33 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
   <h2 id="price-table">성능·가격 한눈에 보기</h2>
   <p class="sub">{ep.priceBasis}</p>
   <div class="table-scroll" tabindex="0" role="region" aria-label="성능·가격 비교표">
-    {ep.tableMode === "subscription" ? (
+    {ep.tableMode === "tokens" ? (
+      <table class="price">
+        <caption>{ep.tableCaption ?? `${ep.categoryLabel} ${ep.priceTable.length}종 성능·토큰 가격`}</caption>
+        <thead>
+          <tr>
+            <th scope="col">모델</th>
+            <th scope="col"><a href={src["aa-index"]?.url}>AA 지능 지수</a></th>
+            <th scope="col">입력 100만 토큰</th>
+            <th scope="col">출력 100만 토큰</th>
+            <th scope="col">AA 과제당 비용</th>
+            <th scope="col">출시</th>
+          </tr>
+        </thead>
+        <tbody>
+          {ep.priceTable.map((r) => (
+            <tr>
+              <th scope="row">{r.model}{r.note && <span class="cell-note">{r.note}</span>}</th>
+              <td>{r.aaIndex ?? "—"}</td>
+              <td>{r.usdIn != null ? usd(r.usdIn) : r.priceText}</td>
+              <td>{r.usdOut != null ? usd(r.usdOut) : "—"}</td>
+              <td>{r.aaTaskCost != null ? usd(r.aaTaskCost) : "—"}</td>
+              <td>{r.released}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : ep.tableMode === "subscription" ? (
       <table class="price">
         <caption>{ep.tableCaption ?? `${ep.categoryLabel} ${ep.priceTable.length}종 요금·특징 비교`}</caption>
         <thead>
@@ -94,7 +120,7 @@ const score = (s: { elo: number; range: string } | null) => (s ? `${s.elo} (${s.
       </table>
     )}
   </div>
-  <p class="sub">{ep.tableMode === "subscription" ? "요금은 공식 웹 결제 기준(USD)이며, 한국 원화·앱스토어 결제 시 환율과 부가세·수수료에 따라 달라질 수 있어요." : "점수는 높을수록 좋아요. 괄호 안 순위가 겹치면(예: 1-4위) 통계적으로 같은 등급이에요. \"—\"는 그 순위표에 없거나 공개되지 않은 값이에요."}</p>
+  <p class="sub">{ep.tableMode === "tokens" ? "지능 지수는 높을수록 좋아요(같은 숫자는 같은 등급으로 보세요). 토큰 가격은 각 회사 공식 API 가격표의 기본 요금이고, 'AA 과제당 비용'은 Artificial Analysis 지능 지수 평가 과제 하나를 푸는 데 실제로 든 돈이라 생각(추론) 토큰까지 들어가요. \"—\"는 공개되지 않은 값이에요." : ep.tableMode === "subscription" ? "요금은 공식 웹 결제 기준(USD)이며, 한국 원화·앱스토어 결제 시 환율과 부가세·수수료에 따라 달라질 수 있어요." : "점수는 높을수록 좋아요. 괄호 안 순위가 겹치면(예: 1-4위) 통계적으로 같은 등급이에요. \"—\"는 그 순위표에 없거나 공개되지 않은 값이에요."}</p>
 
   <h2>읽어 보니 보이는 것</h2>
   {ep.findings.map((f) => (<section class="finding"><h3>{f.title}</h3><p>{f.body}</p></section>))}

@@ -22,6 +22,17 @@ company-brain `projects/social/plans/tech-shorts-channel-2026-12-01.md`, 수익�
 이미 구독 중인 도구로 직접 잰 결과. 먼저 news.oiyo.net 에 과제·정답·회차별 결과를 실은 기사를 올리고, 편에는 `test`(task·subjects·date·url)와
 `tip`(따라 할 한 줄), `steps[].bars`(name·ok·of 막대)를 쓴다. 비교 대상인 AI 가 채점했으면 `caveat` 에 밝힌다. 예: `2026-12-26-ai-bakery-test.json`.
 
+## 「새 모델 첫날」 편 (kind `launch`, 2026-12-23)
+
+세운 12-23 카드 「이벤트 방식으로 바꾸기」: 테크픽은 정해진 요일보다 새 AI 모델이 나온 날에 낸다.
+감지는 company-brain `projects/ai-workenv/runbooks/new-model-routine.md`의 새 모델 루틴이 하고, 예약 작업이 하루 2번(07:43·13:43 KST) 확인한다.
+
+- `model` {name, nameKo, company, released, announcement(공식 발표 https), docs?}, `test` {ranAt, where, label?, also?, say?}.
+- 발표 뒤 2일 안에만. `steps`에 tag 「직접 해 봄」 하나 이상, `sources` 첫 줄은 공식 발표. 소문·유출 낱말은 검사기가 막는다.
+- 숫자는 우리가 잰 것만. 직접 돌려볼 수 없는 모델은 첫날 편을 만들지 않고 루틴 2회차(3~10일 뒤 사례)로 넘긴다.
+- 하루 최대 1편. 월요일 「대담 한 줄」은 지난 7일 안에 새 모델 편이 없을 때만 낸다.
+- 목소리 relay가 당일 편만 읽으니 그날 20:05 KST 전에 머지한다.
+
 ## 파이프라인
 
 ```

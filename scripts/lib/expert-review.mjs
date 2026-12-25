@@ -17,6 +17,7 @@ export function validateEpisode(ep, where = `expert-review/${ep?.slug}`) {
   const hasPrice = (r) =>
     typeof r.usdPerMin === "number" ||
     typeof r.usdPerMonth === "number" ||
+    typeof r.usdOut === "number" ||
     typeof r.lmarena?.usdPerVideo === "number";
   const priced = rows.filter(hasPrice);
   if (priced.length < MIN_PRICE_ROWS) errs.push(`${where}: 가격 비교표에 가격 있는 행이 ${MIN_PRICE_ROWS}개 이상 필요(연재 규칙)`);
@@ -40,3 +41,6 @@ export function validateEpisode(ep, where = `expert-review/${ep?.slug}`) {
 export const usd = (n) => `$${n.toFixed(2)}`;
 /** 1분 가격 → 8초 한 컷 환산(쇼츠 한 장면 길이). */
 export const per8s = (perMin) => usd((perMin / 60) * 8);
+
+/** 토큰 단가(100만 개당 USD)로 한 작업 비용. inM·outM은 100만 토큰 단위. */
+export const tokenCost = (usdIn, usdOut, inM, outM) => usdIn * inM + usdOut * outM;

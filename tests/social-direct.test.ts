@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const load = () => import("../scripts/social-direct.mjs");
-const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" } };
+const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" }, quality: { verdict: "pass", score: 90 } };
 
 test("유튜브: 미래 날짜는 private + 그날 19:00 KST publishAt, 지난 날짜는 바로 public", async () => {
   const { youtubeResource } = await load();
@@ -24,7 +24,24 @@ test("인스타: 게시 시각 전엔 안 올리고, 계정마다 하나씩, 이
   assert.deepEqual(dueInstagram(q, { instagram: { "y@oiyo": { id: "1" } } }, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["x", "z"]);
 });
 
-test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 둘 없음", () => {
+test("품질 게이트: 2027-01-01부터 합격 기록(85점 이상 pass) 없는 항목은 올리지 않고 보류로 남김", async () => {
+  const { pendingYoutube, dueInstagram, qualityBlocked, heldForQuality } = await load();
+  const old = { ...item, slug: "old", dates: { youtube: "2026-12-30", instagram: "2026-12-30" } };
+  const pass = { ...item, slug: "pass", quality: { verdict: "pass", score: 88 } };
+  const low = { ...item, slug: "low", quality: { verdict: "pass", score: 80 } };
+  const none = { ...item, slug: "none", quality: undefined };
+  assert.equal(qualityBlocked(old, "youtube"), false);
+  assert.equal(qualityBlocked(pass, "instagram"), false);
+  assert.equal(qualityBlocked(low, "instagram"), true);
+  assert.equal(qualityBlocked(none, "youtube"), true);
+  const q = { items: [old, pass, low, none] };
+  assert.deepEqual(pendingYoutube(q, {}).map((i: any) => i.slug), ["old", "pass"]);
+  assert.deepEqual(dueInstagram({ items: [pass, none] }, {}, new Date("2027-01-05T10:01:00Z")).map((i: any) => i.slug), ["pass"]);
+  assert.deepEqual(heldForQuality(q, {}, "youtube").map((i: any) => i.slug), ["low", "none"]);
+  assert.deepEqual(heldForQuality(q, { youtube: { "none@oiyo": { id: "v" } } }, "youtube").map((i: any) => i.slug), ["low"]);
+});
+
+test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 같은 시각 둘 없음", () => {
   const q = JSON.parse(readFileSync(new URL("../social/direct-queue.json", import.meta.url), "utf8"));
   const seen = new Set();
   for (const i of q.items) {
@@ -33,7 +50,7 @@ test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있�
     if (i.dates.youtube) assert.ok(q.accounts.youtube[i.ytChannel || "oiyo"], i.slug);
     if (i.dates.instagram) assert.ok(q.accounts.instagram[i.igAccount || "oiyo"], i.slug);
     for (const [p, d] of Object.entries(i.dates)) {
-      const k = `${p}:${p === "youtube" ? i.ytChannel || "oiyo" : i.igAccount || "oiyo"}:${d}:${i.time || "19:00"}`;
+      const k = `${p}:${p === "youtube" ? i.ytChannel || "oiyo" : i.igAccount || "oiyo"}:${d}:${i.times?.[p] || i.time || "19:00"}`;
       assert.ok(!seen.has(k), `겹침 ${k}`);
       seen.add(k);
     }
@@ -54,6 +71,20 @@ test("movedYoutube: 날짜가 바뀐 미래 예약만 옮긴다", async () => {
     "c@oiyo": { id: "C", publishAt: "2026-12-21T05:05:00.000Z" },
   } };
   assert.deepEqual(movedYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["a"]);
+});
+
+test("유튜브: metaRev 를 올린, 이미 올라간 영상만 설명을 고친다", async () => {
+  const { staleMetaYoutube } = await load();
+  const dates = { youtube: "2027-01-10" };
+  const queue = { items: [
+    { slug: "fix", dates, metaRev: 2 }, { slug: "done", dates, metaRev: 2 }, { slug: "same", dates },
+    { slug: "new", dates, metaRev: 2 }, { slug: "down", dates, metaRev: 2 },
+  ] };
+  const state = { youtube: {
+    "fix@oiyo": { id: "A" }, "done@oiyo": { id: "B", metaRev: 2 }, "same@oiyo": { id: "C" },
+    "down@oiyo": { id: "D", withdrawnAt: "2026-12-21T00:00:00Z" },
+  } };
+  assert.deepEqual(staleMetaYoutube(queue, state).map((i: { slug: string }) => i.slug), ["fix"]);
 });
 
 test("유튜브: 큐에서 빠지거나 채널을 옮긴 예약은 비공개로 내릴 대상, 지난 것·이미 내린 것은 제외", async () => {
@@ -78,4 +109,60 @@ test("유튜브: 채널별 최근 24시간 업로드 수", async () => {
   } };
   assert.equal(uploadsLast24h(state, "oiyo", new Date("2026-12-21T10:00:00Z")), 1);
   assert.equal(uploadsLast24h(state, "giun", new Date("2026-12-21T10:00:00Z")), 1);
+});
+
+test("유튜브: 맞춤 섬네일은 올라간 영상에 한 번만 넣는다", async () => {
+  const { pendingThumbnails } = await load();
+  const t = "https://example.com/a.jpg";
+  const queue = { items: [...["new", "done", "waiting", "gone"].map((slug) => ({ ...item, slug, thumbnail: t })), { ...item, slug: "none" }] };
+  const state = { youtube: {
+    "new@oiyo": { id: "A" },
+    "done@oiyo": { id: "B", thumbnail: t },
+    "gone@oiyo": { id: "C", withdrawnAt: "2026-12-21T00:00:00Z" },
+    "none@oiyo": { id: "D" },
+  } };
+  assert.deepEqual(pendingThumbnails(queue, state).map((i: { slug: string }) => i.slug), ["new"]);
+});
+
+test("손으로 쓴 설명·캡션 속 oiyo.net 링크에 UTM, 메일·이미 붙은 링크는 그대로", async () => {
+  const { utmLinks } = await import("../scripts/social-direct.mjs");
+  const out = utmLinks("https://news.oiyo.net/ai/wow/2026-W52/. 문의 support@oiyo.net · tools.oiyo.net/ko/x/ · https://oiyo.net/?utm_source=a", "youtube", "shorts", "c", "s");
+  assert.ok(out.includes("https://news.oiyo.net/ai/wow/2026-W52/?utm_source=youtube&utm_medium=shorts&utm_campaign=c&utm_content=s."));
+  assert.ok(out.includes("support@oiyo.net "));
+  assert.ok(out.includes("tools.oiyo.net/ko/x/?utm_source=youtube"));
+  assert.ok(out.includes("https://oiyo.net/?utm_source=a"));
+});
+
+test("유튜브: rev 를 올리면 공개 전 예약만 새 판으로 다시 올리고, 옛 판은 비공개로 내릴 목록에 남는다", async () => {
+  const { pendingYoutube, orphanedYoutube } = await load();
+  const now = new Date("2026-12-25T00:00:00Z");
+  const it = (slug: string, rev?: number) => ({ ...item, slug, dates: { youtube: "2027-01-04" }, quality: { verdict: "pass", score: 90 }, ...(rev ? { rev } : {}) });
+  const queue = { items: [it("swap", 2), it("same"), it("done", 2), it("live", 2)] };
+  const future = "2027-01-04T10:00:00Z";
+  const state = { youtube: {
+    "swap@oiyo": { id: "A", publishAt: future },
+    "same@oiyo": { id: "B", publishAt: future },
+    "done@oiyo": { id: "C", publishAt: future, rev: 2 },
+    "done#rev1@oiyo": { id: "C0", publishAt: future },
+    "live@oiyo": { id: "D", publishAt: "2026-12-20T10:00:00Z" },
+  } };
+  assert.deepEqual(pendingYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["swap"]);
+  assert.deepEqual(orphanedYoutube(queue, state, now).map((o: { key: string; channel: string }) => [o.key, o.channel]), [["done#rev1@oiyo", "oiyo"]]);
+});
+
+test("times: 플랫폼마다 다른 시각, 같은 날 두 편은 이른 것부터 하나씩", async () => {
+  const { youtubeResource, dueInstagram } = await load();
+  const a = { ...item, slug: "a", times: { youtube: "21:00", instagram: "12:00" } };
+  assert.equal(youtubeResource(a, new Date("2026-12-16T00:00:00Z")).status.publishAt, "2027-01-05T12:00:00.000Z");
+  const q = { items: [item, a] };
+  const at = new Date("2027-01-05T10:01:00Z");
+  assert.deepEqual(dueInstagram(q, {}, at).map((i: any) => i.slug), ["a"]);
+  assert.deepEqual(dueInstagram(q, { instagram: { "a@oiyo": { id: "1" } } }, at).map((i: any) => i.slug), ["x"]);
+  assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T02:59:00Z")), []);
+});
+
+test("practice: 채점 기록이 없는 항목만 통과, 미달은 계속 막음", async () => {
+  const { qualityBlocked } = await load();
+  assert.equal(qualityBlocked({ ...item, quality: undefined, practice: "cmsg_x" }, "instagram"), false);
+  assert.equal(qualityBlocked({ ...item, quality: { verdict: "fail", score: 76 }, practice: "cmsg_x" }, "instagram"), true);
 });
