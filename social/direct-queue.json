@@ -111,19 +111,31 @@
   },
   {
    "slug": "hanyang-fire-1426",
-   "title": "1426 한양 대화재, 내가 대책을 낸다면?",
-   "text": "1426년 2월 15일 한양 대화재로 돌아가 불 대책 5가지를 골라 보세요. 세종 조정이 실제로 정한 대책과 맞춰 봐요.",
-   "tags": "#타임슬립 #조선 #세종",
-   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/hanyang-fire-1426.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/hanyang-fire-1426.mp4",
+   "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다",
+   "text": "1426년 2월 15일 한양 대화재. 하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었어요.",
+   "tags": "#한양대화재 #세종 #조선왕조실록 #오이요",
+   "url": "https://oiyo.net/ko/hanyang-fire-1426/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/hanyang-fire-1426-v2.mp4",
+   "youtube": {
+    "title": "하루 만에 2,170채가 불탄 날, 세종은 한양에 없었다 #조선 #shorts",
+    "description": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "하루 만에 집 2,170채가 불탔는데 세종은 한양에 없었습니다. 1426년 2월 15일, 한양 대화재예요.\n불이 난 지 열하루 만에 불만 맡는 관청 「금화도감」이 생겼어요.\n그날로 돌아간다면 무엇부터 하시겠어요? 대책 5가지를 고르고 세종 조정의 답과 맞춰 보세요: https://oiyo.net/ko/hanyang-fire-1426/?utm_source=instagram&utm_medium=reel&utm_campaign=hanyang-fire-1426-v2\n원문: 조선왕조실록 세종 8년 2월 15일 https://sillok.history.go.kr/id/kda_10802015_003 · 26일 https://sillok.history.go.kr/id/kda_10802026_005 (국사편찬위원회)\n장면은 AI(Gemini)로 만든 재연이고 실제 기록 영상이 아니에요. 실록 사진은 진짜 원본이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Gemini로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n#한양대화재 #세종 #조선왕조실록 #오이요"
+   },
+   "source": "조선왕조실록 세종 8년 2월 15·16·26일",
+   "utm_campaign": "hanyang-fire-1426-v2",
+   "rev": 2,
    "dates": {
     "youtube": "2026-12-27",
     "instagram": "2027-01-04"
    },
    "times": {
     "instagram": "21:00"
-   },
-   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
+   }
   },
   {
    "slug": "sticker-when-04-morning",
