@@ -131,6 +131,15 @@ export function movedYoutube(queue, state, now = new Date()) {
   });
 }
 
+// 올린 뒤 제목·설명·태그만 고치기: 큐 항목을 고치고 metaRev 를 2, 3… 으로 올린다. 영상·공개 시각은 그대로 둔다.
+// 아직 안 올린 항목은 업로드 때 새 글로 올라가므로 여기 들어오지 않는다.
+export function staleMetaYoutube(queue, state) {
+  return queue.items.filter((i) => {
+    const s = i.dates?.youtube && state.youtube?.[key(i, "youtube")];
+    return s?.id && !s.withdrawnAt && (i.metaRev || 1) > (s.metaRev || 1);
+  });
+}
+
 // 이미 예약했는데 큐에서 빠졌거나 다른 채널로 옮겨 간 항목: 아직 공개 전이면 비공개로 내린다(지우지 않음).
 export function orphanedYoutube(queue, state, now = new Date()) {
   const keys = new Set(queue.items.filter((i) => i.dates?.youtube).map((i) => key(i, "youtube")));
@@ -230,6 +239,20 @@ async function youtube(queue, state, { dry, max }) {
     console.log(`날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`);
     s.publishAt = status.publishAt;
   }
+  for (const item of staleMetaYoutube(queue, state)) {
+    const acct = queue.accounts.youtube[item.ytChannel || "oiyo"];
+    const s = state.youtube[key(item, "youtube")];
+    const { snippet } = youtubeResource(item);
+    if (dry) { console.log(`[dry] 설명 고침 ${key(item, "youtube")} ${snippet.title}`); continue; }
+    const access = acct && await channelToken(acct, tokens);
+    if (!access) continue;
+    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=snippet", { method: "PUT",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ id: s.id, snippet }) });
+    if (!r.ok) { console.log(`설명 고치기 실패(건너뜀) ${key(item, "youtube")} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
+    console.log(`설명 고침 ${key(item, "youtube")} https://youtu.be/${s.id}`);
+    s.metaRev = item.metaRev;
+  }
   for (const o of orphanedYoutube(queue, state)) {
     if (dry) { console.log(`[dry] 비공개로 내림 ${o.key} (${o.s.publishAt} 예약, 큐에 없음)`); continue; }
     const acct = queue.accounts.youtube[o.channel];
@@ -286,7 +309,7 @@ async function youtube(queue, state, { dry, max }) {
     if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
     const old = state.youtube[key(item, "youtube")];
     state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString(),
-      ...(item.rev ? { rev: item.rev } : {}) };
+      ...(item.rev ? { rev: item.rev } : {}), ...(item.metaRev ? { metaRev: item.metaRev } : {}) };
     // 옛 판은 큐에 없는 항목으로 남겨, 다음 실행의 orphanedYoutube 가 예약을 풀고 비공개로 내리게 한다.
     if (old) {
       state.youtube[replacedKey(item, old)] = old;

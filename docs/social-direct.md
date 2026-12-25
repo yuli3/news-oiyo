@@ -45,6 +45,10 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 
 세운 12-24 「테스트를 통과한 작품만 내놓는다」. 게시일이 **2027-01-01 이후**인 항목은 `quality: {"verdict": "pass", "score": 85 이상, "ref": "<quality-scores.jsonl 시각>"}`이 있어야 올린다. 없으면 올리지 않고 실행 로그에 「품질 게이트 보류」로 남긴다. 이미 올린 항목은 건드리지 않는다. 채점은 company-brain `scripts/quality-gate.py score`, 기준표 `projects/company-brain/quality-gate/rubrics.json`.
 
+## 올린 유튜브 영상의 제목·설명만 바꾸기 (metaRev)
+
+대기열 항목의 글을 고치고 `"metaRev": 2`(다음엔 3)를 넣으면, 다음 유튜브 실행이 제목·설명·태그만 바꾼다. 영상과 공개 시각은 그대로다. OIYO 말고 다른 채널은 토큰 권한이 없어 스튜디오에서 손으로 고친다.
+
 ## 예약해 둔 유튜브 영상을 새 파일로 바꾸기 (rev)
 
 대기열 항목에 `"rev": 2`(다음엔 3)를 넣으면, 옛 영상이 아직 공개 전일 때 새 파일을 같은 날짜로 다시 올린다. 옛 판은 상태 파일에 `<slug>#rev1@<채널>`로 남고, 다음 실행이 예약을 풀어 비공개로 내린다. OIYO 말고 다른 채널은 토큰 권한이 없어 403이 나므로 **배포 담당이 스튜디오에서 옛 판을 비공개로 내려야 한다**. 안 내리면 두 편이 같이 공개된다.
