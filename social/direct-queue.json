@@ -135,6 +135,11 @@
    },
    "times": {
     "instagram": "21:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#hanyang-fire-1426-v2"
    }
   },
   {
