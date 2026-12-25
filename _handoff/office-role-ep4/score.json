@@ -1,0 +1,84 @@
+{
+ "_ref": "_data/social-voice/refs/oiyo-male-deep/ref.wav (84Hz median)",
+ "_model": "Qwen3-TTS-12Hz-1.7B-Base-8bit clone (mlx-audio 0.6.13)",
+ "_criteria": "sim>=0.95, pitch<=115Hz",
+ "lines": [
+  {
+   "line": 1,
+   "file": "line1.wav",
+   "text": "경영팀이라면, 이 네 가지로 회사 숫자부터 보세요.",
+   "take": "take/1_s8",
+   "seconds": 3.44,
+   "pitch_median_hz": 94,
+   "pitch_mean_hz": 94,
+   "similarity": 0.991,
+   "whisper": "경영팀이라면 이 네 가지로 회사 숫자부터 보세요."
+  },
+  {
+   "line": 2,
+   "file": "line2.wav",
+   "text": "필수 확인. 정부 지원사업은 블로그 말고 기업마당 공식 공고로 확인하세요.",
+   "take": "take/2_s6",
+   "seconds": 6.48,
+   "pitch_median_hz": 96,
+   "pitch_mean_hz": 95,
+   "similarity": 0.989,
+   "whisper": "필수 확인. 정부 지원 사업은 블로그 말고 기업마당 공식 공고로 확인하세요."
+  },
+  {
+   "line": 3,
+   "file": "line3.wav",
+   "text": "필수 플러그인. 앤트로픽 공식 스몰 비즈니스 플러그인. 스킬 마흔네 개가 돈, 영업, 채용을 나눠 맡아요. 보내기 전엔 꼭 물어봐요.",
+   "take": "take/3_s8",
+   "seconds": 12.0,
+   "pitch_median_hz": 90,
+   "pitch_mean_hz": 93,
+   "similarity": 0.989,
+   "whisper": "필수 플러그인, 엔트로픽 공식 스몰 비즈니스 플러그인, 스킬 44개가 돈, 영업, 채용을 나눠 맡아요. 보내기 전엔 꼭 물어봐요."
+  },
+  {
+   "line": 4,
+   "file": "line4.wav",
+   "text": "필수 깃허브. 별 오만 칠천 개, 오두. 회계부터 고객 관리까지 오픈소스 이알피예요.",
+   "take": "take/4_s11",
+   "seconds": 8.48,
+   "pitch_median_hz": 88,
+   "pitch_mean_hz": 96,
+   "similarity": 0.988,
+   "whisper": "필수 GitHub, 별 5만 7천 개, 오두, 회계부터 고객 관리까지 오픈소스 ERP예요."
+  },
+  {
+   "line": 5,
+   "file": "line5.wav",
+   "text": "그리고 저희가 만든 경영팀 스킬. 현금 육천만 원에 매달 오백만 원 적자면, 그대로는 열두 달. 매출이 매달 삼 퍼센트 늘면 여덟째 달에 흑자로 돌아서요.",
+   "take": "take/5_s6",
+   "seconds": 11.68,
+   "pitch_median_hz": 89,
+   "pitch_mean_hz": 96,
+   "similarity": 0.99,
+   "whisper": "그리고 저희가 만든 경영팀 스킬. 현금 6천만 원에 매달 500만 원 적자면 그대로는 12달, 매출이 매달 3% 늘면 여덟째 달에 흑자로 돌아서요."
+  },
+  {
+   "line": 6,
+   "file": "line6.wav",
+   "text": "회의는 한 장으로. 결론을 맨 위에, 숫자는 표로, 다음 행동은 담당과 기한으로 써 줘요.",
+   "take": "take/6_s6",
+   "seconds": 7.36,
+   "pitch_median_hz": 95,
+   "pitch_mean_hz": 99,
+   "similarity": 0.988,
+   "whisper": "회의는 한 장으로. 결론을 맨 위에 숫자는 표로, 다음 행동은 담당과 기한으로 써 줘요."
+  },
+  {
+   "line": 7,
+   "file": "line7.wav",
+   "text": "계산은 넣은 숫자만큼만 맞아요. 다음 편은 인사팀이에요.",
+   "take": "take/7_s6",
+   "seconds": 4.24,
+   "pitch_median_hz": 91,
+   "pitch_mean_hz": 97,
+   "similarity": 0.99,
+   "whisper": "계산은 넣은 숫자만큼만 맞아요. 다음 편은 인사팀이에요."
+  }
+ ]
+}

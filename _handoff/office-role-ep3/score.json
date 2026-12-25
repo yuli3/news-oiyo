@@ -1,0 +1,84 @@
+{
+ "_ref": "_data/social-voice/refs/oiyo-male-deep/ref.wav (84Hz median)",
+ "_model": "Qwen3-TTS-12Hz-1.7B-Base-8bit clone (mlx-audio 0.6.13)",
+ "_criteria": "sim>=0.95, pitch<=115Hz",
+ "lines": [
+  {
+   "line": 1,
+   "file": "line1.wav",
+   "text": "마케팅팀이라면, 협찬 계약하기 전에 이 네 가지부터 보세요.",
+   "take": "take/1_s6",
+   "seconds": 4.24,
+   "pitch_median_hz": 87,
+   "pitch_mean_hz": 95,
+   "similarity": 0.991,
+   "whisper": "마케팅 팀이라면 협찬 계약하기 전에 이 네 가지부터 보세요."
+  },
+  {
+   "line": 2,
+   "file": "line2.wav",
+   "text": "필수 확인. 협찬 받은 글은 첫머리에 광고라고 써야 해요. 공정거래위원회 추천 보증 심사지침이 기준이에요.",
+   "take": "take/2_s6",
+   "seconds": 8.64,
+   "pitch_median_hz": 104,
+   "pitch_mean_hz": 108,
+   "similarity": 0.988,
+   "whisper": "필수 확인. 협찬받은 글은 첫머리의 광고라고 써야 해요. 공정거래위원회 추천 보증 심사 지침이 기준이에요."
+  },
+  {
+   "line": 3,
+   "file": "line3.wav",
+   "text": "필수 플러그인. 앤트로픽 공식 마케팅 플러그인. 캠페인 계획, 검색 최적화 점검, 성과 보고서까지 만들어요.",
+   "take": "take/3_s8",
+   "seconds": 9.6,
+   "pitch_median_hz": 94,
+   "pitch_mean_hz": 101,
+   "similarity": 0.988,
+   "whisper": "필수 플러그인, 엔트로픽 공식 마케팅 플러그인, 캠페인 계획, 검색 최적화 점검, 성과 보고서까지 만들어요."
+  },
+  {
+   "line": 4,
+   "file": "line4.wav",
+   "text": "필수 깃허브. 별 육만 팔천 개, 마케팅 스킬 모음. 카피, 전환율, 검색 최적화 스킬이 쉰 개 넘게 들어 있어요.",
+   "take": "take/4_s8",
+   "seconds": 9.92,
+   "pitch_median_hz": 83,
+   "pitch_mean_hz": 85,
+   "similarity": 0.989,
+   "whisper": "필수 GitHub, 별 6만 8천 개, 마케팅 스킬 모음, 카피, 전환율, 검색 최적화 스킬이 50개 넘게 들어 있어요."
+  },
+  {
+   "line": 5,
+   "file": "line5.wav",
+   "text": "하나 더. 별 사만 사천 개, 포스티즈. 인스타와 유튜브 예약 게시를 직접 설치해서 써요.",
+   "take": "take/1_alt9",
+   "seconds": 8.08,
+   "pitch_median_hz": 100,
+   "pitch_mean_hz": 100,
+   "similarity": 0.988,
+   "whisper": "하나 더 별 4만 4천 개 포스티즈 인스타와 유튜브 예약 게시를 직접 설치해서 써요"
+  },
+  {
+   "line": 6,
+   "file": "line6.wav",
+   "text": "그리고 저희가 만든 협찬 계산기. 조회 팔만 회면 주문은 서른여덟 건, 본전은 백네 건. 백오십만 원 협찬이면 구십사만 원 손해예요.",
+   "take": "take/6_s8",
+   "seconds": 10.56,
+   "pitch_median_hz": 96,
+   "pitch_mean_hz": 96,
+   "similarity": 0.988,
+   "whisper": "그리고 저희가 만든 협찬 계산기. 조회 8만 회면 주문은 38건, 본전은 104건, 150만 원 협찬이면 94만 원 손해예요."
+  },
+  {
+   "line": 7,
+   "file": "line7.wav",
+   "text": "숫자는 예상치예요. 실제 전환율로 다시 넣어 보세요. 다음 편은 경영팀이에요.",
+   "take": "take/7_s8",
+   "seconds": 7.52,
+   "pitch_median_hz": 83,
+   "pitch_mean_hz": 90,
+   "similarity": 0.992,
+   "whisper": "숫자는 예상치예요. 실제 전환율로 다시 넣어보세요. 다음 편은 경영팀이에요."
+  }
+ ]
+}

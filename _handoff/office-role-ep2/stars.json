@@ -1,0 +1,84 @@
+{
+ "_date": "2026-12-25",
+ "_source": "api.github.com/repos/<repo>, read 2026-12-25 ~01:05-01:20Z",
+ "anthropics/knowledge-work-plugins": {
+  "stargazers_count": 38592,
+  "pushed_at": "2026-12-18T19:16:27Z"
+ },
+ "frappe/erpnext": {
+  "stargazers_count": 42458,
+  "pushed_at": "2026-12-25T01:18:50Z"
+ },
+ "beancount/beancount": {
+  "stargazers_count": 6335,
+  "pushed_at": "2026-12-24T10:45:10Z"
+ },
+ "akaunting/akaunting": {
+  "stargazers_count": 10410,
+  "pushed_at": "2026-12-18T15:57:20Z"
+ },
+ "actualbudget/actual": {
+  "stargazers_count": 31034,
+  "pushed_at": "2026-12-24T21:33:47Z"
+ },
+ "coreyhaines31/marketingskills": {
+  "stargazers_count": 68309,
+  "pushed_at": "2026-12-22T00:21:22Z"
+ },
+ "gitroomhq/postiz-app": {
+  "stargazers_count": 44464,
+  "pushed_at": "2026-12-23T11:47:48Z"
+ },
+ "AgriciDaniel/claude-seo": {
+  "stargazers_count": 36791,
+  "pushed_at": "2026-12-24T14:41:30Z"
+ },
+ "odoo/odoo": {
+  "stargazers_count": 56667,
+  "pushed_at": "2026-12-25T01:13:10Z"
+ },
+ "anthropics/skills": {
+  "stargazers_count": 211898,
+  "pushed_at": "2026-12-22T19:50:01Z"
+ },
+ "microsoft/markitdown": {
+  "stargazers_count": 204270,
+  "pushed_at": "2026-12-14T08:12:46Z"
+ },
+ "haris-musa/excel-mcp-server": {
+  "stargazers_count": 4439,
+  "pushed_at": "2026-12-22T07:20:19Z"
+ },
+ "trending": [
+  {
+   "page": "https://github.com/trending?since=weekly",
+   "note": "상위 15개 중 회계·재무·엑셀·마케팅·경영·ERP 저장소 없음",
+   "adjacent": [
+    {
+     "repo": "HKUDS/Vibe-Trading",
+     "stars": 43429,
+     "stars_this_week": 3183,
+     "why": "재무 인접(개인 트레이딩 에이전트), 회계 아님"
+    }
+   ]
+  },
+  {
+   "page": "https://github.com/trending/python?since=weekly",
+   "note": "상위 18개 중 회계·재무·엑셀·마케팅·경영·ERP 저장소 없음",
+   "adjacent": [
+    {
+     "repo": "HKUDS/Vibe-Trading",
+     "stars": 43429,
+     "stars_this_week": 3183,
+     "why": "재무 인접(트레이딩), 회계 아님"
+    }
+   ]
+  }
+ ],
+ "_script_checks": {
+  "ep2 line4 erpnext 사만 이천": "OK (42458)",
+  "ep3 line4 marketingskills 육만 칠천": "고침→육만 팔천 (68309)",
+  "ep3 line5 postiz 사만 사천": "OK (44464)",
+  "ep4 line4 odoo 오만 육천": "고침→오만 칠천 (56667, 반올림)"
+ }
+}

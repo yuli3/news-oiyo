@@ -1,0 +1,84 @@
+{
+ "_ref": "_data/social-voice/refs/oiyo-male-deep/ref.wav (84Hz median)",
+ "_model": "Qwen3-TTS-12Hz-1.7B-Base-8bit clone (mlx-audio 0.6.13)",
+ "_criteria": "sim>=0.95, pitch<=115Hz",
+ "lines": [
+  {
+   "line": 1,
+   "file": "line1.wav",
+   "text": "회계팀이라면, 이 네 가지는 깔고 시작하세요.",
+   "take": "retake/1_s10",
+   "seconds": 3.2,
+   "pitch_median_hz": 90,
+   "pitch_mean_hz": 95,
+   "similarity": 0.993,
+   "whisper": "회계팀이라면 이 네 가지는 깔고 시작하세요."
+  },
+  {
+   "line": 2,
+   "file": "line2.wav",
+   "text": "필수 확인. 세율은 기억으로 쓰지 마세요. 국가법령정보센터와 국세청 원문이 기준이에요.",
+   "take": "s6/2",
+   "seconds": 8.16,
+   "pitch_median_hz": 91,
+   "pitch_mean_hz": 96,
+   "similarity": 0.991,
+   "whisper": "필수 확인, 세율은 기억으로 쓰지 마세요. 국가법령정보센터와 국세청 원문이 기준이에요."
+  },
+  {
+   "line": 3,
+   "file": "line3.wav",
+   "text": "필수 플러그인. 앤트로픽 공식 재무 플러그인. 통장과 장부를 맞추는 대사를 시켜 보니, 차액 영 원까지 맞췄어요.",
+   "take": "retake/3_s9",
+   "seconds": 9.44,
+   "pitch_median_hz": 107,
+   "pitch_mean_hz": 112,
+   "similarity": 0.985,
+   "whisper": "필수 플러그인, 엔트로픽 공식 재무 플러그인, 통장과 장부를 맞추는 대사를 시켜보니 차액 0원까지 마쳤어요."
+  },
+  {
+   "line": 4,
+   "file": "line4.wav",
+   "text": "필수 깃허브. 별 사만 이천 개, 오픈소스 이알피 넥스트. 회계와 재고, 급여를 한곳에서 관리해요.",
+   "take": "s6/4",
+   "seconds": 9.84,
+   "pitch_median_hz": 104,
+   "pitch_mean_hz": 111,
+   "similarity": 0.987,
+   "whisper": "필수 GitHub, 별 42,000개, 오픈소스 ERP NEXT. 회계와 재고, 급여를 한 곳에서 관리해요."
+  },
+  {
+   "line": 5,
+   "file": "line5.wav",
+   "text": "그리고 저희가 만든 회계팀 스킬. 빵집 장부를 넣었더니 올해 세금은 약 구백사십오만 원. 노란우산을 넣으면 백삼십이만 원 줄지만, 현금은 그보다 더 나가요.",
+   "take": "retake/5_s8",
+   "seconds": 11.28,
+   "pitch_median_hz": 86,
+   "pitch_mean_hz": 89,
+   "similarity": 0.989,
+   "whisper": "그리고 저희가 만든 회계팀 스킬. 빵집 장부를 넣었더니 올해 세금은 약 945만원. 노란 우산을 넣으면 132만원 줄지만 현금은 그보다 더 나가요."
+  },
+  {
+   "line": 6,
+   "file": "line6.wav",
+   "text": "세무 질문은 저희가 만든 국세청 자료 MCP로. 질의회신과 판례를 찾아 줘요. 국세청 공식 서버는 아니에요.",
+   "take": "s6/6",
+   "seconds": 8.96,
+   "pitch_median_hz": 112,
+   "pitch_mean_hz": 113,
+   "similarity": 0.988,
+   "whisper": "세무질문은 저희가 만든 국세청 자료 MCP로. 지리외신과 판례를 찾아줘요. 국세청 공식 서버는 아니에요."
+  },
+  {
+   "line": 7,
+   "file": "line7.wav",
+   "text": "계산은 어림이에요. 신고는 본인이나 세무대리인이 하세요. 다음 편은 마케팅팀이에요.",
+   "take": "s6/7",
+   "seconds": 7.2,
+   "pitch_median_hz": 98,
+   "pitch_mean_hz": 104,
+   "similarity": 0.991,
+   "whisper": "계산은 어림이에요, 신고는 본인이나 세무대리인이 하세요, 다음 편은 마케팅 팀이에요."
+  }
+ ]
+}
