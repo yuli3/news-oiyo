@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time 으로 바꿀 수 있음). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -43,7 +43,7 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/cotton-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/cotton-1426.mp4",
    "dates": {
-    "instagram": "2027-01-09",
+    "instagram": "2027-01-02",
     "youtube": "2026-12-25"
    },
    "youtube": {
@@ -51,7 +51,11 @@
     "description": "1426년 한양이라면 내 월급은 면포 몇 필일까? 면포·쌀·저화·동전으로 바꾸고 세종실록 속 말값·포상금과 견줘 봐요.\n\n조선 타임슬립: https://oiyo.net/ko/cotton-1426/?utm_source=youtube&utm_medium=shorts&utm_campaign=timeslip&utm_content=cotton1426\n#타임슬립 #조선 #세종 #shorts",
     "categoryId": "27",
     "containsSyntheticMedia": true
-   }
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "calendar-2027",
@@ -86,8 +90,12 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/joseon-time.mp4",
    "dates": {
     "youtube": "2026-12-26",
-    "instagram": "2027-01-11"
-   }
+    "instagram": "2026-12-31"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "new-year-2027",
@@ -110,8 +118,12 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/hanyang-fire-1426.mp4",
    "dates": {
     "youtube": "2026-12-27",
-    "instagram": "2027-01-14"
-   }
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-04-morning",
@@ -121,9 +133,13 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-04-morning.mp4",
    "dates": {
-    "instagram": "2027-02-08"
+    "instagram": "2026-12-30"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "snowman-stack",
@@ -135,8 +151,12 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/snowman-stack.mp4",
    "dates": {
     "youtube": "2026-12-28",
-    "instagram": "2027-02-15"
-   }
+    "instagram": "2027-01-02"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "quiz-reincarnation-1",
@@ -158,9 +178,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/future-2626.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/future-2626.mp4",
    "dates": {
-    "youtube": "2027-01-10",
-    "instagram": "2027-01-17"
-   }
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-05-night",
@@ -170,9 +195,13 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-05-night.mp4",
    "dates": {
-    "instagram": "2027-02-02"
+    "instagram": "2027-01-10"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sillok-name-hanja",
@@ -182,9 +211,13 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sillok-name-hanja.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sillok-name-hanja.mp4",
    "dates": {
-    "youtube": "2027-01-11",
-    "instagram": "2027-01-21"
-   }
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-10"
+   },
+   "times": {
+    "youtube": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-minwage2027",
@@ -225,9 +258,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/night-sky-1426.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/night-sky-1426.mp4",
    "dates": {
-    "youtube": "2027-01-02",
-    "instagram": "2027-01-23"
-   }
+    "youtube": "2026-12-26",
+    "instagram": "2026-12-30"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-vs-01-monday",
@@ -237,9 +275,13 @@
    "url": "https://line.me/S/sticker/38440087",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/vs-01-monday.mp4",
    "dates": {
-    "instagram": "2027-02-09"
+    "instagram": "2027-01-03"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "gyeonggongjang",
@@ -249,9 +291,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/gyeonggongjang.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/gyeonggongjang.mp4",
    "dates": {
-    "youtube": "2027-01-03",
-    "instagram": "2027-01-24"
-   }
+    "youtube": "2026-12-27",
+    "instagram": "2027-01-05"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "quiz-reincarnation-2",
@@ -267,7 +314,11 @@
   },
   {
    "slug": "son-eomneun-nal-2027-v2",
-   "quality": {"verdict": "pass", "score": 86.2, "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#son-eomneun-nal-2027-v2"},
+   "quality": {
+    "verdict": "pass",
+    "score": 86.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#son-eomneun-nal-2027-v2"
+   },
    "title": "2027년 손 없는 날, 주말은 딱 17일 (이사 날짜 저장)",
    "text": "2027년 손 없는 날은 68일, 그중 토·일요일은 17일뿐이에요. 화면을 저장해 두고 이사 날짜 잡을 때 보세요.\n\n1월 16일(토)·17일(일)\n2월 6일(토, 설 연휴)\n3월 7일(일)·27일(토)\n4월 25일(일)\n5월 15일(토)\n6월 13일(일)\n7월 3일(토)\n8월 1일(일)·21일(토)\n9월 19일(일)\n10월 9일(토)\n11월 6일(토)·7일(일)·27일(토)\n12월 26일(일)\n\n'손'은 날짜에 따라 동서남북을 옮겨 다닌다고 여긴 귀신이에요. 음력 끝자리가 9와 0인 날은 하늘로 올라가 없다고 봤어요. 예부터 내려온 풍습이라 재미로 참고하세요.",
    "tags": "#손없는날 #이사 #이사날짜 #2027년 #2027달력",
@@ -325,9 +376,13 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/sejong-birthdays.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/sejong-birthdays.mp4",
    "dates": {
-    "youtube": "2027-01-06",
-    "instagram": "2027-01-25"
-   }
+    "youtube": "2026-12-30",
+    "instagram": "2027-01-07"
+   },
+   "times": {
+    "youtube": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-vs-02-goodnight",
@@ -339,7 +394,11 @@
    "dates": {
     "instagram": "2027-01-07"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "silla-golpum",
@@ -349,9 +408,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/silla-golpum.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/silla-golpum.mp4",
    "dates": {
-    "youtube": "2027-01-07",
-    "instagram": "2027-01-26"
-   }
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-08"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "quiz-reincarnation-3",
@@ -373,9 +437,14 @@
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/parallel-lives.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/parallel-lives.mp4",
    "dates": {
-    "youtube": "2027-01-08",
-    "instagram": "2027-01-27"
-   }
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sticker-when-01-boss",
@@ -385,9 +454,13 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-01-boss.mp4",
    "dates": {
-    "instagram": "2027-02-16"
+    "instagram": "2027-01-05"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-vatchoice",
@@ -399,10 +472,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/vatchoice.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-12",
-    "instagram": "2027-01-12"
+    "youtube": "2026-12-29",
+    "instagram": "2027-01-07"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "quiz-reincarnation-4",
@@ -424,13 +502,21 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-02-friend.mp4",
    "dates": {
-    "instagram": "2027-02-17"
+    "instagram": "2027-01-01"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "health-dependent-2027-01",
-   "quality": {"verdict": "pass", "score": 88.0, "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#health-dependent-2027-01"},
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#health-dependent-2027-01"
+   },
    "title": "부모님 연금 월 167만 원이면 건강보험 피부양자에서 빠질까?",
    "text": "부모님 국민연금이 한 달 167만 원이면 1년에 2,004만 원이에요. 건강보험 피부양자 소득 기준(연 2천만 원 이하)을 넘어서 피부양자에서 빠질 수 있어요.\n\n확인할 것 세 가지\n• 소득: 연 2천만 원 이하. 국민연금 같은 공적연금은 받은 돈 전부를 셉니다. 유족연금·장애연금처럼 비과세인 연금은 빼요. 이자·배당은 합쳐 1천만 원을 넘을 때만 더해요.\n• 부부: 기혼이면 부부 모두 소득 기준을 지켜야 해요. 한 사람만 넘어도 두 사람 모두 빠져요.\n• 재산: 재산세 과세표준 합계 5억 4천만 원 이하. 5억 4천만 원을 넘고 9억 원 이하면 소득이 연 1천만 원 이하여야 해요. 형제자매는 1억 8천만 원 이하예요.\n\n사업소득은 기준이 따로 있어요(사업자등록이 없으면 연 500만 원까지). 아래 점검표에서 같이 확인하세요.\n\n근거: 국민건강보험법 시행령 제41조, 시행규칙 제44조·별표 1의2 (2026년 12월 25일 확인)\n법령 원문: https://www.law.go.kr/법령/국민건강보험법시행규칙\n일반 정보예요. 자격은 국민건강보험공단(1577-1000)이 확인해요.",
    "tags": "#건강보험 #피부양자 #국민연금 #부모님 #건보료",
@@ -447,10 +533,14 @@
     "caption": "부모님 연금이 한 달 167만 원이면, 피부양자에서 빠질 수 있어요\n\n👉 프로필 링크 → tools.oiyo.net/ko/health-insurance-dependent-checker/?utm_source=instagram&utm_medium=reels&utm_campaign=cal_2027_jan&utm_content=health-dependent-2027-01\n\n부모님 국민연금이 한 달 167만 원이면 1년에 2,004만 원이에요. 건강보험 피부양자 소득 기준(연 2천만 원 이하)을 넘어서 피부양자에서 빠질 수 있어요.\n\n확인할 것 세 가지\n• 소득: 연 2천만 원 이하. 국민연금 같은 공적연금은 받은 돈 전부를 셉니다. 유족연금·장애연금처럼 비과세인 연금은 빼요. 이자·배당은 합쳐 1천만 원을 넘을 때만 더해요.\n• 부부: 기혼이면 부부 모두 소득 기준을 지켜야 해요. 한 사람만 넘어도 두 사람 모두 빠져요.\n• 재산: 재산세 과세표준 합계 5억 4천만 원 이하. 5억 4천만 원을 넘고 9억 원 이하면 소득이 연 1천만 원 이하여야 해요. 형제자매는 1억 8천만 원 이하예요.\n\n사업소득은 기준이 따로 있어요(사업자등록이 없으면 연 500만 원까지). 아래 점검표에서 같이 확인하세요.\n\n근거: 국민건강보험법 시행령 제41조, 시행규칙 제44조·별표 1의2 (2026년 12월 25일 확인)\n법령 원문: https://www.law.go.kr/법령/국민건강보험법시행규칙\n일반 정보예요. 자격은 국민건강보험공단(1577-1000)이 확인해요.\n\n그림은 AI(Gemini) 수채화, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit 무료 효과음이에요.\n\n#건강보험 #피부양자 #국민연금 #부모님 #건보료"
    },
    "dates": {
-    "youtube": "2027-01-16",
-    "instagram": "2027-01-16"
+    "youtube": "2026-12-28",
+    "instagram": "2026-12-28"
    },
-   "source": "12-25 글자 틀 편(one-minute-tool-hidependent)을 다시 만든 것. 재료 /mnt/project-files/two-shorts-remake-2026-12-25/dep/"
+   "source": "12-25 글자 틀 편(one-minute-tool-hidependent)을 다시 만든 것. 재료 /mnt/project-files/two-shorts-remake-2026-12-25/dep/",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "quiz-reincarnation-5",
@@ -486,9 +576,13 @@
    "url": "https://line.me/S/sticker/38452190",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/reels/stickers/when-03-mom.mp4",
    "dates": {
-    "instagram": "2027-02-19"
+    "instagram": "2027-01-08"
    },
-   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중."
+   "source": "이모티콘팀 보리·콩이 스티커 릴스 (astro #169), 약 10.5초. IG 전용. 캡션 링크는 클릭 안 되니 url은 프로필 링크용. LINE 판매 중.",
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "birthday-calendars",
@@ -497,8 +591,12 @@
    "tags": "#타임슬립 #달력 #생일",
    "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/timeslip/birthday-calendars.mp4",
    "dates": {
-    "instagram": "2027-01-22"
-   }
+    "instagram": "2027-01-06"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "sebaetdon-2027",
@@ -587,10 +685,15 @@
     "caption": "세무사무소에서 꼭 깔아야 하는 AI 스킬·MCP를 한 페이지에 모았어요.\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=one-minute-tool-21\n\n공식 창구\n홈택스: https://hometax.go.kr\n국세법령정보시스템: https://taxlaw.nts.go.kr\n국가법령정보센터: https://law.go.kr\n\nAI 낭독(합성 음성). AI 결과는 검토용 초안이에요. 신고·판단 전에 공식 자료와 세무 전문가 확인이 필요해요.\n\n#세무사무소 #세무 #AI #MCP #업무자동화 #OIYO"
    },
    "dates": {
-    "youtube": "2027-01-09",
-    "instagram": "2027-01-28"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-11"
    },
-   "source": "도구팀 1분 도구 21편 (tools #357 머지)"
+   "source": "도구팀 1분 도구 21편 (tools #357 머지)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "dongji-2026",
@@ -740,10 +843,15 @@
    "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/history-map/han-river-shorts.mp4",
    "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-29"
+    "youtube": "2026-12-29",
+    "instagram": "2027-01-03"
    },
-   "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json"
+   "source": "12-21 3D 지도 세계사 시험 1편 (wiki-oiyo 브랜치 claude/project-thread-gf85mv, 머지 뒤 raw 주소 살아남). 레퍼런스 company-brain projects/social/references/a204447839da.json",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "neighborhood-3d-ch1",
@@ -754,10 +862,15 @@
    "video": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/wiki-oiyo/main/public/videos/neighborhood-3d/seongsu-shorts.mp4",
    "dates": {
-    "youtube": "2027-01-30",
-    "instagram": "2027-02-07"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
    },
-   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)"
+   "source": "12-22 공공 지도 3D 동네 1편 (wiki-oiyo #53 글, #55 영상; 영상 raw 주소는 #55 머지 뒤 살아남)",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "donghwa-last-letter-2026",
@@ -804,10 +917,14 @@
     "caption": "사무소 AI 세팅, 깃허브·공식 MCP 10선 (회계·세무·법무·법률)\n\n👉 프로필 링크 → tools.oiyo.net/ko/tax-office-ai-kit/?utm_source=instagram&utm_medium=reels&utm_campaign=tax_season_2027&utm_content=pro-office-github-mcp-10\n\n공식 MCP·플러그인\n법제처 OPEN LAW MCP (공식): https://open.law.go.kr/LSO/mcp/mcpConnectGuide.do\n[저희가 만든 것] OIYO 계산 MCP: https://api.oiyo.net/mcp\nAnthropic knowledge-work-plugins (공식): https://github.com/anthropics/knowledge-work-plugins\n[저희가 만든 것] 법령 길잡이 스킬: https://github.com/yuli3/oiyo-skills\n\n깃허브 인기 저장소\nMarkItDown (Microsoft): https://github.com/microsoft/markitdown\nStirling PDF: https://github.com/Stirling-Tools/Stirling-PDF\n[저희가 만든 것] 세무 자문 보조 스킬: https://github.com/yuli3/oiyo-skills\nPaperless-ngx: https://github.com/paperless-ngx/paperless-ngx\nkorean-law-mcp (커뮤니티, 정부 공식 아님): https://github.com/chrisryugj/korean-law-mcp\n[저희가 만든 것] 세법 리서치 스킬: https://github.com/yuli3/oiyo-skills\n\n[저희가 만든 것] 표시는 OIYO가 무료로 공개한 작업물이에요. 별 수는 2026-12-22 기준.\n고객 주민번호·계좌·홈택스 비밀번호는 AI에 넣지 마세요. AI 결과는 검토용 초안이고, 최종 판단은 자격사가 해요.\n\n#세무사무소 #회계사무소 #법무사무소 #법률사무소 #MCP #깃허브 #OIYO"
    },
    "dates": {
-    "youtube": "2027-01-14",
-    "instagram": "2027-01-30"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-11"
    },
-   "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)"
+   "source": "마케팅팀 · 전문직 사무소용 깃허브 추천 쇼츠 (2026-12-22, 세운 요청)",
+   "times": {
+    "youtube": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "haetae-giant-howto",
@@ -828,7 +945,7 @@
    },
    "dates": {
     "youtube": "2026-12-24",
-    "instagram": "2027-01-02"
+    "instagram": "2026-12-26"
    },
    "source": "12-22 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「릴스·쇼츠·X에 올리기」 12-22). 제작 기록 /mnt/project-files/haetae-ai-2026-12-22/post-copy.md · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/haetae-giant-howto-snd2.mp4",
@@ -836,6 +953,9 @@
     "verdict": "pass",
     "score": 89.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#haetae-giant-howto"
+   },
+   "times": {
+    "instagram": "21:00"
    }
   },
   {
@@ -862,10 +982,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/subpoints.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-02-04"
+    "youtube": "2026-12-30",
+    "instagram": "2026-12-31"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-tukgong",
@@ -877,10 +1002,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/tukgong.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-18",
-    "instagram": "2027-02-05"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-04"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-withhold120",
@@ -892,7 +1022,7 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/withhold120.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-21"
+    "youtube": "2027-01-03"
    },
    "source": "12-22 소셜 빈칸 채우기 스레드: 렌더러 DEMOS 대본만 있던 1분 도구를 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
   },
@@ -920,10 +1050,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/annualleave.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-25",
-    "instagram": "2027-02-14"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-09"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-silson",
@@ -935,10 +1069,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/silson.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-26",
-    "instagram": "2027-02-10"
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-02"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-isapension",
@@ -950,10 +1088,14 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/isapension.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-27",
-    "instagram": "2027-02-11"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-06"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-jeonse",
@@ -965,10 +1107,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/jeonse.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-28",
-    "instagram": "2027-02-12"
+    "youtube": "2026-12-27",
+    "instagram": "2026-12-29"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "one-minute-tool-retiretax",
@@ -980,10 +1127,15 @@
    "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/retiretax.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-02-13"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-10"
    },
-   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)"
+   "source": "12-22 소셜 빈칸 채우기 스레드: 새 대본 #22~27 렌더(tools-oiyo PR, 머지 뒤 raw 주소 살아남)",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "ai-wow-2026-W52",
@@ -1086,7 +1238,7 @@
    },
    "dates": {
     "youtube": "2026-12-27",
-    "instagram": "2027-01-10"
+    "instagram": "2026-12-27"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-imugi-lookup-snd2.mp4",
@@ -1094,6 +1246,9 @@
     "verdict": "pass",
     "score": 88.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-imugi-lookup"
+   },
+   "times": {
+    "instagram": "12:00"
    }
   },
   {
@@ -1115,7 +1270,7 @@
    },
    "dates": {
     "youtube": "2026-12-29",
-    "instagram": "2027-01-15"
+    "instagram": "2026-12-27"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-bear-lookup-snd2.mp4",
@@ -1123,6 +1278,9 @@
     "verdict": "pass",
     "score": 87.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-bear-lookup"
+   },
+   "times": {
+    "instagram": "21:00"
    }
   },
   {
@@ -1144,7 +1302,7 @@
    },
    "dates": {
     "youtube": "2026-12-31",
-    "instagram": "2027-01-20"
+    "instagram": "2026-12-28"
    },
    "source": "12-23 마케팅팀 · 거대 해태 AI 영상 만들기 (CHOSEUN 카드 「3편 모두 올리기」 12-23). 원본 /mnt/project-files/giant-creatures-2026-12-23/ · 12-24 품질 게이트: 인스타용은 소리를 새로 섞음(-snd2, Mixkit 녹음 효과음). 유튜브 예약본은 그대로",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giant-whale-lookup-snd2.mp4",
@@ -1152,6 +1310,9 @@
     "verdict": "pass",
     "score": 87.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giant-whale-lookup"
+   },
+   "times": {
+    "instagram": "12:00"
    }
   },
   {
@@ -1173,9 +1334,13 @@
    },
    "dates": {
     "youtube": "2027-01-02",
-    "instagram": "2027-02-21"
+    "instagram": "2026-12-29"
    },
-   "source": "12-24 마케팅팀 · 엔진 작동 원리 3D 쇼츠 (세운 「전부 진행해봄」 12-24, 시험 1편). 원본 /mnt/project-files/engine-4stroke-3d-2026-12-24/"
+   "source": "12-24 마케팅팀 · 엔진 작동 원리 3D 쇼츠 (세운 「전부 진행해봄」 12-24, 시험 1편). 원본 /mnt/project-files/engine-4stroke-3d-2026-12-24/",
+   "times": {
+    "instagram": "12:00"
+   },
+   "practice": "cmsg_01CcwSx2tCLPL11B9nxbWcW65Fqda35Cumb2SKReLwhkRW"
   },
   {
    "slug": "expert-review-llm-sohee-2026-12",
@@ -1202,7 +1367,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-tail-quiver.mp4",
    "dates": {
-    "youtube": "2027-01-05"
+    "youtube": "2026-12-26"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1225,7 +1390,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-leg-rub.mp4",
    "dates": {
-    "youtube": "2027-01-12"
+    "youtube": "2026-12-28"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1248,7 +1413,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/PET-261222-BOX01.mp4",
    "dates": {
-    "youtube": "2027-01-19"
+    "youtube": "2026-12-30"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1271,7 +1436,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-zoomies-night.mp4",
    "dates": {
-    "youtube": "2027-01-26"
+    "youtube": "2027-01-01"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1295,7 +1460,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-walk-stop.mp4",
    "dates": {
-    "youtube": "2027-01-09"
+    "youtube": "2026-12-27"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1318,7 +1483,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-toy-greet.mp4",
    "dates": {
-    "youtube": "2027-01-16"
+    "youtube": "2026-12-29"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1341,7 +1506,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-back-sleep.mp4",
    "dates": {
-    "youtube": "2027-01-23"
+    "youtube": "2026-12-31"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1364,7 +1529,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-grass.mp4",
    "dates": {
-    "youtube": "2027-01-30"
+    "youtube": "2027-01-02"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1389,8 +1554,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rat-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rat-2027.mp4",
    "dates": {
-    "youtube": "2027-01-04",
-    "instagram": "2027-01-04"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1400,6 +1565,10 @@
     "verdict": "pass",
     "score": 86.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rat-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
    }
   },
   {
@@ -1412,8 +1581,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-ox-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-ox-2027.mp4",
    "dates": {
-    "youtube": "2027-01-08",
-    "instagram": "2027-01-08"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1423,6 +1592,10 @@
     "verdict": "pass",
     "score": 86.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-ox-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
    }
   },
   {
@@ -1434,8 +1607,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-tiger-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-tiger-2027.mp4",
    "dates": {
-    "youtube": "2027-01-11",
-    "instagram": "2027-01-11"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1456,8 +1629,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rabbit-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-rabbit-2027.mp4",
    "dates": {
-    "youtube": "2027-01-15",
-    "instagram": "2027-01-15"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1467,6 +1640,10 @@
     "verdict": "pass",
     "score": 86.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-rabbit-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
    }
   },
   {
@@ -1478,8 +1655,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dragon-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-dragon-2027.mp4",
    "dates": {
-    "youtube": "2027-01-18",
-    "instagram": "2027-01-18"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1500,8 +1677,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-snake-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-snake-2027.mp4",
    "dates": {
-    "youtube": "2027-01-22",
-    "instagram": "2027-01-22"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1511,6 +1688,10 @@
     "verdict": "pass",
     "score": 86.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-tti-snake-2027"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
    }
   },
   {
@@ -1522,8 +1703,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-horse-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-horse-2027.mp4",
    "dates": {
-    "youtube": "2027-01-25",
-    "instagram": "2027-01-25"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1544,8 +1725,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-sheep-2027.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-tti-sheep-2027.mp4",
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-01-29"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1567,8 +1748,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-01.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-01.mp4",
    "dates": {
-    "youtube": "2027-01-06",
-    "instagram": "2027-01-06"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1578,6 +1759,10 @@
     "verdict": "pass",
     "score": 86.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-01"
+   },
+   "times": {
+    "youtube": "09:00",
+    "instagram": "09:00"
    }
   },
   {
@@ -1589,8 +1774,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-02.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-02.mp4",
    "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-13"
+    "youtube": "2026-12-28",
+    "instagram": "2026-12-28"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1611,8 +1796,8 @@
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-03.mp4",
    "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-03.mp4",
    "dates": {
-    "youtube": "2027-01-27",
-    "instagram": "2027-01-27"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
    },
    "time": "18:30",
    "ytChannel": "giun",
@@ -1622,6 +1807,10 @@
     "verdict": "pass",
     "score": 86.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-03"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
    }
   },
   {
@@ -1702,8 +1891,8 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-07",
-    "instagram": "2027-01-07"
+    "youtube": "2026-12-27",
+    "instagram": "2026-12-27"
    },
    "source": "12-24 세운 카드 「둘 다」: 오행별 3색 코디 1편(물) · 12-24 품질 게이트 1회차 79.2·2회차 84.8 미달 → 인스타용 v3(가까이 보는 컷 추가, 첫 장면 질문, 곡·효과음 출처, 링크). 유튜브 예약본은 그대로",
    "url": "https://oiyo.net/ko/fortune/",
@@ -1714,6 +1903,10 @@
     "verdict": "pass",
     "score": 85.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-color-water"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
    }
   },
   {

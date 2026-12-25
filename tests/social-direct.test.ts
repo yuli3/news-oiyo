@@ -41,7 +41,7 @@ test("품질 게이트: 2027-01-01부터 합격 기록(85점 이상 pass) 없는
   assert.deepEqual(heldForQuality(q, { youtube: { "none@oiyo": { id: "v" } } }, "youtube").map((i: any) => i.slug), ["low"]);
 });
 
-test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 둘 없음", () => {
+test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 같은 시각 둘 없음", () => {
   const q = JSON.parse(readFileSync(new URL("../social/direct-queue.json", import.meta.url), "utf8"));
   const seen = new Set();
   for (const i of q.items) {
@@ -50,7 +50,7 @@ test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있�
     if (i.dates.youtube) assert.ok(q.accounts.youtube[i.ytChannel || "oiyo"], i.slug);
     if (i.dates.instagram) assert.ok(q.accounts.instagram[i.igAccount || "oiyo"], i.slug);
     for (const [p, d] of Object.entries(i.dates)) {
-      const k = `${p}:${p === "youtube" ? i.ytChannel || "oiyo" : i.igAccount || "oiyo"}:${d}:${i.time || "19:00"}`;
+      const k = `${p}:${p === "youtube" ? i.ytChannel || "oiyo" : i.igAccount || "oiyo"}:${d}:${i.times?.[p] || i.time || "19:00"}`;
       assert.ok(!seen.has(k), `겹침 ${k}`);
       seen.add(k);
     }
@@ -134,4 +134,21 @@ test("유튜브: rev 를 올리면 공개 전 예약만 새 판으로 다시 올
   } };
   assert.deepEqual(pendingYoutube(queue, state, now).map((i: { slug: string }) => i.slug), ["swap"]);
   assert.deepEqual(orphanedYoutube(queue, state, now).map((o: { key: string; channel: string }) => [o.key, o.channel]), [["done#rev1@oiyo", "oiyo"]]);
+});
+
+test("times: 플랫폼마다 다른 시각, 같은 날 두 편은 이른 것부터 하나씩", async () => {
+  const { youtubeResource, dueInstagram } = await load();
+  const a = { ...item, slug: "a", times: { youtube: "21:00", instagram: "12:00" } };
+  assert.equal(youtubeResource(a, new Date("2026-12-16T00:00:00Z")).status.publishAt, "2027-01-05T12:00:00.000Z");
+  const q = { items: [item, a] };
+  const at = new Date("2027-01-05T10:01:00Z");
+  assert.deepEqual(dueInstagram(q, {}, at).map((i: any) => i.slug), ["a"]);
+  assert.deepEqual(dueInstagram(q, { instagram: { "a@oiyo": { id: "1" } } }, at).map((i: any) => i.slug), ["x"]);
+  assert.deepEqual(dueInstagram(q, {}, new Date("2027-01-05T02:59:00Z")), []);
+});
+
+test("practice: 채점 기록이 없는 항목만 통과, 미달은 계속 막음", async () => {
+  const { qualityBlocked } = await load();
+  assert.equal(qualityBlocked({ ...item, quality: undefined, practice: "cmsg_x" }, "instagram"), false);
+  assert.equal(qualityBlocked({ ...item, quality: { verdict: "fail", score: 76 }, practice: "cmsg_x" }, "instagram"), true);
 });

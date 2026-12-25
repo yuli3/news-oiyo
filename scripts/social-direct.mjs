@@ -69,10 +69,13 @@ export function instagramCaption(item) {
   return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
 }
 
+// 게시 시각: 플랫폼마다 다르면 times.youtube·times.instagram, 같으면 time, 없으면 19:00.
+export const timeOf = (item, platform) => item.times?.[platform] || item.time || "19:00";
+
 // 유튜브 resource. 미래 시각이면 private + publishAt(유튜브 규칙), 지났으면 바로 public.
 export function youtubeResource(item, now = new Date()) {
   const m = youtubeMeta(item).youtube;
-  const at = new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`);
+  const at = new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`);
   const future = at.getTime() > now.getTime() + 15 * 60e3;
   return {
     snippet: { title: m.title.slice(0, 100), description: m.description.slice(0, 4900), categoryId: m.categoryId, defaultLanguage: "ko",
@@ -93,6 +96,8 @@ export function qualityBlocked(item, platform) {
   const d = item.dates?.[platform];
   if (!d || d < QUALITY_FROM) return false;
   const q = item.quality;
+  // 세운 2026-12-25 「올릴 수 있는 건 다 올리고 만들면서 연습」: 채점 기록이 없는 옛 재고만 practice(승인 메시지 id)로 통과. 미달(fail)은 그대로 막는다.
+  if (item.practice && !q) return false;
   return !(q && q.verdict === "pass" && Number(q.score) >= QUALITY_MIN);
 }
 
@@ -157,8 +162,8 @@ export function dueInstagram(queue, state, now = new Date()) {
   const due = queue.items
     .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
     .filter((i) => !qualityBlocked(i, "instagram"))
-    .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && (i.time || "19:00") <= time))
-    .sort((a, b) => a.dates.instagram.localeCompare(b.dates.instagram));
+    .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && timeOf(i, "instagram") <= time))
+    .sort((a, b) => `${a.dates.instagram} ${timeOf(a, "instagram")}`.localeCompare(`${b.dates.instagram} ${timeOf(b, "instagram")}`));
   const seen = new Set();
   return due.filter((i) => { const a = i.igAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; });
 }
@@ -210,6 +215,13 @@ async function youtube(queue, state, { dry, max }) {
     if (dry) { console.log(`[dry] 날짜 옮김 ${key(item, "youtube")} ${s.publishAt} → ${status.publishAt}`); continue; }
     const access = acct && await channelToken(acct, tokens);
     if (!access) continue;
+    // 토큰 권한이 없는 채널(jipsa·giun·tech)은 스튜디오에서 손으로 옮긴다. 이미 새 시각이면 기록만 맞춘다.
+    const cur = (await getJson(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${s.id}`, { Authorization: `Bearer ${access}` })).items?.[0]?.status;
+    if (cur?.publishAt && new Date(cur.publishAt).getTime() === new Date(status.publishAt).getTime()) {
+      console.log(`이미 옮겨짐(기록만 맞춤) ${key(item, "youtube")} → ${status.publishAt}`);
+      s.publishAt = status.publishAt;
+      continue;
+    }
     const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
       headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
       body: JSON.stringify({ id: s.id, status }) });
@@ -241,7 +253,7 @@ async function youtube(queue, state, { dry, max }) {
     const ch = item.ytChannel || "oiyo";
     const cap = acct.dailyMax || YT_DAILY_MAX;
     if (!dry && uploadsLast24h(state, ch) >= cap) {
-      const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+      const hours = (new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`).getTime() - Date.now()) / 3600e3;
       console.log(`24시간 ${cap}개 채움: ${ch} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
       limited.add(acct.prefix);
       continue;
@@ -262,7 +274,7 @@ async function youtube(queue, state, { dry, max }) {
     if (!init.ok || !location) {
       const text = await init.text();
       if (/uploadLimitExceeded/.test(text)) {
-        const hours = (new Date(`${item.dates.youtube}T${item.time || "19:00"}:00${KST}`).getTime() - Date.now()) / 3600e3;
+        const hours = (new Date(`${item.dates.youtube}T${timeOf(item, "youtube")}:00${KST}`).getTime() - Date.now()) / 3600e3;
         console.log(`하루 업로드 한도: ${acct.prefix} 채널은 다음 실행에서 이어 올립니다 (${item.slug}부터${hours < 30 ? `, 공개까지 ${Math.max(0, Math.round(hours))}시간: 스튜디오 수작업 업로드 검토` : ""}).`);
         limited.add(acct.prefix);
         continue;
@@ -280,7 +292,7 @@ async function youtube(queue, state, { dry, max }) {
       state.youtube[replacedKey(item, old)] = old;
       console.log(`새 판으로 바꿈 ${key(item, "youtube")}: 옛 판 ${old.url} 은 비공개로 내려야 함(토큰 권한이 없으면 스튜디오에서)`);
     }
-    console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${item.time || "19:00"} KST` : "바로 공개"})`);
+    console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${timeOf(item, "youtube")} KST` : "바로 공개"})`);
     done++;
   }
   if (!done) console.log("유튜브: 올릴 항목 없음");

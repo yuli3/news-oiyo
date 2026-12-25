@@ -9,7 +9,7 @@
 4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
 
 ## 항목
-`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
+`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), times{youtube,instagram}(플랫폼마다 시각이 다를 때), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
 `youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 롱폼은 `thumbnail`(공개 이미지 주소, 1280×720 jpg·png, 2MB 이하)을 적으면 맞춤 섬네일도 넣는다. 이미 올라간 영상에도 된다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
 
 ## 비밀값 (Settings → Secrets → Actions)
@@ -48,3 +48,9 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 ## 예약해 둔 유튜브 영상을 새 파일로 바꾸기 (rev)
 
 대기열 항목에 `"rev": 2`(다음엔 3)를 넣으면, 옛 영상이 아직 공개 전일 때 새 파일을 같은 날짜로 다시 올린다. 옛 판은 상태 파일에 `<slug>#rev1@<채널>`로 남고, 다음 실행이 예약을 풀어 비공개로 내린다. OIYO 말고 다른 채널은 토큰 권한이 없어 403이 나므로 **배포 담당이 스튜디오에서 옛 판을 비공개로 내려야 한다**. 안 내리면 두 편이 같이 공개된다.
+
+### 연습 편 (2026-12-25~)
+
+세운 12-25 「올릴 수 있는 건 다 올리고 만들면서 연습」. 채점 기록이 없는 옛 재고는 `practice: "<승인 메시지 id>"`가 있으면 1월 1일 이후에도 올린다. `quality`가 미달이면 `practice`가 있어도 막는다. 새로 만드는 편에는 쓰지 않는다(채점받고 `quality`를 넣는다).
+
+인스타는 실행 한 번에 계정마다 한 편이라, 하루 여러 편이면 12:20·19:00(Hermes)·21:20 실행이 이른 것부터 하나씩 올린다.
