@@ -2206,6 +2206,9 @@
     "verdict": "pass",
     "score": 87.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-b-jindo-first-day"
+   },
+   "times": {
+    "youtube": "20:00"
    }
   },
   {
@@ -2230,6 +2233,9 @@
     "verdict": "pass",
     "score": 85.7,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-d-kimchi-bear"
+   },
+   "times": {
+    "youtube": "20:10"
    }
   },
   {
@@ -2254,6 +2260,9 @@
     "verdict": "pass",
     "score": 88.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-f-interview-penguin"
+   },
+   "times": {
+    "youtube": "20:20"
    }
   }
  ]
