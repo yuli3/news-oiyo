@@ -1,32 +1,196 @@
 {
   "_comment": "유튜브 재생목록(세운 2026-12-25 「시리즈물은 시리즈물끼리 묶고 … 모든 채널을 재생목록 별로 관리」). 쇼츠와 롱폼을 함께 묶는다. scripts/youtube-playlists.mjs 가 유튜브 업로드 뒤마다 없는 재생목록을 만들고 빠진 영상을 넣는다. slug 는 direct-queue.json 의 slug, title 은 영상 제목에 대는 정규식. 한 영상이 여러 목록에 들어갈 수 있다. 어디에도 안 맞는 영상은 로그 「시리즈 없음」에 나온다.",
   "channels": {
-    "oiyo": { "prefix": "YT_OIYO", "channelId": "UCPce2JW_e3dJlsPinikQB8Q", "playlists": [
-      { "title": "오이요 1분 도구", "description": "돈·세금·휴가·집 계산을 1분 안에. 영상 속 계산기는 모두 무료: https://tools.oiyo.net/ko/", "slug": "^one-minute-tool-(?!21$|10-santa$)", "match": "1분 도구" },
-      { "title": "세금·연말정산·지원금", "description": "마감일과 바뀐 기준만 짚어 주는 영상.", "slug": "^(vat-|health-dependent|longform-yearend)", "match": "연말정산|부가세|세금|가산세|건강보험|피부양자" },
-      { "title": "직군별 AI 필수템", "description": "엑셀·회계·마케팅·경영, 일마다 깔아 두면 좋은 AI 스킬과 도구.", "slug": "^(office-role-|pro-office-|one-minute-tool-21$)", "match": "MCP|AI 세팅|AI 필수" },
-      { "title": "한양 1426 · 기록으로 떠나는 타임슬립", "description": "세종실록 같은 옛 기록으로 만든 놀이와 이야기.", "slug": "^(cotton-1426|joseon-time|hanyang-|sillok-|night-sky-1426|gyeonggongjang|sejong-|silla-|parallel-lives|future-2626)", "match": "1426|조선|한양|세종|신라|타임슬립|실록" },
-      { "title": "절기·명절·올해 달력", "description": "동지, 설, 정월대보름, 손 없는 날까지 달력에 적어 둘 날.", "slug": "^(jeolgi-|dongji-|daeboreum-|son-eomneun|sunrise-|longform-calendar|yut-nori)", "match": "절기|동지|대한|우수|대보름|손 없는 날|해돋이|설날|달력" },
-      { "title": "3D 지도로 보는 역사와 동네", "description": "공공 지도와 기록으로 세워 본 땅의 이야기.", "slug": "^(history-map-3d|neighborhood-3d)", "match": "3D 지도" },
-      { "title": "동물 극장", "description": "말 없이 웃긴 동물 단편.", "slug": "^animal-theater-" }
-    ] },
-    "jipsa": { "prefix": "YT_JIPSA", "channelId": "UCjhM7iAyQ1EZLyl4_gze_cw", "playlists": [
-      { "title": "고양이 행동 하나 | 집사 공감툰", "description": "고양이는 왜 그럴까? 행동 하나씩.", "slug": "^(pet-cat-|PET-261222-BOX01)", "match": "고양이|꾹꾹이|채터링|캣타워|집사가" },
-      { "title": "강아지 마음 번역 | 집사 공감툰", "description": "강아지가 보내는 신호를 하나씩.", "slug": "^pet-dog-", "match": "강아지|산책|꼬리 흔들|초콜릿" }
-    ] },
-    "giun": { "prefix": "YT_GIUN", "channelId": "UC_TQYo5AkOXnzH1Kh5HAsbg", "playlists": [
-      { "title": "2027 띠별 운세 한 단어", "description": "열두 띠, 2027년 한 단어로.", "slug": "^(gi-tti-|tojeong-2027)", "match": "띠[,, ]|띠$|토정비결" },
-      { "title": "○ 기운 없는 사람 특징 (오행)", "description": "나무·불·흙·쇠·물, 부족한 기운으로 보는 나.", "slug": "^gi-ohaeng-", "match": "기운 없는 사람" },
-      { "title": "기운 처방", "description": "습관 고민을 오행에 빗대어 하나씩.", "slug": "^gi-cheobang-", "match": "기운 처방" },
-      { "title": "오늘의 질문 하나", "description": "고르고 댓글로 남기는 하루 질문.", "slug": "^gi-q-", "match": "오늘의 질문" },
-      { "title": "절기 기운", "description": "절기마다 바뀌는 기운 이야기.", "slug": "^gi-jeolgi-" },
-      { "title": "기운 색 코디", "description": "오행 색으로 맞추는 3색 코디.", "slug": "^gi-color-", "match": "3색 코디" }
-    ] },
-    "tech": { "prefix": "YT_TECH", "channelId": "UCz77aCh3DXiF0vFjHo6kwMw", "playlists": [
-    ] },
-    "econ": { "prefix": "YT", "playlists": [
-    ] },
-    "story": { "prefix": "YT_STORY", "playlists": [
-    ] }
+    "oiyo": {
+      "prefix": "YT_OIYO",
+      "channelId": "UCPce2JW_e3dJlsPinikQB8Q",
+      "playlists": [
+        {
+          "title": "오이요 1분 도구",
+          "description": "돈·세금·휴가·집 계산을 1분 안에. 영상 속 계산기는 모두 무료: https://tools.oiyo.net/ko/",
+          "slug": "^one-minute-tool-(?!21$|10-santa$)",
+          "match": "1분 도구|1분 계산"
+        },
+        {
+          "title": "세금·연말정산·지원금",
+          "description": "마감일과 바뀐 기준만 짚어 주는 영상.",
+          "slug": "^(vat-|health-dependent|longform-yearend)",
+          "match": "연말정산|부가세|세금|가산세|건강보험|피부양자"
+        },
+        {
+          "title": "직군별 AI 필수템",
+          "description": "엑셀·회계·마케팅·경영, 일마다 깔아 두면 좋은 AI 스킬과 도구.",
+          "slug": "^(office-role-|pro-office-|one-minute-tool-21$)",
+          "match": "MCP|AI 세팅|AI 필수"
+        },
+        {
+          "title": "한양 1426 · 기록으로 떠나는 타임슬립",
+          "description": "세종실록 같은 옛 기록으로 만든 놀이와 이야기.",
+          "slug": "^(cotton-1426|joseon-time|hanyang-|sillok-|night-sky-1426|gyeonggongjang|sejong-|silla-|parallel-lives|future-2626)",
+          "match": "1426|조선|한양|세종|신라|타임슬립|실록"
+        },
+        {
+          "title": "절기·명절·올해 달력",
+          "description": "동지, 설, 정월대보름, 손 없는 날까지 달력에 적어 둘 날.",
+          "slug": "^(jeolgi-|dongji-|daeboreum-|son-eomneun|sunrise-|longform-calendar|yut-nori)",
+          "match": "절기|동지|대한은|우수는|대보름|손 없는 날|해돋이|설날|세뱃돈|추석|빨간 날|달력"
+        },
+        {
+          "title": "3D 지도로 보는 역사와 동네",
+          "description": "공공 지도와 기록으로 세워 본 땅의 이야기.",
+          "slug": "^(history-map-3d|neighborhood-3d)",
+          "match": "3D 지도"
+        },
+        {
+          "title": "동물 극장",
+          "description": "말 없이 웃긴 동물 단편.",
+          "slug": "^animal-theater-"
+        },
+        {
+          "title": "2027 정미년 띠별 운세",
+          "description": "열두 띠의 2027년 흐름을 30초씩.",
+          "slug": "^(gi-tti-|tojeong-)",
+          "match": "띠 운세|신년운세"
+        },
+        {
+          "title": "한 판 놀이·게임",
+          "description": "링크 하나로 바로 해 보는 무료 놀이와 게임.",
+          "slug": "^(snowman-stack|reincarnation-|mandalart-|one-minute-tool-10-santa$|yut-nori)",
+          "match": "#게임|마니또|산타형|환생|만다라트|눈사람"
+        },
+        {
+          "title": "이번 주 AI로 만든 놀라운 것",
+          "description": "한 주 동안 AI로 만든 것 중 눈에 띈 일곱 가지.",
+          "slug": "^ai-wow-",
+          "match": "AI로 만든 놀라운 것"
+        }
+      ]
+    },
+    "jipsa": {
+      "prefix": "YT_JIPSA",
+      "channelId": "UCjhM7iAyQ1EZLyl4_gze_cw",
+      "playlists": [
+        {
+          "title": "고양이 행동 하나 | 집사 공감툰",
+          "description": "고양이는 왜 그럴까? 행동 하나씩.",
+          "slug": "^(pet-cat-|PET-261222-BOX01)",
+          "match": "고양이|꾹꾹이|채터링|캣타워|우다다"
+        },
+        {
+          "title": "강아지 마음 번역 | 집사 공감툰",
+          "description": "강아지가 보내는 신호를 하나씩.",
+          "slug": "^pet-dog-",
+          "match": "강아지|산책|꼬리 흔들|초콜릿"
+        },
+        {
+          "title": "보리·콩이 함께 | 집사 공감툰",
+          "description": "고양이 보리와 강아지 콩이가 함께 나오는 이야기.",
+          "match": "콩이"
+        }
+      ]
+    },
+    "giun": {
+      "prefix": "YT_GIUN",
+      "channelId": "UC_TQYo5AkOXnzH1Kh5HAsbg",
+      "playlists": [
+        {
+          "title": "2027 정미년 띠별 운세",
+          "description": "열두 띠의 2027년을 한 단어로, 토정비결까지.",
+          "slug": "^(gi-tti-|tojeong-2027)",
+          "match": "띠[, ]|토정비결"
+        },
+        {
+          "title": "○ 기운 없는 사람 특징 (오행)",
+          "description": "나무·불·흙·쇠·물, 부족한 기운으로 보는 나.",
+          "slug": "^gi-ohaeng-",
+          "match": "기운 없는 사람"
+        },
+        {
+          "title": "기운 처방",
+          "description": "습관 고민을 오행에 빗대어 하나씩.",
+          "slug": "^gi-cheobang-",
+          "match": "기운 처방"
+        },
+        {
+          "title": "오늘의 질문 하나",
+          "description": "고르고 댓글로 남기는 하루 질문.",
+          "slug": "^gi-q-",
+          "match": "오늘의 질문"
+        },
+        {
+          "title": "절기 기운",
+          "description": "절기마다 바뀌는 기운 이야기.",
+          "slug": "^gi-jeolgi-"
+        },
+        {
+          "title": "기운 색 코디",
+          "description": "오행 색으로 맞추는 3색 코디.",
+          "slug": "^gi-color-",
+          "match": "3색 코디"
+        }
+      ]
+    },
+    "tech": {
+      "prefix": "YT_TECH",
+      "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+      "playlists": [
+        {
+          "title": "이번 주 AI로 만든 놀라운 것",
+          "description": "한 주 동안 AI로 만든 것 중 눈에 띈 일곱 가지.",
+          "slug": "^ai-wow-",
+          "match": "AI로 만든 놀라운 것"
+        },
+        {
+          "title": "AI 영상 만드는 법",
+          "description": "거대 생물, 춤추는 그림, 3D까지. 어떻게 만들었는지 함께 보여 줘요.",
+          "slug": "^(haetae-|giant-|ai-dance-|zero-won-|engine-)",
+          "match": "거대 생물|춤춘다|뮤직비디오"
+        },
+        {
+          "title": "AI 모델 비교·리뷰",
+          "description": "가격, 성능, 할 수 있는 일을 공식 자료로 비교.",
+          "slug": "^(expert-review-|gpt-)",
+          "match": "전문가 리뷰|AI 가격|이런 것까지 된다고"
+        },
+        {
+          "title": "AI로 굴리는 1인 회사",
+          "description": "직접 굴려 보고 적은 숫자와 실패 기록.",
+          "slug": "^(one-person-company|ai-company-)",
+          "match": "1인 회사|회사 굴리는"
+        },
+        {
+          "title": "오늘의 저장소·도구",
+          "description": "깃허브에서 바로 써 볼 만한 도구 하나씩.",
+          "match": "\\| [a-z0-9][\\w.-]* #shorts$"
+        },
+        {
+          "title": "AI 강의·대담 한 줄",
+          "description": "스탠퍼드 원강의와 만드는 사람들의 말.",
+          "match": "Stanford|Lauren Tan|대담"
+        }
+      ]
+    },
+    "econ": {
+      "prefix": "YT",
+      "playlists": [
+        {
+          "title": "매일 경제 공식 발표",
+          "description": "정부·중앙은행·통계기관이 그날 낸 발표를 아침마다.",
+          "match": "경제 (공식 )?발표 \\d+건"
+        }
+      ],
+      "channelId": "UCjaNOdol7qDNX_Hpxm5TaWg"
+    },
+    "story": {
+      "prefix": "YT_STORY",
+      "playlists": [
+        {
+          "title": "사연 이어 듣기",
+          "description": "처음부터 끝까지 이어서 듣는 사연 모음.",
+          "match": "."
+        }
+      ],
+      "channelId": "UC6ffqCoruSt5USTQFtDCwyQ"
+    }
   }
 }
