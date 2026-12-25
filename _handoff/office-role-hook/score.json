@@ -1,0 +1,12 @@
+{
+ "method": "Qwen3-TTS-12Hz-1.7B-Base-8bit voice clone (mlx-audio 0.6.13), ref ~/coding/_data/social-voice/refs/oiyo-male-deep, one line per process, MLX cache limit 256MB / memory limit 5GB, max_tokens 300; scored after recording in a separate process (speaker cosine via Qwen3-TTS speaker encoder, pyin pitch, whisper-large-v3-turbo)",
+ "files": {
+  "ep1-line1.wav": {"take": "seed 8", "text": "엑셀 없이, 표부터 차트까지 서른두 칸이 저절로 채워졌어요. 엑셀 쓰는 직장인 필수 네 가지예요.", "duration_s": 8.24, "similarity": 0.989, "pitch_mean_hz": 114, "pitch_median_hz": 117, "transcript": "엑셀 없이 표부터 차트까지 32칸이 저절로 채워졌어요. 엑셀 쓰는 직장인 필수 네 가지예요.", "transcript_match": true, "gen_mlx_peak_gb": 6.16},
+  "ep2-line1.wav": {"take": "seed 6", "text": "노란우산 넣으면 세금은 백삼십이만 원 줄어요. 그런데 현금은 삼백육십팔만 원 더 나가요. 회계팀 필수 네 가지예요.", "duration_s": 9.04, "similarity": 0.989, "pitch_mean_hz": 108, "pitch_median_hz": 96, "transcript": "노란 우산 넣으면 세금은 132만 원 줄어요, 그런데 현금은 368만 원 더 나가요. 회계팀 필수 4가지예요.", "transcript_match": true, "gen_mlx_peak_gb": 6.37}
+ },
+ "rejected": {
+  "ep1 seed 6": "pitch mean 124Hz", "ep1 seed 10": "whisper heard 서른뚜",
+  "ep2 seed 8": "sim 0.981, mean 115Hz", "ep2 seed 10": "mean 115Hz"
+ },
+ "reference": {"similarity": 1.0, "pitch_mean_hz": 87}
+}
