@@ -2264,6 +2264,60 @@
    "times": {
     "youtube": "20:20"
    }
+  },
+  {
+   "slug": "animal-theater-c-subway-seat-cats",
+   "title": "퇴근길 빈자리 하나, 고양이 넷의 눈치 게임",
+   "text": "빈자리 하나를 두고 고양이 넷이 눈치 게임. 오늘의 승자는?",
+   "tags": "#실사동물극장 #지하철 #자리양보 #고양이 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-c-subway-seat-cats.mp4",
+   "youtube": {
+    "title": "퇴근길 빈자리 하나, 고양이 넷의 눈치 게임 #shorts",
+    "description": "빈자리 하나를 두고 고양이 넷이 눈치 게임. 오늘의 승자는?\n\n실사 동물 극장 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=c-subway-seat-cats\n\n영상은 Google Veo 3.1과 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit 무료 효과음이에요.\n\n#실사동물극장 #지하철 #자리양보 #고양이 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "times": {
+    "youtube": "20:30"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다」(09:37 「최대한 올릴 수 있는 건 다 올리고」), 코디네이터가 20:30·20:40 예약 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 85.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-c-subway-seat-cats"
+   }
+  },
+  {
+   "slug": "animal-theater-e-duck-dance-class",
+   "title": "경로당 댄스 교실, 꽈당한 막내 오리의 반전",
+   "text": "언니들 칼군무 사이에서 꽈당한 막내 오리의 반전.",
+   "tags": "#실사동물극장 #경로당 #댄스 #오리 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-theater-e-duck-dance-class.mp4",
+   "youtube": {
+    "title": "경로당 댄스 교실, 꽈당한 막내 오리의 반전 #shorts",
+    "description": "언니들 칼군무 사이에서 꽈당한 막내 오리의 반전.\n\n실사 동물 극장 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_theater&utm_content=e-duck-dance-class\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 지어낸 이야기이고 실제 동물이 아닙니다. 효과음은 Mixkit 무료 효과음이에요.\n\n#실사동물극장 #경로당 #댄스 #오리 #AI영상 #shorts",
+    "categoryId": "23",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-25"
+   },
+   "times": {
+    "youtube": "20:40"
+   },
+   "utm_campaign": "animal_theater",
+   "source": "12-25 세운 「일단 다 올려봅니다」(09:37 「최대한 올릴 수 있는 건 다 올리고」), 코디네이터가 20:30·20:40 예약 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/recipe.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-e-duck-dance-class"
+   }
   }
  ]
 }
