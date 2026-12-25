@@ -35,3 +35,15 @@ test("공개·공개 예약만 넣고, 비공개로 내린 것·일부 공개·�
   assert.deepEqual(p.lists[0].videos.map((x: any) => x.id), ["first", "new"]);
   assert.deepEqual(p.none.map((x: any) => x.id), ["z"]);
 });
+
+test("막 만든 재생목록의 409 는 쉬었다 다시, 권한 오류는 바로 멈춘다", async () => {
+  const { retry } = await load();
+  let n = 0;
+  const waited: number[] = [];
+  const sleep = async (ms: number) => { waited.push(ms); };
+  assert.equal(await retry(async () => { if (++n < 3) throw new Error("playlistItems 409 alreadyExists"); return "ok"; }, [1, 2, 3], sleep), "ok");
+  assert.deepEqual(waited, [1, 2]);
+  n = 0;
+  await assert.rejects(retry(async () => { n++; throw new Error("playlistItems 403 insufficientPermissions"); }, [1, 2], sleep));
+  assert.equal(n, 1);
+});

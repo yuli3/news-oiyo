@@ -38,6 +38,15 @@ async function call(access, path, body) {
   if (!r.ok) throw new Error(`${path.split("?")[0]} ${r.status} ${j.error?.errors?.[0]?.reason || j.error?.message || ""}`);
   return j;
 }
+// 막 만든 재생목록에 바로 넣으면 유튜브가 409 를 준다(2026-12-25 실측). 잠깐 쉬고 다시 넣는다.
+export async function retry(fn, waits = [3000, 6000, 12000], sleep = (ms) => new Promise((r) => setTimeout(r, ms))) {
+  for (let n = 0; ; n++) {
+    try { return await fn(); } catch (e) {
+      if (n >= waits.length || !/ (409|500|503) /.test(e.message)) throw e;
+      await sleep(waits[n]);
+    }
+  }
+}
 async function all(access, path) {
   const out = [];
   let page = "";
@@ -90,7 +99,7 @@ async function channel(name, acct, state, budget, dry) {
     }
     for (const v of missing) {
       if (!id || budget.left <= 0) { console.log("    이번 실행 한도까지 넣음. 나머지는 다음 실행에서."); break; }
-      await call(t.access, "playlistItems?part=snippet", { snippet: { playlistId: id, resourceId: { kind: "youtube#video", videoId: v.id } } });
+      await retry(() => call(t.access, "playlistItems?part=snippet", { snippet: { playlistId: id, resourceId: { kind: "youtube#video", videoId: v.id } } }));
       budget.left--;
       console.log(`    넣음 ${v.id} ${v.title}`);
     }

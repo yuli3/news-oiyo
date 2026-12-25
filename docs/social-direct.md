@@ -54,3 +54,7 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 세운 12-25 「올릴 수 있는 건 다 올리고 만들면서 연습」. 채점 기록이 없는 옛 재고는 `practice: "<승인 메시지 id>"`가 있으면 1월 1일 이후에도 올린다. `quality`가 미달이면 `practice`가 있어도 막는다. 새로 만드는 편에는 쓰지 않는다(채점받고 `quality`를 넣는다).
 
 인스타는 실행 한 번에 계정마다 한 편이라, 하루 여러 편이면 12:20·19:00(Hermes)·21:20 실행이 이른 것부터 하나씩 올린다.
+
+## 재생목록
+
+유튜브 업로드 뒤마다 `scripts/youtube-playlists.mjs`가 `social/playlists.json` 규칙(대기열 slug·영상 제목)으로 시리즈별 재생목록을 만들고 빠진 영상을 넣어요. 쇼츠와 롱폼을 함께 묶어요. 새 시리즈는 규칙 한 줄을 더하면 돼요. 어디에도 안 맞는 영상은 로그 「시리즈 없음」에 나와요. 쓰기에는 `youtube` 또는 `youtube.force-ssl` 범위 토큰이 필요해요(12-25 기준 OIYO만 있음, 나머지는 스튜디오에서).
