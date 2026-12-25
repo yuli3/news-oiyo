@@ -63,6 +63,17 @@
           "description": "한 주 동안 AI로 만든 것 중 눈에 띈 일곱 가지.",
           "slug": "^ai-wow-",
           "match": "AI로 만든 놀라운 것"
+        },
+        {
+          "title": "꼭 챙기세요 · 놓치기 쉬운 정부 혜택",
+          "description": "정부 정책을 쉽게 풀어 주는 OIYO. 정부 기관 공식 채널이 아니에요.",
+          "slug": "^kkok-",
+          "match": "꼭챙기세요|꼭 챙기세요"
+        },
+        {
+          "title": "동물은 왜 그럴까",
+          "description": "동물의 신기한 습관을 하나씩.",
+          "slug": "^animal-explainer-"
         }
       ]
     },
