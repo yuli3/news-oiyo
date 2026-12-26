@@ -563,7 +563,7 @@ async function check(queue, state) {
       const r = await (await fetch(`${h}/${id}?${new URLSearchParams({ fields: "username", access_token: tok })}`)).json().catch(() => ({}));
       console.log(`인스타 ${name} @ ${h}: ${r.username ? `통함 (@${r.username})` : `안 됨 (${r.error?.message?.slice(0, 120) || "응답 없음"})`}`);
     }
-    await checkTrial(name, { base: hosts[0], id, tok, video: queue.items.find((i) => (i.igAccount || "oiyo") === name && state.instagram?.[key(i, "instagram")])?.video });
+    await checkTrial(name, { acct, base: hosts[0], id, tok, video: queue.items.find((i) => (i.igAccount || "oiyo") === name && state.instagram?.[key(i, "instagram")])?.video });
   }
 }
 
