@@ -2,6 +2,8 @@
 // 2026-12-09: kind "course" = 대학이 직접 공개한 강의(스탠퍼드 온라인 등) 소개 「명강의」 코너. repo 대신 course 칸을 쓴다.
 // 2026-12-21: kind "talk" = 해외 대담·강연의 요점 + 「우리가 실제로 바꾼 것」 코너. repo 대신 talk·practice 칸을 쓴다.
 //   번역·원본 화면을 다시 쓰지 않는다. 설명란 첫 링크는 원본 대담, 본문은 우리 실사례(세운 12-21 레퍼런스 흐름).
+// 2026-12-23: kind "test" = 우리가 이미 구독 중인 도구로 직접 재 본 「직접 재 봤다」 코너. repo 대신 test·tip 칸을 쓴다.
+//   잰 날짜·과제·한계와 측정 전문(기사) 링크가 필수. 비교 대상이 채점을 맡았으면 caveat 에 밝힌다.
 // 2026-12-23: kind "launch" = 새 AI 모델 출시 당일 편 「새 모델 첫날」(세운 12-23 카드 「이벤트 방식으로 바꾸기」).
 //   공식 발표 요점 + 우리가 직접 한 번 돌려본 결과 하나. 소문·유출 금지, 숫자는 우리가 잰 것만. 발표 뒤 2일 안에만.
 //   감지는 company-brain projects/ai-workenv/runbooks/new-model-routine.md 의 새 모델 루틴이 한다.
@@ -22,12 +24,15 @@ export const KINDS = {
   tool: { label: "AI 도구", color: "#f5a3c7" },
   course: { label: "명강의", color: "#ff8f86" },
   talk: { label: "대담 한 줄", color: "#b9a6ff" },
+  test: { label: "직접 재 봤다", color: "#7fd8e6" },
   launch: { label: "새 모델 첫날", color: "#6be0d0" },
 };
 /** 강의 소개 편인가(repo 대신 course). */
 export const isCourse = (ep) => ep?.kind === "course";
 /** 대담 편인가(repo 대신 talk + practice). */
 export const isTalk = (ep) => ep?.kind === "talk";
+/** 직접 재 본 편인가(repo 대신 test + tip). */
+export const isTest = (ep) => ep?.kind === "test";
 /** 새 모델 출시 당일 편인가(repo 대신 model + test). */
 export const isLaunch = (ep) => ep?.kind === "launch";
 /** 출시 당일 편은 발표일 뒤 이 날수 안에만 낸다. */
@@ -48,7 +53,18 @@ export function validateEpisode(ep, file = "") {
   if (file && !file.endsWith(`${ep.id}.json`)) at("파일 이름과 id 불일치");
   if (!DATE.test(ep.date ?? "") || !String(ep.id).startsWith(ep.date)) at("date 형식 또는 id 날짜 불일치");
   if (!KINDS[ep.kind]) at(`kind 미등록: ${ep.kind}`);
-  if (isLaunch(ep)) {
+  if (isTest(ep)) {
+    const t = ep.test || {};
+    if (ep.repo) at("직접 재 본 편에는 repo 를 두지 않는다");
+    if (!t.task?.trim() || !t.subjects?.trim()) at("test.task·subjects 필수");
+    if (!DATE.test(t.date ?? "")) at("test.date(잰 날짜) 필수");
+    if (!String(t.url ?? "").startsWith(`${SITE}/`)) at("test.url 은 측정 전문을 실은 news.oiyo.net 기사 필수");
+    if (!ep.tip?.text?.trim()) at("tip.text(따라 할 한 줄) 필수");
+    if (ep.sources?.[0] !== t.url) at("sources 첫 줄은 test.url");
+    for (const s of ep.steps || []) for (const b of s.bars || []) {
+      if (!b.name?.trim() || !Number.isInteger(b.ok) || !Number.isInteger(b.of) || b.of < 1 || b.ok < 0 || b.ok > b.of) at(`bars 는 name·ok·of(0≤ok≤of): ${JSON.stringify(b)}`);
+    }
+  } else if (isLaunch(ep)) {
     const m = ep.model || {};
     if (ep.repo) at("새 모델 편에는 repo 를 두지 않는다");
     if (!m.name?.trim() || !m.company?.trim()) at("model.name·company 필수");
@@ -117,7 +133,7 @@ export function starsLabel(n) {
   return n.toLocaleString("ko-KR");
 }
 
-export const episodeUrl = (ep) => (isLaunch(ep) ? ep.model.announcement : isTalk(ep) ? ep.talk.url : isCourse(ep) ? ep.course.url : ep.repo.url);
+export const episodeUrl = (ep) => (isTest(ep) ? ep.test.url : isLaunch(ep) ? ep.model.announcement : isTalk(ep) ? ep.talk.url : isCourse(ep) ? ep.course.url : ep.repo.url);
 
 /** 장면 길이: 훅 4 · 저장소 7 · 단계마다 7.5 · 설치 7 · 솔직 6.5 · 끝 4.5. 단계 4개여도 58초 안(나레이션이 1.1배 안팎으로 들어가는 길이). */
 export function timeline(steps, { fade = 0.5 } = {}) {
@@ -130,6 +146,16 @@ export function timeline(steps, { fade = 0.5 } = {}) {
 
 /** 장면별 나레이션(읽기 변환 전). 이름은 nameKo 로 읽는다. */
 export function narrationLines(ep) {
+  if (isTest(ep)) {
+    return [
+      `${ep.hook}.`,
+      ep.oneLinerSay || ep.oneLiner,
+      ...ep.steps.map((s, i) => `${i + 1}. ${s.say || `${s.title}. ${s.body}`}`),
+      ep.tip.say || ep.tip.text,
+      `솔직히 말하면, ${ep.caveatSay || ep.caveat.split(/(?<=[.!?])\s/)[0]}`,
+      "과제와 정답은 설명란 링크에. AI 음성입니다.",
+    ];
+  }
   if (isLaunch(ep)) {
     const m = ep.model;
     return [
@@ -176,6 +202,7 @@ export function narrationLines(ep) {
 
 /** 유튜브·인스타 게시 문구. */
 export function buildMeta(ep) {
+  if (isTest(ep)) return buildTestMeta(ep);
   if (isLaunch(ep)) return buildLaunchMeta(ep);
   if (isTalk(ep)) return buildTalkMeta(ep);
   if (isCourse(ep)) return buildCourseMeta(ep);
@@ -302,6 +329,38 @@ function buildTalkMeta(ep) {
     id: ep.id,
     url: t.url,
     youtube: { title: title.slice(0, 100), description: description.slice(0, 4900), tags: ["AI에이전트", "Claude Code", "클로드코드", t.speaker, "코드리뷰", "자동화"], categoryId: "28" },
+    instagram: { caption: caption.slice(0, 2200) },
+  };
+}
+
+/** 직접 재 본 편 게시 문구. 첫 링크는 과제·정답·회차별 결과를 실은 우리 기사. */
+function buildTestMeta(ep) {
+  const t = ep.test;
+  const tags = (ep.tags || ["AI비교", "AI활용", "직접해봤다"]);
+  const bars = (s) => (s.bars || []).map((b) => `${b.name} ${b.of}번 중 ${b.ok}번`).join(" · ");
+  const description = [
+    `과제·정답·회차별 결과: ${t.url}`,
+    `${t.subjects} (${t.date} 측정)`,
+    "",
+    ep.oneLiner,
+    "",
+    ...ep.steps.map((s, i) => `${i + 1}. ${s.title} — ${[bars(s), s.body].filter(Boolean).join(". ")}`),
+    "",
+    `따라 할 한 줄: ${ep.tip.text}`,
+    `솔직 한 줄: ${ep.caveat}`,
+    "",
+    "참고:",
+    ...ep.sources.map((u) => `- ${u}`),
+    "",
+    `${CHANNEL} 「직접 재 봤다」 · 이미 쓰는 도구로 직접 재 본 결과만 60초로. 화면은 OIYO가 만든 글자 카드예요.`,
+    "",
+    tags.map((x) => `#${x.replace(/\s/g, "")}`).join(" "),
+  ].join("\n");
+  const caption = [ep.hook, "", ep.oneLiner, "", ...ep.steps.map((s, i) => `${i + 1}. ${s.title}`), "", `따라 할 한 줄: ${ep.tip.text}`, `솔직 한 줄: ${ep.caveat}`, tags.map((x) => `#${x.replace(/\s/g, "")}`).join(" ")].join("\n");
+  return {
+    id: ep.id,
+    url: t.url,
+    youtube: { title: `${ep.hook} | 직접 재 봤다 #shorts`.slice(0, 100), description: description.slice(0, 4900), tags, categoryId: "28" },
     instagram: { caption: caption.slice(0, 2200) },
   };
 }
