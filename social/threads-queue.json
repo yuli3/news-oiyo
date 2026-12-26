@@ -1,0 +1,694 @@
+{
+ "note": "스레드(Threads) 글 대기열 (2026-12-26 기안서 ①). 게시는 scripts/social-direct.mjs threads, 카드 그림은 scripts/threads-cards.mjs가 card 칸에서 만든다. 설명 docs/social-direct.md 「스레드」.",
+ "accounts": {
+  "threads": {
+   "oiyo": {
+    "prefix": "TH_OIYO",
+    "handle": "oiyo_net"
+   }
+  }
+ },
+ "items": [
+  {
+   "slug": "th-2027-min-wage",
+   "dates": {
+    "threads": "2026-12-30"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "직장인",
+   "utm_campaign": "threads_money",
+   "text": "1월 1일부터 최저시급 10,700원이에요.\n\n올해 10,320원에서 380원 올라요.\n주 40시간 일하면 주휴 포함 월 209시간 → 월 2,236,300원.\n\n알바·수습이라도 시급이 10,700원보다 적으면 확인해 보세요. 수습 3개월 감액(90%)은 1년 이상 계약이고 단순노무가 아닐 때만 돼요.",
+   "reply": "주휴수당까지 계산: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/\n출처: 최저임금위원회 2027 결정 https://minimumwage.go.kr/minWage/policy/decisionMain.do\n근거: 최저임금법 제5조 · 문의 고용노동부 1350",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-2027-min-wage.png",
+   "alt": "2027년 최저시급 표. 2026년 10,320원, 2027년 10,700원, 월 209시간 기준 2,236,300원. 한 시간에 380원 오름.",
+   "card": {
+    "kicker": "1월 1일부터",
+    "title": "최저시급 10,700원",
+    "rows": [
+     [
+      "2026",
+      "시급",
+      "10,320원"
+     ],
+     [
+      "2027",
+      "시급",
+      "10,700원"
+     ],
+     [
+      "2027",
+      "월 209시간",
+      "2,236,300원"
+     ]
+    ],
+    "big": "+380원",
+    "bigLabel": "한 시간에",
+    "src": "최저임금위원회"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 95.6,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-2027-min-wage@2026-12-26T12:24:54+09:00"
+   }
+  },
+  {
+   "slug": "th-yes-2026-changes",
+   "dates": {
+    "threads": "2026-12-30"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "연말정산",
+   "utm_campaign": "threads_money",
+   "text": "초2 이하 아이 예체능 학원비도 이번 연말정산부터 15% 세액공제돼요. 바뀐 3가지:\n\n① 9세 미만 또는 초등 2학년 이하 아이의 예체능 학원·체육시설 수강료도 교육비 세액공제 15%. 1명당 연 300만 원 한도\n② 카드 소득공제 기본한도가 자녀 수만큼 올라요. 총급여 7천만 원 이하면 300만 → 자녀 1명 350만·2명 이상 400만\n③ 주소지가 다른 무주택 맞벌이 부부도 각자 월세 세액공제(신청자 총급여 8천만 원 이하, 부부 합산 연 1천만 원 한도)\n\n간소화 서비스는 1월 15일 열릴 예정이에요.",
+   "reply": "내 환급 미리 보기: https://tools.oiyo.net/ko/year-end-settlement-preview-2026/\n출처: 국세청 보도자료(12/16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-yes-2026-changes.png",
+   "alt": "2026년 귀속 연말정산 바뀐 공제 세 가지 표. 예체능 학원비 15%, 자녀 2명 이상 카드 기본한도 400만 원, 따로 사는 맞벌이 부부 각자 월세 공제. 간소화 서비스 1월 15일 개통 예정.",
+   "card": {
+    "kicker": "2026년 귀속 연말정산",
+    "title": "바뀐 공제 셋",
+    "rows": [
+     [
+      "교육비",
+      "예체능 학원비(초2 이하)",
+      "15%"
+     ],
+     [
+      "카드",
+      "자녀 2명 이상(총급여 7천만 이하)",
+      "400만 원"
+     ],
+     [
+      "월세",
+      "따로 사는 맞벌이 부부",
+      "각자 공제"
+     ]
+    ],
+    "big": "1/15",
+    "bigLabel": "간소화 개통 예정",
+    "src": "국세청 보도자료 12/16"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.6,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-2026-changes@2026-12-26T12:24:56+09:00"
+   }
+  },
+  {
+   "slug": "th-moving-14-30-0",
+   "dates": {
+    "threads": "2026-12-31"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "부동산",
+   "utm_campaign": "threads_money",
+   "text": "이사하면 전입신고 14일, 임대차 신고 30일, 확정일자는 당일. 숫자 셋 14·30·0이에요.\n\n14 — 이사한 날부터 14일 안에 전입신고\n30 — 보증금 6천만 원 또는 월세 30만 원이 넘으면 계약일부터 30일 안에 임대차 신고(경기도 밖 도의 군 지역은 제외)\n0 — 확정일자는 미루지 말고 바로. 임대차 신고를 하면 확정일자도 받은 걸로 봐요\n\n전입신고와 입주를 마치면 다음 날부터 대항력이 생겨요.",
+   "reply": "월세 이사 한 장: https://tools.oiyo.net/ko/monthly-rent-move-flow/\n근거: 주민등록법 제16조 · 부동산 거래신고법 제6조의2 · 주택임대차보호법 제3조의2 https://www.law.go.kr/법령/주택임대차보호법/제3조의2\n문의 대한법률구조공단 132",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-moving-14-30-0.png",
+   "alt": "이사 날 숫자 셋 표. 전입신고 14일, 임대차 신고 계약일부터 30일, 확정일자는 당일. 전입신고와 입주를 마치면 다음 날 대항력.",
+   "card": {
+    "kicker": "이사 날",
+    "title": "숫자 셋: 14·30·0",
+    "rows": [
+     [
+      "14일",
+      "전입신고",
+      "이사한 날부터"
+     ],
+     [
+      "30일",
+      "임대차 신고",
+      "계약일부터"
+     ],
+     [
+      "당일",
+      "확정일자",
+      "미루지 말기"
+     ]
+    ],
+    "big": "다음 날",
+    "bigLabel": "전입신고+입주를 마치면 대항력",
+    "src": "주민등록법·부동산 거래신고법·주택임대차보호법"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 94.7,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-moving-14-30-0@2026-12-26T12:24:56+09:00"
+   }
+  },
+  {
+   "slug": "th-quit-four-dates",
+   "dates": {
+    "threads": "2026-12-31"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "직장인",
+   "utm_campaign": "threads_money",
+   "text": "퇴사하면 14일 안에 월급·퇴직금, 실업급여는 12개월 안에. 회사 그만둘 때 날짜 넷이에요.\n\n14일 — 퇴직하고 14일 안에 월급·퇴직금을 다 받아야 해요(합의하면 연장 가능)\n12개월 — 실업급여는 이직 다음 날부터 12개월이 지나면 남은 날 몫도 못 받아요. 바로 고용24 구직신청\n2개월 — 건강보험 임의계속가입은 첫 지역보험료 납부기한부터 2개월 안에 신청\n5월 — 빠뜨린 연말정산 공제는 다음 해 5월 종합소득세 신고로",
+   "reply": "퇴사 한 번에 계산: https://tools.oiyo.net/ko/quit-one-stop-calculator/\n근거: 근로기준법 제36조 · 고용보험법 제48조 · 국민건강보험법 제110조 https://www.law.go.kr/법령/고용보험법/제48조\n문의 고용노동부 1350 · 건강보험공단 1577-1000",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-quit-four-dates.png",
+   "alt": "퇴사할 때 날짜 넷 표. 14일 안에 월급·퇴직금, 실업급여는 이직 다음 날부터 12개월, 건보 임의계속가입은 첫 납부기한부터 2개월, 빠진 공제는 5월 종합소득세.",
+   "card": {
+    "kicker": "퇴사할 때",
+    "title": "날짜 넷",
+    "rows": [
+     [
+      "14일",
+      "월급·퇴직금 받기",
+      "퇴직 후"
+     ],
+     [
+      "12개월",
+      "실업급여 받을 수 있는 기간",
+      "이직 다음 날부터"
+     ],
+     [
+      "2개월",
+      "건보 임의계속가입 신청",
+      "첫 납부기한부터"
+     ],
+     [
+      "5월",
+      "빠진 공제 챙기기",
+      "종합소득세"
+     ]
+    ],
+    "big": "12개월",
+    "bigLabel": "지나면 실업급여 남은 날 몫이 사라져요",
+    "src": "근로기준법·고용보험법·국민건강보험법"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 94.3,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-quit-four-dates@2026-12-26T12:24:56+09:00"
+   }
+  },
+  {
+   "slug": "th-2027-youth-10",
+   "dates": {
+    "threads": "2027-01-01"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "청년",
+   "utm_campaign": "threads_money",
+   "text": "구직촉진수당 월 65만 원, 아이맞이지원금 최대 2,000만 원. 2027년 청년 혜택 10가지를 한 장에 모았어요.\n\n확정 9개는 국회를 통과한 예산이고, 청년미래적금 개편 1개는 정부 계획(예정)이에요.\n경력형성형 인턴 3천 명이 새로 생기고, HPV 무료 접종은 26세 여성까지, 따로 사는 20대는 생계급여를 본인 몫으로 따로 받아요.\n\n금액·신청일은 1월 사업 공고가 나오면 원문으로 다시 맞출게요.",
+   "reply": "내 상황으로 거르기: https://tools.oiyo.net/ko/kkok-2027-youth/\n출처: 정책브리핑 2027년 예산 확정(12/3) https://www.korea.kr/news/policyNewsView.do?newsId=148977090",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-2027-youth-10.png",
+   "alt": "2027 청년 혜택 10가지 표. 청년미래적금 월 50만 원까지(예정), 구직촉진수당 월 65만 원, 청년일자리도약장려금 16만 명, 경력형성형 인턴 3천 명, 청년내일저축계좌 3만 5천 명, 청년월세 나이 군 복무만큼 연장, 따로 사는 20대 생계급여, HPV 26세 여성까지, 지역인재장학금 3만 명, 아이맞이지원금 최대 2,000만 원.",
+   "card": {
+    "kicker": "2027 청년",
+    "title": "혜택 10가지 한 장",
+    "dense": true,
+    "rows": [
+     [
+      "1~3월",
+      "청년미래적금(예정)",
+      "월 50만 원까지"
+     ],
+     [
+      "연중",
+      "구직촉진수당",
+      "월 65만 원"
+     ],
+     [
+      "연중",
+      "청년일자리도약장려금",
+      "16만 명"
+     ],
+     [
+      "공고 후",
+      "경력형성형 인턴 신설",
+      "3천 명"
+     ],
+     [
+      "공고 후",
+      "청년내일저축계좌",
+      "3만 5천 명"
+     ],
+     [
+      "연중",
+      "청년월세 나이",
+      "군 복무만큼 연장"
+     ],
+     [
+      "신설",
+      "따로 사는 20대 생계급여",
+      "본인 몫 따로"
+     ],
+     [
+      "연중",
+      "HPV 무료 접종",
+      "26세 여성까지"
+     ],
+     [
+      "학기 전",
+      "지역인재장학금",
+      "3만 명"
+     ],
+     [
+      "7월~",
+      "아이맞이지원금",
+      "최대 2,000만 원"
+     ]
+    ],
+    "big": "10건",
+    "bigLabel": "확정 9 · 예정 1",
+    "src": "정책브리핑 2027 예산 확정"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.7,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-2027-youth-10@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-baby-welcome",
+   "dates": {
+    "threads": "2027-01-01"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "육아",
+   "utm_campaign": "threads_money",
+   "text": "2027년 1월생부터 아이맞이지원금 최대 2,000만 원이 새로 생겨요.\n\n첫째 1,000만 원 · 둘째 1,200만 원 · 셋째 이상 1,500만 원\n우대지역이면 500만 원 더\n\n7월부터 분기마다 4번 나눠 주는 계획이에요. 기존 첫만남이용권과 함께 받는지, 지급 방법은 시행 지침이 나오면 꼭 확인하세요.",
+   "reply": "첫해 챙길 것 순서대로: https://tools.oiyo.net/ko/baby-first-year-flow/\n출처: 정책브리핑 2027년 예산 확정(12/3) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n문의 복지로 129",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-baby-welcome.png",
+   "alt": "아이맞이지원금 표. 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원, 우대지역 500만 원 추가. 최대 2,000만 원, 7월부터 4번 나눠 지급 계획.",
+   "card": {
+    "kicker": "2027년 1월 출생부터",
+    "title": "아이맞이지원금",
+    "rows": [
+     [
+      "첫째",
+      "",
+      "1,000만 원"
+     ],
+     [
+      "둘째",
+      "",
+      "1,200만 원"
+     ],
+     [
+      "셋째 이상",
+      "",
+      "1,500만 원"
+     ],
+     [
+      "우대지역",
+      "더해서",
+      "+500만 원"
+     ]
+    ],
+    "big": "최대 2,000만",
+    "bigLabel": "7월부터 4번 나눠(계획)",
+    "src": "정책브리핑 2027 예산 확정"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 92.5,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-baby-welcome@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-job-seeking-65",
+   "dates": {
+    "threads": "2027-01-02"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "취업",
+   "utm_campaign": "threads_money",
+   "text": "일 구하는 중이라면: 구직촉진수당이 월 65만 원으로 올라요(2026년 60만 원).\n\n국민취업지원제도 1유형 참여자가 구직활동을 하면서 최대 6개월 받는 돈이에요(부양가족이 있으면 더 받을 수 있어요). 2027년 고용노동부 예산으로 확정됐어요.\n\n나이·소득·재산 조건과 신청은 고용24에서 확인하세요.",
+   "reply": "실업급여와 같이 따져 보기: https://tools.oiyo.net/ko/unemployment-benefits-calculator/\n출처: 정책브리핑 2027 고용노동부 예산(12/7) https://www.korea.kr/multi/visualNewsView.do?newsId=148977335\n문의 고용노동부 1350",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-job-seeking-65.png",
+   "alt": "구직촉진수당 표. 2026년 월 60만 원, 2027년 월 65만 원. 한 달에 5만 원 오름.",
+   "card": {
+    "kicker": "2027 확정",
+    "title": "구직촉진수당 월 65만 원",
+    "rows": [
+     [
+      "2026",
+      "월",
+      "60만 원"
+     ],
+     [
+      "2027",
+      "월",
+      "65만 원"
+     ],
+     [
+      "받는 기간",
+      "국민취업지원제도 1유형",
+      "최대 6개월"
+     ]
+    ],
+    "big": "+5만",
+    "bigLabel": "한 달에",
+    "src": "정책브리핑 2027 고용노동부 예산"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.2,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-job-seeking-65@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-basic-pension-apply",
+   "dates": {
+    "threads": "2027-01-02"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "노후",
+   "utm_campaign": "threads_money",
+   "text": "부모님이 만 65세가 되시면, 기초연금은 '신청해야' 나와요.\n\n생일이 있는 달의 한 달 전 1일부터 신청할 수 있어요.\n받는 건 신청한 달부터라, 늦게 신청한 앞 달 몫은 돌려받지 못해요.\n대상은 소득 하위 70%(2026년 기준 혼자 사시면 월 소득인정액 247만 원 이하)예요. 2027년 기준액은 1월 고시로 새로 정해져요.\n\n주민센터·국민연금공단·복지로에서. 거동이 어려우면 1355에 전화해 찾아가는 서비스를 신청하세요.",
+   "reply": "받을 수 있는지 계산: https://tools.oiyo.net/ko/basic-pension-calculator/\n근거: 기초연금법 제14조 · 정책브리핑 https://www.korea.kr/news/policyNewsView.do?newsId=148966897\n문의 국민연금공단 1355 · 복지로 129 \n2026 선정기준액: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156737807",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-basic-pension-apply.png",
+   "alt": "기초연금 신청 표. 생일 달의 한 달 전 1일부터 신청, 주민센터·국민연금공단·복지로, 신청한 달부터 매월 25일 지급. 찾아가는 서비스 1355.",
+   "card": {
+    "kicker": "만 65세",
+    "title": "기초연금은 신청해야",
+    "rows": [
+     [
+      "언제",
+      "생일 달의 한 달 전 1일",
+      "부터 신청"
+     ],
+     [
+      "어디서",
+      "주민센터·연금공단·복지로",
+      ""
+     ],
+     [
+      "받는 달",
+      "신청한 달",
+      "부터 매월 25일"
+     ]
+    ],
+    "big": "1355",
+    "bigLabel": "찾아가는 서비스",
+    "src": "기초연금법 제14조·정책브리핑"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.4,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-basic-pension-apply@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-yes-jan-dates",
+   "dates": {
+    "threads": "2027-01-03"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "연말정산",
+   "utm_campaign": "threads_money",
+   "text": "1월 15일 간소화 서비스가 열리고, 19일부터는 내가 동의해야 자료가 회사로 넘어가요. 연말정산 1월 날짜 넷:\n\n1/14 — (회사) 홈택스에 근로자 명단 등록, 일괄제공을 쓰는 회사만\n1/15(금) — 간소화 서비스 개통 예정\n1/19부터 — 근로자·부양가족이 자료 제공 동의\n1/20 — 국세청이 회사로 자료 제공 예정(늦으면 22일)\n\n빠뜨린 공제는 5월 종합소득세 신고로 다시 챙길 수 있어요.",
+   "reply": "환급 미리 보기: https://tools.oiyo.net/ko/year-end-settlement-preview-2026/\n출처: 국세청 보도자료(12/16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-yes-jan-dates.png",
+   "alt": "연말정산 1월 날짜 표. 1월 14일 근로자 명단 등록, 15일 간소화 서비스 개통 예정, 19일부터 자료 제공 동의, 20일 회사로 자료 제공 예정. 빠진 공제는 5월 31일까지 종합소득세.",
+   "card": {
+    "kicker": "연말정산",
+    "title": "1월 날짜 넷",
+    "rows": [
+     [
+      "1/14",
+      "근로자 명단 등록",
+      "회사"
+     ],
+     [
+      "1/15",
+      "간소화 서비스 개통",
+      "예정"
+     ],
+     [
+      "1/19~",
+      "자료 제공 동의",
+      "근로자·가족"
+     ],
+     [
+      "1/20",
+      "회사로 자료 제공",
+      "예정"
+     ]
+    ],
+    "big": "5/31",
+    "bigLabel": "빠진 공제는 종합소득세로",
+    "src": "국세청 보도자료 12/16"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 92.2,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-jan-dates@2026-12-26T12:24:56+09:00"
+   }
+  },
+  {
+   "slug": "th-hpv-26",
+   "dates": {
+    "threads": "2027-01-03"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "건강",
+   "utm_campaign": "threads_money",
+   "text": "2027년부터 HPV(자궁경부암) 예방접종 무료 대상이 12~26세 모든 여성으로 넓어져요(9가 백신). 지금까지 18~26세는 저소득층만 무료였어요.\n\n지정 의료기관에서 맞을 수 있고, 가까운 곳은 질병관리청 예방접종도우미에서 찾을 수 있어요.\n시작 시기와 접종 횟수는 질병관리청 안내를 꼭 확인하세요.",
+   "reply": "예방접종 일정 한눈에: https://tools.oiyo.net/ko/vaccination-schedule/\n출처: 정책브리핑 2027년 예산 확정(12/3) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n예방접종도우미 https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=132&menuLv=1 · 문의 1339",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-hpv-26.png",
+   "alt": "HPV 무료 예방접종 표. 대상 12~26세 모든 여성, 소득 무관. 지정 의료기관, 예방접종도우미와 1339로 찾기.",
+   "card": {
+    "kicker": "2027 확정",
+    "title": "HPV 무료 접종",
+    "rows": [
+     [
+      "대상",
+      "모든 여성(소득 무관)",
+      "12~26세"
+     ],
+     [
+      "어디서",
+      "지정 의료기관",
+      ""
+     ],
+     [
+      "찾기",
+      "예방접종도우미",
+      "1339"
+     ]
+    ],
+    "big": "소득 무관",
+    "bigLabel": "18~26세도 이제 누구나",
+    "src": "정책브리핑 2027 예산 확정"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 92.2,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-hpv-26@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-freelance-2-2",
+   "dates": {
+    "threads": "2027-01-04"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "프리랜서",
+   "utm_campaign": "threads_money",
+   "text": "프리랜서 3.3%가 2.2%로 바뀌어요.\n\n2027년 1월 1일 이후 받는 사업소득부터 원천징수 세율이 3%에서 2%로(지방소득세까지 2.2%).\n의료·보험모집·방문판매·음료배달은 3% 그대로예요.\n\n세금 자체가 줄어드는 건 아니에요. 덜 떼는 만큼 5월 종합소득세 신고 때 정산해요.",
+   "reply": "계약서·세율 점검: https://tools.oiyo.net/ko/freelance-contract-check/\n근거: 소득세법 제129조(법률 제22151호 부칙 제16조) https://www.law.go.kr/법령/소득세법/제129조\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-freelance-2-2.png",
+   "alt": "사업소득 원천징수 표. 2026년 3.3%, 2027년 1월 1일 지급분부터 2.2%. 의료·보험모집·방문판매·음료배달은 3.3% 그대로.",
+   "card": {
+    "kicker": "2027년 1월 1일 지급분부터",
+    "title": "3.3% → 2.2%",
+    "rows": [
+     [
+      "2026",
+      "사업소득 원천징수",
+      "3.3%"
+     ],
+     [
+      "2027",
+      "사업소득 원천징수",
+      "2.2%"
+     ],
+     [
+      "그대로",
+      "의료·보험모집·방문판매·음료배달",
+      "3.3%"
+     ]
+    ],
+    "big": "−1.1%p",
+    "bigLabel": "떼는 비율",
+    "src": "소득세법 제129조(법률 제22151호)"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 96.0,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-freelance-2-2@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-future-savings",
+   "dates": {
+    "threads": "2027-01-04"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "재테크",
+   "utm_campaign": "threads_money",
+   "text": "청년미래적금, 1분기부터 소득 상관없이 가입하고 정부 기여금은 최대 25%가 될 '예정'이에요.\n\n내 저축액에 정부가 얹어 주는 비율이 최소 6%, 중소기업에 다니면 15%, 지방 중소기업은 25%.\n만 19~34세, 월 50만 원까지 3년.\n\n아직 정부 계획이라, 모집 공고가 나오면 원문으로 다시 알려 드릴게요.",
+   "reply": "만기 금액 계산: https://tools.oiyo.net/ko/youth-future-savings-calculator/\n출처: 재정경제부 2027 경제정책방향 https://mofe.go.kr/2027/policyA.do · SBS Biz(12/22) https://biz.sbs.co.kr/amp/article/20000354290\n문의 서민금융진흥원 1397",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-future-savings.png",
+   "alt": "청년미래적금 개편 예정 표. 정부가 더해 주는 비율 기본 6%, 중소기업 15%, 지방 중소기업 25%. 월 50만 원까지 3년, 소득 요건 없음, 정부 계획.",
+   "card": {
+    "kicker": "1분기 예정",
+    "title": "청년미래적금 개편",
+    "rows": [
+     [
+      "기본",
+      "내 저축에 정부가 얹어 줌",
+      "6%"
+     ],
+     [
+      "중소기업",
+      "내 저축에 정부가 얹어 줌",
+      "15%"
+     ],
+     [
+      "지방 중소기업",
+      "내 저축에 정부가 얹어 줌",
+      "25%"
+     ]
+    ],
+    "big": "월 50만",
+    "bigLabel": "3년, 소득 요건 없음(예정)",
+    "src": "재정경제부 2027 경제정책방향"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.9,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-future-savings@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-livelihood-split",
+   "dates": {
+    "threads": "2027-01-05"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "복지",
+   "utm_campaign": "threads_money",
+   "text": "부모와 따로 사는 20대 저소득 청년, 2027년부터 생계급여를 본인 몫으로 따로 받을 수 있어요(신설).\n\n지금까지는 부모 가구와 묶여 따졌던 부분이에요. 2027년 예산은 약 4,335명분이에요.\n소득 기준과 시작 달은 1월 지침이 나오면 확인해 알려 드릴게요.\n\n신청은 주민센터, 문의는 129.",
+   "reply": "2027 청년 혜택 전체: https://tools.oiyo.net/ko/kkok-2027-youth/\n출처: 정책브리핑 2027년 예산 확정(12/3) https://www.korea.kr/news/policyNewsView.do?newsId=148977090 · 이투데이(12/3) https://www.etoday.co.kr/news/view/2656357\n문의 복지로 129",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-livelihood-split.png",
+   "alt": "따로 사는 20대 생계급여 표. 부모와 따로 사는 저소득 20대가 생계급여를 본인 몫으로 따로 받음. 주민센터 신청, 129 문의. 예산 약 4,335명.",
+   "card": {
+    "kicker": "2027 신설",
+    "title": "따로 사는 20대 생계급여",
+    "rows": [
+     [
+      "대상",
+      "부모와 따로 사는 20대",
+      "저소득"
+     ],
+     [
+      "바뀌는 것",
+      "생계급여",
+      "본인 몫 따로"
+     ],
+     [
+      "신청",
+      "주민센터",
+      "129"
+     ]
+    ],
+    "big": "본인 몫",
+    "bigLabel": "부모 가구와 따로 생계급여",
+    "src": "정책브리핑 2027 예산 확정"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.4,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-livelihood-split@2026-12-26T12:24:55+09:00"
+   }
+  },
+  {
+   "slug": "th-eitc-2027",
+   "dates": {
+    "threads": "2027-01-05"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "근로장려금",
+   "utm_campaign": "threads_money",
+   "text": "근로장려금이 최대 360만 원으로 커져요. 올해(2027년) 번 돈부터예요. 신청은 2028년 5월이에요.\n\n최대 지급액: 단독 180만 · 홑벌이 310만 · 맞벌이 360만 원\n소득 기준: 2,600만 · 3,700만 · 5,200만 원 미만\n\n재산 기준과 자녀장려금은 따로 확인하세요. 2026년 소득(올해 5월 신청)은 예전 기준이에요.",
+   "reply": "장려금 계산: https://tools.oiyo.net/ko/work-child-incentive-calculator/\n근거: 조세특례제한법 제100조의5(법률 제22152호) https://www.law.go.kr/법령/조세특례제한법/제100조의5\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-eitc-2027.png",
+   "alt": "근로장려금 2027년 소득 기준 표. 단독 소득 2,600만 원 미만 최대 180만 원, 홑벌이 3,700만 원 미만 최대 310만 원, 맞벌이 5,200만 원 미만 최대 360만 원. 신청 2028년 5월.",
+   "card": {
+    "kicker": "2027년 소득부터",
+    "title": "근로장려금 커져요",
+    "rows": [
+     [
+      "단독",
+      "소득 2,600만 원 미만",
+      "최대 180만"
+     ],
+     [
+      "홑벌이",
+      "소득 3,700만 원 미만",
+      "최대 310만"
+     ],
+     [
+      "맞벌이",
+      "소득 5,200만 원 미만",
+      "최대 360만"
+     ]
+    ],
+    "big": "2028.5",
+    "bigLabel": "신청",
+    "src": "조세특례제한법 제100조의5(법률 제22152호)"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 94.3,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-eitc-2027@2026-12-26T12:24:55+09:00"
+   }
+  }
+ ]
+}

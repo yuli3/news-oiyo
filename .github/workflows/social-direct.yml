@@ -9,16 +9,18 @@ on:
   push:
     branches: [main]
     paths: [social/direct-queue.json, social/playlists.json, scripts/social-direct.mjs, scripts/youtube-playlists.mjs]
+    # 스레드 대기열(social/threads-queue.json)은 푸시로 돌지 않는다: 글은 게시 시각에만 나가야 해서 Hermes 호출·cron만 쓴다.
   schedule:
     - cron: "10 1 * * *"   # 유튜브 10:10 KST
     - cron: "20 3 * * *"   # 인스타 12:20 KST (하루 여러 편인 날의 낮 편)
     - cron: "20 10 * * *"  # 인스타 19:20 KST (대비용)
     - cron: "20 12 * * *"  # 인스타 21:20 KST (밤 편)
     - cron: "40 22 * * *"  # 통계 07:40 KST (늦게 돌아도 괜찮음)
+    - cron: "40 11 * * *"  # 스레드 20:40 KST (대비용. 본 호출은 맥 Hermes 08:10·12:40·20:10)
   workflow_dispatch:
     inputs:
       target:
-        description: "youtube | instagram | all | check(토큰 채널 확인만) | stats(통계만) | playlists(재생목록만)"
+        description: "youtube | instagram | threads | all | check(토큰 채널 확인만) | stats(통계만) | playlists(재생목록만)"
         default: youtube
       dry_run:
         type: boolean
@@ -45,7 +47,7 @@ jobs:
         run: |
           T="${{ inputs.target }}"
           if [ -z "$T" ]; then
-            case "${{ github.event.schedule }}" in "20 3 * * *"|"20 10 * * *"|"20 12 * * *") T=instagram ;; "40 22 * * *") T=stats ;; *) T=youtube ;; esac
+            case "${{ github.event.schedule }}" in "20 3 * * *"|"20 10 * * *"|"20 12 * * *") T=instagram ;; "40 22 * * *") T=stats ;; "40 11 * * *") T=threads ;; *) T=youtube ;; esac
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
       - name: Load state (social-direct-log branch)
@@ -69,7 +71,9 @@ jobs:
           IG_GIUN_TOKEN: ${{ secrets.IG_GIUN_TOKEN }}
           IG_GIUN_ID: ${{ secrets.IG_GIUN_ID }}
           IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
-        run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json" --stats-dir "$RUNNER_TEMP/log/stats" ${{ inputs.dry_run && '--dry-run' || '' }}
+          TH_OIYO_TOKEN: ${{ secrets.TH_OIYO_TOKEN }}
+          TH_OIYO_ID: ${{ secrets.TH_OIYO_ID }}
+        run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue ${{ steps.t.outputs.target == 'threads' && 'social/threads-queue.json' || 'social/direct-queue.json' }} --state "$RUNNER_TEMP/log/state.json" --stats-dir "$RUNNER_TEMP/log/stats" ${{ inputs.dry_run && '--dry-run' || '' }}
       # 올린 영상을 시리즈별 재생목록에 넣는다(social/playlists.json). 막혀도 업로드 결과는 그대로 저장한다.
       - name: Playlists
         if: ${{ !cancelled() && contains(fromJSON('["youtube","all","playlists"]'), steps.t.outputs.target) }}

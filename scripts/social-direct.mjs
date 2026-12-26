@@ -366,14 +366,141 @@ async function instagram(queue, state, { dry }) {
   }
 }
 
+// ── 스레드(Threads) 글 (2026-12-26, 기안서 ① 「돈·혜택 한 줄」) ──
+// 대기열: social/threads-queue.json (영상 대기열과 따로). 글·그림 게시물이라 예약 API가 없다 → 게시 시각이 지난 항목을
+// 계정마다 실행 한 번에 하나씩 올린다. 맥 Hermes가 08:10·12:40·20:10 KST에 `gh workflow run social-direct.yml -f target=threads`.
+// 비밀값: <P>_TOKEN(장기 토큰 60일, scripts/threads-token-refresh.sh 로 갱신) · <P>_ID(스레드 사용자 ID). 공식 문서:
+// https://developers.facebook.com/docs/threads/posts — 글 500자(이모지는 UTF-8 바이트로 셈), 서로 다른 링크 5개,
+// 주제 태그 1개(1~50자, 마침표·& 금지), 프로필당 24시간 250개.
+export const THREADS_MAX = 500;
+export const THREADS_LINKS_MAX = 5;
+export const THREADS_STALE_HOURS = 36; // 이만큼 늦으면 올리지 않는다("이번 주 마감" 같은 글이 늦게 나가지 않게). 날짜를 고쳐 다시 넣는다.
+
+export function threadsLength(text = "") {
+  let n = 0;
+  for (const ch of text) n += /\p{Extended_Pictographic}|\u200d|\ufe0f/u.test(ch) ? Buffer.byteLength(ch) : 1;
+  return n;
+}
+
+const urlsIn = (text = "") => (text.match(/https?:\/\/[^\s)\]]+/g) || []).map((u) => u.replace(/[.,!?。]+$/, ""));
+
+export function threadsPost(item) {
+  const camp = item.utm_campaign || "threads";
+  const text = utmLinks(item.text, "threads", "social", camp, item.slug);
+  const link = item.link && !item.image ? withUtm(item.link, "threads", "social", camp, item.slug) : "";
+  const reply = item.reply ? utmLinks(item.reply, "threads", "social", camp, item.slug) : "";
+  return { text, link, reply, image: item.image || "", alt: item.alt || "", topic: item.topic || "" };
+}
+
+// 올리기 전에 막을 것: 글자 수·링크 수·주제 태그·그림 대체 텍스트. 테스트가 대기열 전체에 돌린다.
+export function threadsErrors(item) {
+  const p = threadsPost(item), errs = [];
+  if (!item.slug || !item.text) errs.push("slug·text 없음");
+  if (!item.dates?.threads) errs.push("dates.threads 없음");
+  if (threadsLength(p.text) > THREADS_MAX) errs.push(`본문 ${threadsLength(p.text)}자 > ${THREADS_MAX}`);
+  if (p.reply && threadsLength(p.reply) > THREADS_MAX) errs.push(`댓글 ${threadsLength(p.reply)}자 > ${THREADS_MAX}`);
+  const links = new Set([...urlsIn(p.text), ...(p.link ? [p.link] : [])]);
+  if (links.size > THREADS_LINKS_MAX) errs.push(`링크 ${links.size}개 > ${THREADS_LINKS_MAX}`);
+  if (p.topic && !/^[^.&]{1,50}$/.test(p.topic)) errs.push(`주제 태그 형식: ${p.topic}`);
+  if (p.image && !/^https:\/\//.test(p.image)) errs.push("그림은 공개 https 주소");
+  if (p.image && !p.alt) errs.push("그림 대체 텍스트(alt) 없음");
+  if (item.link && item.image) errs.push("그림 글에는 link_attachment를 못 붙임: 링크는 본문이나 reply에");
+  return errs;
+}
+
+const thKey = (item) => `${item.slug}@${item.thAccount || "oiyo"}`;
+
+// 게시 시각이 지난 항목 중 계정마다 가장 오래된 하나. THREADS_STALE_HOURS 넘게 늦은 것은 stale 로 돌려준다(올리지 않음).
+export function dueThreads(queue, state, now = new Date()) {
+  const due = [], stale = [];
+  for (const i of queue.items || []) {
+    if (!i.dates?.threads || state.threads?.[thKey(i)] || qualityBlocked(i, "threads")) continue;
+    const at = new Date(`${i.dates.threads}T${timeOf(i, "threads")}:00${KST}`).getTime();
+    if (at > now.getTime()) continue;
+    (now.getTime() - at > THREADS_STALE_HOURS * 3600e3 ? stale : due).push({ i, at });
+  }
+  due.sort((a, b) => a.at - b.at);
+  const seen = new Set();
+  return {
+    due: due.map((d) => d.i).filter((i) => { const a = i.thAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; }),
+    stale: stale.map((d) => d.i),
+  };
+}
+
+const thBase = () => env.TH_GRAPH_BASE || "https://graph.threads.net/v1.0";
+
+async function thCreateAndPublish(id, tok, params) {
+  const base = thBase(), q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const c = await (await fetch(`${base}/${id}/threads`, { method: "POST", body: q(params) })).json();
+  if (!c.id) throw new Error(`스레드 컨테이너 실패 ${JSON.stringify(c.error || c).slice(0, 300)}`);
+  // 공식 문서: 컨테이너를 만든 뒤 평균 30초 기다렸다 게시. 상태가 FINISHED 가 될 때까지 최대 5분.
+  let status = "";
+  for (let n = 0; n < 20 && status !== "FINISHED"; n++) {
+    await new Promise((r) => setTimeout(r, n === 0 ? Number(env.TH_FIRST_WAIT_MS || 30000) : 15000));
+    const s = await (await fetch(`${base}/${c.id}?${q({ fields: "status,error_message" })}`)).json();
+    status = s.status || "";
+    if (status === "ERROR" || status === "EXPIRED") throw new Error(`스레드 처리 ${status} ${s.error_message || ""}`);
+  }
+  if (status !== "FINISHED") throw new Error("스레드 처리 5분 초과");
+  const p = await (await fetch(`${base}/${id}/threads_publish`, { method: "POST", body: q({ creation_id: c.id }) })).json();
+  if (!p.id) throw new Error(`스레드 게시 실패 ${JSON.stringify(p.error || p).slice(0, 300)}`);
+  return p.id;
+}
+
+async function threads(queue, state, { dry }) {
+  state.threads ||= {};
+  logHeld(queue, state, "threads");
+  const { due, stale } = dueThreads(queue, state);
+  if (stale.length) console.log(`스레드: ${THREADS_STALE_HOURS}시간 넘게 늦어 안 올림(날짜를 고쳐 다시 넣기) ${stale.map((i) => `${i.slug}(${i.dates.threads})`).join(", ")}`);
+  if (!due.length) console.log("스레드: 올릴 항목 없음");
+  for (const item of due) {
+    const errs = threadsErrors(item);
+    if (errs.length) { console.log(`건너뜀 ${item.slug}: ${errs.join("; ")}`); continue; }
+    const acct = queue.accounts?.threads?.[item.thAccount || "oiyo"];
+    const tok = acct && env[`${acct.prefix}_TOKEN`], id = acct && env[`${acct.prefix}_ID`];
+    const p = threadsPost(item);
+    if (dry) { console.log(`[dry] ${thKey(item)} ${p.image ? "IMAGE" : "TEXT"} ${threadsLength(p.text)}자${p.link ? ` 링크 ${p.link}` : ""}${p.reply ? " +댓글" : ""}\n${p.text}`); continue; }
+    if (!tok || !id) { console.log(`${acct?.prefix || item.thAccount} 스레드 비밀값이 없어 건너뜁니다.`); continue; }
+    if (p.image) { const h = await fetch(p.image, { method: "HEAD" }); if (!h.ok) { console.log(`건너뜀 ${item.slug}: 그림 주소 ${h.status}`); continue; } }
+    const params = p.image ? { media_type: "IMAGE", image_url: p.image, alt_text: p.alt, text: p.text } : { media_type: "TEXT", text: p.text, ...(p.link ? { link_attachment: p.link } : {}) };
+    if (p.topic) params.topic_tag = p.topic;
+    const mediaId = await thCreateAndPublish(id, tok, params);
+    const permalink = (await (await fetch(`${thBase()}/${mediaId}?${new URLSearchParams({ fields: "permalink", access_token: tok })}`)).json()).permalink || null;
+    const rec = { id: mediaId, permalink, at: new Date().toISOString() };
+    state.threads[thKey(item)] = rec; // 댓글이 실패해도 본글은 두 번 올리지 않는다
+    console.log(`게시 ${thKey(item)} → ${permalink || mediaId}`);
+    if (p.reply) {
+      try { rec.replyId = await thCreateAndPublish(id, tok, { media_type: "TEXT", text: p.reply, reply_to_id: mediaId }); console.log(`  댓글 ${rec.replyId}`); }
+      catch (e) { console.log(`  댓글 실패(본글은 게시됨): ${e.message}`); }
+    }
+  }
+}
+
+// 장기 토큰 갱신(60일 만료, 24시간 지난 토큰부터 갱신 가능). 맥에서만: 새 토큰을 --out 파일(600)에 쓰고 값은 찍지 않는다.
+async function threadsRefresh(out) {
+  const tok = env.TH_TOKEN;
+  if (!tok || !out) throw new Error("TH_TOKEN 환경변수와 --out 파일 경로가 필요합니다.");
+  const r = await (await fetch(`${thBase().replace(/\/v[\d.]+$/, "")}/refresh_access_token?${new URLSearchParams({ grant_type: "th_refresh_token", access_token: tok })}`)).json();
+  if (!r.access_token) throw new Error(`갱신 실패 ${JSON.stringify(r.error || r).slice(0, 200)}`);
+  writeFileSync(out, JSON.stringify({ access_token: r.access_token, expires_at: new Date(Date.now() + (r.expires_in || 0) * 1000).toISOString() }) + "\n", { mode: 0o600 });
+  console.log(`갱신됨: 만료 ${Math.round((r.expires_in || 0) / 86400)}일 뒤`);
+}
+
 // 토큰마다 어느 채널인지 확인만 한다(아무것도 올리지 않음). 토큰 값은 찍지 않는다.
 async function check(queue) {
-  for (const [name, acct] of Object.entries(queue.accounts.youtube)) {
+  for (const [name, acct] of Object.entries(queue.accounts.youtube || {})) {
     const access = await ytToken(acct.prefix).catch((e) => { console.log(`${name}: ${e.message}`); return null; });
     if (!access) { console.log(`${name}: ${acct.prefix}_REFRESH_TOKEN 없음 또는 실패`); continue; }
     const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${access}` } })).json()).items?.[0];
     const want = acct.channelId || acct.titles;
     console.log(`${name}: ${ch?.snippet?.title} (${ch?.id}) 기대 ${want} → ${ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").includes(ch.snippet.title)) ? "맞음" : "다름"}`);
+  }
+  for (const [name, acct] of Object.entries(queue.accounts.threads || {})) {
+    const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
+    if (!tok || !id) { console.log(`스레드 ${name}: ${acct.prefix}_TOKEN/ID 없음`); continue; }
+    const me = await getJson(`${thBase()}/${id}?${new URLSearchParams({ fields: "username", access_token: tok })}`);
+    const lim = await getJson(`${thBase()}/${id}/threads_publishing_limit?${new URLSearchParams({ fields: "quota_usage,config", access_token: tok })}`);
+    console.log(`스레드 ${name}: ${me.username ? `@${me.username}${me.username === acct.handle ? " 맞음" : ` 기대 @${acct.handle}과 다름`}` : `안 됨 (${me.error})`} · 24시간 게시 ${lim.data?.[0]?.quota_usage ?? "?"}/${lim.data?.[0]?.config?.quota_total ?? 250}`);
   }
   // 인스타: 토큰이 어느 그래프 주소에서 통하는지(인스타 로그인 토큰 / 비즈니스용 Facebook 로그인 토큰) 확인한다.
   const hosts = [env.IG_GRAPH_BASE, "https://graph.instagram.com/v23.0", "https://graph.facebook.com/v23.0"].filter(Boolean);
@@ -464,12 +591,17 @@ async function stats(queue, dir) {
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
   const target = process.argv[2];
-  const queuePath = arg("--queue", "social/direct-queue.json"), statePath = arg("--state", "state.json");
+  if (target === "threads-refresh") return await threadsRefresh(arg("--out", "")); // 대기열·상태 파일을 건드리지 않는다
+  const queuePath = arg("--queue", target === "threads" ? "social/threads-queue.json" : "social/direct-queue.json"), statePath = arg("--state", "state.json");
   const queue = JSON.parse(readFileSync(queuePath, "utf8"));
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
   const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
   try {
-    if (target === "check") return await check(queue);
+    if (target === "check") {
+      if (!queue.accounts.threads && existsSync("social/threads-queue.json")) queue.accounts.threads = JSON.parse(readFileSync("social/threads-queue.json", "utf8")).accounts?.threads;
+      return await check(queue);
+    }
+    if (target === "threads") return await threads(queue, state, opts);
     if (target === "stats") return await stats(queue, arg("--stats-dir", ""));
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);

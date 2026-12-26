@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 
 const load = () => import("../scripts/social-direct.mjs");
 const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" }, quality: { verdict: "pass", score: 90 } };
@@ -165,4 +165,41 @@ test("practice: 채점 기록이 없는 항목만 통과, 미달은 계속 막�
   const { qualityBlocked } = await load();
   assert.equal(qualityBlocked({ ...item, quality: undefined, practice: "cmsg_x" }, "instagram"), false);
   assert.equal(qualityBlocked({ ...item, quality: { verdict: "fail", score: 76 }, practice: "cmsg_x" }, "instagram"), true);
+});
+
+test("스레드: 글자 수는 이모지를 UTF-8 바이트로 세고, 링크 5개·그림 대체 텍스트를 막음", async () => {
+  const { threadsLength, threadsErrors } = await load();
+  assert.equal(threadsLength("가나다"), 3);
+  assert.equal(threadsLength("👉"), 4);
+  const base = { slug: "t", text: "본문", dates: { threads: "2027-01-05" } };
+  assert.deepEqual(threadsErrors(base), []);
+  assert.ok(threadsErrors({ ...base, text: "가".repeat(501) }).some((e: string) => e.includes("501")));
+  const six = Array.from({ length: 6 }, (_, i) => `https://e${i}.kr/`).join(" ");
+  assert.ok(threadsErrors({ ...base, text: six }).some((e: string) => e.startsWith("링크")));
+  assert.ok(threadsErrors({ ...base, image: "https://e/a.png" }).some((e: string) => e.includes("alt")));
+  assert.ok(threadsErrors({ ...base, topic: "a.b" }).length);
+});
+
+test("스레드: 시각 지난 것만, 계정마다 하나, 36시간 넘게 늦으면 stale", async () => {
+  const { dueThreads } = await load();
+  const it = (slug: string, d: string, t: string) => ({ slug, text: "x", dates: { threads: d }, times: { threads: t }, quality: { verdict: "pass", score: 90 } });
+  const q = { items: [it("a", "2027-01-05", "08:10"), it("b", "2027-01-05", "20:10"), it("old", "2027-01-03", "08:10")] };
+  const r = dueThreads(q, {}, new Date("2027-01-05T00:00:00Z")); // 09:00 KST
+  assert.deepEqual(r.due.map((i: any) => i.slug), ["a"]);
+  assert.deepEqual(r.stale.map((i: any) => i.slug), ["old"]);
+  assert.deepEqual(dueThreads(q, { threads: { "a@oiyo": { id: "1" } } }, new Date("2027-01-05T12:00:00Z")).due.map((i: any) => i.slug), ["b"]);
+  const noQ = { items: [{ ...it("n", "2027-01-05", "08:10"), quality: undefined }] };
+  assert.equal(dueThreads(noQ, {}, new Date("2027-01-05T12:00:00Z")).due.length, 0); // 1월 1일부터 품질 게이트
+});
+
+test("스레드 대기열: 모든 항목이 규격 안이고 slug가 겹치지 않으며 카드 그림이 있음", async () => {
+  const { threadsErrors, threadsPost } = await load();
+  const q = JSON.parse(readFileSync("social/threads-queue.json", "utf8"));
+  const slugs = new Set();
+  for (const i of q.items) {
+    assert.deepEqual(threadsErrors(i), [], i.slug);
+    assert.ok(!slugs.has(i.slug), `겹침 ${i.slug}`); slugs.add(i.slug);
+    if (i.image?.includes("/social/media/threads/")) assert.ok(existsSync(`social/media/threads/${i.image.split("/").pop()}`), i.slug);
+    assert.ok(/utm_source=threads/.test(threadsPost(i).reply || threadsPost(i).text) || !/oiyo\.net/.test(i.reply + i.text), `UTM ${i.slug}`);
+  }
 });
