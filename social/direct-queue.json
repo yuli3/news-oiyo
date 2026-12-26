@@ -3625,6 +3625,68 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
    },
    "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "tool-trial-animate-aurora",
+   "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀",
+   "text": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.",
+   "tags": "#오로라 #과학 #과학상식 #우주 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀 #shorts",
+    "description": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-20",
+    "instagram": "2027-01-30"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-aurora"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-annual-leave",
+   "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니",
+   "text": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
+   "tags": "#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/annual-leave-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니 #shorts",
+    "description": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-22",
+    "instagram": "2027-01-31"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-annual-leave"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
   }
  ]
 }
