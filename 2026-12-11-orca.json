@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-11-orca",
+  "url": "https://github.com/stablyai/orca",
+  "youtube": {
+    "title": "코딩 에이전트 여러 개를 한 화면에서 부리는 작업대 | orca #shorts",
+    "description": "클로드 코드·코덱스 같은 코딩 에이전트를 내 구독 그대로 여러 개 동시에 돌리고, 11월부터는 슬랙·깃허브 요청을 받아 일하는 봇(Orca Bots, 베타)까지 붙인 오픈소스 작업대예요.\n\n저장소: https://github.com/stablyai/orca\n별 169,311개 · MIT · TypeScript (2026-12-09 GitHub 기준)\n\n1. 에이전트마다 자기 작업 폴더 — 깃 워크트리를 나눠 에이전트끼리 서로의 파일을 건드리지 않고 나란히 일해요. 한 에이전트가 일을 쪼개 다른 에이전트에게 넘길 수도 있어요.\n2. 봇은 요청을 받아 PR로 답한다 — Orca Bots(베타)는 슬랙 멘션, 깃허브 이벤트, 리니어, 예약 시간을 신호로 일을 시작하고, 말 대신 작업 결과와 PR을 남겨요.\n3. 검토는 사람이, 이동 중엔 폰으로 — 바뀐 코드에 바로 메모를 달아 에이전트에게 돌려보내고, 데스크톱과 짝지은 모바일 앱으로 진행을 확인해요.\n\n설치: brew install --cask stablyai/orca/orca\n솔직 한 줄: 봇 기능은 아직 베타이고, 슬랙·깃허브·리니어 연결은 오르카 클라우드를 거쳐요. 에이전트 사용료는 내 클로드·코덱스 구독에서 나가요.\n\n참고:\n- https://github.com/stablyai/orca\n- https://www.greptile.com/grepository/stablyai/orca/docs/bot-orchestration\n- https://ai-heartland.com/agent/orca-bots/\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "코딩 에이전트 여러 개를 한 화면에서 부리는 작업대\n\nstablyai/orca · 별 16만\n클로드 코드·코덱스 같은 코딩 에이전트를 내 구독 그대로 여러 개 동시에 돌리고, 11월부터는 슬랙·깃허브 요청을 받아 일하는 봇(Orca Bots, 베타)까지 붙인 오픈소스 작업대예요.\n\n1. 에이전트마다 자기 작업 폴더\n2. 봇은 요청을 받아 PR로 답한다\n3. 검토는 사람이, 이동 중엔 폰으로\n\n솔직 한 줄: 봇 기능은 아직 베타이고, 슬랙·깃허브·리니어 연결은 오르카 클라우드를 거쳐요. 에이전트 사용료는 내 클로드·코덱스 구독에서 나가요.\n저장소: github.com/stablyai/orca\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-11-orca.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "코딩 에이전트 여러 개를 한 화면에서 부리는 작업대.",
+    "오르카, 깃허브 별 16만 개. 코딩 에이전트 여러 개를 내 구독으로 한꺼번에 돌리는 오픈소스 작업대입니다.",
+    "1. 에이전트마다 작업 폴더를 따로 줘서, 서로 부딪히지 않고 나란히 일합니다.",
+    "2. 봇은 슬랙이나 깃허브 신호를 받아 일하고, 대답 대신 풀 리퀘스트를 남깁니다.",
+    "3. 바뀐 코드에 메모를 달아 돌려보내고, 밖에서는 휴대폰으로 확인합니다.",
+    "맥에서는 홈브루 한 줄로 설치합니다. 이름을 꼭 전부 써 주세요.",
+    "솔직히 말하면, 봇 기능은 아직 베타이고, 에이전트 사용료는 내 구독에서 나갑니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "cK9hP2Ba6kY",
+    "url": "https://youtu.be/cK9hP2Ba6kY",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-09T23:27:01.636Z"
+  }
+}
