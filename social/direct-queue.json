@@ -3033,98 +3033,14 @@
     "youtube": "2027-01-08",
     "instagram": "2027-01-12"
    },
+   "times": {
+    "instagram": "12:00"
+   },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-job"
-   }
-  },
-  {
-   "slug": "life-roi-study",
-   "title": "회사 그만두고 대학원 가면 본전까지 39년",
-   "text": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)",
-   "tags": "#대학원 #직장인대학원 #자격증 #오이요",
-   "url": "https://tools.oiyo.net/ko/study-payback-calculator/",
-   "utm_campaign": "life-roi-study",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-study.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-study.mp4",
-   "youtube": {
-    "title": "회사 그만두고 대학원 가면 본전까지 39년 #shorts",
-    "description": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)\n학비보다 2년 동안 끊긴 월급이 훨씬 크기 때문이에요. 내 숫자로 바꿔서 계산해 보세요: https://tools.oiyo.net/ko/study-payback-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-study\n공식 자료: 교육비 세액공제 국세청 홈택스 https://www.hometax.go.kr/ · 국민내일배움카드 고용24 https://www.work24.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#대학원 #직장인대학원 #자격증 #오이요 #shorts",
-    "categoryId": "27",
-    "containsSyntheticMedia": true
-   },
-   "instagram": {
-    "caption": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)\n학비보다 2년 동안 끊긴 월급이 훨씬 크기 때문이에요. 내 숫자로 바꿔서 계산해 보세요: https://tools.oiyo.net/ko/study-payback-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-study\n공식 자료: 교육비 세액공제 국세청 홈택스 https://www.hometax.go.kr/ · 국민내일배움카드 고용24 https://www.work24.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#대학원 #직장인대학원 #자격증 #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-01-19"
-   },
-   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
-   "quality": {
-    "verdict": "pass",
-    "score": 90.1,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-study"
-   }
-  },
-  {
-   "slug": "life-roi-car",
-   "title": "차 사기와 장기렌트, 5년째에 뒤집힌다",
-   "text": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.",
-   "tags": "#장기렌트 #자동차 #취득세 #오이요",
-   "url": "https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/",
-   "utm_campaign": "life-roi-car",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-car.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-car.mp4",
-   "youtube": {
-    "title": "차 사기와 장기렌트, 5년째에 뒤집힌다 #shorts",
-    "description": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.\n(1,600cc급, 대출 없이 살 때, 장기렌트 월 55만 원, 되팔 값은 5년 뒤 절반) 받은 견적을 넣어 보세요: https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-car\n공식 자료: 취득세·자동차세 위택스 https://www.wetax.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#장기렌트 #자동차 #취득세 #오이요 #shorts",
-    "categoryId": "27",
-    "containsSyntheticMedia": true
-   },
-   "instagram": {
-    "caption": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.\n(1,600cc급, 대출 없이 살 때, 장기렌트 월 55만 원, 되팔 값은 5년 뒤 절반) 받은 견적을 넣어 보세요: https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-car\n공식 자료: 취득세·자동차세 위택스 https://www.wetax.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#장기렌트 #자동차 #취득세 #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-16",
-    "instagram": "2027-01-18"
-   },
-   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
-   "quality": {
-    "verdict": "pass",
-    "score": 89.8,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-car"
-   }
-  },
-  {
-   "slug": "life-roi-side",
-   "title": "부업으로 월 100만 원, 5월에 세금 139만 원을 더 낸다",
-   "text": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.",
-   "tags": "#부업 #종합소득세 #3.3프로 #오이요",
-   "url": "https://tools.oiyo.net/ko/side-hustle-roi-calculator/",
-   "utm_campaign": "life-roi-side",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-side.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-side.mp4",
-   "youtube": {
-    "title": "부업으로 월 100만 원, 5월에 세금 139만 원을 더 낸다 #shorts",
-    "description": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.\n(연봉 4,500만 원, 1인 가구, 경비 10%) 내 부업은 한 시간에 얼마인지 계산해 보세요: https://tools.oiyo.net/ko/side-hustle-roi-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-side\n공식 자료: 종합소득세 신고 국세청 홈택스 https://www.hometax.go.kr/ · 건강보험료 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#부업 #종합소득세 #3.3프로 #오이요 #shorts",
-    "categoryId": "27",
-    "containsSyntheticMedia": true
-   },
-   "instagram": {
-    "caption": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.\n(연봉 4,500만 원, 1인 가구, 경비 10%) 내 부업은 한 시간에 얼마인지 계산해 보세요: https://tools.oiyo.net/ko/side-hustle-roi-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-side\n공식 자료: 종합소득세 신고 국세청 홈택스 https://www.hometax.go.kr/ · 건강보험료 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#부업 #종합소득세 #3.3프로 #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-14"
-   },
-   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
-   "quality": {
-    "verdict": "pass",
-    "score": 90.3,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-side"
    }
   },
   {
@@ -3149,11 +3065,110 @@
     "youtube": "2027-01-10",
     "instagram": "2027-01-17"
    },
+   "times": {
+    "instagram": "12:00"
+   },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
     "verdict": "pass",
     "score": 90.1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-quit"
+   }
+  },
+  {
+   "slug": "life-roi-side",
+   "title": "부업으로 월 100만 원, 5월에 세금 139만 원을 더 낸다",
+   "text": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.",
+   "tags": "#부업 #종합소득세 #3.3프로 #오이요",
+   "url": "https://tools.oiyo.net/ko/side-hustle-roi-calculator/",
+   "utm_campaign": "life-roi-side",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-side.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-side.mp4",
+   "youtube": {
+    "title": "부업으로 월 100만 원, 5월에 세금 139만 원을 더 낸다 #shorts",
+    "description": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.\n(연봉 4,500만 원, 1인 가구, 경비 10%) 내 부업은 한 시간에 얼마인지 계산해 보세요: https://tools.oiyo.net/ko/side-hustle-roi-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-side\n공식 자료: 종합소득세 신고 국세청 홈택스 https://www.hometax.go.kr/ · 건강보험료 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#부업 #종합소득세 #3.3프로 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.\n(연봉 4,500만 원, 1인 가구, 경비 10%) 내 부업은 한 시간에 얼마인지 계산해 보세요: https://tools.oiyo.net/ko/side-hustle-roi-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-side\n공식 자료: 종합소득세 신고 국세청 홈택스 https://www.hometax.go.kr/ · 건강보험료 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#부업 #종합소득세 #3.3프로 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-14"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-side"
+   }
+  },
+  {
+   "slug": "life-roi-car",
+   "title": "차 사기와 장기렌트, 5년째에 뒤집힌다",
+   "text": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.",
+   "tags": "#장기렌트 #자동차 #취득세 #오이요",
+   "url": "https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/",
+   "utm_campaign": "life-roi-car",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-car.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-car.mp4",
+   "youtube": {
+    "title": "차 사기와 장기렌트, 5년째에 뒤집힌다 #shorts",
+    "description": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.\n(1,600cc급, 대출 없이 살 때, 장기렌트 월 55만 원, 되팔 값은 5년 뒤 절반) 받은 견적을 넣어 보세요: https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-car\n공식 자료: 취득세·자동차세 위택스 https://www.wetax.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#장기렌트 #자동차 #취득세 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.\n(1,600cc급, 대출 없이 살 때, 장기렌트 월 55만 원, 되팔 값은 5년 뒤 절반) 받은 견적을 넣어 보세요: https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-car\n공식 자료: 취득세·자동차세 위택스 https://www.wetax.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#장기렌트 #자동차 #취득세 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-16",
+    "instagram": "2027-01-18"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-car"
+   }
+  },
+  {
+   "slug": "life-roi-study",
+   "title": "회사 그만두고 대학원 가면 본전까지 39년",
+   "text": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)",
+   "tags": "#대학원 #직장인대학원 #자격증 #오이요",
+   "url": "https://tools.oiyo.net/ko/study-payback-calculator/",
+   "utm_campaign": "life-roi-study",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-study.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/life-roi-study.mp4",
+   "youtube": {
+    "title": "회사 그만두고 대학원 가면 본전까지 39년 #shorts",
+    "description": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)\n학비보다 2년 동안 끊긴 월급이 훨씬 크기 때문이에요. 내 숫자로 바꿔서 계산해 보세요: https://tools.oiyo.net/ko/study-payback-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=life-roi-study\n공식 자료: 교육비 세액공제 국세청 홈택스 https://www.hometax.go.kr/ · 국민내일배움카드 고용24 https://www.work24.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#대학원 #직장인대학원 #자격증 #오이요 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)\n학비보다 2년 동안 끊긴 월급이 훨씬 크기 때문이에요. 내 숫자로 바꿔서 계산해 보세요: https://tools.oiyo.net/ko/study-payback-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-study\n공식 자료: 교육비 세액공제 국세청 홈택스 https://www.hometax.go.kr/ · 국민내일배움카드 고용24 https://www.work24.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#대학원 #직장인대학원 #자격증 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-17",
+    "instagram": "2027-01-19"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-study"
    }
   }
  ]
