@@ -3370,6 +3370,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-finger"
    },
    "source": "마케팅팀 · AI가 처음 찾았다 4편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/finger-list.md"
+  },
+  {
+   "slug": "jipsa-cat-free-food",
+   "title": "공짜 밥과 일해서 먹는 밥, 고양이가 고른 것은? | 집사 공감툰",
+   "hook": "질문",
+   "text": "공짜 밥과 일해서 먹는 밥이 나란히 있으면, 고양이는 공짜 밥을 골라요.",
+   "tags": "#고양이 #집사 #고양이사료 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-free-food",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-free-food.mp4",
+   "dates": {
+    "youtube": "2027-01-10"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "공짜 밥과 일해서 먹는 밥, 고양이가 고른 것은? | 집사 공감툰 #shorts",
+    "description": "공짜 밥과 일해서 먹는 밥이 나란히 있으면, 고양이는 공짜 밥을 골라요.\n쥐나 비둘기, 돼지 같은 여러 동물은 공짜 먹이가 옆에 있어도 일부러 애써서 꺼내 먹곤 해요. 미국 연구진은 고양이도 그럴 거라고 예상하고, 집고양이 17마리에게 그냥 담긴 사료와 발로 꺼내 먹는 퍼즐 사료를 함께 줬어요. 퍼즐에서 더 많이 먹은 고양이는 한 마리도 없었고, 활동량이 많은 고양이도 다르지 않았어요.\n다만 17마리만 본 작은 연구이고, 대부분은 퍼즐 사료도 조금은 먹었어요. 퍼즐 장난감이 쓸모없다는 뜻은 아니에요. 힘을 아끼는 사냥꾼이라 그렇다는 말은 연구진의 추측이에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-free-food\n\n원 논문: Delgado, Han, Bain (2022), Animal Cognition 25, 95-102 https://doi.org/10.1007/s10071-021-01530-3\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8904335/\n화면은 실제 실험 장면이 아니라 Pexels와 Mixkit의 무료 실사 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이사료 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels·Mixkit) 편집. 소재 기록 /mnt/project-files/jipsa-cat-free-food-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-free-food"
+   }
   }
  ]
 }
