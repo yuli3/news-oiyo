@@ -3561,6 +3561,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-rainbow"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
+  },
+  {
+   "slug": "jipsa-cat-where",
+   "title": "집사가 순간이동하면 고양이는 알아챌까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "방금 문밖에서 부르던 집사가 갑자기 방 안에서 부르면, 고양이는 알아챌까요?",
+   "tags": "#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-where",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-where.mp4",
+   "dates": {
+    "youtube": "2027-01-12"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "집사가 순간이동하면 고양이는 알아챌까? | 집사 공감툰 #shorts",
+    "description": "방금 문밖에서 부르던 집사가 갑자기 방 안에서 부르면, 고양이는 알아챌까요?\n일본 교토대 연구진은 고양이 50마리를 방에 한 마리씩 두고, 문밖 스피커로 집사가 이름을 부르는 소리를 다섯 번 들려줬어요. 곧바로 반대쪽 스피커에서 집사 목소리가 나오자 고양이가 가장 크게 놀랐어요. 낯선 사람 목소리로 바꾸면 그만큼 놀라지 않았고요. 연구진은 고양이가 안 보이는 집사의 위치를 머릿속에 그려 둔다는 뜻으로 풀이했어요.\n다만 놀란 정도는 사람 8명이 영상을 보고 매긴 점수이고, 친한 고양이의 야옹 소리로는 같은 결과가 나오지 않았어요. 새 자리에서 소리가 나서 놀랐는지, 원래 자리에 없어서 놀랐는지도 이 실험만으로는 알 수 없어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-where\n\n원 논문: Takagi 외 (2021), PLOS ONE 16(11) e0257611 https://doi.org/10.1371/journal.pone.0257611\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8580247/\n고양이 장면은 실제 실험 장면이 아니라 Pexels의 무료 실사 영상이에요. 방 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 방 도해. 소재 기록 /mnt/project-files/jipsa-cat-where-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-where"
+   }
   }
  ]
 }
