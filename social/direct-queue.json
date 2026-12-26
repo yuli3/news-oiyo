@@ -3225,6 +3225,34 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-scroll"
    },
    "source": "마케팅팀 · AI가 처음 찾았다 2편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/scroll-list.md"
+  },
+  {
+   "slug": "ai-first-nazca",
+   "hook": "숫자",
+   "title": "사람은 100년에 430개, AI와는 6개월에 303개. 나스카 땅 그림",
+   "text": "사람이 거의 100년 동안 찾은 나스카 땅 그림이 430개예요. AI와 함께 찾았더니 여섯 달 만에 303개가 더 나왔어요.",
+   "tags": "#나스카 #AI #고고학 #과학 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-nazca.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-nazca.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "사람은 100년에 430개, AI와는 6개월에 303개. 나스카 땅 그림 #shorts",
+    "description": "사람이 거의 100년 동안 찾은 나스카 땅 그림이 430개예요. AI와 함께 찾았더니 여섯 달 만에 303개가 더 나왔어요.\nAI가 하늘에서 찍은 사진에서 그림이 있을 만한 곳 4만 7천여 곳을 고르고, 사람이 하나씩 보며 1,309곳으로 줄인 다음, 사막을 직접 걸어 확인했어요. 303개 가운데 59개는 AI 도움 없이 사람이 찾았어요. 현장에서 확인한 발견이라 도장은 「확인됨」이에요. 왜 그렸는지는 아직 해석이 갈려요.\n원 논문: Sakai 외 (2024), PNAS 121(40) https://doi.org/10.1073/pnas.2407652121\n연구팀 발표(야마가타대학교): https://www.yamagata-u.ac.jp/en/files/8417/2704/9384/02_.pdf\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n화면의 땅 그림과 지도는 컴퓨터로 새로 그린 재현 그림이에요. 실제 지상화의 모양·위치와 달라요. 하늘에서 찍은 사막 영상 한 컷은 나스카가 아닌 다른 사막이에요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 사막 영상과 효과음은 Mixkit 무료 자료예요.\n#나스카 #AI #고고학 #과학 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-12"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-nazca"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 3편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/nazca-list.md"
   }
  ]
 }
