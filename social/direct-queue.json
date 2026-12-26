@@ -2980,6 +2980,36 @@
     "score": 85.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s6-quit-job-dates (company-brain PR #632)"
    }
+  },
+  {
+   "slug": "how-it-works-pin-tumbler",
+   "title": "열쇠가 맞으면 왜 돌아갈까? 자물쇠 속 핀 5개 #shorts",
+   "text": "열쇠가 맞으면 왜 돌아갈까요? 흔한 실린더 자물쇠(핀 텀블러)를 반으로 잘라 3D로 봤어요. 위 핀과 아래 핀 사이 틈이 경계선에 한 줄로 맞을 때만 안쪽 원통이 돌아갑니다.\n모형은 AI(Claude)와 직접 설계한 교육용 3D 모델이에요(실제 제품 치수 아님). 원리 참고: Encyclopaedia Britannica 「Lock」\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=how-it-works-lock&utm_content=how-it-works-pin-tumbler\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n#자물쇠 #작동원리 #3D #과학 #OIYO테크픽",
+   "tags": "#자물쇠 #작동원리 #3D #과학 #OIYO테크픽",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "how-it-works-lock",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/how-it-works-pin-tumbler.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/how-it-works-pin-tumbler.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "열쇠가 맞으면 왜 돌아갈까? 자물쇠 속 핀 5개 #shorts",
+    "description": "열쇠가 맞으면 왜 돌아갈까요? 흔한 실린더 자물쇠(핀 텀블러)를 반으로 잘라 3D로 봤어요. 위 핀과 아래 핀 사이 틈이 경계선에 한 줄로 맞을 때만 안쪽 원통이 돌아갑니다.\n모형은 AI(Claude)와 직접 설계한 교육용 3D 모델이에요(실제 제품 치수 아님). 원리 참고: Encyclopaedia Britannica 「Lock」\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=how-it-works-lock&utm_content=how-it-works-pin-tumbler\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n#자물쇠 #작동원리 #3D #과학 #OIYO테크픽",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "열쇠가 맞으면 왜 돌아갈까요? 흔한 실린더 자물쇠(핀 텀블러)를 반으로 잘라 3D로 봤어요. 위 핀과 아래 핀 사이 틈이 경계선에 한 줄로 맞을 때만 안쪽 원통이 돌아갑니다.\n모형은 AI(Claude)와 직접 설계한 교육용 3D 모델이에요(실제 제품 치수 아님). 원리 참고: Encyclopaedia Britannica 「Lock」\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=how-it-works-lock&utm_content=how-it-works-pin-tumbler\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n#자물쇠 #작동원리 #3D #과학 #OIYO테크픽"
+   },
+   "dates": {
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-23"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.9,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#how-it-works-pin-tumbler"
+   },
+   "source": "12-26 세운 카드 「둘 다」(thread 마케팅팀 · 보내 준 영상 5개에서 쓸 것 찾기): 3D Builds 워크플로 영상(PjeVyNwEbMM) 기법만 참고. 3D Builds 설계(충돌 검사로 원리 확인) → three.js 렌더, 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit·kenney. 2회차 89.9 합격(brain #636). 원본 /mnt/project-files/lock-3d-2026-12-26/"
   }
  ]
 }
