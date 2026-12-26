@@ -3627,66 +3627,31 @@
    "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
   },
   {
-   "slug": "tool-trial-animate-aurora",
-   "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀",
-   "text": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.",
-   "tags": "#오로라 #과학 #과학상식 #우주 #오이요",
-   "url": "https://oiyo.net/ko/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
-   "ytChannel": "tech",
-   "igAccount": "oiyo",
+   "slug": "jipsa-cat-square",
+   "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?",
+   "tags": "#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-square.mp4",
+   "dates": {
+    "youtube": "2027-01-16"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
    "youtube": {
-    "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀 #shorts",
-    "description": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요",
-    "categoryId": "28",
+    "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰 #shorts",
+    "description": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?\n연구진이 고양이 집사들에게 집에서 해 달라고 부탁한 실험이에요. 진짜 네모, 모서리 네 개만으로 없는 네모가 보이는 그림(카니자 네모), 네모로 안 보이는 그림을 바닥에 붙이고 고양이가 어디에 앉는지 봤어요. 고른 고양이 9마리가 모두 16번 가운데 진짜 네모에 8번, 가짜 네모에 7번, 네모로 안 보이는 그림에 1번 앉았어요.\n다만 아주 작은 실험이에요. 500마리 넘게 신청했지만 여섯 번을 끝까지 해낸 건 30마리, 그중 하나라도 고른 건 9마리였어요. 고양이 눈에도 정말 없는 네모가 보이는지는 더 큰 실험이 필요해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square\n\n원 논문: Smith 외 (2021), Applied Animal Behaviour Science 240, 105338 https://doi.org/10.1016/j.applanim.2021.105338\n영국심리학회 요약(영어): https://www.bps.org.uk/research-digest/cats-sit-squares\n고양이와 사람 장면은 실제 실험이 아니라 Pexels의 무료 실사 영상이에요. 네모 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+    "categoryId": "15",
     "containsSyntheticMedia": true
    },
-   "instagram": {
-    "caption": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-23",
-    "instagram": "2027-01-30"
-   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-square-2026-12-26/list.md",
    "quality": {
     "verdict": "pass",
-    "score": 90.2,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-aurora"
-   },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
-  },
-  {
-   "slug": "tool-trial-desktop-kit-annual-leave",
-   "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니",
-   "text": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
-   "tags": "#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
-   "url": "https://tools.oiyo.net/ko/annual-leave-calculator/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
-   "ytChannel": "tech",
-   "igAccount": "oiyo",
-   "youtube": {
-    "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니 #shorts",
-    "description": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
-    "categoryId": "28",
-    "containsSyntheticMedia": true
-   },
-   "instagram": {
-    "caption": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-24",
-    "instagram": "2027-01-31"
-   },
-   "quality": {
-    "verdict": "pass",
-    "score": 89.5,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-annual-leave"
-   },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-square"
+   }
   }
  ]
 }
