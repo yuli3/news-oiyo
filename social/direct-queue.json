@@ -2333,10 +2333,10 @@
    "text": "바위 위 네모난 덩어리의 정체는 웜뱃 똥.",
    "tags": "#알고보면신기한동물 #웜뱃 #동물상식 #AI영상",
    "url": "https://oiyo.net/ko/",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-n-wombat-cube-poop.mp4",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-n-wombat-cube-poop-v2.mp4",
    "youtube": {
     "title": "웜뱃 똥은 왜 네모일까? #shorts",
-    "description": "바위 위 네모난 덩어리의 정체는 웜뱃 똥이에요. 장의 마지막 17% 구간에서 단단한 곳과 말랑한 곳이 번갈아 있어 모서리가 생기고, 웜뱃은 이걸 눈에 띄는 바위·통나무 위에 두어 서로 신호를 보낸대요.\n\n출처: 태즈메이니아대 보도 https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery/ · Soft Matter 2021 17권 3호 https://pubs.rsc.org/en/Content/ArticleLanding/2021/SM/D0SM01230K\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=n-wombat-cube-poop\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 웜뱃이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #웜뱃 #동물상식 #AI영상 #shorts",
+    "description": "바위 위 네모난 덩어리의 정체는 웜뱃 똥이에요. 장의 마지막 17% 구간에서 단단한 곳과 말랑한 곳이 번갈아 있어 모서리가 생기고, 웜뱃은 이걸 눈에 띄는 바위·통나무 위에 두어 서로 신호를 보낸대요.\n\n출처: 태즈메이니아대 보도 https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery/ · Soft Matter 2021 17권 3호 https://pubs.rsc.org/en/Content/ArticleLanding/2021/SM/D0SM01230K\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=n-wombat-cube-poop\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요. 실제 웜뱃이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #웜뱃 #동물상식 #AI영상 #shorts",
     "categoryId": "27",
     "containsSyntheticMedia": true
    },
@@ -2347,12 +2347,13 @@
     "youtube": "20:00"
    },
    "utm_campaign": "animal_explainer",
-   "source": "12-25 19:29 세운 「호박벌처럼 설명해주는 실사 느낌 콘텐츠도」 → 3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u, 코디네이터가 웜뱃부터 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "source": "12-25 19:29 세운 「호박벌처럼 설명해주는 실사 느낌 콘텐츠도」 → 3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u, 코디네이터가 웜뱃부터 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py · 12-26 세운 「음성 필요, AI 창작은 업로드 때 체크만」 → v2(소희 내레이션, 화면 AI 창작 글자 뺌), 제작 기록 src/build_vo.py",
    "quality": {
-    "verdict": "pass",
-    "score": 88.6,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-n-wombat-cube-poop"
-   }
+    "verdict": "pending",
+    "score": null,
+    "ref": "re-scoring v2"
+   },
+   "rev": 2
   },
   {
    "slug": "animal-explainer-m-otter-armpit-pocket",
@@ -2360,10 +2361,10 @@
    "text": "배 위 돌로 조개 깨기, 돌은 겨드랑이 주머니에.",
    "tags": "#알고보면신기한동물 #해달 #동물상식 #AI영상",
    "url": "https://oiyo.net/ko/",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-m-otter-armpit-pocket.mp4",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-m-otter-armpit-pocket-v2.mp4",
    "youtube": {
     "title": "해달은 조개를 어떻게 깰까? #shorts",
-    "description": "해달은 배 위에 돌을 올려 조개를 깨요. 그 돌과 먹이는 앞다리 밑 피부 주머니에 넣어 두고, 차가운 바다는 1제곱인치에 최대 100만 가닥인 촘촘한 털로 버텨요. 쉴 때는 무리 지어 떠 있고, 해초를 몸에 감기도 해요.\n\n출처: 조지아 수족관 · 남방해달 https://www.georgiaaquarium.org/animal/southern-sea-otter/\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=m-otter-armpit-pocket\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria)로 만든 AI 창작이에요. 실제 해달이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #해달 #동물상식 #AI영상 #shorts",
+    "description": "해달은 배 위에 돌을 올려 조개를 깨요. 그 돌과 먹이는 앞다리 밑 피부 주머니에 넣어 두고, 차가운 바다는 1제곱인치에 최대 100만 가닥인 촘촘한 털로 버텨요. 쉴 때는 무리 지어 떠 있고, 해초를 몸에 감기도 해요.\n\n출처: 조지아 수족관 · 남방해달 https://www.georgiaaquarium.org/animal/southern-sea-otter/\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=m-otter-armpit-pocket\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요. 실제 해달이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #해달 #동물상식 #AI영상 #shorts",
     "categoryId": "27",
     "containsSyntheticMedia": true
    },
@@ -2374,12 +2375,13 @@
     "youtube": "20:00"
    },
    "utm_campaign": "animal_explainer",
-   "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u M편, 코디네이터가 이어서 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py",
+   "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u M편, 코디네이터가 이어서 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py · 12-26 세운 「음성 필요, AI 창작은 업로드 때 체크만」 → v2(소희 내레이션, 화면 AI 창작 글자 뺌), 제작 기록 src/build_vo.py",
    "quality": {
-    "verdict": "pass",
-    "score": 87.2,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-m-otter-armpit-pocket"
-   }
+    "verdict": "pending",
+    "score": null,
+    "ref": "re-scoring v2"
+   },
+   "rev": 2
   },
   {
    "slug": "kkok-s1-youth-future-savings",
