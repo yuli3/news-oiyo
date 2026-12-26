@@ -3255,6 +3255,34 @@
    "source": "마케팅팀 · AI가 처음 찾았다 3편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/nazca-list.md"
   },
   {
+   "slug": "ai-first-halicin",
+   "hook": "상황",
+   "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다",
+   "text": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.",
+   "tags": "#항생제 #AI #과학 #신약개발 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다 #shorts",
+    "description": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.\nMIT 연구팀은 분자 2,335개가 대장균을 막는지 AI에게 보여 준 다음, 이미 알려진 약 후보 6,111개를 훑게 했어요. AI가 고른 99개를 실제로 시험하니 51개가 정말 세균을 막았고, 그중 하나가 「할리신」이에요. 영화 「2001 스페이스 오디세이」에 나오는 인공지능의 이름에서 따왔어요.\n다만 여기까지는 쥐 실험이에요. 모든 세균에 듣는 것도 아니고(녹농균에는 듣지 않았어요), 사람에게 써도 되는지는 아직 확인되지 않았어요. 그래서 도장은 「검증 중」이에요. 지금 쓰는 항생제를 바꾸는 이야기가 아니니, 약은 의사·약사와 상의하세요.\n원 논문: Stokes 외 (2020), Cell 180(4) https://doi.org/10.1016/j.cell.2020.01.021\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/\nMIT 공식 발표: https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n세균·분자·약병 장면은 이해를 돕는 재현 그림이고, 사람과 쥐가 나오는 장면은 Mixkit 무료 자료 영상이라 연구팀과 관계없어요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 무료 자료예요.\n#항생제 #AI #과학 #신약개발 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-20"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-halicin"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md"
+  },
+  {
    "slug": "tool-trial-animate-lightning",
    "title": "번개는 어떻게 생길까? 순간 3만 ℃의 정체",
    "text": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.",
