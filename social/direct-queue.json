@@ -2796,6 +2796,36 @@
     "score": 85.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s4-year-end-tax-2026"
    }
+  },
+  {
+   "slug": "code-zoom-forest-to-atom",
+   "title": "숲에서 원자까지 1조 배, 끊지 않고 확대 #shorts",
+   "text": "숲에서 원자까지, 한 번도 끊지 않고 1조 배 확대해 봤어요.\n나뭇잎 속 엽록소 한가운데에는 마그네슘 원자가 있어요.\n\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. 숲·잎·세포·엽록체·분자를 13단계로 코드가 직접 그리고, 화면을 한 칸씩 찍어 영상으로 만들었어요.\n• 화면 높이 값은 근사치예요(예: 원자 단계 ≈ 0.1 nm).\n\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-forest-to-atom\n\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n\n#과학 #확대 #광합성 #엽록소 #원자 #코드로그린영상",
+   "tags": "#과학 #확대 #광합성 #엽록소 #원자 #코드로그린영상",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "code_zoom",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-forest-to-atom.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-forest-to-atom.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "숲에서 원자까지 1조 배, 끊지 않고 확대 #shorts",
+    "description": "숲에서 원자까지, 한 번도 끊지 않고 1조 배 확대해 봤어요.\n나뭇잎 속 엽록소 한가운데에는 마그네슘 원자가 있어요.\n\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. 숲·잎·세포·엽록체·분자를 13단계로 코드가 직접 그리고, 화면을 한 칸씩 찍어 영상으로 만들었어요.\n• 화면 높이 값은 근사치예요(예: 원자 단계 ≈ 0.1 nm).\n\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-forest-to-atom\n\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n\n#과학 #확대 #광합성 #엽록소 #원자 #코드로그린영상",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "숲에서 원자까지, 한 번도 끊지 않고 1조 배 확대해 봤어요.\n나뭇잎 속 엽록소 한가운데에는 마그네슘 원자가 있어요.\n\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. 숲·잎·세포·엽록체·분자를 13단계로 코드가 직접 그리고, 화면을 한 칸씩 찍어 영상으로 만들었어요.\n• 화면 높이 값은 근사치예요(예: 원자 단계 ≈ 0.1 nm).\n\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=code_zoom&utm_content=code-zoom-forest-to-atom\n\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n\n#과학 #확대 #광합성 #엽록소 #원자 #코드로그린영상"
+   },
+   "dates": {
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-14"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#forest-to-atom-zoom"
+   },
+   "source": "12-26 세운 「소셜미디어에서 최신기술 시험 + 트렌드 영상 따라하기」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 메이커 에반 영상 5:29 '코드로 영상 만들기' 기법만 참고. 그림 code-drawn-science(세운 12-26 good), 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
   }
  ]
 }
