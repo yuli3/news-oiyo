@@ -3907,6 +3907,68 @@
     "score": 90.6,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-return"
    }
+  },
+  {
+   "slug": "tool-trial-animate-snowflake",
+   "title": "눈송이는 왜 육각형일까? 물 분자의 비밀",
+   "text": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.",
+   "tags": "#눈송이 #눈결정 #과학 #과학상식 #겨울 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-snowflake.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-snowflake.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "눈송이는 왜 육각형일까? 물 분자의 비밀 #shorts",
+    "description": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=snowflake_hex\n자료: KISTI 과학향기 「눈의 결정은 언제나 육각형?」 http://scent.ndsl.kr/site/main/archive/430 · 사이언스올 과학백과사전 「얼음」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=38708 · 기상청 겨울예보 가이던스 https://www.kma.go.kr/down/e-learning/hands/hands_40.pdf\n분자와 결정은 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#눈송이 #눈결정 #과학 #과학상식 #겨울 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=snowflake_hex\n자료: KISTI 과학향기 「눈의 결정은 언제나 육각형?」 http://scent.ndsl.kr/site/main/archive/430 · 사이언스올 과학백과사전 「얼음」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=38708 · 기상청 겨울예보 가이던스 https://www.kma.go.kr/down/e-learning/hands/hands_40.pdf\n분자와 결정은 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#눈송이 #눈결정 #과학 #과학상식 #겨울 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-26",
+    "instagram": "2027-02-02"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-snowflake"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-severance",
+   "title": "1년 일하면 퇴직금 얼마? Claude에게 물어봤더니",
+   "text": "1년 이상 일하면 1년에 30일분 이상의 평균임금이 퇴직금이에요. 월 300만 원(기본급 250만 + 연장수당 50만)을 1년 받았다면 약 293만 원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
+   "tags": "#퇴직금 #퇴직금계산 #평균임금 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/severance-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-severance.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-severance.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "1년 일하면 퇴직금 얼마? Claude에게 물어봤더니 #shorts",
+    "description": "1년 이상 일하면 1년에 30일분 이상의 평균임금이 퇴직금이에요. 월 300만 원(기본급 250만 + 연장수당 50만)을 1년 받았다면 약 293만 원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 퇴직금 계산하기: https://tools.oiyo.net/ko/severance-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=severance_1y\n공식 자료: 근로자퇴직급여 보장법 제8조 https://www.law.go.kr/법령/근로자퇴직급여보장법/제8조 · 근로기준법 제2조(평균임금) https://www.law.go.kr/법령/근로기준법/제2조\n※ 평균임금 기준 단순 예시예요. 연차수당 등은 빠져 있고, 통상임금이 평균임금보다 크면 통상임금으로 계산해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Little Parade」 · 효과음: Mixkit\n#퇴직금 #퇴직금계산 #평균임금 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "1년 이상 일하면 1년에 30일분 이상의 평균임금이 퇴직금이에요. 월 300만 원(기본급 250만 + 연장수당 50만)을 1년 받았다면 약 293만 원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 퇴직금 계산하기: https://tools.oiyo.net/ko/severance-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=severance_1y\n공식 자료: 근로자퇴직급여 보장법 제8조 https://www.law.go.kr/법령/근로자퇴직급여보장법/제8조 · 근로기준법 제2조(평균임금) https://www.law.go.kr/법령/근로기준법/제2조\n※ 평균임금 기준 단순 예시예요. 연차수당 등은 빠져 있고, 통상임금이 평균임금보다 크면 통상임금으로 계산해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Little Parade」 · 효과음: Mixkit\n#퇴직금 #퇴직금계산 #평균임금 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-27",
+    "instagram": "2027-02-04"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-severance"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md"
   }
  ]
 }
