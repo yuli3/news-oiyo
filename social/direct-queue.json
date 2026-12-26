@@ -3854,6 +3854,61 @@
    "source": "마케팅팀 · AI가 처음 찾았다 7편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/petase-list.md"
   },
   {
+   "slug": "ai-first-alphadev",
+   "hook": "상황",
+   "title": "매일 수조 번 도는 정렬 코드, AI가 한 줄을 줄였다",
+   "text": "매일 수조 번 돌아가는 코드를, AI가 고쳤습니다.",
+   "tags": "#AI #코딩 #알고리즘 #딥마인드 #AI가처음찾았다",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-alphadev.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-alphadev.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "매일 수조 번 도는 정렬 코드, AI가 한 줄을 줄였다 #shorts",
+    "description": "매일 수조 번 돌아가는 코드를, AI가 고쳤습니다.\n숫자 몇 개를 작은 것부터 큰 것까지 줄 세우는 정렬 코드는 사람 전문가들이 오래 다듬어 와서, 10년 넘게 그대로였습니다. 딥마인드는 바둑 AI 알파제로를 컴퓨터 명령어 고르기에 풀어 놓았습니다. 명령어를 한 줄씩 놓고, 제대로 줄 세우는지와 얼마나 빠른지로 점수를 받는 게임입니다. 그러자 숫자 세 개 정렬에서 사람 코드보다 명령어가 한 줄(18→17), 다섯 개에선 네 줄(46→42) 줄었고, 짧은 줄을 정렬할 때 최대 70% 빨라졌습니다. 이 코드는 전 세계 개발자가 함께 쓰는 C++ 기본 코드 묶음(LLVM libc++)에 실제로 들어갔습니다.\n다만 숫자가 25만 개를 넘는 긴 줄에서는 빨라진 정도가 약 1.7%였습니다. 새로운 정렬 방법이 아니라, 이미 있던 방법을 아주 잘게 다듬은 것이라는 비판도 나왔습니다.\n확인됨: 심사를 거친 논문이고, 코드는 실제로 반영되어 쓰이고 있습니다. 「하루 수조 번」은 딥마인드의 추산입니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-alphadev\n\n원 논문: Mankowitz 외 (2023), Nature 618, 257 https://doi.org/10.1038/s41586-023-06004-9\n딥마인드 발표(영어): https://deepmind.google/discover/blog/alphadev-discovers-faster-sorting-algorithms/\n비판 정리(영어): https://analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems/\n화면은 코드로 그린 재현 그림이고, 실제 화면이 아닙니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #코딩 #알고리즘 #딥마인드 #AI가처음찾았다",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-28"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-alphadev"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 8편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/alphadev-list.md"
+  },
+  {
+   "slug": "jipsa-cat-return",
+   "title": "집사가 돌아오면 고양이는? 애착 실험 | 집사 공감툰",
+   "hook": "질문",
+   "text": "집사가 잠깐 나갔다 들어오면, 우리 고양이는 어떻게 하나요?",
+   "tags": "#고양이 #집사 #고양이애착 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-return",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-return.mp4",
+   "dates": {
+    "youtube": "2027-01-20"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "집사가 돌아오면 고양이는? 애착 실험 | 집사 공감툰 #shorts",
+    "description": "집사가 잠깐 나갔다 들어오면, 우리 고양이는 어떻게 하나요?\n미국 오리건 주립대 연구진이 새끼 고양이 79마리로 실험했어요. 낯선 방에서 집사와 2분, 혼자 2분을 보낸 뒤 집사가 돌아왔을 때 고양이가 어떻게 하는지 봤어요. 돌아온 집사를 반기고 몸을 비빈 다음 다시 놀러 가는 고양이는 안정 애착, 무릎에서 떨어지지 않거나 피해서 숨는 고양이는 불안정 애착으로 나눴어요. 분류된 70마리 중 64%가 안정 애착이었고, 사람 아기(약 65%)와 거의 같았어요. 다 큰 고양이 38마리도 66%로 비슷했어요.\n다만 2015년 영국 연구(고양이 18마리)에서는 고양이가 집사를 든든한 기댈 곳으로 삼는 모습을 찾지 못했어요. 그 연구진도 쓴 검사가 고양이에게 맞는 방법이 아닐 수 있다고 적었어요. 실험 방법이 달라서 아직 답이 하나로 모이지 않았어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-return\n\n원 논문: Vitale·Behnke·Udell (2019), Current Biology 29(18), R864 https://doi.org/10.1016/j.cub.2019.08.036\n오리건 주립대 발표(영어): https://www.eurekalert.org/news-releases/762627\n다른 결과: Potter·Mills (2015), PLOS ONE https://pmc.ncbi.nlm.nih.gov/articles/PMC4558093/\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 방과 숫자는 쉽게 옮긴 그림이에요(집사는 말 모양으로 표시). 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이애착 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-return-2026-12-27/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-return"
+   }
+  },
+  {
    "slug": "tool-trial-animate-snowflake",
    "title": "눈송이는 왜 육각형일까? 물 분자의 비밀",
    "text": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.",
@@ -3916,66 +3971,106 @@
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md"
   },
   {
-   "slug": "tool-trial-animate-thunder",
-   "title": "번개 치고 천둥은 왜 늦게 들릴까? 3초에 약 1km",
-   "text": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!",
-   "tags": "#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요",
-   "url": "https://oiyo.net/ko/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-thunder.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-thunder.mp4",
-   "ytChannel": "tech",
-   "igAccount": "oiyo",
+   "slug": "gi-gunghap-01",
+   "title": "물 기운과 불 기운이 만나면? | 오행 궁합 #shorts",
+   "text": "물 기운과 불 기운이 만나면? 물은 차분하고 깊게, 불은 뜨겁고 빠르게. 속도가 정반대인 두 사람이에요.\n오행으로는 물이 불을 끄는 사이(수극화)라 불 쪽이 서운할 때가 많대요. 그런데 불이 없으면 물은 얼고, 물이 없으면 불은 다 타 버려요. 둘이 만나면 따뜻한 차 한 잔.\n한 줄 팁: 불은 결론부터 말하고, 물은 대답을 하루만 미루지 않기.\n당신은 물인가요, 불인가요? 댓글로 알려 주세요.\n👉 내 오행 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-gunghap-01\n\n재미로 보는 오행 궁합이에요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행궁합 #궁합 #오행 #물불 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-gunghap-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-gunghap-01.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
    "youtube": {
-    "title": "번개 치고 천둥은 왜 늦게 들릴까? 3초에 약 1km #shorts",
-    "description": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=thunder_3s\n자료: 사이언스타임즈(한국과학창의재단) 「번개와 천둥 발생하는 이유」 https://www.sciencetimes.co.kr/news/%EB%B2%88%EA%B0%9C%EC%99%80-%EC%B2%9C%EB%91%A5-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/ · 기상청 손에 잡히는 예보기술 「뇌전」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n「3초 ≈ 약 1km」는 소리 속도(초속 약 330~340m)로 셈한 어림값이에요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cozy Jazz Cat」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요",
-    "categoryId": "28",
+    "title": "물 기운과 불 기운이 만나면? | 오행 궁합 #shorts",
+    "description": "물 기운과 불 기운이 만나면? 물은 차분하고 깊게, 불은 뜨겁고 빠르게. 속도가 정반대인 두 사람이에요.\n오행으로는 물이 불을 끄는 사이(수극화)라 불 쪽이 서운할 때가 많대요. 그런데 불이 없으면 물은 얼고, 물이 없으면 불은 다 타 버려요. 둘이 만나면 따뜻한 차 한 잔.\n한 줄 팁: 불은 결론부터 말하고, 물은 대답을 하루만 미루지 않기.\n당신은 물인가요, 불인가요? 댓글로 알려 주세요.\n👉 내 오행 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-gunghap-01\n\n재미로 보는 오행 궁합이에요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행궁합 #궁합 #오행 #물불 #오늘의기운",
+    "categoryId": "26",
     "containsSyntheticMedia": true
    },
-   "instagram": {
-    "caption": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=thunder_3s\n자료: 사이언스타임즈(한국과학창의재단) 「번개와 천둥 발생하는 이유」 https://www.sciencetimes.co.kr/news/%EB%B2%88%EA%B0%9C%EC%99%80-%EC%B2%9C%EB%91%A5-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/ · 기상청 손에 잡히는 예보기술 「뇌전」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n「3초 ≈ 약 1km」는 소리 속도(초속 약 330~340m)로 셈한 어림값이에요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cozy Jazz Cat」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요"
-   },
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-02-05"
+    "youtube": "2027-01-19",
+    "instagram": "2027-01-19"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "물 × 불, 어떤 사이? 💧🔥\n\n물 기운과 불 기운이 만나면? 물은 차분하고 깊게, 불은 뜨겁고 빠르게. 속도가 정반대인 두 사람이에요.\n오행으로는 물이 불을 끄는 사이(수극화)라 불 쪽이 서운할 때가 많대요. 그런데 불이 없으면 물은 얼고, 물이 없으면 불은 다 타 버려요. 둘이 만나면 따뜻한 차 한 잔.\n한 줄 팁: 불은 결론부터 말하고, 물은 대답을 하루만 미루지 않기.\n당신은 물인가요, 불인가요? 댓글로 알려 주세요.\n👉 내 오행 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-gunghap-01\n\n재미로 보는 오행 궁합이에요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행궁합 #궁합 #오행 #물불 #오늘의기운"
    },
    "quality": {
     "verdict": "pass",
-    "score": 90.9,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-thunder"
-   },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-gunghap-01"
+   }
   },
   {
-   "slug": "tool-trial-desktop-kit-weekly-holiday",
-   "title": "주휴수당, 언제 받을까? Claude에게 물어봤더니",
-   "text": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
-   "tags": "#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요",
-   "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-weekly-holiday.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-weekly-holiday.mp4",
-   "ytChannel": "tech",
-   "igAccount": "oiyo",
+   "slug": "gi-cheobang-05",
+   "title": "생각은 많은데 결정을 못 한다면? | 기운 처방 #shorts",
+   "text": "생각은 많은데 결정을 못 하고 계속 미룬다면? 오행으로 보면 물 기운은 넘치는데 나무 기운이 조금 약한 타입이에요(재미로 보는 비유). 물은 생각을 모으고, 나무는 한쪽으로 뻗어 나가는 기운. 필요한 건 첫 싹 하나예요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-05\n\n① 최고 말고 충분한 걸 고르기: 기준 세 개를 먼저 적고, 처음 맞는 걸 고르세요. 한 연구에서 최고만 찾는 사람들이 「이 정도면 됐다」는 사람들보다 후회가 더 많았어요.\n② 반반일 땐 동전에 맡기기: 이직처럼 큰 고민을 동전 던지기에 맡긴 사람들을 반년 동안 따라가 본 연구에서, 바꾸는 쪽을 택한 사람들이 더 행복하다고 답했어요.\n\n당신이 미루고 있는 결정은 뭔가요? 댓글로 알려 주세요. 다음 편은 뭐든 금방 질리는 사람이에요.\n\n출처: Schwartz 외 (2002), Journal of Personality and Social Psychology 83(5), 1178-1197. doi.org/10.1037/0022-3514.83.5.1178 · Levitt (2021), The Review of Economic Studies 88(1), 378-405. doi.org/10.1093/restud/rdaa016\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행 #결정장애 #선택 #습관 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-05.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-cheobang-05.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
    "youtube": {
-    "title": "주휴수당, 언제 받을까? Claude에게 물어봤더니 #shorts",
-    "description": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 주휴수당 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=weekly_holiday\n공식 자료: 근로기준법 제55조 https://www.law.go.kr/법령/근로기준법/제55조 · 시행령 제30조 https://www.law.go.kr/법령/근로기준법%20시행령/제30조 · 제18조 https://www.law.go.kr/법령/근로기준법/제18조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시)\n※ 주 40시간·주 5일 기준 예시예요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Sunny Living Room」 · 효과음: Mixkit\n#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요",
-    "categoryId": "28",
+    "title": "생각은 많은데 결정을 못 한다면? | 기운 처방 #shorts",
+    "description": "생각은 많은데 결정을 못 하고 계속 미룬다면? 오행으로 보면 물 기운은 넘치는데 나무 기운이 조금 약한 타입이에요(재미로 보는 비유). 물은 생각을 모으고, 나무는 한쪽으로 뻗어 나가는 기운. 필요한 건 첫 싹 하나예요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-cheobang-05\n\n① 최고 말고 충분한 걸 고르기: 기준 세 개를 먼저 적고, 처음 맞는 걸 고르세요. 한 연구에서 최고만 찾는 사람들이 「이 정도면 됐다」는 사람들보다 후회가 더 많았어요.\n② 반반일 땐 동전에 맡기기: 이직처럼 큰 고민을 동전 던지기에 맡긴 사람들을 반년 동안 따라가 본 연구에서, 바꾸는 쪽을 택한 사람들이 더 행복하다고 답했어요.\n\n당신이 미루고 있는 결정은 뭔가요? 댓글로 알려 주세요. 다음 편은 뭐든 금방 질리는 사람이에요.\n\n출처: Schwartz 외 (2002), Journal of Personality and Social Psychology 83(5), 1178-1197. doi.org/10.1037/0022-3514.83.5.1178 · Levitt (2021), The Review of Economic Studies 88(1), 378-405. doi.org/10.1093/restud/rdaa016\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #결정장애 #선택 #습관 #오늘의기운",
+    "categoryId": "26",
     "containsSyntheticMedia": true
    },
-   "instagram": {
-    "caption": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 주휴수당 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=weekly_holiday\n공식 자료: 근로기준법 제55조 https://www.law.go.kr/법령/근로기준법/제55조 · 시행령 제30조 https://www.law.go.kr/법령/근로기준법%20시행령/제30조 · 제18조 https://www.law.go.kr/법령/근로기준법/제18조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시)\n※ 주 40시간·주 5일 기준 예시예요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Sunny Living Room」 · 효과음: Mixkit\n#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요"
-   },
    "dates": {
-    "youtube": "2027-01-30",
-    "instagram": "2027-02-06"
+    "youtube": "2027-01-22",
+    "instagram": "2027-01-22"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "결정 앞에서 자꾸 멈춘다면 💊\n\n생각은 많은데 결정을 못 하고 계속 미룬다면? 오행으로 보면 물 기운은 넘치는데 나무 기운이 조금 약한 타입이에요(재미로 보는 비유). 물은 생각을 모으고, 나무는 한쪽으로 뻗어 나가는 기운. 필요한 건 첫 싹 하나예요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-cheobang-05\n\n① 최고 말고 충분한 걸 고르기: 기준 세 개를 먼저 적고, 처음 맞는 걸 고르세요. 한 연구에서 최고만 찾는 사람들이 「이 정도면 됐다」는 사람들보다 후회가 더 많았어요.\n② 반반일 땐 동전에 맡기기: 이직처럼 큰 고민을 동전 던지기에 맡긴 사람들을 반년 동안 따라가 본 연구에서, 바꾸는 쪽을 택한 사람들이 더 행복하다고 답했어요.\n\n당신이 미루고 있는 결정은 뭔가요? 댓글로 알려 주세요. 다음 편은 뭐든 금방 질리는 사람이에요.\n\n출처: Schwartz 외 (2002), Journal of Personality and Social Psychology 83(5), 1178-1197. doi.org/10.1037/0022-3514.83.5.1178 · Levitt (2021), The Review of Economic Studies 88(1), 378-405. doi.org/10.1093/restud/rdaa016\n오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행 #결정장애 #선택 #습관 #오늘의기운"
    },
    "quality": {
     "verdict": "pass",
-    "score": 90.3,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-weekly-holiday"
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-05"
+   }
+  },
+  {
+   "slug": "gi-yoil-1",
+   "title": "월요일은 왜 이렇게 무거울까? | 요일의 기운 #shorts",
+   "text": "월요일은 왜 이렇게 무거울까요? 요일 이름에 힌트가 있어요.\n일·월·화·수·목·금·토, 요일 이름은 해와 달, 그리고 다섯 행성(화성·수성·목성·금성·토성)에서 왔어요. 월요일의 월(月)은 달. 달은 밀물과 썰물을 부르죠. 그래서 재미로 보면 물의 기운에 가까워요.\n물은 천천히 차오르는 기운. 월요일엔 속도보다 시동이 먼저예요.\n월요일 처방: 아침엔 제일 쉬운 일 하나부터, 저녁엔 따뜻한 물로 샤워하기.\n당신의 월요일은 몇 점인가요? 댓글로 알려 주세요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-yoil-1\n\n재미로 보는 요일 이야기예요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#월요일 #요일 #오행 #월요병 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-yoil-1.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-yoil-1.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "월요일은 왜 이렇게 무거울까? | 요일의 기운 #shorts",
+    "description": "월요일은 왜 이렇게 무거울까요? 요일 이름에 힌트가 있어요.\n일·월·화·수·목·금·토, 요일 이름은 해와 달, 그리고 다섯 행성(화성·수성·목성·금성·토성)에서 왔어요. 월요일의 월(月)은 달. 달은 밀물과 썰물을 부르죠. 그래서 재미로 보면 물의 기운에 가까워요.\n물은 천천히 차오르는 기운. 월요일엔 속도보다 시동이 먼저예요.\n월요일 처방: 아침엔 제일 쉬운 일 하나부터, 저녁엔 따뜻한 물로 샤워하기.\n당신의 월요일은 몇 점인가요? 댓글로 알려 주세요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-yoil-1\n\n재미로 보는 요일 이야기예요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#월요일 #요일 #오행 #월요병 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
+   "dates": {
+    "youtube": "2027-01-25",
+    "instagram": "2027-01-25"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "월요일이 무거운 이유, 요일 이름에 있어요 🌙\n\n월요일은 왜 이렇게 무거울까요? 요일 이름에 힌트가 있어요.\n일·월·화·수·목·금·토, 요일 이름은 해와 달, 그리고 다섯 행성(화성·수성·목성·금성·토성)에서 왔어요. 월요일의 월(月)은 달. 달은 밀물과 썰물을 부르죠. 그래서 재미로 보면 물의 기운에 가까워요.\n물은 천천히 차오르는 기운. 월요일엔 속도보다 시동이 먼저예요.\n월요일 처방: 아침엔 제일 쉬운 일 하나부터, 저녁엔 따뜻한 물로 샤워하기.\n당신의 월요일은 몇 점인가요? 댓글로 알려 주세요.\n👉 내 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-yoil-1\n\n재미로 보는 요일 이야기예요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#월요일 #요일 #오행 #월요병 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-yoil-1"
+   }
   }
  ]
 }
