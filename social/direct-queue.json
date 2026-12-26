@@ -3625,6 +3625,34 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
    },
    "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "ai-first-kepler",
+   "hook": "상황",
+   "title": "행성이 여덟 개인 별, 마지막 하나는 AI가 찾았다",
+   "text": "우리 태양계처럼 행성이 여덟 개인 별, 그 여덟 번째를 찾아낸 건 AI였습니다.",
+   "tags": "#AI #우주 #행성 #케플러 #AI가처음찾았다",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-kepler.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-kepler.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "행성이 여덟 개인 별, 마지막 하나는 AI가 찾았다 #shorts",
+    "description": "우리 태양계처럼 행성이 여덟 개인 별, 그 여덟 번째를 찾아낸 건 AI였습니다.\n구글 연구원과 천문학자가 이미 가려낸 신호 약 1만 5천 개로 AI를 가르친 뒤, 케플러 망원경이 남긴 별 670개의 기록을 다시 훑게 했습니다. 그러자 케플러-90에서 14.4일마다 아주 조금 어두워지는 신호가 나왔고, 연구팀이 따로 검증해 「통계로 검증된 행성」 케플러-90i로 발표했습니다. 이 별은 행성 수에서 태양과 같은 여덟 개가 됐습니다.\n다만 지구를 닮은 곳은 아닙니다. 별에 바짝 붙어 있어 표면 온도가 400도를 넘을 것으로 추정됩니다.\n확인됨: 2018년 심사를 거친 논문이고, 가짜 신호일 확률을 1%보다 낮게 계산했습니다. 질량을 직접 잰 것은 아닙니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-kepler\n\n원 논문: Shallue & Vanderburg (2018), The Astronomical Journal 155(2) 94 https://arxiv.org/abs/1712.05044\nNASA 제트추진연구소 발표(영어): https://www.jpl.nasa.gov/news/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/\n화면은 코드로 그린 재현 그림이고, 행성의 크기와 거리는 실제 비율과 다릅니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #우주 #행성 #케플러 #AI가처음찾았다",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-22"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-kepler"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 6편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/kepler-list.md"
   }
  ]
 }
