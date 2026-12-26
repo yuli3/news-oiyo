@@ -3197,6 +3197,34 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-elephant"
    },
    "source": "마케팅팀 · AI가 처음 찾았다 1편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/elephant-list.md"
+  },
+  {
+   "slug": "ai-first-scroll",
+   "hook": "상황",
+   "title": "이 숯덩이는 2,000년 전 책이다. AI가 펴지 않고 읽었다",
+   "text": "이 숯덩이는 2,000년 전 책이에요. 베수비오 화산재에 탄 두루마리를 펴지도 않고, 엑스레이와 AI로 끝까지 읽어 냈어요.",
+   "tags": "#두루마리 #AI #역사 #과학 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-scroll.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-scroll.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "이 숯덩이는 2,000년 전 책이다. AI가 펴지 않고 읽었다 #shorts",
+    "description": "이 숯덩이는 2,000년 전 책이에요. 베수비오 화산재에 탄 두루마리를 펴지도 않고, 엑스레이와 AI로 끝까지 읽어 냈어요.\n서른한 겹을 컴퓨터로 펼치자 그리스어 글이 22단이나 나왔어요. 다만 책의 아래쪽만 남았고, 제목과 글쓴이는 아직 몰라요. 그래서 이 발견의 도장은 「검증 중」이에요.\n원 논문(심사 전 공개본): Angelotti 외 (2026) https://arxiv.org/abs/2606.29085\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n화면의 탄 파피루스 사진과 손글씨는 같은 곳에서 나온 다른 두루마리예요. 움직이는 두루마리와 도서관은 컴퓨터로 그린 재현 그림이에요. 화산 영상은 베수비오가 아니에요.\n파피루스 사진: Stabile, Palermo, Bukreeva, Mele, Formoso, Bartolino, Cedola (2021), CC BY 4.0, 잘라 내고 밝기를 바꿈 https://commons.wikimedia.org/wiki/File:Herculaneum_papyri.jpg\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 화산 영상은 Pexels, 효과음은 Mixkit 무료 자료예요.\n#두루마리 #AI #역사 #과학 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-10"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-scroll"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 2편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/scroll-list.md"
   }
  ]
 }
