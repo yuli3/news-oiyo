@@ -1802,28 +1802,6 @@
    }
   },
   {
-   "slug": "gi-jeolgi-daehan",
-   "title": "대한, 겨울 끝의 기운",
-   "text": "대한(大寒), 2027년 1월 20일 16:30(KST)에 들어요. 대한은 24절기의 마지막이에요. 다음 절기가 입춘이라, 절기의 한 바퀴가 여기서 끝나고 다시 시작돼요.\n👉 자세히 보기: https://oiyo.net/ko/jeolgi/daehan/?utm_source=social&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-daehan\n깊어진 물 기운이 봄의 나무(木) 기운으로 넘어가기 직전이에요. 끝낼 일 하나를 골라 이번 주에 마무리하세요.\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 전통 상징 해석이에요.\n그림: AI(Gemini)로 그린 수채화 · 음악: Google Flow(Lyria)로 만든 곡",
-   "tags": "#대한 #24절기 #절기 #오늘의기운 #겨울",
-   "url": "https://oiyo.net/ko/jeolgi/daehan/",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan.mp4",
-   "dates": {
-    "youtube": "2027-01-20",
-    "instagram": "2027-01-20"
-   },
-   "time": "18:30",
-   "ytChannel": "giun",
-   "igAccount": "giun",
-   "source": "12-23 1~2월 기획(company-brain series-plan-2027Q1.json) 1월 편 제작 · oiyo-astro scripts/shorts/render-giun-2027-01.mjs · 12-24 품질 게이트 새 판(그림 배경·움직임·-14 LUFS)",
-   "quality": {
-    "verdict": "pass",
-    "score": 85.8,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-jeolgi-daehan"
-   }
-  },
-  {
    "slug": "ai-company-30days-2026-12",
    "title": "AI 에이전트를 늘리지 않고 회사 굴리는 4단계 (30일 실측) #shorts",
    "tags": "#AI에이전트 #업무자동화 #AI활용",
@@ -4281,6 +4259,108 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-overtime"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md"
+  },
+  {
+   "slug": "gi-jeolgi-daehan",
+   "title": "대한이 소한 집에 갔다 얼어 죽는다? | 절기 대한 #shorts",
+   "text": "오늘은 대한(大寒), 2027년 1월 20일 16:30(KST)에 들어요. 스물네 절기의 마지막 절기예요.\n이름은 '큰 추위'지만 한반도에서는 소한 무렵이 더 추울 때가 많아서 이런 옛말이 있어요. \"대한이 소한 집에 놀러 갔다가 얼어 죽는다.\"\n겨울은 오행으로 물(水)의 기운. 물은 모으고 쉬는 기운이고, 대한은 그 겨울의 끝자락이에요.\n대한 처방: 올겨울 내려놓을 것 하나를 적고, 2월 4일 입춘에 시작할 것 하나를 골라 보세요.\n당신이 이번 겨울에 내려놓을 것은? 댓글로 알려 주세요.\n👉 대한 자세히 보기: https://oiyo.net/ko/jeolgi/daehan/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-daehan\n\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#대한 #24절기 #절기 #오늘의기운 #겨울",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan-v2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-jeolgi-daehan-v2.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "대한이 소한 집에 갔다 얼어 죽는다? | 절기 대한 #shorts",
+    "description": "오늘은 대한(大寒), 2027년 1월 20일 16:30(KST)에 들어요. 스물네 절기의 마지막 절기예요.\n이름은 '큰 추위'지만 한반도에서는 소한 무렵이 더 추울 때가 많아서 이런 옛말이 있어요. \"대한이 소한 집에 놀러 갔다가 얼어 죽는다.\"\n겨울은 오행으로 물(水)의 기운. 물은 모으고 쉬는 기운이고, 대한은 그 겨울의 끝자락이에요.\n대한 처방: 올겨울 내려놓을 것 하나를 적고, 2월 4일 입춘에 시작할 것 하나를 골라 보세요.\n당신이 이번 겨울에 내려놓을 것은? 댓글로 알려 주세요.\n👉 대한 자세히 보기: https://oiyo.net/ko/jeolgi/daehan/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-daehan\n\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#대한 #24절기 #절기 #오늘의기운 #겨울",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-20",
+    "instagram": "2027-01-20"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·12-27 「자율 진행」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0120-0123-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/jeolgi/daehan/",
+   "instagram": {
+    "caption": "대한인데 소한이 더 춥다고? 🥶\n\n오늘은 대한(大寒), 2027년 1월 20일 16:30(KST)에 들어요. 스물네 절기의 마지막 절기예요.\n이름은 '큰 추위'지만 한반도에서는 소한 무렵이 더 추울 때가 많아서 이런 옛말이 있어요. \"대한이 소한 집에 놀러 갔다가 얼어 죽는다.\"\n겨울은 오행으로 물(水)의 기운. 물은 모으고 쉬는 기운이고, 대한은 그 겨울의 끝자락이에요.\n대한 처방: 올겨울 내려놓을 것 하나를 적고, 2월 4일 입춘에 시작할 것 하나를 골라 보세요.\n당신이 이번 겨울에 내려놓을 것은? 댓글로 알려 주세요.\n👉 대한 자세히 보기: https://oiyo.net/ko/jeolgi/daehan/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-jeolgi-daehan\n\n절입 시각은 한국천문연구원 기준 계산, 오행 풀이는 재미로 보는 전통 상징 해석이에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#대한 #24절기 #절기 #오늘의기운 #겨울"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-jeolgi-daehan"
+   }
+  },
+  {
+   "slug": "gi-color-earth",
+   "title": "흙 기운 채우는 3색 코디 | 오늘의 기운 #shorts",
+   "text": "흙 기운을 채우고 싶다면, 오늘은 이 세 가지 색이에요.\n① 겨자색 노랑: 오행에서 흙을 뜻하는 색(황색). 니트 하나로도 충분해요.\n② 따뜻한 베이지: 마른 흙처럼 차분하게 노랑을 받쳐 줘요.\n③ 버건디: 불이 흙을 키우듯(화생토) 작은 가방이나 목도리로 힘을 보태요.\n당신은 어떤 조합이 좋나요? 댓글로 알려 주세요.\n👉 내게 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-color-earth\n\n재미로 보는 오행 코디예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오행코디 #흙기운 #코디 #오행 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-color-earth.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-color-earth.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "흙 기운 채우는 3색 코디 | 오늘의 기운 #shorts",
+    "description": "흙 기운을 채우고 싶다면, 오늘은 이 세 가지 색이에요.\n① 겨자색 노랑: 오행에서 흙을 뜻하는 색(황색). 니트 하나로도 충분해요.\n② 따뜻한 베이지: 마른 흙처럼 차분하게 노랑을 받쳐 줘요.\n③ 버건디: 불이 흙을 키우듯(화생토) 작은 가방이나 목도리로 힘을 보태요.\n당신은 어떤 조합이 좋나요? 댓글로 알려 주세요.\n👉 내게 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-color-earth\n\n재미로 보는 오행 코디예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행코디 #흙기운 #코디 #오행 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-21",
+    "instagram": "2027-01-21"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·12-27 「자율 진행」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0120-0123-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "흙 기운 채우는 3색 🟡🤎🍷\n\n흙 기운을 채우고 싶다면, 오늘은 이 세 가지 색이에요.\n① 겨자색 노랑: 오행에서 흙을 뜻하는 색(황색). 니트 하나로도 충분해요.\n② 따뜻한 베이지: 마른 흙처럼 차분하게 노랑을 받쳐 줘요.\n③ 버건디: 불이 흙을 키우듯(화생토) 작은 가방이나 목도리로 힘을 보태요.\n당신은 어떤 조합이 좋나요? 댓글로 알려 주세요.\n👉 내게 부족한 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-color-earth\n\n재미로 보는 오행 코디예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오행코디 #흙기운 #코디 #오행 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-color-earth"
+   }
+  },
+  {
+   "slug": "gi-q-05",
+   "title": "주말 아침 제일 먼저 하는 일은? | 오늘의 질문 #shorts",
+   "text": "오늘의 질문: 주말 아침, 제일 먼저 하는 일은?\n① 산책 → 나무 기운. 움직이며 깨어나는 타입.\n② 늦잠 → 물 기운. 푹 쉬며 채우는 타입.\n③ 친구와 브런치 → 불 기운. 사람에게서 힘을 얻는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-05\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.",
+   "tags": "#오늘의질문 #주말 #오행 #심리테스트 #오늘의기운",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-05.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun/gi-q-05.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "youtube": {
+    "title": "주말 아침 제일 먼저 하는 일은? | 오늘의 질문 #shorts",
+    "description": "오늘의 질문: 주말 아침, 제일 먼저 하는 일은?\n① 산책 → 나무 기운. 움직이며 깨어나는 타입.\n② 늦잠 → 물 기운. 푹 쉬며 채우는 타입.\n③ 친구와 브런치 → 불 기운. 사람에게서 힘을 얻는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_2027_01&utm_content=gi-q-05\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오늘의질문 #주말 #오행 #심리테스트 #오늘의기운",
+    "categoryId": "26",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-23",
+    "instagram": "2027-01-23"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "source": "12-26 세운 「컨텐츠 계속 생성」·12-27 「자율 진행」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0120-0123-2026-12-27/list.md",
+   "url": "https://oiyo.net/ko/elemental-remedy/",
+   "instagram": {
+    "caption": "주말 아침, 당신은 몇 번? ☀️\n\n오늘의 질문: 주말 아침, 제일 먼저 하는 일은?\n① 산책 → 나무 기운. 움직이며 깨어나는 타입.\n② 늦잠 → 물 기운. 푹 쉬며 채우는 타입.\n③ 친구와 브런치 → 불 기운. 사람에게서 힘을 얻는 타입.\n댓글로 번호만 남겨 주세요.\n👉 내 사주에 많은 기운·적은 기운 보기: https://oiyo.net/ko/elemental-remedy/?utm_source=instagram&utm_medium=reels&utm_campaign=giun_2027_01&utm_content=gi-q-05\n\n재미로 보는 고르기 놀이예요. 성격 검사나 진단이 아니에요.\n그림(Gemini)과 목소리(Qwen3-TTS), 음악(Google Flow Music)은 AI로 만들었어요. 효과음은 Mixkit 녹음 소리예요.\n\n#오늘의질문 #주말 #오행 #심리테스트 #오늘의기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-05"
+   }
   }
  ]
 }
