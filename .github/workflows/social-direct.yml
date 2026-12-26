@@ -1,7 +1,8 @@
 # 소셜 직접 배포 (2026-12-16, 세운 「유튜브·인스타 직접 올리고 로컬은 빨리 비우자」). Buffer 대신 플랫폼에 직접 넣는다.
 # - 유튜브: 대기열이 바뀌거나 매일 한 번, 아직 안 올린 항목을 올리고 공개 시각(publishAt)을 건다. 늦게 돌아도 괜찮다.
-# - 인스타: 예약 API가 없다. 맥 Hermes가 매일 19:00 KST 에 `gh workflow run social-direct.yml -f target=instagram` 으로 부른다.
-#   아래 10:20 UTC cron 은 Hermes 가 못 부른 날의 늦은 대비(state 가 있어 두 번 게시하지 않음).
+# - 인스타: 예약 API가 없다. 맥 Hermes가 게시 시각(09:01·12:01·18:31·19:00·20:01·21:01 KST)에 `gh workflow run social-direct.yml -f target=instagram` 으로 부른다.
+#   GitHub cron 은 2~4시간씩 늦어서(12-21~12-26 실측) 대비로만 쓴다: 매시간 cron + 유튜브·스레드 실행 때마다 밀린 편을 따라잡는다.
+#   state 와 인스타 최근 게시물을 둘 다 보고 올리므로 겹쳐 돌아도 두 번 게시하지 않는다. 2시간 넘게 밀리면 이슈를 연다.
 # 기록: social-direct-log 브랜치 state.json, 통계는 같은 브랜치 stats/<날짜>.json·latest.json (매일 07:40 KST 대). 스크립트·규칙: scripts/social-direct.mjs, social/direct-queue.json.
 name: Social direct publish
 
@@ -12,9 +13,7 @@ on:
     # 스레드 대기열(social/threads-queue.json)은 푸시로 돌지 않는다: 글은 게시 시각에만 나가야 해서 Hermes 호출·cron만 쓴다.
   schedule:
     - cron: "10 1 * * *"   # 유튜브 10:10 KST
-    - cron: "20 3 * * *"   # 인스타 12:20 KST (하루 여러 편인 날의 낮 편)
-    - cron: "20 10 * * *"  # 인스타 19:20 KST (대비용)
-    - cron: "20 12 * * *"  # 인스타 21:20 KST (밤 편)
+    - cron: "17 0-14 * * *" # 인스타 09:17~23:17 KST 매시간 (대비용. 본 호출은 맥 Hermes)
     - cron: "40 22 * * *"  # 통계 07:40 KST (늦게 돌아도 괜찮음)
     - cron: "40 11 * * *"  # 스레드 20:40 KST (대비용. 본 호출은 맥 Hermes 08:10·12:40·20:10)
   workflow_dispatch:
@@ -28,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: social-direct
@@ -47,7 +47,7 @@ jobs:
         run: |
           T="${{ inputs.target }}"
           if [ -z "$T" ]; then
-            case "${{ github.event.schedule }}" in "20 3 * * *"|"20 10 * * *"|"20 12 * * *") T=instagram ;; "40 22 * * *") T=stats ;; "40 11 * * *") T=threads ;; *) T=youtube ;; esac
+            case "${{ github.event.schedule }}" in "17 0-14 * * *") T=instagram ;; "40 22 * * *") T=stats ;; "40 11 * * *") T=threads ;; *) T=youtube ;; esac
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
       - name: Load state (social-direct-log branch)
@@ -74,6 +74,16 @@ jobs:
           TH_OIYO_TOKEN: ${{ secrets.TH_OIYO_TOKEN }}
           TH_OIYO_ID: ${{ secrets.TH_OIYO_ID }}
         run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue ${{ steps.t.outputs.target == 'threads' && 'social/threads-queue.json' || 'social/direct-queue.json' }} --state "$RUNNER_TEMP/log/state.json" --stats-dir "$RUNNER_TEMP/log/stats" ${{ inputs.dry_run && '--dry-run' || '' }}
+      # 유튜브·스레드 실행도 밀린 인스타 편을 함께 올린다(인스타만의 실행이 늦거나 빠져도 따라잡게).
+      - name: Instagram catch-up
+        if: ${{ !cancelled() && !inputs.dry_run && contains(fromJSON('["youtube","threads"]'), steps.t.outputs.target) }}
+        env:
+          IG_OIYO_TOKEN: ${{ secrets.IG_OIYO_TOKEN }}
+          IG_OIYO_ID: ${{ secrets.IG_OIYO_ID }}
+          IG_GIUN_TOKEN: ${{ secrets.IG_GIUN_TOKEN }}
+          IG_GIUN_ID: ${{ secrets.IG_GIUN_ID }}
+          IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
+        run: node scripts/social-direct.mjs instagram --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json"
       # 올린 영상을 시리즈별 재생목록에 넣는다(social/playlists.json). 막혀도 업로드 결과는 그대로 저장한다.
       - name: Playlists
         if: ${{ !cancelled() && contains(fromJSON('["youtube","all","playlists"]'), steps.t.outputs.target) }}
@@ -101,3 +111,20 @@ jobs:
           git commit -qm "social direct: ${{ steps.t.outputs.target }} $(date -u +%FT%TZ)" || exit 0
           git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" social-direct-log
           cat state.json
+      # 2시간 넘게 밀린 인스타 편이 있으면 이슈 하나를 열고(이미 있으면 그대로), 다 올라가면 닫는다.
+      - name: Overdue alert
+        if: ${{ always() && !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TITLE="인스타 예약이 2시간 넘게 밀렸어요"
+          LIST="$(node scripts/social-direct.mjs overdue --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json")"
+          OPEN="$(gh issue list --state open --author "app/github-actions" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$LIST" ]; then
+            echo "$LIST"
+            [ -n "$OPEN" ] || gh issue create --title "$TITLE" --body "$LIST"$'\n\n'"실행 기록: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"$'\n'"다음 실행이 스스로 다시 올립니다. 모두 올라가면 이 이슈는 저절로 닫힙니다."
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "밀린 편이 모두 올라갔습니다."
+          fi
