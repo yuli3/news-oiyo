@@ -3854,6 +3854,61 @@
    "source": "마케팅팀 · AI가 처음 찾았다 7편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/petase-list.md"
   },
   {
+   "slug": "ai-first-alphadev",
+   "hook": "상황",
+   "title": "매일 수조 번 도는 정렬 코드, AI가 한 줄을 줄였다",
+   "text": "매일 수조 번 돌아가는 코드를, AI가 고쳤습니다.",
+   "tags": "#AI #코딩 #알고리즘 #딥마인드 #AI가처음찾았다",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-alphadev.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-alphadev.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "매일 수조 번 도는 정렬 코드, AI가 한 줄을 줄였다 #shorts",
+    "description": "매일 수조 번 돌아가는 코드를, AI가 고쳤습니다.\n숫자 몇 개를 작은 것부터 큰 것까지 줄 세우는 정렬 코드는 사람 전문가들이 오래 다듬어 와서, 10년 넘게 그대로였습니다. 딥마인드는 바둑 AI 알파제로를 컴퓨터 명령어 고르기에 풀어 놓았습니다. 명령어를 한 줄씩 놓고, 제대로 줄 세우는지와 얼마나 빠른지로 점수를 받는 게임입니다. 그러자 숫자 세 개 정렬에서 사람 코드보다 명령어가 한 줄(18→17), 다섯 개에선 네 줄(46→42) 줄었고, 짧은 줄을 정렬할 때 최대 70% 빨라졌습니다. 이 코드는 전 세계 개발자가 함께 쓰는 C++ 기본 코드 묶음(LLVM libc++)에 실제로 들어갔습니다.\n다만 숫자가 25만 개를 넘는 긴 줄에서는 빨라진 정도가 약 1.7%였습니다. 새로운 정렬 방법이 아니라, 이미 있던 방법을 아주 잘게 다듬은 것이라는 비판도 나왔습니다.\n확인됨: 심사를 거친 논문이고, 코드는 실제로 반영되어 쓰이고 있습니다. 「하루 수조 번」은 딥마인드의 추산입니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-alphadev\n\n원 논문: Mankowitz 외 (2023), Nature 618, 257 https://doi.org/10.1038/s41586-023-06004-9\n딥마인드 발표(영어): https://deepmind.google/discover/blog/alphadev-discovers-faster-sorting-algorithms/\n비판 정리(영어): https://analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems/\n화면은 코드로 그린 재현 그림이고, 실제 화면이 아닙니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #코딩 #알고리즘 #딥마인드 #AI가처음찾았다",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-28"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-alphadev"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 8편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/alphadev-list.md"
+  },
+  {
+   "slug": "jipsa-cat-return",
+   "title": "집사가 돌아오면 고양이는? 애착 실험 | 집사 공감툰",
+   "hook": "질문",
+   "text": "집사가 잠깐 나갔다 들어오면, 우리 고양이는 어떻게 하나요?",
+   "tags": "#고양이 #집사 #고양이애착 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-return",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-return.mp4",
+   "dates": {
+    "youtube": "2027-01-20"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "집사가 돌아오면 고양이는? 애착 실험 | 집사 공감툰 #shorts",
+    "description": "집사가 잠깐 나갔다 들어오면, 우리 고양이는 어떻게 하나요?\n미국 오리건 주립대 연구진이 새끼 고양이 79마리로 실험했어요. 낯선 방에서 집사와 2분, 혼자 2분을 보낸 뒤 집사가 돌아왔을 때 고양이가 어떻게 하는지 봤어요. 돌아온 집사를 반기고 몸을 비빈 다음 다시 놀러 가는 고양이는 안정 애착, 무릎에서 떨어지지 않거나 피해서 숨는 고양이는 불안정 애착으로 나눴어요. 분류된 70마리 중 64%가 안정 애착이었고, 사람 아기(약 65%)와 거의 같았어요. 다 큰 고양이 38마리도 66%로 비슷했어요.\n다만 2015년 영국 연구(고양이 18마리)에서는 고양이가 집사를 든든한 기댈 곳으로 삼는 모습을 찾지 못했어요. 그 연구진도 쓴 검사가 고양이에게 맞는 방법이 아닐 수 있다고 적었어요. 실험 방법이 달라서 아직 답이 하나로 모이지 않았어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-return\n\n원 논문: Vitale·Behnke·Udell (2019), Current Biology 29(18), R864 https://doi.org/10.1016/j.cub.2019.08.036\n오리건 주립대 발표(영어): https://www.eurekalert.org/news-releases/762627\n다른 결과: Potter·Mills (2015), PLOS ONE https://pmc.ncbi.nlm.nih.gov/articles/PMC4558093/\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 방과 숫자는 쉽게 옮긴 그림이에요(집사는 말 모양으로 표시). 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이애착 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-return-2026-12-27/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-return"
+   }
+  },
+  {
    "slug": "tool-trial-animate-snowflake",
    "title": "눈송이는 왜 육각형일까? 물 분자의 비밀",
    "text": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.",
