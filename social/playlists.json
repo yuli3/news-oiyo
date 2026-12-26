@@ -158,6 +158,12 @@
           "match": "거대 생물|춤춘다|뮤직비디오"
         },
         {
+          "title": "코드로 그린 확대 여행",
+          "description": "그림 파일 없이 AI가 짠 코드로만 그린 연속 확대 영상. 숲에서 원자까지, 손바닥에서 DNA까지.",
+          "slug": "^code-zoom-",
+          "match": "끊지 않고 확대"
+        },
+        {
           "title": "AI 모델 비교·리뷰",
           "description": "가격, 성능, 할 수 있는 일을 공식 자료로 비교.",
           "slug": "^(expert-review-|gpt-)",
