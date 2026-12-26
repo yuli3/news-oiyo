@@ -1,0 +1,70 @@
+[
+  {
+    "id": "w1i3p1p3",
+    "title": "2025년 기준 소비자물가지수 개편결과",
+    "url": "https://mods.go.kr/board.es?mid=a10301040200&act=view&bid=213&list_no=448388",
+    "source": "mods",
+    "sourceName": "국가데이터처(통계청) 보도",
+    "publishedAt": "2026-12-18T02:11:00.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "wx26cab",
+    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+    "source": "ecb",
+    "sourceName": "ECB 유럽중앙은행",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high",
+    "titleKo": "ECB 이사회가 내린 결정(금리 결정 외)"
+  },
+  {
+    "id": "w17f8stq",
+    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "source": "federal-reserve",
+    "sourceName": "Federal Reserve",
+    "publishedAt": "2026-12-17T20:30:00.000Z",
+    "region": "US",
+    "tags": [
+      "fx",
+      "policy"
+    ],
+    "impact": "high",
+    "titleKo": "연준, 고정 달러 기준 20개 이상 업데이트 제안에 의견 청구"
+  },
+  {
+    "id": "w1s5pq8o",
+    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "source": "sec",
+    "sourceName": "U.S. SEC",
+    "publishedAt": "2026-12-18T21:12:39.000Z",
+    "region": "US",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "미 증권거래위원회 Regulation NMS 규칙 611·610(e)폐지"
+  },
+  {
+    "id": "w16omgf3",
+    "title": "Bowman, Opening Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+    "source": "fed-speeches",
+    "sourceName": "Fed 연설",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "region": "US",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "보우먼, 개회사"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-20T23:06:08.185Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-21",
+  "key": "ed221d3a2c30ffbf",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 5.36,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 2.56,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 2.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "국가데이터처. 2025년 기준 소비자물가지수 개편결과.",
+    "유럽중앙은행의 새 발표입니다.",
+    "미국 경제분석국의 새 발표입니다.",
+    "유럽중앙은행의 새 발표입니다.",
+    "미국 에너지정보청의 새 발표입니다.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

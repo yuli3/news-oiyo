@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-20T05:06:08.092Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-20",
+  "key": "99382d8f42b6be83",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 5.36,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 5.68,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 7.12,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 9.04,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 4,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "국가데이터처. 2025년 기준 소비자물가지수 개편결과.",
+    "유럽중앙은행. ECB 이사회가 내린 결정(금리 결정 외).",
+    "미국 연준. 연준, 고정 달러 기준 20개 이상 업데이트 제안에 의견 청구.",
+    "미국 증권거래위원회. 미 증권거래위원회 Regulation NMS 규칙 611·610(e)폐지.",
+    "미국 연준 연설. 보우먼, 개회사.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "w1boi5zj",
+    "title": "채권 발행기관 협의체 제5차 회의 개최",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080328",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-22T17:02:53.000Z",
+    "region": "KR",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w9xqr5e",
+    "title": "「2027년 경제정책방향」 발표",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080312",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-22T11:28:30.000Z",
+    "region": "KR",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal"
+  },
+  {
+    "id": "werggmc",
+    "title": "Bank of England statement: Persia International Bank Plc",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-22T09:10:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "영란은행 성명: 페르시아 인터내셔널 뱅크 Plc"
+  }
+]

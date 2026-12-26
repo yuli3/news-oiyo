@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-15T12:04:50.492Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-15",
+  "key": "8619db5e6dbb6bf5",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 4.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 4.24,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 2.8,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "유럽중앙은행의 새 발표입니다.",
+    "일본은행의 새 발표입니다.",
+    "국가데이터처. 2025년 퇴직연금통계 결과.",
+    "국가데이터처. 2026 통계로 보는 1인가구.",
+    "미국 증권거래위원회의 새 발표입니다.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

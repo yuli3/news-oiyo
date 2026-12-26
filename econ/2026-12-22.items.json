@@ -1,0 +1,54 @@
+[
+  {
+    "id": "w1tbel1x",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "source": "federal-reserve",
+    "sourceName": "Federal Reserve",
+    "publishedAt": "2026-12-21T21:00:00.000Z",
+    "region": "US",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "연준, 대형·복합 은행 추가 자본 요건 2026 수준을 2027‑12‑31까지 유지"
+  },
+  {
+    "id": "w9uh3ko",
+    "title": "Minutes of the Money Market Committee meeting – December 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-21T12:38:39.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "머니 마켓 위원회 회의록 – 2026년 12월"
+  },
+  {
+    "id": "wiaiqpe",
+    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "source": "ecb",
+    "sourceName": "ECB 유럽중앙은행",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "유럽중앙은행, 은행 부문 거시건전성 정책 전략을 업데이트, 해제 가능한 자본 버퍼 구축에 초점"
+  },
+  {
+    "id": "weyq7r",
+    "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+    "source": "ecb",
+    "sourceName": "ECB 유럽중앙은행",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "유로시스템 포지션 페이퍼, EU 건전성 프레임워크 개혁에 관한 구체적 제안을 제시"
+  }
+]

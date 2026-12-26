@@ -1,0 +1,52 @@
+[
+  {
+    "id": "w1a9z0x2",
+    "title": "2027년 1월 개인투자용 국채 발행계획 발표",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-24T10:00:00.000Z",
+    "region": "KR",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "wx4d5ox",
+    "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+    "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+    "source": "boj",
+    "sourceName": "BOJ 일본은행",
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w4v0d5k",
+    "title": "Services Producer Price Index (Nov.)",
+    "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+    "source": "boj",
+    "sourceName": "BOJ 일본은행",
+    "publishedAt": "2026-12-23T23:50:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w1ct36u4",
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "source": "ecb",
+    "sourceName": "ECB 유럽중앙은행",
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal"
+  }
+]

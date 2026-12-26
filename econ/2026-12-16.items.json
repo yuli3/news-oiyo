@@ -1,0 +1,42 @@
+[
+  {
+    "id": "wv6harm",
+    "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+    "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+    "source": "bls-ppi",
+    "sourceName": "BLS 생산자물가(PPI)",
+    "publishedAt": "2026-12-15T12:50:26.859Z",
+    "region": "US",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high",
+    "titleKo": "11월 최종수요 PPI 0.1% 하락, 상품 1.4%↓, 서비스 0.5%↑"
+  },
+  {
+    "id": "w12tr8g4",
+    "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+    "source": "sec",
+    "sourceName": "U.S. SEC",
+    "publishedAt": "2026-12-15T18:00:14.000Z",
+    "region": "US",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "미증권거래위원회, CFTC, FINRA, NFA와 검증 정상회담 개최"
+  },
+  {
+    "id": "w1iyaqgq",
+    "title": "Bowman, Introductory Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "source": "fed-speeches",
+    "sourceName": "Fed 연설",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "region": "US",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "보우먼, 서문 발언"
+  }
+]

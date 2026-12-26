@@ -1,0 +1,76 @@
+{
+  "made": "2026-12-15T23:05:59.904Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "tech-picks",
+  "id": "2026-12-15-langchain",
+  "key": "486589acbab0db50",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.3,
+      "room": 3,
+      "spoken": 2.92,
+      "speed": 1.25,
+      "cut": false
+    },
+    {
+      "start": 3.8,
+      "room": 6,
+      "spoken": 6,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 10.3,
+      "room": 6.5,
+      "spoken": 5.36,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 17.3,
+      "room": 6.5,
+      "spoken": 4,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 24.3,
+      "room": 6.5,
+      "spoken": 6.32,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 31.3,
+      "room": 6,
+      "spoken": 3.04,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.8,
+      "room": 5.5,
+      "spoken": 5.39,
+      "speed": 1.28,
+      "cut": false
+    },
+    {
+      "start": 43.8,
+      "room": 3.5,
+      "spoken": 3.42,
+      "speed": 1.03,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "모델을 갈아 끼우며 AI 앱을 만드는 틀.",
+    "랭체인, 깃허브 별 15만 개. 에이전트와 엘엘엠 앱을 부품처럼 이어 붙여 만드는 프레임워크입니다.",
+    "1. 모델 이름을 넣어 한 줄로 부르고, 이름만 바꾸면 다른 모델로 갈아탑니다.",
+    "2. 연동 모음으로 모델을 내 데이터와 도구에 연결합니다.",
+    "3. 흐름이 복잡해지면 랭그래프나 딥 에이전츠로 넘어가라고 안내합니다.",
+    "파이썬 프로젝트에서 유브이 한 줄로 추가합니다.",
+    "솔직히 말하면, 프레임워크만 무료이고, 모델 사용료와 에이피아이 키는 따로 준비해야 합니다.",
+    "링크는 설명란. AI 음성입니다."
+  ]
+}
