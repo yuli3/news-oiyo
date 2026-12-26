@@ -4164,6 +4164,61 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-sky"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-f.md"
+  },
+  {
+   "slug": "ai-first-blackhole",
+   "hook": "상황",
+   "title": "인류 첫 블랙홀 사진, AI가 다시 그리자 고리가 얇아졌다",
+   "text": "이 흐릿한 주황 도넛, 사람이 처음 찍은 블랙홀 사진이에요.",
+   "tags": "#AI #블랙홀 #천문학 #우주 #AI가처음찾았다",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-blackhole.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-blackhole.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "인류 첫 블랙홀 사진, AI가 다시 그리자 고리가 얇아졌다 #shorts",
+    "description": "이 흐릿한 주황 도넛, 사람이 처음 찍은 블랙홀 사진이에요. 그런데 AI가 다시 그리자, 고리가 훨씬 얇아졌어요.\n이 블랙홀은 5,500만 광년 떨어진 M87 은하 한가운데에 있어요. 너무 멀어서 지구 곳곳의 전파 망원경 8대를 묶어 지구만 한 망원경처럼 썼지만, 망원경 사이는 비어 있어 자료는 조각이 많이 빠진 퍼즐 같았어요. 그래서 2019년 첫 사진은 고리가 두껍게 번져 보였어요.\n연구진은 블랙홀 둘레를 흉내 낸 가상 사진 3만 장 넘게로 AI(PRIMO)를 학습시켰어요. AI는 빛이 퍼지는 규칙을 배우고 빠진 조각을 그 규칙으로 메웠어요. 2017년의 같은 자료로 다시 그리자 고리 두께가 전보다 절반 아래로 줄었어요. 고리가 얇을수록 블랙홀의 무게를 더 정확하게 잴 수 있어요.\n다만 AI가 배운 건 가상 사진이라, 새 망원경 관측으로 다시 확인해야 해요.\n검증 중: 심사를 거친 논문이지만, 같은 자료를 다시 그린 결과예요.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-blackhole\n\n원 논문: Medeiros·Psaltis·Lauer·Ozel (2023), The Astrophysical Journal Letters 947, L7 https://doi.org/10.3847/2041-8213/acc32d\n논문 공개본: https://arxiv.org/abs/2304.06079\n비교 사진: NOIRLab noirlab2310a (L. Medeiros, D. Psaltis, T. Lauer, F. Ozel), CC BY 4.0 https://commons.wikimedia.org/wiki/File:Comparison_of_EHT_and_EHT_Reconstructed_with_PRIMO_(noirlab2310a).jpg\n비교 사진 말고 나머지 화면은 코드로 그린 재현 그림이고, 실제 사진이 아닙니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #블랙홀 #천문학 #우주 #AI가처음찾았다",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-02-01"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-blackhole"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 9편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/blackhole-list.md"
+  },
+  {
+   "slug": "jipsa-cat-purr",
+   "title": "밥 달라는 골골송은 다르다? 숨은 울음 | 집사 공감툰",
+   "hook": "질문",
+   "text": "아침마다 밥 달라고 골골거리는 고양이, 그 소리는 평소 골골송과 달라요.",
+   "tags": "#고양이 #집사 #골골송 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-purr",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-purr.mp4",
+   "dates": {
+    "youtube": "2027-01-22"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "밥 달라는 골골송은 다르다? 숨은 울음 | 집사 공감툰 #shorts",
+    "description": "아침마다 밥 달라고 골골거리는 고양이, 그 소리는 평소 골골송과 달라요.\n영국 서식스 대학 연구진이 고양이 10마리의 골골송을 녹음했어요. 밥을 조를 때와 그냥 쉴 때로 나눠, 사람 50명에게 같은 크기로 들려줬어요. 사람들은 밥 달라는 골골송을 더 급하고 덜 편하게 느꼈어요. 고양이를 키운 적 없는 사람도 그랬어요.\n소리를 쪼개 보니, 아주 낮은 골골(1초에 약 27번 떨림) 속에 높은 소리(220~520Hz, 평균 380Hz)가 숨어 있었어요. 야옹이나 울음에 가까운 높이이고, 사람 아기 울음(300~600Hz)과도 비슷해요. 이 높은 소리만 지우자, 사람들은 같은 골골송을 덜 급하게 느꼈어요. 고양이는 골골 속에 작은 울음을 섞어, 집사가 못 들은 척하기 어렵게 만드는 셈이에요.\n다만 녹음한 고양이는 10마리뿐이고, 모든 고양이가 밥때 골골거리는 건 아니에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-purr\n\n원 논문: McComb·Taylor·Wilson·Charlton (2009), Current Biology 19(13), R507 https://doi.org/10.1016/j.cub.2009.05.033\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 소리 그림은 쉽게 옮긴 코드 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음(골골·야옹 소리 포함)은 Mixkit 녹음이에요.\n\n#고양이 #집사 #골골송 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 소리 도해. 소재 기록 /mnt/project-files/jipsa-cat-purr-2026-12-27/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-purr"
+   }
   }
  ]
 }
