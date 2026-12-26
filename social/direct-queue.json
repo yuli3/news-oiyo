@@ -3170,6 +3170,33 @@
     "score": 90.1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#life-roi-study"
    }
+  },
+  {
+   "slug": "ai-first-elephant",
+   "title": "코끼리는 서로 이름을 부른다? AI가 찾아낸 27.5%",
+   "text": "코끼리는 서로 이름을 부르는 것 같아요. 케냐에서 녹음한 소리 469개를 AI에게 들려줬더니, 누구를 부르는 소리인지 27.5% 맞혔어요. 아무렇게나 찍으면 8%예요.",
+   "tags": "#코끼리 #AI #과학 #동물 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-elephant.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-elephant.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "코끼리는 서로 이름을 부른다? AI가 찾아낸 27.5% #shorts",
+    "description": "코끼리는 서로 이름을 부르는 것 같아요. 케냐에서 녹음한 소리 469개를 AI에게 들려줬더니, 누구를 부르는 소리인지 27.5% 맞혔어요. 아무렇게나 찍으면 8%예요.\n다만 어느 부분이 이름인지는 아직 몰라요. 그래서 이 발견의 도장은 「검증 중」이에요.\n원 논문: Pardo 외, Nature Ecology & Evolution (2024) https://doi.org/10.1038/s41559-024-02420-w\n공개된 연구 자료: https://doi.org/10.5061/dryad.hmgqnk9nj\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n영상 속 코끼리는 연구에 나온 코끼리가 아니에요. 소리 그림은 이해를 돕는 예시예요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상은 Pexels(Roman Odintsov, Andrea Gambirasio, Ahmet Yüksek)와 Mixkit, 효과음은 Mixkit 무료 자료예요.\n#코끼리 #AI #과학 #동물 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-06"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-elephant"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 1편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/elephant-list.md"
   }
  ]
 }
