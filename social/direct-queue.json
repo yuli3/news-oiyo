@@ -3253,6 +3253,68 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-nazca"
    },
    "source": "마케팅팀 · AI가 처음 찾았다 3편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/nazca-list.md"
+  },
+  {
+   "slug": "tool-trial-animate-lightning",
+   "title": "번개는 어떻게 생길까? 순간 3만 ℃의 정체",
+   "text": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.",
+   "tags": "#번개 #천둥 #과학 #날씨 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-lightning.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-lightning.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "번개는 어떻게 생길까? 순간 3만 ℃의 정체 #shorts",
+    "description": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.\n번쩍한 뒤 6~7초 뒤에 천둥이 들리면 약 2 km 떨어진 곳이에요.\n공식 자료: 기상청 「손에 잡히는 예보기술」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=animate-lightning\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#번개 #천둥 #과학 #날씨 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.\n번쩍한 뒤 6~7초 뒤에 천둥이 들리면 약 2 km 떨어진 곳이에요.\n공식 자료: 기상청 「손에 잡히는 예보기술」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=animate-lightning\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#번개 #천둥 #과학 #날씨 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-15",
+    "instagram": "2027-01-24"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 86.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-lightning"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-jobswitch",
+   "title": "연봉 600만 원 오르는 이직, AI에게 물어봤다",
+   "text": "Claude Code에 \"연봉 600만 원 오르는 이직, 정말 이득일까?\"를 물어봤어요. 세금과 4대 보험을 떼면 1년 실수령은 466만 원 늘고, 3년이면 약 1,398만 원 이득이에요. (4,000만 원 → 4,600만 원, 2026년 요율, 추정)",
+   "tags": "#이직 #연봉 #실수령액 #ClaudeCode #오이요",
+   "url": "https://tools.oiyo.net/ko/job-switch-roi-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-jobswitch.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-jobswitch.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "연봉 600만 원 오르는 이직, AI에게 물어봤다 #shorts",
+    "description": "Claude Code에 \"연봉 600만 원 오르는 이직, 정말 이득일까?\"를 물어봤어요. 세금과 4대 보험을 떼면 1년 실수령은 466만 원 늘고, 3년이면 약 1,398만 원 이득이에요. (4,000만 원 → 4,600만 원, 2026년 요율, 추정)\n내 연봉으로 바로 계산: https://tools.oiyo.net/ko/job-switch-roi-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=desktop-kit-jobswitch\n공식 자료: 국세청 홈택스 근로소득 간이세액표 https://www.hometax.go.kr/ · 4대 사회보험료 계산 https://www.4insure.or.kr/\n화면 속 맥 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#이직 #연봉 #실수령액 #ClaudeCode #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "Claude Code에 \"연봉 600만 원 오르는 이직, 정말 이득일까?\"를 물어봤어요. 세금과 4대 보험을 떼면 1년 실수령은 466만 원 늘고, 3년이면 약 1,398만 원 이득이에요. (4,000만 원 → 4,600만 원, 2026년 요율, 추정)\n내 연봉으로 바로 계산: https://tools.oiyo.net/ko/job-switch-roi-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=desktop-kit-jobswitch\n공식 자료: 국세청 홈택스 근로소득 간이세액표 https://www.hometax.go.kr/ · 4대 사회보험료 계산 https://www.4insure.or.kr/\n화면 속 맥 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#이직 #연봉 #실수령액 #ClaudeCode #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-25"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-jobswitch"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md"
   }
  ]
 }
