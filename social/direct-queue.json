@@ -2349,9 +2349,9 @@
    "utm_campaign": "animal_explainer",
    "source": "12-25 19:29 세운 「호박벌처럼 설명해주는 실사 느낌 콘텐츠도」 → 3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u, 코디네이터가 웜뱃부터 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py · 12-26 세운 「음성 필요, AI 창작은 업로드 때 체크만」 → v2(소희 내레이션, 화면 AI 창작 글자 뺌), 제작 기록 src/build_vo.py",
    "quality": {
-    "verdict": "pending",
-    "score": null,
-    "ref": "re-scoring v2"
+    "verdict": "pass",
+    "score": 89.9,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-n-wombat-cube-poop-v2"
    },
    "rev": 2
   },
@@ -2377,9 +2377,9 @@
    "utm_campaign": "animal_explainer",
    "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u M편, 코디네이터가 이어서 제작 결정. 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_explain.py · 12-26 세운 「음성 필요, AI 창작은 업로드 때 체크만」 → v2(소희 내레이션, 화면 AI 창작 글자 뺌), 제작 기록 src/build_vo.py",
    "quality": {
-    "verdict": "pending",
-    "score": null,
-    "ref": "re-scoring v2"
+    "verdict": "pass",
+    "score": 88.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-m-otter-armpit-pocket-v2"
    },
    "rev": 2
   },
