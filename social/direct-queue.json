@@ -4219,6 +4219,68 @@
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-purr"
    }
+  },
+  {
+   "slug": "tool-trial-animate-moon",
+   "title": "달은 왜 모양이 바뀔까? 지구 그림자 때문이 아니에요",
+   "text": "달은 스스로 빛나지 않고 햇빛을 반사해요. 달이 지구 둘레를 도는 동안 해와 달의 각도가 바뀌어, 우리에게 보이는 밝은 쪽의 넓이가 달라져요. 한 바퀴는 약 29.5일이에요. 지구 그림자가 달을 가리는 건 월식이에요.",
+   "tags": "#달 #달의위상 #과학 #과학상식 #우주 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-moon.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-moon.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "달은 왜 모양이 바뀔까? 지구 그림자 때문이 아니에요 #shorts",
+    "description": "달은 스스로 빛나지 않고 햇빛을 반사해요. 달이 지구 둘레를 도는 동안 해와 달의 각도가 바뀌어, 우리에게 보이는 밝은 쪽의 넓이가 달라져요. 한 바퀴는 약 29.5일이에요. 지구 그림자가 달을 가리는 건 월식이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=moon_phase\n자료: 한국천문연구원 「달의 위상」 https://www.kasi.re.kr/kor/publication/post/photoGallery/4378 · 천문우주지식정보 「지구의 위성 달」 https://astro.kasi.re.kr/learning/pageView/5143\n해·지구·달의 크기와 거리는 보이도록 줄여 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#달 #달의위상 #과학 #과학상식 #우주 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "달은 스스로 빛나지 않고 햇빛을 반사해요. 달이 지구 둘레를 도는 동안 해와 달의 각도가 바뀌어, 우리에게 보이는 밝은 쪽의 넓이가 달라져요. 한 바퀴는 약 29.5일이에요. 지구 그림자가 달을 가리는 건 월식이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=moon_phase\n자료: 한국천문연구원 「달의 위상」 https://www.kasi.re.kr/kor/publication/post/photoGallery/4378 · 천문우주지식정보 「지구의 위성 달」 https://astro.kasi.re.kr/learning/pageView/5143\n해·지구·달의 크기와 거리는 보이도록 줄여 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#달 #달의위상 #과학 #과학상식 #우주 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-02",
+    "instagram": "2027-02-08"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-moon"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-overtime",
+   "title": "야근 수당 1.5배, 언제 붙을까? Claude에게 물어봤더니",
+   "text": "하루 8시간이나 주 40시간을 넘겨 일하면 연장근로, 밤 10시~아침 6시는 야간근로라 통상임금의 50%를 더 받아요. 2027년 최저시급 10,700원이면 연장 1시간에 16,050원. 다만 상시 5명 미만 사업장은 가산이 없어요.",
+   "tags": "#야근수당 #연장근로수당 #근로기준법 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/overtime-pay-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-overtime.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-overtime.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "야근 수당 1.5배, 언제 붙을까? Claude에게 물어봤더니 #shorts",
+    "description": "하루 8시간이나 주 40시간을 넘겨 일하면 연장근로, 밤 10시~아침 6시는 야간근로라 통상임금의 50%를 더 받아요. 2027년 최저시급 10,700원이면 연장 1시간에 16,050원. 다만 상시 5명 미만 사업장은 가산이 없어요.\n내 야근 수당 계산하기: https://tools.oiyo.net/ko/overtime-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=overtime_15x\n공식 자료: 근로기준법 제56조 https://www.law.go.kr/법령/근로기준법/제56조 · 제50조 https://www.law.go.kr/법령/근로기준법/제50조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do\n※ 최저시급 기준 예시예요. 휴일 8시간을 넘는 시간은 100% 가산이에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#야근수당 #연장근로수당 #근로기준법 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "하루 8시간이나 주 40시간을 넘겨 일하면 연장근로, 밤 10시~아침 6시는 야간근로라 통상임금의 50%를 더 받아요. 2027년 최저시급 10,700원이면 연장 1시간에 16,050원. 다만 상시 5명 미만 사업장은 가산이 없어요.\n내 야근 수당 계산하기: https://tools.oiyo.net/ko/overtime-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=overtime_15x\n공식 자료: 근로기준법 제56조 https://www.law.go.kr/법령/근로기준법/제56조 · 제50조 https://www.law.go.kr/법령/근로기준법/제50조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do\n※ 최저시급 기준 예시예요. 휴일 8시간을 넘는 시간은 100% 가산이에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#야근수당 #연장근로수당 #근로기준법 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-03",
+    "instagram": "2027-02-09"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-overtime"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md"
   }
  ]
 }
