@@ -3499,6 +3499,70 @@
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-free-food"
    }
+  },
+  {
+   "slug": "dash-shorts-ep1",
+   "hook": "질문",
+   "title": "AI 대시보드가 다 똑같은 이유",
+   "text": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.",
+   "tags": "#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화",
+   "url": "https://tools.oiyo.net/ko/ai-company-blueprint/",
+   "utm_campaign": "dash-shorts",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep1.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep1.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "AI 대시보드가 다 똑같은 이유 #shorts",
+    "description": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=youtube&utm_medium=shorts&utm_campaign=dash-shorts&utm_content=ep1\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep1\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화"
+   },
+   "dates": {
+    "youtube": "2027-01-18",
+    "instagram": "2027-01-26"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep1"
+   },
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "dash-shorts-ep2",
+   "hook": "질문",
+   "title": "AI 대시보드, 그래프 이름 6개만 알면 돼요",
+   "text": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.",
+   "tags": "#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude",
+   "url": "https://tools.oiyo.net/ko/ai-company-blueprint/",
+   "utm_campaign": "dash-shorts",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep2.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "AI 대시보드, 그래프 이름 6개만 알면 돼요 #shorts",
+    "description": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=youtube&utm_medium=shorts&utm_campaign=dash-shorts&utm_content=ep2\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep2\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude"
+   },
+   "dates": {
+    "youtube": "2027-01-19",
+    "instagram": "2027-01-27"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
+   },
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
   }
  ]
 }
