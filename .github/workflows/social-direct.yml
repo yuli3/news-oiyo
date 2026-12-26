@@ -1,7 +1,7 @@
 # 소셜 직접 배포 (2026-12-16, 세운 「유튜브·인스타 직접 올리고 로컬은 빨리 비우자」). Buffer 대신 플랫폼에 직접 넣는다.
 # - 유튜브: 대기열이 바뀌거나 매일 한 번, 아직 안 올린 항목을 올리고 공개 시각(publishAt)을 건다. 늦게 돌아도 괜찮다.
 # - 인스타: 예약 API가 없다. 맥 Hermes가 게시 시각(09:01·12:01·18:31·19:00·20:01·21:01 KST)에 `gh workflow run social-direct.yml -f target=instagram` 으로 부른다.
-#   GitHub cron 은 2~4시간씩 늦어서(12-21~12-26 실측) 대비로만 쓴다: 매시간 cron + 유튜브·스레드 실행 때마다 밀린 편을 따라잡는다.
+#   GitHub cron 은 6~7시간씩 늦어서(12-24·12-25 실측) 대비로만 쓴다: 매시간 cron + 유튜브·스레드 실행 때마다 밀린 편을 따라잡는다.
 #   state 와 인스타 최근 게시물을 둘 다 보고 올리므로 겹쳐 돌아도 두 번 게시하지 않는다. 2시간 넘게 밀리면 이슈를 연다.
 # 기록: social-direct-log 브랜치 state.json, 통계는 같은 브랜치 stats/<날짜>.json·latest.json (매일 07:40 KST 대). 스크립트·규칙: scripts/social-direct.mjs, social/direct-queue.json.
 name: Social direct publish

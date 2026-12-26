@@ -5,7 +5,7 @@
 ## 흐름
 1. 제작 스레드: 영상을 공개 주소(GitHub raw 등)에 올리고 `social/direct-queue.json`에 항목 추가 → 맥 로컬 파일은 바로 지워도 된다.
 2. 유튜브: `social-direct.yml`이 대기열이 바뀔 때·매일 10:10 KST에 아직 안 올린 항목을 올리고 `publishAt`(그날 19:00 KST)을 건다. 유튜브가 그 시각에 공개. 하루 최대 3편(할당량 1편 1,600, 경제 속보·테크픽과 10,000 공유).
-3. 인스타: API에 예약이 없다. 맥 Hermes가 매일 09:01·12:01·18:31·19:00·20:01·21:01 KST에 `gh workflow run social-direct.yml -R yuli3/news-oiyo -f target=instagram` → 그 시각이 지난 항목을 계정마다 하나 게시(영상은 `video_url` 공개 주소). GitHub cron은 2~4시간씩 늦어 대비용으로만 쓴다(매시간).
+3. 인스타: API에 예약이 없다. 맥 Hermes가 매일 09:01·12:01·18:31·19:00·20:01·21:01 KST에 `gh workflow run social-direct.yml -R yuli3/news-oiyo -f target=instagram` → 그 시각이 지난 항목을 계정마다 하나 게시(영상은 `video_url` 공개 주소). GitHub cron은 6~7시간씩 늦어 대비용으로만 쓴다(매시간).
 4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
 
 ## 항목
