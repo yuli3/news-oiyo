@@ -203,3 +203,35 @@ test("스레드 대기열: 모든 항목이 규격 안이고 slug가 겹치지 �
     assert.ok(/utm_source=threads/.test(threadsPost(i).reply || threadsPost(i).text) || !/oiyo\.net/.test(i.reply + i.text), `UTM ${i.slug}`);
   }
 });
+
+test("인스타: 2시간 넘게 밀린 편만 알리고, 같은 글이 이미 있으면 찾아낸다", async () => {
+  const { overdueInstagram, findPosted, instagramCaption } = await load();
+  const noon = { ...item, times: { instagram: "12:00" } };
+  const slugs = (at: string, st = {}) => overdueInstagram({ items: [noon] }, st, new Date(at)).map((i: any) => i.slug);
+  assert.deepEqual(slugs("2027-01-05T04:59:00Z"), []);
+  assert.deepEqual(slugs("2027-01-05T05:00:00Z"), ["x"]);
+  assert.deepEqual(slugs("2027-01-05T05:00:00Z", { instagram: { "x@oiyo": { id: "1" } } }), []);
+  const cap = instagramCaption(item);
+  const media = [{ id: "9", caption: instagramCaption({ ...item, slug: "other" }) }, { id: "7", caption: `${cap.replace(/\n\n/g, "\n")} ` }];
+  assert.equal(findPosted(cap, media)?.id, "7");
+  assert.equal(findPosted(cap, [media[0]]), undefined);
+  assert.equal(findPosted(cap, [{ id: "3" }]), undefined);
+});
+
+test("인스타: 고장 난 편은 넘어가고, 이미 게시된 편은 다시 올리지 않고 기록만 채운다", async (t) => {
+  const { instagram, instagramCaption } = await load();
+  const at = { instagram: "2026-12-01" };
+  const bad = { ...item, slug: "bad", video: "https://e/bad.mp4", dates: at }, good = { ...item, slug: "good", dates: { instagram: "2026-12-02" } }, next = { ...item, slug: "next", dates: { instagram: "2026-12-03" } };
+  process.env.T_TOKEN = "t"; process.env.T_ID = "1";
+  const posts: string[] = [];
+  t.mock.method(globalThis, "fetch", async (url: string, init?: any) => {
+    if (init?.method === "POST") posts.push(url);
+    if (init?.method === "HEAD") return { ok: false, status: 404 };
+    return { json: async () => ({ data: [{ id: "55", caption: instagramCaption(good), timestamp: "2026-12-02T10:00:00+0000" }] }) };
+  });
+  const state: any = {};
+  await assert.rejects(instagram({ accounts: { instagram: { oiyo: { prefix: "T" } } }, items: [bad, good, next] }, state, { dry: false }), /bad/);
+  assert.equal(state.instagram["good@oiyo"].id, "55");
+  assert.deepEqual(Object.keys(state.instagram), ["good@oiyo"]);
+  assert.deepEqual(posts, []);
+});

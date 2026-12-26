@@ -167,14 +167,31 @@ export function uploadsLast24h(state, channel, now = new Date()) {
 
 // 게시 시각이 지난 인스타 항목: 계정마다 가장 오래된 것 하나만(밀려도 한꺼번에 쏟지 않는다).
 export function dueInstagram(queue, state, now = new Date()) {
+  const seen = new Set();
+  return allDueInstagram(queue, state, now).filter((i) => { const a = i.igAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; });
+}
+
+// 게시 시각이 지났는데 아직 안 올라간 항목 전부, 이른 것부터.
+export function allDueInstagram(queue, state, now = new Date()) {
   const { date, time } = kstNow(now);
-  const due = queue.items
+  return queue.items
     .filter((i) => i.dates?.instagram && !state.instagram?.[key(i, "instagram")])
     .filter((i) => !qualityBlocked(i, "instagram"))
     .filter((i) => i.dates.instagram < date || (i.dates.instagram === date && timeOf(i, "instagram") <= time))
     .sort((a, b) => `${a.dates.instagram} ${timeOf(a, "instagram")}`.localeCompare(`${b.dates.instagram} ${timeOf(b, "instagram")}`));
-  const seen = new Set();
-  return due.filter((i) => { const a = i.igAccount || "oiyo"; if (seen.has(a)) return false; seen.add(a); return true; });
+}
+
+// 게시 시각에서 OVERDUE_HOURS 넘게 지났는데 안 올라간 항목. 워크플로가 이 목록으로 GitHub 이슈를 열고 닫는다.
+export const OVERDUE_HOURS = 2;
+export const overdueInstagram = (queue, state, now = new Date()) =>
+  allDueInstagram(queue, state, new Date(now.getTime() - OVERDUE_HOURS * 3600e3));
+
+// 인스타에 같은 글이 이미 있으면 그 게시물. 게시는 됐는데 기록(state)이 저장되지 못한 경우 두 번 올리지 않으려고 본다.
+// 캡션에는 항목마다 다른 utm_content 가 들어 있어 전체를 비교하면 다른 편과 섞이지 않는다.
+export function findPosted(caption, media) {
+  const norm = (t) => (t || "").normalize("NFC").replace(/\s+/g, "");
+  const want = norm(caption);
+  return want ? media.find((m) => norm(m.caption) === want) : undefined;
 }
 
 async function ytToken(prefix) {
@@ -337,33 +354,49 @@ async function youtube(queue, state, { dry, max }) {
   }
 }
 
-async function instagram(queue, state, { dry }) {
+async function postReel(item, state, { base, id, tok }) {
+  const k = key(item, "instagram"), video = item.reelVideo || item.video, caption = instagramCaption(item);
+  const q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const recent = await (await fetch(`${base}/${id}/media?${q({ fields: "id,caption,timestamp", limit: "30" })}`)).json();
+  if (!Array.isArray(recent.data)) throw new Error(`최근 게시물 확인 실패(중복을 막으려고 올리지 않음) ${JSON.stringify(recent.error || recent).slice(0, 200)}`);
+  const posted = findPosted(caption, recent.data);
+  if (posted) {
+    state.instagram[k] = { id: posted.id, at: new Date(posted.timestamp).toISOString() };
+    console.log(`이미 게시됨 ${k} → media ${posted.id} (기록만 채움)`);
+    return;
+  }
+  const head = await fetch(video, { method: "HEAD" });
+  if (!head.ok) throw new Error(`영상 주소 ${head.status}`);
+  const c = await (await fetch(`${base}/${id}/media`, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption, share_to_feed: "true" }) })).json();
+  if (!c.id) throw new Error(`릴스 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
+  let status = "";
+  for (let n = 0; n < 40 && status !== "FINISHED"; n++) {
+    await new Promise((r) => setTimeout(r, 15000));
+    status = (await (await fetch(`${base}/${c.id}?${q({ fields: "status_code" })}`)).json()).status_code;
+    if (status === "ERROR" || status === "EXPIRED") throw new Error(`릴스 처리 ${status}`);
+  }
+  if (status !== "FINISHED") throw new Error("릴스 처리 10분 초과");
+  const p = await (await fetch(`${base}/${id}/media_publish`, { method: "POST", body: q({ creation_id: c.id }) })).json();
+  if (!p.id) throw new Error(`릴스 게시 실패 ${JSON.stringify(p).slice(0, 300)}`);
+  state.instagram[k] = { id: p.id, at: new Date().toISOString() };
+  console.log(`게시 ${k} → media ${p.id}`);
+}
+
+// 계정마다 한 편. 한 편이 실패하면 같은 계정의 다음 편으로 넘어가고(고장 난 편이 뒤를 막지 않게), 끝에 실행을 실패로 남긴다(다음 실행이 다시 시도).
+export async function instagram(queue, state, { dry }) {
   state.instagram ||= {};
   logHeld(queue, state, "instagram");
-  const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
-  for (const item of dueInstagram(queue, state)) {
+  const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0", failed = [], done = new Set();
+  for (const item of allDueInstagram(queue, state)) {
+    if (done.has(item.igAccount || "oiyo")) continue;
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
     const tok = acct && env[`${acct.prefix}_TOKEN`], id = acct && env[`${acct.prefix}_ID`];
-    const video = item.reelVideo || item.video;
-    if (dry) { console.log(`[dry] ${key(item, "instagram")} ${video}\n${instagramCaption(item)}`); continue; }
+    if (dry) { console.log(`[dry] ${key(item, "instagram")} ${item.reelVideo || item.video}\n${instagramCaption(item)}`); done.add(item.igAccount || "oiyo"); continue; }
     if (!tok || !id) { console.log(`${acct?.prefix || item.igAccount} 인스타 비밀값이 없어 건너뜁니다.`); continue; }
-    const head = await fetch(video, { method: "HEAD" });
-    if (!head.ok) { console.log(`건너뜀 ${item.slug}: 영상 주소 ${head.status}`); continue; }
-    const q = (o) => new URLSearchParams({ ...o, access_token: tok });
-    const c = await (await fetch(`${base}/${id}/media`, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption: instagramCaption(item), share_to_feed: "true" }) })).json();
-    if (!c.id) throw new Error(`릴스 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
-    let status = "";
-    for (let n = 0; n < 40 && status !== "FINISHED"; n++) {
-      await new Promise((r) => setTimeout(r, 15000));
-      status = (await (await fetch(`${base}/${c.id}?${q({ fields: "status_code" })}`)).json()).status_code;
-      if (status === "ERROR" || status === "EXPIRED") throw new Error(`릴스 처리 ${status} ${item.slug}`);
-    }
-    if (status !== "FINISHED") throw new Error(`릴스 처리 10분 초과 ${item.slug}`);
-    const p = await (await fetch(`${base}/${id}/media_publish`, { method: "POST", body: q({ creation_id: c.id }) })).json();
-    if (!p.id) throw new Error(`릴스 게시 실패 ${JSON.stringify(p).slice(0, 300)}`);
-    state.instagram[key(item, "instagram")] = { id: p.id, at: new Date().toISOString() };
-    console.log(`게시 ${key(item, "instagram")} → media ${p.id}`);
+    try { await postReel(item, state, { base, id, tok }); done.add(item.igAccount || "oiyo"); }
+    catch (e) { console.log(`인스타 실패 ${key(item, "instagram")}: ${e.message}`); failed.push(item.slug); }
   }
+  if (failed.length) throw new Error(`인스타 ${failed.length}편 실패: ${failed.join(", ")}`);
 }
 
 // ── 스레드(Threads) 글 (2026-12-26, 기안서 ① 「돈·혜택 한 줄」) ──
@@ -602,11 +635,12 @@ async function main() {
       return await check(queue);
     }
     if (target === "threads") return await threads(queue, state, opts);
+    if (target === "overdue") return overdueInstagram(queue, state).forEach((i) => console.log(`- ${key(i, "instagram")} · 예정 ${i.dates.instagram} ${timeOf(i, "instagram")} KST`));
     if (target === "stats") return await stats(queue, arg("--stats-dir", ""));
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);
   } finally {
-    if (!opts.dry) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n"); // 중간에 실패해도 올린 것까지는 남긴다
+    if (!opts.dry && target !== "overdue") writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n"); // 중간에 실패해도 올린 것까지는 남긴다
   }
 }
 
