@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-24",
+  "youtube": {
+    "title": "개인 소득 및 지출, 2026년 11월 | 12월 24일 경제 발표 3건 #Shorts",
+    "description": "12월 24일(목) 경제 공식 발표 3건\n\n• [미국 경제분석국(BEA)] 개인 소득 및 지출, 2026년 11월 (Personal Income and Outlays, November 2026)\n  https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026\n• [미국 경제분석국(BEA)] GDP(세 번째 추정), 산업, 기업 이익, 주 GDP, 주 개인 소득, 2026년 3분기 (GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026)\n  https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd\n• [영란은행(BoE)] 22 October 2026에 개최된 이사회 회의록 (Minutes of the Meeting of the Court of Directors held on 22 October 2026)\n  https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026\n\n실시간 경제 속보: https://news.oiyo.net/finance/live/\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#경제뉴스 #경제속보 #공식발표 #금리 #환율 #Shorts",
+    "categoryId": "25",
+    "isAiGenerated": false,
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "12월 24일 경제 공식 발표 3건 📊\n\n• [미국 경제분석국(BEA)] 개인 소득 및 지출, 2026년 11월\n• [미국 경제분석국(BEA)] GDP(세 번째 추정), 산업, 기업 이익, 주 GDP, 주 개인 소득, 2026년 3분기\n• [영란은행(BoE)] 22 October 2026에 개최된 이사회 회의록\n\n👉 실시간 속보: 프로필 링크 → news.oiyo.net/finance/live\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\n#경제뉴스 #경제속보 #공식발표 #OIYO"
+  },
+  "link": "https://news.oiyo.net/finance/live/",
+  "length": 42.5,
+  "video": "2026-12-24.mp4",
+  "items": [
+    {
+      "org": "미국 경제분석국(BEA)",
+      "when": "12/23(수) 22:30",
+      "headline": "개인 소득 및 지출, 2026년 11월",
+      "original": "Personal Income and Outlays, November 2026",
+      "tags": [
+        "경제지표"
+      ],
+      "flash": false,
+      "host": "bea.gov",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "org": "미국 경제분석국(BEA)",
+      "when": "12/23(수) 22:30",
+      "headline": "GDP(세 번째 추정), 산업, 기업 이익, 주 GDP, 주 개인 소득, 2026년 3분기",
+      "original": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "tags": [
+        "경제지표",
+        "실적"
+      ],
+      "flash": false,
+      "host": "bea.gov",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "org": "영란은행(BoE)",
+      "when": "12/23(수) 23:00",
+      "headline": "22 October 2026에 개최된 이사회 회의록",
+      "original": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+      "tags": [],
+      "flash": false,
+      "host": "bankofengland.co.uk",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026"
+    }
+  ],
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "b2356ac2e4a125b9",
+    "lines": [
+      {
+        "text": "경제 공식 발표 삼건입니다.",
+        "shown": "경제 공식 발표 3건입니다.",
+        "start": 0.35,
+        "max": 2.4,
+        "room": 2.4,
+        "spoken": 2,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "미국 경제분석국. 개인 소득 및 지출, 이천이십육년 십일월.",
+        "shown": "미국 경제분석국. 개인 소득 및 지출, 2026년 11월.",
+        "start": 3.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 4.88,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "미국 경제분석국. 지디피 세 번째 추정, 산업, 기업 이익, 주 지디피, 주 개인 소득, 이천이십육년 삼분기.",
+        "shown": "미국 경제분석국. GDP(세 번째 추정), 산업, 기업 이익, 주 GDP, 주 개인 소득, 2026년 3분기.",
+        "start": 14.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 10.16,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "영란은행. 이십이 October 이천이십육에 개최된 이사회 회의록.",
+        "shown": "영란은행. 22 October 2026에 개최된 이사회 회의록.",
+        "start": 26.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 5.2,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "원문은 설명란에 있습니다. 에이아이 음성입니다.",
+        "shown": "원문은 설명란에 있습니다. AI 음성입니다.",
+        "start": 37.85,
+        "max": 4.5,
+        "room": 4.5,
+        "spoken": 4.08,
+        "speed": 1,
+        "cut": false
+      }
+    ]
+  },
+  "youtubeUpload": {
+    "id": "AfUBoQi4e70",
+    "url": "https://youtu.be/AfUBoQi4e70",
+    "channelId": "UCjaNOdol7qDNX_Hpxm5TaWg",
+    "privacy": "public",
+    "uploadedAt": "2026-12-23T23:31:40.633Z"
+  }
+}
