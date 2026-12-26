@@ -3709,6 +3709,33 @@
    }
   },
   {
+   "slug": "jipsa-cat-side",
+   "title": "고양이는 왜 왼쪽으로 누워 잘까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "우리 집 고양이는 어느 쪽으로 누워 자나요?",
+   "tags": "#고양이 #집사 #고양이잠 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-side",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-side.mp4",
+   "dates": {
+    "youtube": "2027-01-18"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "고양이는 왜 왼쪽으로 누워 잘까? | 집사 공감툰 #shorts",
+    "description": "우리 집 고양이는 어느 쪽으로 누워 자나요?\n연구진이 유튜브에서 고양이가 옆으로 누워 자는 영상 408개를 모아 세어 봤어요. 온몸이 보이고 10초 넘게 자는 영상만 골랐고, 좌우를 뒤집거나 고친 영상은 뺐어요. 왼쪽을 깔고 자는 영상이 266개, 오른쪽이 142개였어요. 셋 중 둘이 왼쪽이에요.\n연구진의 짐작은 이래요. 왼쪽을 깔고 자다 눈을 뜨면 왼쪽 시야로 주변이 보이고, 그 모습은 위험을 알아채는 일을 맡은 오른쪽 뇌로 가요.\n다만 아직은 짐작이에요. 정말 더 빨리 알아채는지는 재 보지 않았고, 영상 속 고양이의 성별이나 임신 여부도 알 수 없었어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-side\n\n원 논문: Isparta 외 (2025), Current Biology 35(12), R597 https://doi.org/10.1016/j.cub.2025.04.043\n보훔 루르대학교 발표(영어): https://news.rub.de/english/press-releases/2025-06-24-biopsychology-cats-prefer-sleep-their-left-side\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 숫자와 뇌 그림은 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이잠 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-side-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-side"
+   }
+  },
+  {
    "slug": "ai-first-kepler",
    "hook": "상황",
    "title": "행성이 여덟 개인 별, 마지막 하나는 AI가 찾았다",
