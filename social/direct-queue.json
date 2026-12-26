@@ -3255,6 +3255,34 @@
    "source": "마케팅팀 · AI가 처음 찾았다 3편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/nazca-list.md"
   },
   {
+   "slug": "ai-first-halicin",
+   "hook": "상황",
+   "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다",
+   "text": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.",
+   "tags": "#항생제 #AI #과학 #신약개발 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다 #shorts",
+    "description": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.\nMIT 연구팀은 분자 2,335개가 대장균을 막는지 AI에게 보여 준 다음, 이미 알려진 약 후보 6,111개를 훑게 했어요. AI가 고른 99개를 실제로 시험하니 51개가 정말 세균을 막았고, 그중 하나가 「할리신」이에요. 영화 「2001 스페이스 오디세이」에 나오는 인공지능의 이름에서 따왔어요.\n다만 여기까지는 쥐 실험이에요. 모든 세균에 듣는 것도 아니고(녹농균에는 듣지 않았어요), 사람에게 써도 되는지는 아직 확인되지 않았어요. 그래서 도장은 「검증 중」이에요. 지금 쓰는 항생제를 바꾸는 이야기가 아니니, 약은 의사·약사와 상의하세요.\n원 논문: Stokes 외 (2020), Cell 180(4) https://doi.org/10.1016/j.cell.2020.01.021\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/\nMIT 공식 발표: https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n세균·분자·약병 장면은 이해를 돕는 재현 그림이고, 사람과 쥐가 나오는 장면은 Mixkit 무료 자료 영상이라 연구팀과 관계없어요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 무료 자료예요.\n#항생제 #AI #과학 #신약개발 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-20"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-halicin"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md"
+  },
+  {
    "slug": "tool-trial-animate-lightning",
    "title": "번개는 어떻게 생길까? 순간 3만 ℃의 정체",
    "text": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.",
@@ -3563,32 +3591,95 @@
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
   },
   {
-   "slug": "ai-first-halicin",
-   "hook": "상황",
-   "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다",
-   "text": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.",
-   "tags": "#항생제 #AI #과학 #신약개발 #오이요",
-   "url": "https://oiyo.net/ko/",
-   "utm_campaign": "ai-first",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "slug": "dash-shorts-ep1",
+   "hook": "질문",
+   "title": "AI 대시보드가 다 똑같은 이유",
+   "text": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.",
+   "tags": "#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화",
+   "url": "https://tools.oiyo.net/ko/ai-company-blueprint/",
+   "utm_campaign": "dash-shorts",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep1.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep1.mp4",
    "ytChannel": "tech",
    "igAccount": "oiyo",
    "youtube": {
-    "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다 #shorts",
-    "description": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.\nMIT 연구팀은 분자 2,335개가 대장균을 막는지 AI에게 보여 준 다음, 이미 알려진 약 후보 6,111개를 훑게 했어요. AI가 고른 99개를 실제로 시험하니 51개가 정말 세균을 막았고, 그중 하나가 「할리신」이에요. 영화 「2001 스페이스 오디세이」에 나오는 인공지능의 이름에서 따왔어요.\n다만 여기까지는 쥐 실험이에요. 모든 세균에 듣는 것도 아니고(녹농균에는 듣지 않았어요), 사람에게 써도 되는지는 아직 확인되지 않았어요. 그래서 도장은 「검증 중」이에요. 지금 쓰는 항생제를 바꾸는 이야기가 아니니, 약은 의사·약사와 상의하세요.\n원 논문: Stokes 외 (2020), Cell 180(4) https://doi.org/10.1016/j.cell.2020.01.021\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/\nMIT 공식 발표: https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n세균·분자·약병 장면은 이해를 돕는 재현 그림이고, 사람과 쥐가 나오는 장면은 Mixkit 무료 자료 영상이라 연구팀과 관계없어요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 무료 자료예요.\n#항생제 #AI #과학 #신약개발 #오이요",
+    "title": "AI 대시보드가 다 똑같은 이유 #shorts",
+    "description": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=youtube&utm_medium=shorts&utm_campaign=dash-shorts&utm_content=ep1\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화",
     "categoryId": "28",
     "containsSyntheticMedia": true
    },
+   "instagram": {
+    "caption": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep1\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화"
+   },
    "dates": {
-    "youtube": "2027-01-20"
+    "youtube": "2027-01-19",
+    "instagram": "2027-01-28"
    },
    "quality": {
     "verdict": "pass",
-    "score": 91.3,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-halicin"
+    "score": 89.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep1"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md"
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "dash-shorts-ep2",
+   "hook": "질문",
+   "title": "AI 대시보드, 그래프 이름 6개만 알면 돼요",
+   "text": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.",
+   "tags": "#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude",
+   "url": "https://tools.oiyo.net/ko/ai-company-blueprint/",
+   "utm_campaign": "dash-shorts",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/dash-shorts-ep2.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "AI 대시보드, 그래프 이름 6개만 알면 돼요 #shorts",
+    "description": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=youtube&utm_medium=shorts&utm_campaign=dash-shorts&utm_content=ep2\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep2\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude"
+   },
+   "dates": {
+    "youtube": "2027-01-21",
+    "instagram": "2027-01-29"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
+   },
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "jipsa-cat-square",
+   "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?",
+   "tags": "#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-square.mp4",
+   "dates": {
+    "youtube": "2027-01-16"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰 #shorts",
+    "description": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?\n연구진이 고양이 집사들에게 집에서 해 달라고 부탁한 실험이에요. 진짜 네모, 모서리 네 개만으로 없는 네모가 보이는 그림(카니자 네모), 네모로 안 보이는 그림을 바닥에 붙이고 고양이가 어디에 앉는지 봤어요. 고른 고양이 9마리가 모두 16번 가운데 진짜 네모에 8번, 가짜 네모에 7번, 네모로 안 보이는 그림에 1번 앉았어요.\n다만 아주 작은 실험이에요. 500마리 넘게 신청했지만 여섯 번을 끝까지 해낸 건 30마리, 그중 하나라도 고른 건 9마리였어요. 고양이 눈에도 정말 없는 네모가 보이는지는 더 큰 실험이 필요해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square\n\n원 논문: Smith 외 (2021), Applied Animal Behaviour Science 240, 105338 https://doi.org/10.1016/j.applanim.2021.105338\n영국심리학회 요약(영어): https://www.bps.org.uk/research-digest/cats-sit-squares\n고양이와 사람 장면은 실제 실험이 아니라 Pexels의 무료 실사 영상이에요. 네모 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-square-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-square"
+   }
   }
  ]
 }
