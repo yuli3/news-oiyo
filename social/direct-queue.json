@@ -3255,6 +3255,34 @@
    "source": "마케팅팀 · AI가 처음 찾았다 3편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/nazca-list.md"
   },
   {
+   "slug": "ai-first-halicin",
+   "hook": "상황",
+   "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다",
+   "text": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.",
+   "tags": "#항생제 #AI #과학 #신약개발 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-halicin.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "당뇨약 후보였던 물질, AI가 항생제로 다시 찾아냈다 #shorts",
+    "description": "당뇨약으로 연구되던 물질에서, 기존 약이 안 듣는 세균까지 죽이는 항생제 후보를 AI가 찾아냈어요.\nMIT 연구팀은 분자 2,335개가 대장균을 막는지 AI에게 보여 준 다음, 이미 알려진 약 후보 6,111개를 훑게 했어요. AI가 고른 99개를 실제로 시험하니 51개가 정말 세균을 막았고, 그중 하나가 「할리신」이에요. 영화 「2001 스페이스 오디세이」에 나오는 인공지능의 이름에서 따왔어요.\n다만 여기까지는 쥐 실험이에요. 모든 세균에 듣는 것도 아니고(녹농균에는 듣지 않았어요), 사람에게 써도 되는지는 아직 확인되지 않았어요. 그래서 도장은 「검증 중」이에요. 지금 쓰는 항생제를 바꾸는 이야기가 아니니, 약은 의사·약사와 상의하세요.\n원 논문: Stokes 외 (2020), Cell 180(4) https://doi.org/10.1016/j.cell.2020.01.021\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/\nMIT 공식 발표: https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n세균·분자·약병 장면은 이해를 돕는 재현 그림이고, 사람과 쥐가 나오는 장면은 Mixkit 무료 자료 영상이라 연구팀과 관계없어요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 무료 자료예요.\n#항생제 #AI #과학 #신약개발 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-20"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-halicin"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md"
+  },
+  {
    "slug": "tool-trial-animate-lightning",
    "title": "번개는 어떻게 생길까? 순간 3만 ℃의 정체",
    "text": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.",
@@ -3501,6 +3529,33 @@
    }
   },
   {
+   "slug": "jipsa-cat-where",
+   "title": "집사가 순간이동하면 고양이는 알아챌까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "방금 문밖에서 부르던 집사가 갑자기 방 안에서 부르면, 고양이는 알아챌까요?",
+   "tags": "#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-where",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-where.mp4",
+   "dates": {
+    "youtube": "2027-01-12"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "집사가 순간이동하면 고양이는 알아챌까? | 집사 공감툰 #shorts",
+    "description": "방금 문밖에서 부르던 집사가 갑자기 방 안에서 부르면, 고양이는 알아챌까요?\n일본 교토대 연구진은 고양이 50마리를 방에 한 마리씩 두고, 문밖 스피커로 집사가 이름을 부르는 소리를 다섯 번 들려줬어요. 곧바로 반대쪽 스피커에서 집사 목소리가 나오자 고양이가 가장 크게 놀랐어요. 낯선 사람 목소리로 바꾸면 그만큼 놀라지 않았고요. 연구진은 고양이가 안 보이는 집사의 위치를 머릿속에 그려 둔다는 뜻으로 풀이했어요.\n다만 놀란 정도는 사람 8명이 영상을 보고 매긴 점수이고, 친한 고양이의 야옹 소리로는 같은 결과가 나오지 않았어요. 새 자리에서 소리가 나서 놀랐는지, 원래 자리에 없어서 놀랐는지도 이 실험만으로는 알 수 없어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-where\n\n원 논문: Takagi 외 (2021), PLOS ONE 16(11) e0257611 https://doi.org/10.1371/journal.pone.0257611\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8580247/\n고양이 장면은 실제 실험 장면이 아니라 Pexels의 무료 실사 영상이에요. 방 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 방 도해. 소재 기록 /mnt/project-files/jipsa-cat-where-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-where"
+   }
+  },
+  {
    "slug": "tool-trial-desktop-kit-minwage2027",
    "title": "2027 최저임금 월급, 223만 원 넘어요. Claude에게 물어봤더니",
    "text": "2027년 최저시급은 10,700원(올해보다 380원, 3.7%↑). 주 40시간, 월 209시간 기준이면 월 2,236,300원이에요. Claude에 OIYO 도구를 연결해 바로 물어보고, 계산기로 같은 숫자를 확인했어요.",
@@ -3654,66 +3709,32 @@
    }
   },
   {
-   "slug": "tool-trial-animate-aurora",
-   "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀",
-   "text": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.",
-   "tags": "#오로라 #과학 #과학상식 #우주 #오이요",
+   "slug": "ai-first-kepler",
+   "hook": "상황",
+   "title": "행성이 여덟 개인 별, 마지막 하나는 AI가 찾았다",
+   "text": "우리 태양계처럼 행성이 여덟 개인 별, 그 여덟 번째를 찾아낸 건 AI였습니다.",
+   "tags": "#AI #우주 #행성 #케플러 #AI가처음찾았다",
    "url": "https://oiyo.net/ko/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-aurora.mp4",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-kepler.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-kepler.mp4",
    "ytChannel": "tech",
    "igAccount": "oiyo",
    "youtube": {
-    "title": "오로라는 왜 초록색일까? 하늘 100km 위의 비밀 #shorts",
-    "description": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요",
+    "title": "행성이 여덟 개인 별, 마지막 하나는 AI가 찾았다 #shorts",
+    "description": "우리 태양계처럼 행성이 여덟 개인 별, 그 여덟 번째를 찾아낸 건 AI였습니다.\n구글 연구원과 천문학자가 이미 가려낸 신호 약 1만 5천 개로 AI를 가르친 뒤, 케플러 망원경이 남긴 별 670개의 기록을 다시 훑게 했습니다. 그러자 케플러-90에서 14.4일마다 아주 조금 어두워지는 신호가 나왔고, 연구팀이 따로 검증해 「통계로 검증된 행성」 케플러-90i로 발표했습니다. 이 별은 행성 수에서 태양과 같은 여덟 개가 됐습니다.\n다만 지구를 닮은 곳은 아닙니다. 별에 바짝 붙어 있어 표면 온도가 400도를 넘을 것으로 추정됩니다.\n확인됨: 2018년 심사를 거친 논문이고, 가짜 신호일 확률을 1%보다 낮게 계산했습니다. 질량을 직접 잰 것은 아닙니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-kepler\n\n원 논문: Shallue & Vanderburg (2018), The Astronomical Journal 155(2) 94 https://arxiv.org/abs/1712.05044\nNASA 제트추진연구소 발표(영어): https://www.jpl.nasa.gov/news/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/\n화면은 코드로 그린 재현 그림이고, 행성의 크기와 거리는 실제 비율과 다릅니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #우주 #행성 #케플러 #AI가처음찾았다",
     "categoryId": "28",
     "containsSyntheticMedia": true
    },
-   "instagram": {
-    "caption": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요"
-   },
    "dates": {
-    "youtube": "2027-01-23",
-    "instagram": "2027-01-30"
+    "youtube": "2027-01-22"
    },
    "quality": {
     "verdict": "pass",
-    "score": 90.2,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-aurora"
+    "score": 90.7,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-kepler"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
-  },
-  {
-   "slug": "tool-trial-desktop-kit-annual-leave",
-   "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니",
-   "text": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
-   "tags": "#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
-   "url": "https://tools.oiyo.net/ko/annual-leave-calculator/",
-   "utm_campaign": "tool_trial",
-   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-annual-leave.mp4",
-   "ytChannel": "tech",
-   "igAccount": "oiyo",
-   "youtube": {
-    "title": "입사 1년, 연차 며칠? Claude에게 물어봤더니 #shorts",
-    "description": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요",
-    "categoryId": "28",
-    "containsSyntheticMedia": true
-   },
-   "instagram": {
-    "caption": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요"
-   },
-   "dates": {
-    "youtube": "2027-01-24",
-    "instagram": "2027-01-31"
-   },
-   "quality": {
-    "verdict": "pass",
-    "score": 89.5,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-annual-leave"
-   },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 6편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/kepler-list.md"
   }
  ]
 }
