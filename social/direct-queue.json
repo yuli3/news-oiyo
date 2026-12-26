@@ -4071,6 +4071,68 @@
     "score": 90.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-yoil-1"
    }
+  },
+  {
+   "slug": "tool-trial-animate-thunder",
+   "title": "번개 치고 천둥은 왜 늦게 들릴까? 3초에 약 1km",
+   "text": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!",
+   "tags": "#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-thunder.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-thunder.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "번개 치고 천둥은 왜 늦게 들릴까? 3초에 약 1km #shorts",
+    "description": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=thunder_3s\n자료: 사이언스타임즈(한국과학창의재단) 「번개와 천둥 발생하는 이유」 https://www.sciencetimes.co.kr/news/%EB%B2%88%EA%B0%9C%EC%99%80-%EC%B2%9C%EB%91%A5-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/ · 기상청 손에 잡히는 예보기술 「뇌전」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n「3초 ≈ 약 1km」는 소리 속도(초속 약 330~340m)로 셈한 어림값이에요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cozy Jazz Cat」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=thunder_3s\n자료: 사이언스타임즈(한국과학창의재단) 「번개와 천둥 발생하는 이유」 https://www.sciencetimes.co.kr/news/%EB%B2%88%EA%B0%9C%EC%99%80-%EC%B2%9C%EB%91%A5-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/ · 기상청 손에 잡히는 예보기술 「뇌전」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n「3초 ≈ 약 1km」는 소리 속도(초속 약 330~340m)로 셈한 어림값이에요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cozy Jazz Cat」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-29",
+    "instagram": "2027-02-05"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.9,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-thunder"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-weekly-holiday",
+   "title": "주휴수당, 언제 받을까? Claude에게 물어봤더니",
+   "text": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.",
+   "tags": "#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-weekly-holiday.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-weekly-holiday.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "주휴수당, 언제 받을까? Claude에게 물어봤더니 #shorts",
+    "description": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 주휴수당 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=weekly_holiday\n공식 자료: 근로기준법 제55조 https://www.law.go.kr/법령/근로기준법/제55조 · 시행령 제30조 https://www.law.go.kr/법령/근로기준법%20시행령/제30조 · 제18조 https://www.law.go.kr/법령/근로기준법/제18조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시)\n※ 주 40시간·주 5일 기준 예시예요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Sunny Living Room」 · 효과음: Mixkit\n#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 주휴수당 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=weekly_holiday\n공식 자료: 근로기준법 제55조 https://www.law.go.kr/법령/근로기준법/제55조 · 시행령 제30조 https://www.law.go.kr/법령/근로기준법%20시행령/제30조 · 제18조 https://www.law.go.kr/법령/근로기준법/제18조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시)\n※ 주 40시간·주 5일 기준 예시예요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Sunny Living Room」 · 효과음: Mixkit\n#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-30",
+    "instagram": "2027-02-06"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-weekly-holiday"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
   }
  ]
 }
