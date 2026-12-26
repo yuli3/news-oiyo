@@ -62,3 +62,16 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 ## 재생목록
 
 유튜브 업로드 뒤마다 `scripts/youtube-playlists.mjs`가 `social/playlists.json` 규칙(대기열 slug·영상 제목)으로 시리즈별 재생목록을 만들고 빠진 영상을 넣어요. 쇼츠와 롱폼을 함께 묶어요. 새 시리즈는 규칙 한 줄을 더하면 돼요. 어디에도 안 맞는 영상은 로그 「시리즈 없음」에 나와요. 쓰기에는 `youtube` 또는 `youtube.force-ssl` 범위 토큰이 필요해요(12-25 기준 OIYO만 있음, 나머지는 스튜디오에서).
+
+## 스레드 (Threads, 2026-12-26)
+
+기안서 ① 「돈·혜택 한 줄」(세운 12-26 「나머지는 괜찮네요」). 계정은 인스타 oiyo_net에 붙는 스레드 프로필 @oiyo_net. Buffer는 X 전용이라 쓰지 않는다.
+
+- 대기열 `social/threads-queue.json`(영상 대기열과 따로). 항목: `slug, dates.threads, times.threads(기본 19:00), text(500자, 이모지는 UTF-8 바이트), reply(첫 댓글: 우리 도구 링크 + 공식 원문 + 창구 전화), image(공개 https, 있으면 IMAGE 글) + alt(대체 텍스트, 필수), link(그림 없는 글만 link_attachment), topic(주제 태그 1개), card, quality, utm_campaign`. 본문·댓글의 *.oiyo.net 링크에는 `utm_source=threads`가 자동으로 붙는다.
+- 게시: `node scripts/social-direct.mjs threads` → 게시 시각이 지난 항목을 계정마다 실행 한 번에 하나(컨테이너 → 30초 대기 → threads_publish → 댓글). **36시간 넘게 늦은 항목은 올리지 않는다**(「이번 주 마감」 글이 늦게 나가지 않게). 날짜를 고쳐 다시 넣는다. 품질 게이트·state는 영상과 같다(`state.threads`).
+- 시각: 맥 Hermes가 08:10·12:40·20:10 KST에 `gh workflow run social-direct.yml -R yuli3/news-oiyo -f target=threads`. 20:40 KST cron은 대비용. 푸시로는 돌지 않는다.
+- 카드 그림: 항목의 `card` 칸 → `node scripts/threads-cards.mjs --fonts <pretendard dist/web/static/woff2>` → `social/media/threads/<slug>.png`(1080×1350, OIYO 통장 결). 그림을 고치면 같은 이름으로 다시 그려도 된다(아직 안 올린 글만). 올린 글의 그림은 바꾸지 않는다.
+- 비밀값: `TH_OIYO_TOKEN`(장기 토큰 60일) · `TH_OIYO_ID`(스레드 사용자 ID). 받는 법: Meta 개발자 앱(인스타 앱과 같은 앱) → 사용 사례 「Threads API 이용」 추가(threads_basic, threads_content_publish) → 앱 역할에 @oiyo_net을 Threads 테스터로 초대 → 스레드 앱 설정 → 계정 → 웹사이트 권한에서 수락 → 토큰 생성기에서 단기 토큰 → `GET graph.threads.net/access_token?grant_type=th_exchange_token`으로 장기 토큰. 맥 `~/.config/oiyo/threads-oiyo.json`에도 같은 값(`access_token`, `user_id`). 우리 계정에만 올리므로 앱 검수(advanced access)는 필요 없다.
+- 갱신: 맥 Hermes 월 1회 `scripts/threads-token-refresh.sh`(파일과 Actions 비밀값을 같이 바꿈, 값은 찍지 않음).
+- 확인: `node scripts/social-direct.mjs check`가 스레드 토큰의 계정 이름과 24시간 게시 수(250 한도)를 찍는다. 미리보기 `node scripts/social-direct.mjs threads --dry-run --state /tmp/s.json`.
+- 근거: [Threads 게시 공식 문서](https://developers.facebook.com/docs/threads/posts) — 500자, 서로 다른 링크 5개(2025-12-22부터 넘으면 실패), 주제 태그 1~50자(마침표·& 금지), 24시간 250개.

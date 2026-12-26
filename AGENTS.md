@@ -147,4 +147,5 @@ npm run audit:details  # 상세 페이지 = 한국어 요약 있는 항목
 - 주간 절차(수요일): 지난 월~일 X·Reddit·HN·GeekNews·유튜브에서 "AI로 처음 해 본 것" 8~10개 → 새 JSON → `npm test` → PR·merge → 워크플로 성공 확인 → Buffer 게시.
 
 ## 소셜 직접 배포 (2026-12-16)
+- 스레드(@oiyo_net) 글도 같은 스크립트 `threads` 대상(`social/threads-queue.json`, 2026-12-26).
 - 유튜브(OIYO·집사 공감툰·오늘의 기운)·인스타(oiyo_net·oneul.giun) 숏폼은 Buffer 대신 `social/direct-queue.json` → `.github/workflows/social-direct.yml`(`scripts/social-direct.mjs`)이 직접 올린다. 유튜브는 publishAt 예약, 인스타는 맥 Hermes가 19:00 KST에 워크플로를 부른다. 설정·비밀값: **[docs/social-direct.md](docs/social-direct.md)**. 규칙 원본: company-brain `projects/social/publishing-runbook.md`.
