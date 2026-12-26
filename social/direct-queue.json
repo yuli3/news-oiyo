@@ -3342,6 +3342,34 @@
     "score": 89.9,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-name"
    }
+  },
+  {
+   "slug": "ai-first-finger",
+   "hook": "상황",
+   "title": "다른 손가락 지문 두 개, AI는 같은 사람인 걸 알아봤다",
+   "text": "엄지와 검지 지문은 서로 다르죠. 그런데 AI는 다른 손가락 지문 두 개를 보고 같은 사람 것인지 최고 77%까지 맞혔어요.",
+   "tags": "#지문 #AI #과학 #과학수사 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-finger.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-finger.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "다른 손가락 지문 두 개, AI는 같은 사람인 걸 알아봤다 #shorts",
+    "description": "엄지와 검지 지문은 서로 다르죠. 그런데 AI는 다른 손가락 지문 두 개를 보고 같은 사람 것인지 최고 77%까지 맞혔어요.\n법의학을 배운 적 없는 대학생이 이끈 연구예요. 지문 약 6만 장을 둘씩 짝지어 AI에게 보여 줬더니, 사람이 보던 「선이 끊기고 갈라지는 점」보다 지문 한가운데에서 선이 휘는 방향을 보고 있었어요. 다만 연구팀도 재판에서 범인을 정하는 증거로는 부족하다고 했고, 스위스의 지문 전문가는 손가락끼리 닮은 건 예전부터 알려진 사실이라며 부풀려졌다고 했어요. 그래서 도장은 「논쟁 중」이에요.\n원 논문: Guo 외 (2024), Science Advances 10(2) https://doi.org/10.1126/sciadv.adi0329\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC10786417/\n연구팀 발표(컬럼비아대학교): https://www.eurekalert.org/news-releases/1030475\n반론이 실린 기사(CNN 기사를 옮긴 KSL): https://www.ksl.com/article/50843382/are-fingerprints-unique-not-really-ai-based-study-finds\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first\n화면의 지문은 모두 컴퓨터로 만든 가상 지문이고, 실제 사람의 것이 아니에요. 사람이 나오는 장면은 Mixkit 무료 자료 영상이라 연구자와 관계없어요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 무료 자료예요.\n#지문 #AI #과학 #과학수사 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-16"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-finger"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 4편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/finger-list.md"
   }
  ]
 }
