@@ -138,6 +138,16 @@
           "description": "오행 색으로 맞추는 3색 코디.",
           "slug": "^gi-color-",
           "match": "3색 코디"
+        },
+        {
+          "title": "오행 궁합",
+          "description": "두 오행 기운이 만나면 어떤 사이일까.",
+          "slug": "^gi-gunghap-"
+        },
+        {
+          "title": "요일의 기운",
+          "description": "요일 이름에 숨은 기운 이야기.",
+          "slug": "^gi-yoil-"
         }
       ]
     },
