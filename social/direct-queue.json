@@ -3625,6 +3625,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
    },
    "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+  },
+  {
+   "slug": "jipsa-cat-square",
+   "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?",
+   "tags": "#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-square.mp4",
+   "dates": {
+    "youtube": "2027-01-16"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "바닥에 네모만 붙여도 고양이는 앉을까? | 집사 공감툰 #shorts",
+    "description": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?\n연구진이 고양이 집사들에게 집에서 해 달라고 부탁한 실험이에요. 진짜 네모, 모서리 네 개만으로 없는 네모가 보이는 그림(카니자 네모), 네모로 안 보이는 그림을 바닥에 붙이고 고양이가 어디에 앉는지 봤어요. 고른 고양이 9마리가 모두 16번 가운데 진짜 네모에 8번, 가짜 네모에 7번, 네모로 안 보이는 그림에 1번 앉았어요.\n다만 아주 작은 실험이에요. 500마리 넘게 신청했지만 여섯 번을 끝까지 해낸 건 30마리, 그중 하나라도 고른 건 9마리였어요. 고양이 눈에도 정말 없는 네모가 보이는지는 더 큰 실험이 필요해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square\n\n원 논문: Smith 외 (2021), Applied Animal Behaviour Science 240, 105338 https://doi.org/10.1016/j.applanim.2021.105338\n영국심리학회 요약(영어): https://www.bps.org.uk/research-digest/cats-sit-squares\n고양이와 사람 장면은 실제 실험이 아니라 Pexels의 무료 실사 영상이에요. 네모 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Pexels) + 코드로 그린 3D 도해. 소재 기록 /mnt/project-files/jipsa-cat-square-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-square"
+   }
   }
  ]
 }
