@@ -4135,6 +4135,37 @@
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
   },
   {
+   "slug": "tool-trial-animate-sky",
+   "title": "하늘은 왜 파랗고 노을은 왜 빨갈까?",
+   "text": "햇빛이 공기 분자에 부딪히면 파장이 짧은 파란빛이 더 많이 흩어져 하늘이 파랗게 보여요. 해가 질 때는 빛이 지나는 공기층이 길어져 파란빛은 도중에 다 흩어지고, 붉은빛이 남아 노을이 돼요.",
+   "tags": "#하늘 #노을 #과학 #과학상식 #빛의산란 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-sky.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-sky.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "하늘은 왜 파랗고 노을은 왜 빨갈까? #shorts",
+    "description": "햇빛이 공기 분자에 부딪히면 파장이 짧은 파란빛이 더 많이 흩어져 하늘이 파랗게 보여요. 해가 질 때는 빛이 지나는 공기층이 길어져 파란빛은 도중에 다 흩어지고, 붉은빛이 남아 노을이 돼요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=sky_sunset\n자료: 사이언스타임즈(한국과학창의재단) 「'푸른' 하늘과 '흰' 구름의 비밀」 https://www.sciencetimes.co.kr/?p=86248\n빛과 공기 분자는 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#하늘 #노을 #과학 #과학상식 #빛의산란 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "햇빛이 공기 분자에 부딪히면 파장이 짧은 파란빛이 더 많이 흩어져 하늘이 파랗게 보여요. 해가 질 때는 빛이 지나는 공기층이 길어져 파란빛은 도중에 다 흩어지고, 붉은빛이 남아 노을이 돼요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=sky_sunset\n자료: 사이언스타임즈(한국과학창의재단) 「'푸른' 하늘과 '흰' 구름의 비밀」 https://www.sciencetimes.co.kr/?p=86248\n빛과 공기 분자는 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#하늘 #노을 #과학 #과학상식 #빛의산란 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-31",
+    "instagram": "2027-02-07"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-sky"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-f.md"
+  },
+  {
    "slug": "ai-first-blackhole",
    "hook": "상황",
    "title": "인류 첫 블랙홀 사진, AI가 다시 그리자 고리가 얇아졌다",
