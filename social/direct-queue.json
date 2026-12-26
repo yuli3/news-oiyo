@@ -2916,6 +2916,36 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-city"
    },
    "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+  },
+  {
+   "slug": "code-zoom-pencil",
+   "title": "연필 끝에서 그래핀까지 10억 배, 끊지 않고 확대 #shorts",
+   "text": "연필심 1 mm 안에 탄소 판이 약 300만 장 쌓여 있어요. 그 판 한 장이 그래핀이에요. 책상 위 연필에서 탄소 원자 육각형까지 10억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸고 줌은 음악 박자에 맞췄어요. • 섬유·조각 크기는 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-pencil\n출처: 노벨상 위원회 2010 물리학상 https://www.nobelprize.org/prizes/physics/2010/summary/\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #그래핀 #연필 #확대 #코드로그린영상",
+   "tags": "#과학 #그래핀 #연필 #확대 #코드로그린영상",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "code_zoom",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-pencil.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-pencil.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "연필 끝에서 그래핀까지 10억 배, 끊지 않고 확대 #shorts",
+    "description": "연필심 1 mm 안에 탄소 판이 약 300만 장 쌓여 있어요. 그 판 한 장이 그래핀이에요. 책상 위 연필에서 탄소 원자 육각형까지 10억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸고 줌은 음악 박자에 맞췄어요. • 섬유·조각 크기는 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-pencil\n출처: 노벨상 위원회 2010 물리학상 https://www.nobelprize.org/prizes/physics/2010/summary/\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #그래핀 #연필 #확대 #코드로그린영상",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "연필심 1 mm 안에 탄소 판이 약 300만 장 쌓여 있어요. 그 판 한 장이 그래핀이에요. 책상 위 연필에서 탄소 원자 육각형까지 10억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸고 줌은 음악 박자에 맞췄어요. • 섬유·조각 크기는 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=code_zoom&utm_content=code-zoom-pencil\n출처: 노벨상 위원회 2010 물리학상 https://www.nobelprize.org/prizes/physics/2010/summary/\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #그래핀 #연필 #확대 #코드로그린영상"
+   },
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-22"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-pencil"
+   },
+   "source": "12-26 세운 카드 「박자 맞추기」. 그림 code-drawn-science, 음악 flow-lyria(One Minute Tool), 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
   }
  ]
 }
