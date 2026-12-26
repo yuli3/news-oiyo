@@ -3315,6 +3315,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-jobswitch"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md"
+  },
+  {
+   "slug": "jipsa-cat-name",
+   "title": "불러도 안 오는 고양이, 자기 이름은 알까? | 집사 공감툰",
+   "hook": "질문",
+   "text": "불러도 안 오는 고양이, 못 들은 게 아닐 수 있어요.",
+   "tags": "#고양이 #집사 #고양이이름 #집사공감툰 #반려동물",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-name",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-name.mp4",
+   "dates": {
+    "youtube": "2027-01-08"
+   },
+   "time": "20:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "불러도 안 오는 고양이, 자기 이름은 알까? | 집사 공감툰 #shorts",
+    "description": "불러도 안 오는 고양이, 못 들은 게 아닐 수 있어요.\n도쿄대 연구진이 고양이 77마리에게 녹음한 목소리를 들려줬어요. 길이가 같은 단어 네 개를 먼저 틀고, 마지막에 그 고양이 이름을 불렀죠. 단어에 시큰둥해진 고양이들도 자기 이름에는 반응이 다시 커졌고, 처음 듣는 사람 목소리여도 그랬어요. 대답은 대부분 귀와 고개를 움직이는 정도였어요.\n다만 고양이 카페에 사는 고양이들은 자기 이름과 함께 사는 고양이 이름을 구별하지 못했어요. 이름의 뜻까지 안다는 이야기는 아니에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-name\n\n원 논문: Saito 외 (2019), Scientific Reports 9, 5394 https://doi.org/10.1038/s41598-019-40616-4\n연구팀 발표(도쿄대): https://www.u-tokyo.ac.jp/focus/en/press/z0508_00040.html\n화면은 실제 실험 장면이 아니라 Mixkit의 무료 실사 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이이름 #집사공감툰 #반려동물",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-26 「컨텐츠 계속 생성」. 무료 실사 영상(Mixkit) 편집. 소재 기록 /mnt/project-files/jipsa-cat-name-2026-12-26/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.9,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-name"
+   }
   }
  ]
 }
