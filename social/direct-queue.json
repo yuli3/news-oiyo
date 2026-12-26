@@ -2826,6 +2826,96 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#forest-to-atom-zoom"
    },
    "source": "12-26 세운 「소셜미디어에서 최신기술 시험 + 트렌드 영상 따라하기」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 메이커 에반 영상 5:29 '코드로 영상 만들기' 기법만 참고. 그림 code-drawn-science(세운 12-26 good), 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+  },
+  {
+   "slug": "code-zoom-dna",
+   "title": "손바닥에서 DNA까지 1억 배, 끊지 않고 확대 #shorts",
+   "text": "세포 하나 속 DNA를 한 줄로 펴면 약 2 m예요. 손바닥에서 DNA 이중 나선까지 1억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-dna\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #DNA #세포 #확대 #코드로그린영상",
+   "tags": "#과학 #DNA #세포 #확대 #코드로그린영상",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "code_zoom",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-dna.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-dna.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "손바닥에서 DNA까지 1억 배, 끊지 않고 확대 #shorts",
+    "description": "세포 하나 속 DNA를 한 줄로 펴면 약 2 m예요. 손바닥에서 DNA 이중 나선까지 1억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-dna\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #DNA #세포 #확대 #코드로그린영상",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "세포 하나 속 DNA를 한 줄로 펴면 약 2 m예요. 손바닥에서 DNA 이중 나선까지 1억 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=code_zoom&utm_content=code-zoom-dna\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #DNA #세포 #확대 #코드로그린영상"
+   },
+   "dates": {
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-16"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-dna"
+   },
+   "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+  },
+  {
+   "slug": "code-zoom-ocean",
+   "title": "파도에서 물 분자까지 100억 배, 끊지 않고 확대 #shorts",
+   "text": "바닷물 한 방울 속에 유리 집을 짓고 사는 생물이 있어요. 규조류예요. 파도에서 물 분자까지 100억 배를 끊지 않고 들어가 봤어요.\n지구 산소의 약 5분의 1을 이 작은 생물들이 만든다고 해요(추정치).\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-ocean\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #바다 #규조류 #물분자 #코드로그린영상",
+   "tags": "#과학 #바다 #규조류 #물분자 #코드로그린영상",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "code_zoom",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-ocean.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-ocean.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "파도에서 물 분자까지 100억 배, 끊지 않고 확대 #shorts",
+    "description": "바닷물 한 방울 속에 유리 집을 짓고 사는 생물이 있어요. 규조류예요. 파도에서 물 분자까지 100억 배를 끊지 않고 들어가 봤어요.\n지구 산소의 약 5분의 1을 이 작은 생물들이 만든다고 해요(추정치).\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-ocean\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #바다 #규조류 #물분자 #코드로그린영상",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "바닷물 한 방울 속에 유리 집을 짓고 사는 생물이 있어요. 규조류예요. 파도에서 물 분자까지 100억 배를 끊지 않고 들어가 봤어요.\n지구 산소의 약 5분의 1을 이 작은 생물들이 만든다고 해요(추정치).\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 화면 높이 값은 근사치예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=code_zoom&utm_content=code-zoom-ocean\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#과학 #바다 #규조류 #물분자 #코드로그린영상"
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-17"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-ocean"
+   },
+   "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+  },
+  {
+   "slug": "code-zoom-city",
+   "title": "밤 도시에서 반도체까지 1조 배, 끊지 않고 확대 #shorts",
+   "text": "손톱만 한 칩 하나에 스위치(트랜지스터)가 190억 개 들어 있어요(애플 A17 Pro, 2023년 발표). 밤 도시에서 규소 원자까지 1조 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 칩 속 배치와 화면 높이 값은 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-city\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#반도체 #스마트폰 #트랜지스터 #확대 #코드로그린영상",
+   "tags": "#반도체 #스마트폰 #트랜지스터 #확대 #코드로그린영상",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "code_zoom",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-city.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/code-zoom-city.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "밤 도시에서 반도체까지 1조 배, 끊지 않고 확대 #shorts",
+    "description": "손톱만 한 칩 하나에 스위치(트랜지스터)가 190억 개 들어 있어요(애플 A17 Pro, 2023년 발표). 밤 도시에서 규소 원자까지 1조 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 칩 속 배치와 화면 높이 값은 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=code_zoom&utm_content=code-zoom-city\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#반도체 #스마트폰 #트랜지스터 #확대 #코드로그린영상",
+    "categoryId": "28"
+   },
+   "instagram": {
+    "caption": "손톱만 한 칩 하나에 스위치(트랜지스터)가 190억 개 들어 있어요(애플 A17 Pro, 2023년 발표). 밤 도시에서 규소 원자까지 1조 배를 끊지 않고 들어가 봤어요.\n그림 파일 한 장 없이, AI(Claude)가 짠 코드로만 그렸어요. • 칩 속 배치와 화면 높이 값은 설명용 근사예요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=code_zoom&utm_content=code-zoom-city\n음악: Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#반도체 #스마트폰 #트랜지스터 #확대 #코드로그린영상"
+   },
+   "dates": {
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-20"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-city"
+   },
+   "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
   }
  ]
 }
