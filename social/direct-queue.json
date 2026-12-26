@@ -3472,6 +3472,68 @@
     "score": 89.9,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-cheobang-04"
    }
+  },
+  {
+   "slug": "tool-trial-desktop-kit-minwage2027",
+   "title": "2027 최저임금 월급, 223만 원 넘어요. Claude에게 물어봤더니",
+   "text": "2027년 최저시급은 10,700원(올해보다 380원, 3.7%↑). 주 40시간, 월 209시간 기준이면 월 2,236,300원이에요. Claude에 OIYO 도구를 연결해 바로 물어보고, 계산기로 같은 숫자를 확인했어요.",
+   "tags": "#최저임금 #2027최저임금 #최저시급 #월급 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-minwage2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-minwage2027.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "2027 최저임금 월급, 223만 원 넘어요. Claude에게 물어봤더니 #shorts",
+    "description": "2027년 최저시급은 10,700원(올해보다 380원, 3.7%↑). 주 40시간, 월 209시간 기준이면 월 2,236,300원이에요. Claude에 OIYO 도구를 연결해 바로 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 시급으로 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=minwage_2027\n공식 자료: 최저임금위원회 연도별 최저임금 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시, 2027.1.1 시행)\n※ 209시간 월 환산은 예시이며 모든 근로자의 월급이 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#최저임금 #2027최저임금 #최저시급 #월급 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "2027년 최저시급은 10,700원(올해보다 380원, 3.7%↑). 주 40시간, 월 209시간 기준이면 월 2,236,300원이에요. Claude에 OIYO 도구를 연결해 바로 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 시급으로 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=minwage_2027\n공식 자료: 최저임금위원회 연도별 최저임금 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시, 2027.1.1 시행)\n※ 209시간 월 환산은 예시이며 모든 근로자의 월급이 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#최저임금 #2027최저임금 #최저시급 #월급 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-17",
+    "instagram": "2027-01-26"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-minwage2027"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
+  },
+  {
+   "slug": "tool-trial-animate-rainbow",
+   "title": "무지개는 왜 늘 둥글까? 비밀은 42°",
+   "text": "무지개는 해를 등졌을 때, 내 그림자 머리 쪽에서 42° 떨어진 물방울들이 보내는 빛이에요. 그 물방울들을 모두 이으면 동그란 원! 빨강은 바깥, 보라는 안쪽이에요.",
+   "tags": "#무지개 #과학 #과학상식 #빛의굴절 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-rainbow.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-rainbow.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "무지개는 왜 늘 둥글까? 비밀은 42° #shorts",
+    "description": "무지개는 해를 등졌을 때, 내 그림자 머리 쪽에서 42° 떨어진 물방울들이 보내는 빛이에요. 그 물방울들을 모두 이으면 동그란 원! 빨강은 바깥, 보라는 안쪽이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=rainbow_42\n자료: 사이언스올 과학백과사전 「무지개」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=181031\n물방울 속 빛줄기 각도는 보이도록 크게 그렸어요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「A Watercolor Morning」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#무지개 #과학 #과학상식 #빛의굴절 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "무지개는 해를 등졌을 때, 내 그림자 머리 쪽에서 42° 떨어진 물방울들이 보내는 빛이에요. 그 물방울들을 모두 이으면 동그란 원! 빨강은 바깥, 보라는 안쪽이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=rainbow_42\n자료: 사이언스올 과학백과사전 「무지개」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=181031\n물방울 속 빛줄기 각도는 보이도록 크게 그렸어요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「A Watercolor Morning」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#무지개 #과학 #과학상식 #빛의굴절 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-18",
+    "instagram": "2027-01-27"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-rainbow"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
   }
  ]
 }
