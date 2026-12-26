@@ -520,7 +520,26 @@ async function threadsRefresh(out) {
 }
 
 // 토큰마다 어느 채널인지 확인만 한다(아무것도 올리지 않음). 토큰 값은 찍지 않는다.
-async function check(queue) {
+// 시험 릴스(trial_params)를 받아 주는 계정인지 컨테이너만 만들어 본다. 게시하지 않으므로 아무에게도 보이지 않고 24시간 뒤 사라진다.
+async function checkTrial(name, { acct, base, id, tok, video }) {
+  const q = (o) => new URLSearchParams({ ...o, access_token: tok });
+  const j = async (path, o, init) => (await fetch(init ? `${base}/${path}` : `${base}/${path}?${q(o)}`, init)).json().catch(() => ({}));
+  const err = (r) => `${r.error?.code ?? "?"}/${r.error?.error_subcode ?? "-"} ${r.error?.error_user_msg || r.error?.message || "응답 없음"}`.slice(0, 300);
+  const me = await j(id, { fields: "followers_count" }), lim = await j(`${id}/content_publishing_limit`, { fields: "quota_usage,config" });
+  console.log(`인스타 ${name}: 팔로워 ${me.followers_count ?? err(me)} · 24시간 게시 ${lim.data ? `${lim.data[0]?.quota_usage}/${lim.data[0]?.config?.quota_total}` : err(lim)}`);
+  const last = (await j(`${id}/media`, { fields: "id", limit: "1" })).data?.[0];
+  if (last) { const ins = await j(`${last.id}/insights`, { metric: "views,reach,ig_reels_avg_watch_time" }); console.log(`인스타 ${name} 조회·시청 시간: ${ins.data ? "읽힘" : `안 됨 (${err(ins)})`}`); }
+  const disc = await j(id, { fields: `business_discovery.username(${acct.handle}){followers_count,media.limit(15){view_count,like_count,timestamp}}` }), seen = disc.business_discovery?.media?.data;
+  console.log(`인스타 ${name} 공개 조회수(business_discovery): ${seen ? seen.map((m) => m.view_count ?? "-").join(" ") : `안 됨 (${err(disc)})`}`);
+  if (!video) { console.log(`인스타 ${name} 시험 릴스: 확인용 영상이 없어 건너뜀`); return; }
+  const c = await j(`${id}/media`, null, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption: "check", trial_params: JSON.stringify({ graduation_strategy: "MANUAL" }) }) });
+  if (!c.id) { console.log(`인스타 ${name} 시험 릴스: 안 됨 (${err(c)})`); return; }
+  let st = {};
+  for (let n = 0; n < 20 && !["FINISHED", "ERROR", "EXPIRED"].includes(st.status_code); n++) { await new Promise((r) => setTimeout(r, 6000)); st = await j(c.id, { fields: "status_code,status" }); }
+  console.log(`인스타 ${name} 시험 릴스: 컨테이너 ${st.status_code} ${st.status || ""} (게시하지 않음)`);
+}
+
+async function check(queue, state) {
   for (const [name, acct] of Object.entries(queue.accounts.youtube || {})) {
     const access = await ytToken(acct.prefix).catch((e) => { console.log(`${name}: ${e.message}`); return null; });
     if (!access) { console.log(`${name}: ${acct.prefix}_REFRESH_TOKEN 없음 또는 실패`); continue; }
@@ -544,6 +563,7 @@ async function check(queue) {
       const r = await (await fetch(`${h}/${id}?${new URLSearchParams({ fields: "username", access_token: tok })}`)).json().catch(() => ({}));
       console.log(`인스타 ${name} @ ${h}: ${r.username ? `통함 (@${r.username})` : `안 됨 (${r.error?.message?.slice(0, 120) || "응답 없음"})`}`);
     }
+    await checkTrial(name, { acct, base: hosts[0], id, tok, video: queue.items.find((i) => (i.igAccount || "oiyo") === name && state.instagram?.[key(i, "instagram")])?.video });
   }
 }
 
@@ -632,7 +652,7 @@ async function main() {
   try {
     if (target === "check") {
       if (!queue.accounts.threads && existsSync("social/threads-queue.json")) queue.accounts.threads = JSON.parse(readFileSync("social/threads-queue.json", "utf8")).accounts?.threads;
-      return await check(queue);
+      return await check(queue, state);
     }
     if (target === "threads") return await threads(queue, state, opts);
     if (target === "overdue") return overdueInstagram(queue, state).forEach((i) => console.log(`- ${key(i, "instagram")} · 예정 ${i.dates.instagram} ${timeOf(i, "instagram")} KST`));
