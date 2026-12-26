@@ -521,7 +521,7 @@ async function threadsRefresh(out) {
 
 // 토큰마다 어느 채널인지 확인만 한다(아무것도 올리지 않음). 토큰 값은 찍지 않는다.
 // 시험 릴스(trial_params)를 받아 주는 계정인지 컨테이너만 만들어 본다. 게시하지 않으므로 아무에게도 보이지 않고 24시간 뒤 사라진다.
-async function checkTrial(name, { base, id, tok, video }) {
+async function checkTrial(name, { acct, base, id, tok, video }) {
   const q = (o) => new URLSearchParams({ ...o, access_token: tok });
   const j = async (path, o, init) => (await fetch(init ? `${base}/${path}` : `${base}/${path}?${q(o)}`, init)).json().catch(() => ({}));
   const err = (r) => `${r.error?.code ?? "?"}/${r.error?.error_subcode ?? "-"} ${r.error?.error_user_msg || r.error?.message || "응답 없음"}`.slice(0, 300);
@@ -529,6 +529,8 @@ async function checkTrial(name, { base, id, tok, video }) {
   console.log(`인스타 ${name}: 팔로워 ${me.followers_count ?? err(me)} · 24시간 게시 ${lim.data ? `${lim.data[0]?.quota_usage}/${lim.data[0]?.config?.quota_total}` : err(lim)}`);
   const last = (await j(`${id}/media`, { fields: "id", limit: "1" })).data?.[0];
   if (last) { const ins = await j(`${last.id}/insights`, { metric: "views,reach,ig_reels_avg_watch_time" }); console.log(`인스타 ${name} 조회·시청 시간: ${ins.data ? "읽힘" : `안 됨 (${err(ins)})`}`); }
+  const disc = await j(id, { fields: `business_discovery.username(${acct.handle}){followers_count,media.limit(15){view_count,like_count,timestamp}}` }), seen = disc.business_discovery?.media?.data;
+  console.log(`인스타 ${name} 공개 조회수(business_discovery): ${seen ? seen.map((m) => m.view_count ?? "-").join(" ") : `안 됨 (${err(disc)})`}`);
   if (!video) { console.log(`인스타 ${name} 시험 릴스: 확인용 영상이 없어 건너뜀`); return; }
   const c = await j(`${id}/media`, null, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption: "check", trial_params: JSON.stringify({ graduation_strategy: "MANUAL" }) }) });
   if (!c.id) { console.log(`인스타 ${name} 시험 릴스: 안 됨 (${err(c)})`); return; }
