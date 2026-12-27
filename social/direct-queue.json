@@ -4423,6 +4423,68 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-leave-cash"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
+  },
+  {
+   "slug": "tool-trial-animate-breath",
+   "title": "겨울엔 왜 입김이 하얗게 보일까?",
+   "text": "우리 숨에는 따뜻한 수증기가 가득 들어 있어요. 그런데 차가운 공기는 수증기를 많이 품지 못해서, 숨 속 수증기가 식어 아주 작은 물방울로 맺혀요(응결). 이 물방울들이 빛을 흩어서 하얀 김으로 보여요. 여름엔 공기가 따뜻해 맺힌 물방울이 바로 증발해 버려요.",
+   "tags": "#입김 #겨울 #응결 #과학 #생활과학 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-breath.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-breath.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "겨울엔 왜 입김이 하얗게 보일까? #shorts",
+    "description": "우리 숨에는 따뜻한 수증기가 가득 들어 있어요. 그런데 차가운 공기는 수증기를 많이 품지 못해서, 숨 속 수증기가 식어 아주 작은 물방울로 맺혀요(응결). 이 물방울들이 빛을 흩어서 하얀 김으로 보여요. 여름엔 공기가 따뜻해 맺힌 물방울이 바로 증발해 버려요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=breath_winter\n자료: 기상청 초급예보관 교재 「대기물리」 https://www.kma.go.kr/down/e-learning/beginning/beginning_03.pdf · 국립대구기상과학관 https://science.kma.go.kr/daegu/_subpage/kor/board/education.php?viewMode=view&idx=2038 · KISTI 과학향기 https://scent.kisti.re.kr/site/main/archive/article/안경-김-서림을-원천-차단하는-코팅-기술-개발\n※ 수증기 양은 장소·날씨에 따라 달라요. 그림 속 물방울 개수·크기는 상징이에요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit\n#입김 #겨울 #응결 #과학 #생활과학 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "우리 숨에는 따뜻한 수증기가 가득 들어 있어요. 그런데 차가운 공기는 수증기를 많이 품지 못해서, 숨 속 수증기가 식어 아주 작은 물방울로 맺혀요(응결). 이 물방울들이 빛을 흩어서 하얀 김으로 보여요. 여름엔 공기가 따뜻해 맺힌 물방울이 바로 증발해 버려요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=breath_winter\n자료: 기상청 초급예보관 교재 「대기물리」 https://www.kma.go.kr/down/e-learning/beginning/beginning_03.pdf · 국립대구기상과학관 https://science.kma.go.kr/daegu/_subpage/kor/board/education.php?viewMode=view&idx=2038 · KISTI 과학향기 https://scent.kisti.re.kr/site/main/archive/article/안경-김-서림을-원천-차단하는-코팅-기술-개발\n※ 수증기 양은 장소·날씨에 따라 달라요. 그림 속 물방울 개수·크기는 상징이에요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit\n#입김 #겨울 #응결 #과학 #생활과학 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-06",
+    "instagram": "2027-02-12"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-breath"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-dismissal-notice",
+   "title": "갑자기 해고 통보, 30일분 받을 수 있을까? Claude에게 물어봤더니",
+   "text": "회사는 해고하려면 적어도 30일 전에 알려야 하고, 그러지 않았다면 30일분 이상의 통상임금을 줘야 해요. 시급 12,000원·하루 8시간이면 하루 96,000원, 30일이면 2,880,000원. 다만 일한 기간이 3개월 미만이거나, 천재·사변 등으로 사업을 계속할 수 없거나, 고의로 큰 손해를 끼친 경우는 예외예요. 상시 5명 미만 사업장도 똑같이 적용돼요.",
+   "tags": "#해고예고수당 #해고 #근로기준법 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/dismissal-notice-pay-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-dismissal-notice.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-dismissal-notice.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "갑자기 해고 통보, 30일분 받을 수 있을까? Claude에게 물어봤더니 #shorts",
+    "description": "회사는 해고하려면 적어도 30일 전에 알려야 하고, 그러지 않았다면 30일분 이상의 통상임금을 줘야 해요. 시급 12,000원·하루 8시간이면 하루 96,000원, 30일이면 2,880,000원. 다만 일한 기간이 3개월 미만이거나, 천재·사변 등으로 사업을 계속할 수 없거나, 고의로 큰 손해를 끼친 경우는 예외예요. 상시 5명 미만 사업장도 똑같이 적용돼요.\n내 해고예고수당 계산하기: https://tools.oiyo.net/ko/dismissal-notice-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=dismissal_30days\n공식 자료: 근로기준법 제26조 https://www.law.go.kr/법령/근로기준법/제26조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원 기준 예시예요. 해고예고수당을 받아도 해고가 정당해지는 것은 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit\n#해고예고수당 #해고 #근로기준법 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "회사는 해고하려면 적어도 30일 전에 알려야 하고, 그러지 않았다면 30일분 이상의 통상임금을 줘야 해요. 시급 12,000원·하루 8시간이면 하루 96,000원, 30일이면 2,880,000원. 다만 일한 기간이 3개월 미만이거나, 천재·사변 등으로 사업을 계속할 수 없거나, 고의로 큰 손해를 끼친 경우는 예외예요. 상시 5명 미만 사업장도 똑같이 적용돼요.\n내 해고예고수당 계산하기: https://tools.oiyo.net/ko/dismissal-notice-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=dismissal_30days\n공식 자료: 근로기준법 제26조 https://www.law.go.kr/법령/근로기준법/제26조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원 기준 예시예요. 해고예고수당을 받아도 해고가 정당해지는 것은 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit\n#해고예고수당 #해고 #근로기준법 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-07",
+    "instagram": "2027-02-13"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-dismissal-notice"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md"
   }
  ]
 }
