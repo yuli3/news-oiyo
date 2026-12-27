@@ -4361,6 +4361,68 @@
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#gi-q-05"
    }
+  },
+  {
+   "slug": "tool-trial-animate-static",
+   "title": "겨울엔 왜 정전기가 더 잘 생길까?",
+   "text": "옷과 몸이 스치면 마찰로 전기가 생겨요. 습도가 60% 넘는 여름엔 이 전기가 공기 속 물기를 타고 빠져나가지만, 습도 30% 아래인 겨울엔 몸에 쌓였다가 금속 문고리에서 한 점으로 확 흘러 따끔해요. 문고리는 손끝 대신 손바닥 전체로 잡고, 실내 습도를 높여 보세요.",
+   "tags": "#정전기 #겨울 #습도 #과학 #생활과학 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-static.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-static.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "겨울엔 왜 정전기가 더 잘 생길까? #shorts",
+    "description": "옷과 몸이 스치면 마찰로 전기가 생겨요. 습도가 60% 넘는 여름엔 이 전기가 공기 속 물기를 타고 빠져나가지만, 습도 30% 아래인 겨울엔 몸에 쌓였다가 금속 문고리에서 한 점으로 확 흘러 따끔해요. 문고리는 손끝 대신 손바닥 전체로 잡고, 실내 습도를 높여 보세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=static_winter\n자료: 사이언스타임즈(한국과학창의재단) 「정전기…겨울이면 찾아오는 불청객」 https://www.sciencetimes.co.kr/news/정전기-겨울이면-찾아오는-불청객/ · KISTI 과학향기 「문 열 때 정전기 막는 방법」 https://scent.kisti.re.kr/site/main/archive/article/문-열-때-정전기-막는-방법-사람의-몸에서-산소가-가장-많이-필요한-곳은/\n※ 그림 속 「+」 개수는 상징이에요(실제 전하량이 아님).\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit\n#정전기 #겨울 #습도 #과학 #생활과학 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "옷과 몸이 스치면 마찰로 전기가 생겨요. 습도가 60% 넘는 여름엔 이 전기가 공기 속 물기를 타고 빠져나가지만, 습도 30% 아래인 겨울엔 몸에 쌓였다가 금속 문고리에서 한 점으로 확 흘러 따끔해요. 문고리는 손끝 대신 손바닥 전체로 잡고, 실내 습도를 높여 보세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=static_winter\n자료: 사이언스타임즈(한국과학창의재단) 「정전기…겨울이면 찾아오는 불청객」 https://www.sciencetimes.co.kr/news/정전기-겨울이면-찾아오는-불청객/ · KISTI 과학향기 「문 열 때 정전기 막는 방법」 https://scent.kisti.re.kr/site/main/archive/article/문-열-때-정전기-막는-방법-사람의-몸에서-산소가-가장-많이-필요한-곳은/\n※ 그림 속 「+」 개수는 상징이에요(실제 전하량이 아님).\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit\n#정전기 #겨울 #습도 #과학 #생활과학 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-04",
+    "instagram": "2027-02-10"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-static"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-leave-cash",
+   "title": "안 쓴 연차, 돈으로 받을까? Claude에게 물어봤더니",
+   "text": "연차는 1년 안에 쓰지 않으면 사라지지만, 못 쓴 날은 미사용 연차수당으로 받을 수 있어요. 계산은 하루 통상임금 × 남은 일수. 시급 12,000원·하루 8시간이면 하루 96,000원, 5일이면 480,000원이에요. 단, 회사가 서면으로 사용을 촉진했다면 수당이 없을 수 있고, 상시 5명 미만 사업장은 연차 규정이 적용되지 않아요.",
+   "tags": "#연차수당 #미사용연차 #근로기준법 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/annual-leave-calculator/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-leave-cash.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-leave-cash.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "안 쓴 연차, 돈으로 받을까? Claude에게 물어봤더니 #shorts",
+    "description": "연차는 1년 안에 쓰지 않으면 사라지지만, 못 쓴 날은 미사용 연차수당으로 받을 수 있어요. 계산은 하루 통상임금 × 남은 일수. 시급 12,000원·하루 8시간이면 하루 96,000원, 5일이면 480,000원이에요. 단, 회사가 서면으로 사용을 촉진했다면 수당이 없을 수 있고, 상시 5명 미만 사업장은 연차 규정이 적용되지 않아요.\n내 연차 수당 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=leave_cash\n공식 자료: 근로기준법 제60조 https://www.law.go.kr/법령/근로기준법/제60조 · 제61조 https://www.law.go.kr/법령/근로기준법/제61조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원·남은 5일 기준 예시예요. 사용 촉진을 제대로 했는지에 따라 달라질 수 있어요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Watercolor Morning」 · 효과음: Mixkit\n#연차수당 #미사용연차 #근로기준법 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "연차는 1년 안에 쓰지 않으면 사라지지만, 못 쓴 날은 미사용 연차수당으로 받을 수 있어요. 계산은 하루 통상임금 × 남은 일수. 시급 12,000원·하루 8시간이면 하루 96,000원, 5일이면 480,000원이에요. 단, 회사가 서면으로 사용을 촉진했다면 수당이 없을 수 있고, 상시 5명 미만 사업장은 연차 규정이 적용되지 않아요.\n내 연차 수당 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=leave_cash\n공식 자료: 근로기준법 제60조 https://www.law.go.kr/법령/근로기준법/제60조 · 제61조 https://www.law.go.kr/법령/근로기준법/제61조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원·남은 5일 기준 예시예요. 사용 촉진을 제대로 했는지에 따라 달라질 수 있어요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Watercolor Morning」 · 효과음: Mixkit\n#연차수당 #미사용연차 #근로기준법 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-05",
+    "instagram": "2027-02-11"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-leave-cash"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
   }
  ]
 }
