@@ -4667,6 +4667,35 @@
    },
    "source": "마케팅팀 · 그 사람 말, 무슨 뜻이에요? ① 날짜표 (세운 12-27 카드). 소재 기록 /mnt/project-files/influencer-explainer-2026-12-27/date-list.md",
    "time": "12:00"
+  },
+  {
+   "slug": "quote-date-long",
+   "hook": "질문",
+   "title": "AI 회사 대표들이 말한 '그날', 한 장 날짜표로 맞춰 보기",
+   "text": "사람만큼 똑똑한 AI는 언제 올까요? AI 회사 대표 세 사람과, 정반대로 말하는 한 사람의 말을 원문 그대로 꺼내 한 장짜리 날짜표에 붙였습니다.",
+   "tags": "#AI #AGI #샘올트먼 #다리오아모데이 #데미스허사비스 #얀르쿤 #그사람말무슨뜻이에요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "quote-explainer",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/quote-date-long.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/quote-date-long.jpg",
+   "ytChannel": "tech",
+   "time": "20:00",
+   "youtube": {
+    "longform": true,
+    "title": "AI 회사 대표들이 말한 '그날', 한 장 날짜표로 맞춰 보기",
+    "description": "사람만큼 똑똑한 AI는 언제 올까요? AI 회사 대표 세 사람과, 정반대로 말하는 한 사람의 말을 원문 그대로 꺼내 한 장짜리 날짜표에 붙였습니다.\n\n00:00 여는 말\n00:31 샘 올트먼 (OpenAI) · 2026년 새로운 발견, 2027년 로봇\n01:08 다리오 아모데이 (Anthropic) · 데이터센터 안 천재들의 나라, 1~2년\n01:40 데미스 허사비스 (Google DeepMind) · 특이점의 기슭, 2030년 무렵(보도 요약)\n02:20 날짜표를 펼치면 · 컴퓨터 안의 일과 몸이 필요한 일\n03:04 정반대편, 얀 르쿤 · \"내년도, 2년 뒤도 아니다\"\n03:51 누가 맞을까 · 말한 사람이 어디에 서 있는지\n04:23 2027년 말의 약속\n\n댓글에 숫자 하나만 남겨 주세요. 사람만큼 똑똑한 AI, 몇 년이라고 보시나요? 2027년 말에 이 표를 원문과 함께 다시 맞춰 보겠습니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=longform&utm_campaign=quote-explainer&utm_content=date-long\n\n원문(영어)\n- 샘 올트먼, The Gentle Singularity (2025.6.10) https://blog.samaltman.com/the-gentle-singularity\n- 다리오 아모데이, Dwarkesh Patel 인터뷰 (2026.2.13) https://www.dwarkesh.com/p/dario-amodei-2\n- 데미스 허사비스, Google I/O 2026 (Semafor 2026.5.20) https://www.semafor.com/article/05/20/2026/google-exec-demis-hassabis-predicts-were-at-the-foothills-of-the-singularity\n- Axios 보도 (2026.5.26) https://axios.com/2026/05/26/deepmind-ceo-demis-hassabis\n- 얀 르쿤, MIT Technology Review (2026.1.22) https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/\n번역과 정리는 OIYO가 했습니다. 인물 사진·영상·음성은 쓰지 않았습니다. 화면은 코드로 그린 그림, 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #AGI #샘올트먼 #다리오아모데이 #데미스허사비스 #얀르쿤 #그사람말무슨뜻이에요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-29"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ie-date-long"
+   },
+   "source": "마케팅팀 · 그 사람 말, 무슨 뜻이에요? ① 날짜표 롱폼 (세운 12-27 카드). 소재 기록 /mnt/project-files/influencer-explainer-2026-12-27/date-list.md"
   }
  ]
 }
