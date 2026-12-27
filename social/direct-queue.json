@@ -4580,6 +4580,36 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-voluntary-quit"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md"
+  },
+  {
+   "slug": "regression-maknae-ep1",
+   "title": "추가 납부 660,360원 — 회귀한 막내는 환급을 포기하지 않는다 1화",
+   "text": "연말정산에서 66만 원을 토해낸 막내, 2026년 1월 1일로 돌아가다. 「회귀한 막내는 환급을 포기하지 않는다」 1화.\n내 연말정산 미리 계산하기: 연말정산 계산기(무료, 추정)",
+   "tags": "#회귀한막내 #연말정산 #회귀물 #직장인 #웹드라마 #오이요",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-calculator/",
+   "utm_campaign": "regression_maknae",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep1.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep1.mp4",
+   "youtube": {
+    "title": "막내는 원래 토해내는 거라고요? 회귀한 막내 1화 #shorts",
+    "description": "연말정산에서 66만 원을 토해낸 막내, 2026년 1월 1일로 돌아가다.\n\n회귀한 막내는 환급을 포기하지 않는다 · 1화\n매주 화·금 공개 (10화)\n\n내 연말정산 미리 계산하기(무료): https://tools.oiyo.net/ko/year-end-settlement-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=regression_maknae&utm_content=ep1\n극 중 숫자는 오이요 연말정산 계산기로 계산한 2026년 귀속 예시예요(총급여 3,600만 원, 신용카드 1,600만 원, 매달 80%만 뗀 경우, 지방소득세 포함). 매달 떼는 비율 근거: 소득세법 시행령 제194조 https://www.law.go.kr/법령/소득세법%20시행령/제194조\n\n등장인물·회사는 모두 지어낸 이야기예요. 영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요.\n\n#회귀한막내 #연말정산 #회귀물 #직장인 #웹드라마 #shorts",
+    "categoryId": "24",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "22:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 86.3,
+    "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep1"
+   },
+   "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ, 12-26 세운 카드 「실사풍 AI 드라마로 1화」. 제작 맥 _data/social-oiyo/regression-maknae/ep1/, 사본 /mnt/project-files/regression-maknae-2026-12-26/ep1/"
   }
  ]
 }
