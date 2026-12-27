@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-15-langchain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "youtube": {
+    "title": "모델을 갈아 끼우며 AI 앱을 만드는 틀 | langchain #shorts",
+    "description": "에이전트와 LLM 앱을 만드는 프레임워크예요. 모델, 임베딩, 벡터 저장소를 표준 인터페이스로 묶어 부품처럼 이어 붙여요.\n\n저장소: https://github.com/langchain-ai/langchain\n별 150,832개 · MIT · Python (2026-12-15 GitHub 기준)\n\n1. 모델을 한 줄로 부른다 — init_chat_model 에 \"회사:모델\" 이름을 넣고 invoke 로 질문해요. 이름만 바꾸면 다른 모델로 갈아탈 수 있어요.\n2. 데이터와 도구를 잇는다 — 모델 제공사, 도구, 벡터 저장소, 검색기 연동 모음으로 LLM 을 여러 데이터 원본과 안팎 시스템에 연결해요.\n3. 복잡해지면 옆 도구로 — 에이전트 흐름을 세밀하게 다루려면 LangGraph, 계획·하위 에이전트·파일 사용이 들어 있는 상위 패키지는 Deep Agents 를 안내해요.\n\n설치: uv add langchain\n솔직 한 줄: 프레임워크만 무료예요. 모델 호출 비용은 각 모델 회사에 따로 내고 API 키도 직접 준비해야 해요. 평가·관측·배포는 별도 제품인 LangSmith 로 안내하니 요금을 따로 확인하세요.\n\n참고:\n- https://github.com/langchain-ai/langchain\n- https://docs.langchain.com/oss/python/langchain/overview\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "모델을 갈아 끼우며 AI 앱을 만드는 틀\n\nlangchain-ai/langchain · 별 15만\n에이전트와 LLM 앱을 만드는 프레임워크예요. 모델, 임베딩, 벡터 저장소를 표준 인터페이스로 묶어 부품처럼 이어 붙여요.\n\n1. 모델을 한 줄로 부른다\n2. 데이터와 도구를 잇는다\n3. 복잡해지면 옆 도구로\n\n솔직 한 줄: 프레임워크만 무료예요. 모델 호출 비용은 각 모델 회사에 따로 내고 API 키도 직접 준비해야 해요. 평가·관측·배포는 별도 제품인 LangSmith 로 안내하니 요금을 따로 확인하세요.\n저장소: github.com/langchain-ai/langchain\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-15-langchain.mp4",
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "486589acbab0db50"
+  },
+  "lines": [
+    "모델을 갈아 끼우며 AI 앱을 만드는 틀.",
+    "랭체인, 깃허브 별 15만 개. 에이전트와 엘엘엠 앱을 부품처럼 이어 붙여 만드는 프레임워크입니다.",
+    "1. 모델 이름을 넣어 한 줄로 부르고, 이름만 바꾸면 다른 모델로 갈아탑니다.",
+    "2. 연동 모음으로 모델을 내 데이터와 도구에 연결합니다.",
+    "3. 흐름이 복잡해지면 랭그래프나 딥 에이전츠로 넘어가라고 안내합니다.",
+    "파이썬 프로젝트에서 유브이 한 줄로 추가합니다.",
+    "솔직히 말하면, 프레임워크만 무료이고, 모델 사용료와 에이피아이 키는 따로 준비해야 합니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "4cZmBZQBYII",
+    "url": "https://youtu.be/4cZmBZQBYII",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-14T23:07:57.610Z"
+  }
+}

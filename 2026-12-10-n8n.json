@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-10-n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "youtube": {
+    "title": "AI 에이전트를 화면에서 조립하는 도구 | n8n #shorts",
+    "description": "시각적 캔버스와 직접 쓴 코드를 섞어 AI 에이전트와 자동화 워크플로를 만들고 배포하는 플랫폼이에요.\n\n저장소: https://github.com/n8n-io/n8n\n별 213,585개 · 라이선스 표기 없음 · TypeScript (2026-12-09 GitHub 기준)\n\n1. 캔버스에서 여러 단계를 잇는다 — 분기, 도구 사용, 사람 승인 단계를 넣어 여러 단계 AI 워크플로를 설계해요.\n2. 모델은 바꿔 끼운다 — OpenAI, Anthropic, Google, 오픈소스 모델에 연결하고 구조를 바꾸지 않고 갈아탈 수 있어요.\n3. 필요하면 코드로 — JavaScript, Python, npm 패키지를 섞어 쓰고, 연동 1,500개와 템플릿 9,000개가 있어요.\n\n설치: curl -fsSL https://get.n8n.io | sh\n솔직 한 줄: 일반 오픈소스 라이선스가 아니라 Sustainable Use License 예요. 소스는 공개되고 직접 호스팅할 수 있지만 쓰는 방식에 조건이 있으니, 회사에서 쓰기 전에 라이선스를 확인하세요.\n\n참고:\n- https://github.com/n8n-io/n8n\n- https://docs.n8n.io/n8n-community-license/\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "AI 에이전트를 화면에서 조립하는 도구\n\nn8n-io/n8n · 별 21만\n시각적 캔버스와 직접 쓴 코드를 섞어 AI 에이전트와 자동화 워크플로를 만들고 배포하는 플랫폼이에요.\n\n1. 캔버스에서 여러 단계를 잇는다\n2. 모델은 바꿔 끼운다\n3. 필요하면 코드로\n\n솔직 한 줄: 일반 오픈소스 라이선스가 아니라 Sustainable Use License 예요. 소스는 공개되고 직접 호스팅할 수 있지만 쓰는 방식에 조건이 있으니, 회사에서 쓰기 전에 라이선스를 확인하세요.\n저장소: github.com/n8n-io/n8n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-10-n8n.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "AI 에이전트를 화면에서 조립하는 도구.",
+    "엔에이트엔, 깃허브 별 21만 개. AI 에이전트와 자동화를 화면에서 만드는 플랫폼입니다.",
+    "1. 캔버스에서 분기와 도구 사용, 사람 승인까지 여러 단계를 잇습니다.",
+    "2. 오픈에이아이, 앤트로픽, 구글, 오픈소스 모델을 바꿔 끼울 수 있습니다.",
+    "3. 필요한 곳은 자바스크립트나 파이썬으로 쓰고, 연동 천오백 개를 그대로 씁니다.",
+    "도커가 있으면 설치 스크립트 한 줄로 띄웁니다.",
+    "솔직히 말하면, 일반 오픈소스 라이선스가 아니라서, 회사에서 쓰기 전에 조건을 확인하세요.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "hH_lyXemBUI",
+    "url": "https://youtu.be/hH_lyXemBUI",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-09T23:08:10.390Z"
+  }
+}

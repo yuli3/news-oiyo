@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-09-gguf-check",
+  "url": "https://github.com/shoo99/gguf-check",
+  "youtube": {
+    "title": "내려받은 AI 모델, 열기 전에 점검 | gguf-check #shorts",
+    "description": "내 PC에 받아 둔 GGUF 모델 파일을 실행하지 않고 세 가지를 확인하는 작은 Python 스크립트예요.\n\n저장소: https://github.com/shoo99/gguf-check\n별 0개 · MIT · Python (2026-12-08 GitHub 기준)\n\n1. 모델 뒤에 붙은 바이트 — 모델 데이터가 끝난 뒤는 llama.cpp, Ollama, LM Studio가 읽지 않아서 프로그램을 숨길 수 있는 자리예요.\n2. 채팅 템플릿 속 명령 — powershell 같은 명령을 출력하게 하거나 에이전트에게 셸 도구를 부르라고 시키는 문구를 찾아요.\n3. 원본과 같은 파일인지 — Hugging Face 저장소가 공개한 SHA-256과 비교하고, 최근 커밋 200개까지 거슬러 찾아요.\n\n설치: pip install gguf\n솔직 한 줄: 가중치 자체에 심은 백도어는 찾지 못해요. 템플릿 검사는 단어 목록이라 단어를 쪼개면 빠져나갈 수 있고, NOT FOUND가 곧 악성이라는 뜻도 아니에요.\n\n참고:\n- https://github.com/shoo99/gguf-check\n- https://malspark.com/blog/malicious-gguf-models-hugging-face/\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "내려받은 AI 모델, 열기 전에 점검\n\nshoo99/gguf-check · 별 0\n내 PC에 받아 둔 GGUF 모델 파일을 실행하지 않고 세 가지를 확인하는 작은 Python 스크립트예요.\n\n1. 모델 뒤에 붙은 바이트\n2. 채팅 템플릿 속 명령\n3. 원본과 같은 파일인지\n\n솔직 한 줄: 가중치 자체에 심은 백도어는 찾지 못해요. 템플릿 검사는 단어 목록이라 단어를 쪼개면 빠져나갈 수 있고, NOT FOUND가 곧 악성이라는 뜻도 아니에요.\n저장소: github.com/shoo99/gguf-check\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-09-gguf-check.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "내려받은 AI 모델, 열기 전에 점검.",
+    "지지유에프 체크, 깃허브 별 0 개. 받아 둔 모델 파일을 실행하지 않고 점검하는 스크립트입니다.",
+    "1. 모델 데이터 뒤에 몰래 붙은 내용이 있는지 봅니다.",
+    "2. 채팅 템플릿에 명령을 실행하라는 문구가 숨어 있는지 찾습니다.",
+    "3. 허깅페이스 원본과 같은 파일인지 해시로 비교합니다.",
+    "핍으로 패키지 하나를 깔고, 올라마 옵션으로 받은 모델을 전부 점검합니다.",
+    "솔직히 말하면, 가중치에 심은 백도어는 못 찾고, 템플릿 검사도 단어 목록이라 빠져나갈 수 있습니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "Xcu2TEnYvwQ",
+    "url": "https://youtu.be/Xcu2TEnYvwQ",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "private",
+    "uploadedAt": "2026-12-08T23:09:00.704Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-12-prompts-chat",
+  "url": "https://github.com/f/prompts.chat",
+  "youtube": {
+    "title": "프롬프트 모음을 클로드 코드에 붙이기 | prompts.chat #shorts",
+    "description": "ChatGPT·Claude·Gemini 등에서 쓰는 오픈소스 프롬프트 모음이에요. 옛 이름은 Awesome ChatGPT Prompts 이고, 플러그인·MCP 서버·CLI 로 꺼내 쓸 수 있어요.\n\n저장소: https://github.com/f/prompts.chat\n별 179,857개 · 라이선스 표기 없음 · MDX (2026-12-11 GitHub 기준)\n\n1. 플러그인으로 넣는다 — 클로드 코드에서 마켓플레이스를 추가하고 플러그인을 설치해요. 터미널에서는 npx prompts.chat 으로도 열 수 있어요.\n2. MCP 서버로 붙인다 — 원격 주소 https://prompts.chat/api/mcp 를 설정에 넣거나, npx 로 내 컴퓨터에서 띄워요. 프롬프트·스킬·봇·봇 팀을 찾는 도구가 들어 있어요.\n3. 우리 팀 전용으로 따로 띄운다 — npx prompts.chat new 로 비공개 프롬프트 모음을 만들어요. 설정 마법사가 브랜딩, 테마, 로그인을 잡아 주고 DB 는 PostgreSQL 을 써요.\n\n설치: /plugin marketplace add f/prompts.chat\n솔직 한 줄: 프롬프트는 누구나 사이트에서 올리면 저장소로 자동 반영되는 구조라, 쓰기 전에 내용을 직접 읽어 보세요. 원격 MCP 는 prompts.chat 서버를 거치고, 코드는 MIT, 프롬프트 데이터는 CC0 로 라이선스가 나뉘어요.\n\n참고:\n- https://github.com/f/prompts.chat\n- https://github.com/f/prompts.chat/blob/main/CLAUDE-PLUGIN.md\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "프롬프트 모음을 클로드 코드에 붙이기\n\nf/prompts.chat · 별 17만\nChatGPT·Claude·Gemini 등에서 쓰는 오픈소스 프롬프트 모음이에요. 옛 이름은 Awesome ChatGPT Prompts 이고, 플러그인·MCP 서버·CLI 로 꺼내 쓸 수 있어요.\n\n1. 플러그인으로 넣는다\n2. MCP 서버로 붙인다\n3. 우리 팀 전용으로 따로 띄운다\n\n솔직 한 줄: 프롬프트는 누구나 사이트에서 올리면 저장소로 자동 반영되는 구조라, 쓰기 전에 내용을 직접 읽어 보세요. 원격 MCP 는 prompts.chat 서버를 거치고, 코드는 MIT, 프롬프트 데이터는 CC0 로 라이선스가 나뉘어요.\n저장소: github.com/f/prompts.chat\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-12-prompts-chat.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "프롬프트 모음을 클로드 코드에 붙이기.",
+    "프롬프츠 챗, 깃허브 별 17만 개. 여러 AI에서 쓰는 오픈소스 프롬프트 모음을, 쓰던 도구 안에서 바로 꺼내 쓰게 해 줍니다.",
+    "1. 클로드 코드에서 마켓플레이스를 추가하고 플러그인을 설치합니다.",
+    "2. 엠씨피 서버로 붙이면 프롬프트와 스킬, 봇을 도구로 찾아 씁니다.",
+    "3. 팀 전용 비공개 모음도 한 줄로 만들 수 있습니다.",
+    "클로드 코드에서 마켓플레이스를 추가한 뒤 플러그인을 설치합니다.",
+    "솔직히 말하면, 누구나 올린 프롬프트가 섞여 있으니, 쓰기 전에 내용을 직접 읽어 보세요.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "pn7EtM5fd0s",
+    "url": "https://youtu.be/pn7EtM5fd0s",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-11T23:08:42.651Z"
+  }
+}

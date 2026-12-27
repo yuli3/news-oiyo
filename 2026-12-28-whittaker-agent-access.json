@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-28-whittaker-agent-access",
+  "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+  "youtube": {
+    "title": "AI 비서에게 다 열어 주면 생기는 일 | Meredith Whittaker #shorts",
+    "description": "원본 대담: https://www.youtube.com/watch?v=YgsgyhA4LpU\nAI agents look a lot like malware, says Signal's Meredith Whittaker (2026-12-17, Nilay Patel)\n\n메신저 시그널 대표가, 운영체제에 들어온 AI 비서가 메시지까지 읽게 되면 암호화만으로는 대화를 지킬 수 없다고 말했어요. 우리는 무엇을 막아 뒀는지도 적었어요.\n\n1. 암호화해도 비서가 읽으면 끝 — 비서가 일하려면 카드·달력·메시지를 봐야 해요. 그러면 대화의 안전은 앱이 아니라 비서가 그 내용을 어떻게 다루느냐에 달려요.\n2. 넓은 권한, 묻지 않는 행동 — 아주 넓은 권한을 받고 하나하나 묻지 않고 움직이는 모습이 악성코드와 닮았다고 했어요.\n3. 시그널은 화면 읽기를 막았다 — 아이폰과 안드로이드에서 화면 캡처를 막아 비서가 대화를 못 읽게 했어요. 맥에서는 아직 막을 방법이 없다고 해요.\n4. 열쇠는 에이전트 손 밖에 — 우리 에이전트는 토큰을 새로 만들 수 없고, 열쇠 파일은 권한이 느슨하면 읽기를 거부해요. 올라가는 커밋은 CI가 비밀값을 찾아봐요.\n\n우리가 실제로 바꾼 것: python3 scripts/check-operating-secrets.py # 비밀값이 섞인 커밋 → CI 실패\n찾은 값은 로그에 찍지 않고 가려서 알려요.\n솔직 한 줄: 우리 에이전트도 맥의 파일에는 넓게 접근해요. 막은 건 열쇠 값과 되돌릴 수 없는 일 정도예요.\n\n참고:\n- https://www.youtube.com/watch?v=YgsgyhA4LpU\n- https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption\n\nOIYO 테크픽 「대담 한 줄」 · 해외 대담의 요점과 우리가 실제로 해 본 것을 60초로. 대담 영상·번역은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화",
+    "tags": [
+      "AI에이전트",
+      "Claude Code",
+      "클로드코드",
+      "Meredith Whittaker",
+      "코드리뷰",
+      "자동화"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "AI 비서에게 다 열어 주면 생기는 일\n\nMeredith Whittaker × Nilay Patel 대담 (2026-12-17)\n메신저 시그널 대표가, 운영체제에 들어온 AI 비서가 메시지까지 읽게 되면 암호화만으로는 대화를 지킬 수 없다고 말했어요. 우리는 무엇을 막아 뒀는지도 적었어요.\n\n1. 암호화해도 비서가 읽으면 끝\n2. 넓은 권한, 묻지 않는 행동\n3. 시그널은 화면 읽기를 막았다\n4. 열쇠는 에이전트 손 밖에\n\n솔직 한 줄: 우리 에이전트도 맥의 파일에는 넓게 접근해요. 막은 건 열쇠 값과 되돌릴 수 없는 일 정도예요.\n원본 대담: https://www.youtube.com/watch?v=YgsgyhA4LpU\n#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화 #바이브코딩"
+  },
+  "length": 55,
+  "video": "2026-12-28-whittaker-agent-access.mp4",
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "787384c7b6ec255b"
+  },
+  "lines": [
+    "AI 비서에게 다 열어 주면 생기는 일.",
+    "메러디스 휘태커, 닐레이 파텔와의 대담에서. AI 비서가 메시지까지 읽게 되면, 암호화만으로는 대화를 지킬 수 없다는 경고입니다.",
+    "1. 비서가 메시지를 읽는 순간, 대화의 안전은 앱이 아니라 비서에게 달립니다.",
+    "2. 넓은 권한을 받고 묻지 않고 움직이는 모습이, 악성코드와 닮았다고 했습니다.",
+    "3. 시그널은 폰에서 화면 캡처를 막았지만, 맥에서는 아직 방법이 없다고 합니다.",
+    "4. 저희 에이전트는 토큰을 만들 수 없고, 커밋마다 비밀값이 섞였는지 검사합니다.",
+    "커밋에 비밀값이 섞이면 CI가 실패하고, 값은 가려서 알려 줍니다.",
+    "솔직히 말하면, 저희 에이전트도 파일에는 넓게 접근하고, 막은 건 열쇠와 되돌릴 수 없는 일 정도입니다.",
+    "원본 대담 링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "NlDHHqepZRI",
+    "url": "https://youtu.be/NlDHHqepZRI",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-27T23:59:16.428Z"
+  }
+}

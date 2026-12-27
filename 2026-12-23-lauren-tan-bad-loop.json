@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-23-lauren-tan-bad-loop",
+  "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+  "youtube": {
+    "title": "AI 규칙, 글로 쓰지 말고 검사로 | Lauren Tan #shorts",
+    "description": "원본 대담: https://www.youtube.com/watch?v=7_kbBlaCQ9k\nSoftware factories, the future of engineering, and mindset with Lauren Tan (2026-12-09, Matt Palmer)\n\n에이전트에게 규칙을 글로 더 쓰기보다, 기계가 잡는 검사로 옮기라는 엔지니어의 조언이에요. 우리도 실제로 해 봤어요.\n\n1. 나쁜 루프는 자동화하지 않기 — 엉성한 결과를 사람이 고치는 흐름을 그대로 자동화하면, 고칠 것만 몇 배로 늘어요. 믿을 수 있게 만든 뒤에 빨라져야 해요.\n2. 글은 비싸고, 검사는 싸다 — 규칙·스킬 설명은 대화마다 컨텍스트를 먹고, 모델이 바뀌면 효과도 바뀌어요. 린트·테스트처럼 기계가 잡는 층으로 올리라고 해요.\n3. 커밋 전 검사와 숨은 테스트 — 11월 30일 사이트 저장소 6곳에 커밋 전 린트를 걸었어요. CI가 한 번도 안 돌리던 테스트 53개를 찾았고, 3개는 이미 깨져 있었어요.\n4. 규칙 문장을 CI로 옮기고 지우기 — 12월 21일 규칙 문서의 '80줄 이하'·'경로 없는 git add 금지'를 CI 검사로 옮기고, 옮긴 문장은 문서에서 지웠어요.\n\n우리가 실제로 바꾼 것: python3 scripts/check-agents-rules.py # AGENTS.md 80줄 초과 → CI 실패\n새 실수가 반복되면 문장을 더하기 전에 검사부터 찾아요.\n솔직 한 줄: 검사로 옮길 수 있는 규칙은 일부예요. 판단·말투 같은 건 여전히 글과 사람 리뷰가 필요해요.\n\n참고:\n- https://www.youtube.com/watch?v=7_kbBlaCQ9k\n\nOIYO 테크픽 「대담 한 줄」 · 해외 대담의 요점과 우리가 실제로 해 본 것을 60초로. 대담 영상·번역은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화",
+    "tags": [
+      "AI에이전트",
+      "Claude Code",
+      "클로드코드",
+      "Lauren Tan",
+      "코드리뷰",
+      "자동화"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "AI 규칙, 글로 쓰지 말고 검사로\n\nLauren Tan × Matt Palmer 대담 (2026-12-09)\n에이전트에게 규칙을 글로 더 쓰기보다, 기계가 잡는 검사로 옮기라는 엔지니어의 조언이에요. 우리도 실제로 해 봤어요.\n\n1. 나쁜 루프는 자동화하지 않기\n2. 글은 비싸고, 검사는 싸다\n3. 커밋 전 검사와 숨은 테스트\n4. 규칙 문장을 CI로 옮기고 지우기\n\n솔직 한 줄: 검사로 옮길 수 있는 규칙은 일부예요. 판단·말투 같은 건 여전히 글과 사람 리뷰가 필요해요.\n원본 대담: https://www.youtube.com/watch?v=7_kbBlaCQ9k\n#AI에이전트 #클로드코드 #개발자 #코드리뷰 #자동화 #바이브코딩"
+  },
+  "length": 55,
+  "video": "2026-12-23-lauren-tan-bad-loop.mp4",
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "83017bfcd0366c91"
+  },
+  "lines": [
+    "AI 규칙, 글로 쓰지 말고 검사로.",
+    "로렌 탄, 맷 파머와의 대담에서. 규칙을 글로 쓰지 말고 검사로 옮기라는 조언입니다. 저희도 실제로 해 봤습니다.",
+    "1. 엉성한 결과를 사람이 고치는 흐름을 자동화하면, 고칠 것만 늘어납니다.",
+    "2. 규칙 글은 대화마다 토큰을 먹으니, 린트와 테스트로 옮기라는 겁니다.",
+    "3. 저희는 커밋 전 린트를 걸었고, 한 번도 안 돌던 테스트 53개를 찾았습니다.",
+    "4. 규칙 문서의 문장 몇 개는 CI 검사로 옮기고, 문서에서는 지웠습니다.",
+    "이제 규칙 파일이 80줄을 넘으면 CI가 실패합니다.",
+    "솔직히 말하면, 검사로 옮길 수 있는 규칙은 일부이고, 판단은 여전히 사람 몫입니다.",
+    "원본 대담 링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "QEc4GhLvzbc",
+    "url": "https://youtu.be/QEc4GhLvzbc",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-22T23:08:03.841Z"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-09-stanford-cs229",
+  "url": "https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw",
+  "youtube": {
+    "title": "머신러닝 기초, 스탠퍼드 원강의로 | Stanford CS229 #shorts",
+    "description": "회귀·분류부터 신경망, 확산 모델과 LLM까지 머신러닝 기초를 한 학기에 훑는 스탠퍼드 대표 수업이에요.\n\n강의 재생목록(원본): https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw\nStanford Online · CS229 Machine Learning · Spring 2026 · 강의 17편 (2026-12-09 기준)\n수업 사이트: https://cs229.stanford.edu\n\n1. 지도학습 기초 — 최소제곱, 일반화 선형 모델, 가우시안 판별 분석으로 예측과 분류의 바탕을 잡아요.\n2. 신경망과 역전파 — 신경망 구조와 역전파를 두 강의로 나눠 설명하고, 데이터 나누기 같은 실전 조언도 있어요.\n3. 비지도학습 — K-평균, 가우시안 혼합 모델과 EM, 주성분 분석(PCA)으로 정답 없는 데이터를 다뤄요.\n4. 요즘 주제까지 — 확산 모델, 표현 학습, 다음 단어 예측과 트랜스포머, 강화학습 정책 경사까지 이어져요.\n\n보는 곳: youtube.com/@stanfordonline\n재생목록 CS229 Spring 2026\n솔직 한 줄: 재생목록에 15·17·19강이 없고 18·20강은 제목이 겹쳐요. 선형대수·확률을 조금 알아야 따라가기 쉬워요.\n\n참고:\n- https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw\n- https://cs229.stanford.edu\n- https://www.youtube.com/@stanfordonline\n\nOIYO 테크픽 「명강의」 · 대학이 직접 공개한 강의를 60초로 소개해요. 강의 영상은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝",
+    "tags": [
+      "스탠퍼드",
+      "Stanford",
+      "무료강의",
+      "CS229",
+      "AI공부",
+      "명강의"
+    ],
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "머신러닝 기초, 스탠퍼드 원강의로\n\nStanford Online CS229 · 강의 17편 · 무료\n회귀·분류부터 신경망, 확산 모델과 LLM까지 머신러닝 기초를 한 학기에 훑는 스탠퍼드 대표 수업이에요.\n\n1. 지도학습 기초\n2. 신경망과 역전파\n3. 비지도학습\n4. 요즘 주제까지\n\n솔직 한 줄: 재생목록에 15·17·19강이 없고 18·20강은 제목이 겹쳐요. 선형대수·확률을 조금 알아야 따라가기 쉬워요.\n보는 곳: youtube.com/@stanfordonline\n재생목록 CS229 Spring 2026\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝 #대학강의"
+  },
+  "length": 55,
+  "video": "2026-12-09-stanford-cs229.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "머신러닝 기초, 스탠퍼드 원강의로.",
+    "스탠퍼드 씨에스 이이구, Stanford Online 공개 강의 17편. 머신러닝 기초를 한 학기에 훑는 스탠퍼드 대표 수업입니다.",
+    "1. 회귀와 분류로 지도학습의 바탕을 잡습니다.",
+    "2. 신경망과 역전파, 실전 조언을 다룹니다.",
+    "3. 정답 없는 데이터를 다루는 비지도학습을 배웁니다.",
+    "4. 확산 모델과 트랜스포머, 강화학습까지 이어집니다.",
+    "강의는 스탠퍼드 온라인 유튜브 재생목록에서 무료로 볼 수 있습니다.",
+    "솔직히 말하면, 재생목록에 빠진 회차가 있고, 선형대수와 확률을 조금 알아야 따라가기 쉽습니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "YGC4TRiyHZs",
+    "url": "https://youtu.be/YGC4TRiyHZs",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-09T14:17:34.871Z"
+  }
+}

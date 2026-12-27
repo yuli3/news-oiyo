@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-09-stanford-cs336",
+  "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+  "youtube": {
+    "title": "LLM을 처음부터 만드는 스탠퍼드 수업 | Stanford CS336 #shorts",
+    "description": "토크나이저부터 학습·추론·사후학습까지, 언어 모델 한 개를 직접 만들며 배우는 대학원 수업이에요.\n\n강의 재생목록(원본): https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV\nStanford Online · CS336 Language Modeling from Scratch · Spring 2026 · 강의 18편 (2026-12-09 기준)\n강의: Percy Liang, Tatsunori Hashimoto\n수업 사이트: https://cs336.stanford.edu\n\n1. 토크나이저와 구조 — 글자를 숫자로 바꾸는 토큰화부터 트랜스포머 구조, 어텐션 대안까지 첫 네 강의에서 다뤄요.\n2. GPU와 병렬 학습 — GPU·TPU, Triton 커널, 여러 장비에 나눠 학습하는 병렬화를 네 강의에 걸쳐 설명해요.\n3. 스케일링 법칙과 추론 — 모델을 얼마나 키울지 정하는 스케일링 법칙, 빠른 추론, 평가 방법을 배워요.\n4. 데이터와 사후학습 — 학습 데이터 고르기, 미드·사후학습, 검증 가능한 보상 강화학습(RLVR)과 정렬까지 이어져요.\n\n보는 곳: youtube.com/@stanfordonline\n재생목록 CS336 Spring 2026\n솔직 한 줄: 강의마다 80분 안팎인 영어 수업이에요. 과제를 따라 하려면 PyTorch로 코드를 짜 본 경험이 있어야 해요.\n\n참고:\n- https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV\n- https://cs336.stanford.edu\n- https://www.youtube.com/@stanfordonline\n\nOIYO 테크픽 「명강의」 · 대학이 직접 공개한 강의를 60초로 소개해요. 강의 영상은 쓰지 않고, 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝",
+    "tags": [
+      "스탠퍼드",
+      "Stanford",
+      "무료강의",
+      "CS336",
+      "AI공부",
+      "명강의"
+    ],
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "LLM을 처음부터 만드는 스탠퍼드 수업\n\nStanford Online CS336 · 강의 18편 · 무료\n토크나이저부터 학습·추론·사후학습까지, 언어 모델 한 개를 직접 만들며 배우는 대학원 수업이에요.\n\n1. 토크나이저와 구조\n2. GPU와 병렬 학습\n3. 스케일링 법칙과 추론\n4. 데이터와 사후학습\n\n솔직 한 줄: 강의마다 80분 안팎인 영어 수업이에요. 과제를 따라 하려면 PyTorch로 코드를 짜 본 경험이 있어야 해요.\n보는 곳: youtube.com/@stanfordonline\n재생목록 CS336 Spring 2026\n#스탠퍼드 #무료강의 #AI공부 #명강의 #머신러닝 #대학강의"
+  },
+  "length": 55,
+  "video": "2026-12-09-stanford-cs336.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "LLM을 처음부터 만드는 스탠퍼드 수업.",
+    "스탠퍼드 씨에스 삼삼육, Stanford Online 공개 강의 18편. 언어 모델을 처음부터 직접 만들며 배우는 대학원 수업입니다.",
+    "1. 토큰화와 트랜스포머 구조부터 시작합니다.",
+    "2. GPU와 커널, 병렬 학습을 네 강의에 걸쳐 다룹니다.",
+    "3. 스케일링 법칙과 추론, 평가를 배웁니다.",
+    "4. 데이터와 사후학습, 강화학습 정렬까지 이어집니다.",
+    "강의는 스탠퍼드 온라인 유튜브 재생목록에서 무료로 볼 수 있습니다.",
+    "솔직히 말하면, 한 편에 80분 안팎인 영어 수업이고, 과제는 파이토치 경험이 필요합니다.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "1p6G9rwYJ80",
+    "url": "https://youtu.be/1p6G9rwYJ80",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-09T14:11:03.689Z"
+  }
+}

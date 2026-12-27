@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-14-mitmproxy",
+  "url": "https://github.com/mitmproxy/mitmproxy",
+  "youtube": {
+    "title": "앱이 주고받는 요청을 들여다보는 도구 | mitmproxy #shorts",
+    "description": "HTTP/1, HTTP/2, 웹소켓 트래픽을 중간에서 가로채 보여 주는 프록시예요. SSL/TLS 도 다루고, 화면이 세 가지로 나와요.\n\n저장소: https://github.com/mitmproxy/mitmproxy\n별 47,606개 · MIT · Python (2026-12-14 GitHub 기준)\n\n1. 터미널 화면으로 본다 — mitmproxy 는 콘솔 인터페이스로 요청과 응답을 하나씩 살펴보는 대화형 도구예요.\n2. 명령줄로 흘려 받는다 — mitmdump 는 명령줄 버전이에요. README 는 HTTP 용 tcpdump 라고 소개해요.\n3. 브라우저 화면으로 본다 — mitmweb 은 같은 기능을 웹 화면으로 보여 줘요. 설치하면 세 명령이 함께 들어와요.\n\n설치: brew install --cask mitmproxy\n솔직 한 줄: 리눅스 배포판 저장소의 패키지는 프로젝트가 관리하지 않아 최신판보다 늦을 수 있어요. 공식 문서는 mitmproxy.org 의 실행 파일을 권해요. 그리고 내 기기, 내 트래픽을 살펴보는 데에만 쓰세요.\n\n참고:\n- https://github.com/mitmproxy/mitmproxy\n- https://docs.mitmproxy.org/stable/overview-installation\n\nOIYO 테크픽 · 매일 깃허브·스킬 하나를 60초로. 화면은 OIYO가 만든 글자 카드예요.\n\n나레이션: AI 음성(Supertonic)\n\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자",
+    "tags": [
+      "깃허브",
+      "GitHub",
+      "클로드코드",
+      "Claude Code",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "앱이 주고받는 요청을 들여다보는 도구\n\nmitmproxy/mitmproxy · 별 4.7만\nHTTP/1, HTTP/2, 웹소켓 트래픽을 중간에서 가로채 보여 주는 프록시예요. SSL/TLS 도 다루고, 화면이 세 가지로 나와요.\n\n1. 터미널 화면으로 본다\n2. 명령줄로 흘려 받는다\n3. 브라우저 화면으로 본다\n\n솔직 한 줄: 리눅스 배포판 저장소의 패키지는 프로젝트가 관리하지 않아 최신판보다 늦을 수 있어요. 공식 문서는 mitmproxy.org 의 실행 파일을 권해요. 그리고 내 기기, 내 트래픽을 살펴보는 데에만 쓰세요.\n저장소: github.com/mitmproxy/mitmproxy\n#깃허브 #클로드코드 #AI에이전트 #오픈소스 #개발자 #바이브코딩"
+  },
+  "length": 48,
+  "video": "2026-12-14-mitmproxy.mp4",
+  "narration": {
+    "engine": "supertonic-3",
+    "voice": "M1"
+  },
+  "lines": [
+    "앱이 주고받는 요청을 들여다보는 도구.",
+    "엠아이티엠 프록시, 깃허브 별 4.7만 개. 내 프로그램이 주고받는 웹 요청을 중간에서 보여 주는 프록시입니다.",
+    "1. 엠아이티엠 프록시는 터미널에서 요청과 응답을 하나씩 살펴봅니다.",
+    "2. 엠아이티엠 덤프는 명령줄 버전이라 스크립트에 넣기 좋습니다.",
+    "3. 엠아이티엠 웹은 같은 내용을 브라우저 화면으로 보여 줍니다.",
+    "맥에서는 홈브루 한 줄로 설치합니다.",
+    "솔직히 말하면, 리눅스 배포판 패키지는 최신판보다 늦을 수 있고, 내 기기의 내 트래픽에만 쓰세요.",
+    "링크는 설명란. AI 음성입니다."
+  ],
+  "youtubeUpload": {
+    "id": "kYkIKB_fWxY",
+    "url": "https://youtu.be/kYkIKB_fWxY",
+    "channelId": "UCz77aCh3DXiF0vFjHo6kwMw",
+    "privacy": "public",
+    "uploadedAt": "2026-12-14T02:26:53.716Z"
+  }
+}
