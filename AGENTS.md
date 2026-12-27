@@ -69,7 +69,7 @@ collect-market.mjs → company-brain/reports/market-latest.json
 - **URL은 https만.** 어댑터가 거부한다.
 - **GeekNews는 원본 URL만.** `news.hada.io` 토픽 링크가 아니라 그 글의 원본 주소를 쓴다. `collect-news.mjs`가 자동 해석한다.
 - **추측성·YMYL 제외.** 확인되지 않은 루머와 의료·건강은 이 파이프라인이 검증할 수 없다.
-- **본문 번역·직접 요약 (2026-10-13~).** 그날 항목마다 직접 쓴 요약과 GeekNews식 본문 번역을 `src/data/translations/<date>/<id>.md`에 둔다. sync가 overlay하고, 이 요약이 아래 2026-09-23 정책보다 우선한다. 절차, 스키마, 스타일, `npm run translations:pending` / `translations:check`: **[docs/translation-workflow.md](docs/translation-workflow.md)**.
+- **본문 번역·직접 요약 (2026-10-13~).** 그날 항목마다 직접 쓴 요약과 GeekNews식 본문 번역을 `src/data/translations/<date>/<id>.md`에 둔다. sync가 overlay하고, 이 요약이 아래 2026-09-23 정책보다 우선한다. 절차, 스키마, 스타일, `npm run translations:pending` / `translations:check`: **[docs/translation-workflow.md](docs/translation-workflow.md)**. 2026-12-28부터 글은 Hermes(무료 모델)가 쓰고 Claude가 원문과 견줘 확인한 것만 올린다(`docs/translation-workflow.md`).
 - **한국어 제목 `titleKo` (2026-11-28 세운).** 원제에 한글이 없으면 번역 파일 머리말에 `titleKo`를 쓴다. 화면·RSS·검색은 한국어 제목을 먼저 보이고 원제는 작게 남긴다. `title`(원제)은 중복 제거·묶기 기준이라 바꾸지 않는다. 2026-11-29 이후 날짜는 `translations:check`가 막는다. 토큰 절약 절차도 같은 문서에 있다.
 - **항목 설명(`summary`) 정책 (2026-09-23).** 길이는 240자에서 자르고, URL 한 줄은 설명이 아니므로 버린다.
   - **GeekNews:** 피드 Atom `<content type="html">`만 `summary`로 쓴다(원문). 지어내지 않는다. `news.hada.io` 토픽은 계속 원본 URL로 해석한다.
