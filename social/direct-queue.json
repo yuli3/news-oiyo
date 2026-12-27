@@ -4606,8 +4606,8 @@
    },
    "quality": {
     "verdict": "pass",
-    "score": 86.5,
-    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep1"
+    "score": 86.3,
+    "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep1"
    },
    "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ, 12-26 세운 카드 「실사풍 AI 드라마로 1화」. 제작 맥 _data/social-oiyo/regression-maknae/ep1/, 사본 /mnt/project-files/regression-maknae-2026-12-26/ep1/"
   }
