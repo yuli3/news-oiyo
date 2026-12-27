@@ -4423,6 +4423,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-leave-cash"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
+  },
+  {
+   "slug": "animal-explainer-q-penguin-pebble",
+   "title": "펭귄 조약돌, 청혼 선물일까",
+   "text": "젠투펭귄 조약돌의 진짜 쓰임은 둥지 재료.",
+   "tags": "#알고보면신기한동물 #펭귄 #동물상식 #AI영상",
+   "url": "https://oiyo.net/ko/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/animal-explainer-q-penguin-pebble.mp4",
+   "youtube": {
+    "title": "펭귄은 조약돌로 청혼할까? #shorts",
+    "description": "젠투펭귄이 물고 오는 조약돌은 사실 둥지 재료예요. 돌을 쌓아 알이 언 땅과 녹은 물에 닿지 않게 하고, 남극엔 쓸 만한 돌이 귀해서 옆집 돌을 몰래 훔치기도 해요. 청혼 선물이라는 이야기는 아직 증거가 부족하대요.\n\n출처: BBC Discover Wildlife https://www.discoverwildlife.com/animal-facts/birds/why-do-penguins-give-stones-to-each-other\n\n알고 보면 신기한 동물 다른 편과 오이요 도구 모음: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=animal_explainer&utm_content=q-penguin-pebble\n\n영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요. 실제 젠투펭귄이 하는 행동만 담았어요. 효과음은 무료 효과음이에요.\n\n#알고보면신기한동물 #펭귄 #젠투펭귄 #동물상식 #AI영상 #shorts",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-29"
+   },
+   "times": {
+    "youtube": "20:00"
+   },
+   "utm_campaign": "animal_explainer",
+   "source": "3차 기안서 claude.ai/artifact/WaQRpGUNhFRJfMRpo6ac4u Q편, 12-26 세운 「음성 필요, AI 창작은 업로드 때 체크만」 반영(소희 내레이션). 제작 기록 /mnt/project-files/realistic-animal-shorts-2026-12-25/src/build_vo.py",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#animal-q-penguin-pebble"
+   }
   }
  ]
 }
