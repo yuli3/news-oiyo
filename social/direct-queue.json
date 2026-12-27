@@ -4512,6 +4512,68 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-dismissal-notice"
    },
    "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md"
+  },
+  {
+   "slug": "tool-trial-animate-pipe",
+   "title": "겨울엔 왜 수도관이 얼어 터질까?",
+   "text": "물은 얼면 다른 물질과 달리 부피가 커져요. 얼음 속 물 분자들이 수소결합으로 육각형 틀을 이루면서 빈 공간이 생기기 때문이에요. 꽉 막힌 수도관 안에서 얼음이 커지면 관이 못 견디고 터져요. 영하 10도 밑 추위가 이어지면 계량기 통은 헌 옷으로 채우고, 수도꼭지를 조금 틀어 두세요. 언 관은 미지근한 물로 천천히 녹이고, 50도 넘는 뜨거운 물은 피하세요.",
+   "tags": "#수도관동파 #동파예방 #겨울 #과학 #생활과학 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-pipe.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-animate-pipe.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "겨울엔 왜 수도관이 얼어 터질까? #shorts",
+    "description": "물은 얼면 다른 물질과 달리 부피가 커져요. 얼음 속 물 분자들이 수소결합으로 육각형 틀을 이루면서 빈 공간이 생기기 때문이에요. 꽉 막힌 수도관 안에서 얼음이 커지면 관이 못 견디고 터져요. 영하 10도 밑 추위가 이어지면 계량기 통은 헌 옷으로 채우고, 수도꼭지를 조금 틀어 두세요. 언 관은 미지근한 물로 천천히 녹이고, 50도 넘는 뜨거운 물은 피하세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=pipe_freeze\n자료: 한국화학연구원 「생활화학 질문 30」 Q26 https://chemielove.krict.re.kr/resources/images/book/book_lifechemie_q26.pdf · 사이언스타임즈 https://www.sciencetimes.co.kr/news/물은-왜-생명의-근원이-되었을까/ · 서울시 https://mediahub.seoul.go.kr/archives/2003221 · 기상청 한파 행동요령 https://www.weather.go.kr/w/hazard/coldwave/safety-guide.do\n※ 그림 속 분자·얼음 모양은 단순화한 도해예요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit\n#수도관동파 #동파예방 #겨울 #과학 #생활과학 #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "물은 얼면 다른 물질과 달리 부피가 커져요. 얼음 속 물 분자들이 수소결합으로 육각형 틀을 이루면서 빈 공간이 생기기 때문이에요. 꽉 막힌 수도관 안에서 얼음이 커지면 관이 못 견디고 터져요. 영하 10도 밑 추위가 이어지면 계량기 통은 헌 옷으로 채우고, 수도꼭지를 조금 틀어 두세요. 언 관은 미지근한 물로 천천히 녹이고, 50도 넘는 뜨거운 물은 피하세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=pipe_freeze\n자료: 한국화학연구원 「생활화학 질문 30」 Q26 https://chemielove.krict.re.kr/resources/images/book/book_lifechemie_q26.pdf · 사이언스타임즈 https://www.sciencetimes.co.kr/news/물은-왜-생명의-근원이-되었을까/ · 서울시 https://mediahub.seoul.go.kr/archives/2003221 · 기상청 한파 행동요령 https://www.weather.go.kr/w/hazard/coldwave/safety-guide.do\n※ 그림 속 분자·얼음 모양은 단순화한 도해예요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit\n#수도관동파 #동파예방 #겨울 #과학 #생활과학 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-08",
+    "instagram": "2027-02-14"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-pipe"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md"
+  },
+  {
+   "slug": "tool-trial-desktop-kit-voluntary-quit",
+   "title": "내가 그만둬도 실업급여 받을 수 있을까? Claude에게 물어봤더니",
+   "text": "원칙은 스스로 그만두면 실업급여를 못 받아요(고용보험법 제58조). 하지만 시행규칙 별표2에 정당한 이직 사유가 정해져 있어요. 그만두기 전 1년 안에 임금체불이 2개월 이상이었거나, 직장 내 괴롭힘을 당해 그만둔 경우가 그 예예요. 단, 이직 전 18개월 동안 피보험 단위기간이 180일 이상이어야 해요.",
+   "tags": "#실업급여 #자진퇴사 #고용보험 #직장인 #Claude #오이요",
+   "url": "https://tools.oiyo.net/ko/voluntary-quit-unemployment-checker/",
+   "utm_campaign": "tool_trial",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-voluntary-quit.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tool-trial-desktop-kit-voluntary-quit.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "내가 그만둬도 실업급여 받을 수 있을까? Claude에게 물어봤더니 #shorts",
+    "description": "원칙은 스스로 그만두면 실업급여를 못 받아요(고용보험법 제58조). 하지만 시행규칙 별표2에 정당한 이직 사유가 정해져 있어요. 그만두기 전 1년 안에 임금체불이 2개월 이상이었거나, 직장 내 괴롭힘을 당해 그만둔 경우가 그 예예요. 단, 이직 전 18개월 동안 피보험 단위기간이 180일 이상이어야 해요.\n내 경우 점검하기: https://tools.oiyo.net/ko/voluntary-quit-unemployment-checker/?utm_source=youtube&utm_medium=shorts&utm_campaign=tool_trial&utm_content=voluntary_quit\n공식 자료: 고용보험법 제58조 https://www.law.go.kr/법령/고용보험법/제58조 · 제40조 https://www.law.go.kr/법령/고용보험법/제40조 · 시행규칙 별표2 https://www.law.go.kr/법령별표서식/(고용보험법%20시행규칙,2)\n※ 정당한 사유는 이 밖에도 더 있어요. 최종 판단은 고용센터에서 해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#실업급여 #자진퇴사 #고용보험 #직장인 #Claude #오이요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "원칙은 스스로 그만두면 실업급여를 못 받아요(고용보험법 제58조). 하지만 시행규칙 별표2에 정당한 이직 사유가 정해져 있어요. 그만두기 전 1년 안에 임금체불이 2개월 이상이었거나, 직장 내 괴롭힘을 당해 그만둔 경우가 그 예예요. 단, 이직 전 18개월 동안 피보험 단위기간이 180일 이상이어야 해요.\n내 경우 점검하기: https://tools.oiyo.net/ko/voluntary-quit-unemployment-checker/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=voluntary_quit\n공식 자료: 고용보험법 제58조 https://www.law.go.kr/법령/고용보험법/제58조 · 제40조 https://www.law.go.kr/법령/고용보험법/제40조 · 시행규칙 별표2 https://www.law.go.kr/법령별표서식/(고용보험법%20시행규칙,2)\n※ 정당한 사유는 이 밖에도 더 있어요. 최종 판단은 고용센터에서 해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#실업급여 #자진퇴사 #고용보험 #직장인 #Claude #오이요"
+   },
+   "dates": {
+    "youtube": "2027-02-09",
+    "instagram": "2027-02-15"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-voluntary-quit"
+   },
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md"
   }
  ]
 }
