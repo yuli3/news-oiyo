@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-28-whittaker-agent-access",
+  "date": "2026-12-28",
+  "kind": "talk",
+  "talk": {
+    "title": "AI agents look a lot like malware, says Signal's Meredith Whittaker",
+    "speaker": "Meredith Whittaker",
+    "speakerKo": "메러디스 휘태커",
+    "host": "Nilay Patel",
+    "hostKo": "닐레이 파텔",
+    "date": "2026-12-17",
+    "lang": "영어 대담",
+    "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU"
+  },
+  "hook": "AI 비서에게 다 열어 주면 생기는 일",
+  "hookEm": "다 열어 주면",
+  "oneLiner": "메신저 시그널 대표가, 운영체제에 들어온 AI 비서가 메시지까지 읽게 되면 암호화만으로는 대화를 지킬 수 없다고 말했어요. 우리는 무엇을 막아 뒀는지도 적었어요.",
+  "oneLinerSay": "AI 비서가 메시지까지 읽게 되면, 암호화만으로는 대화를 지킬 수 없다는 경고입니다.",
+  "steps": [
+    {
+      "tag": "요점",
+      "title": "암호화해도 비서가 읽으면 끝",
+      "body": "비서가 일하려면 카드·달력·메시지를 봐야 해요. 그러면 대화의 안전은 앱이 아니라 비서가 그 내용을 어떻게 다루느냐에 달려요.",
+      "say": "비서가 메시지를 읽는 순간, 대화의 안전은 앱이 아니라 비서에게 달립니다."
+    },
+    {
+      "tag": "요점",
+      "title": "넓은 권한, 묻지 않는 행동",
+      "body": "아주 넓은 권한을 받고 하나하나 묻지 않고 움직이는 모습이 악성코드와 닮았다고 했어요.",
+      "say": "넓은 권한을 받고 묻지 않고 움직이는 모습이, 악성코드와 닮았다고 했습니다."
+    },
+    {
+      "tag": "요점",
+      "title": "시그널은 화면 읽기를 막았다",
+      "body": "아이폰과 안드로이드에서 화면 캡처를 막아 비서가 대화를 못 읽게 했어요. 맥에서는 아직 막을 방법이 없다고 해요.",
+      "say": "시그널은 폰에서 화면 캡처를 막았지만, 맥에서는 아직 방법이 없다고 합니다."
+    },
+    {
+      "tag": "우리 사례",
+      "title": "열쇠는 에이전트 손 밖에",
+      "body": "우리 에이전트는 토큰을 새로 만들 수 없고, 열쇠 파일은 권한이 느슨하면 읽기를 거부해요. 올라가는 커밋은 CI가 비밀값을 찾아봐요.",
+      "say": "저희 에이전트는 토큰을 만들 수 없고, 커밋마다 비밀값이 섞였는지 검사합니다."
+    }
+  ],
+  "practice": {
+    "label": "커밋마다 도는 비밀값 검사",
+    "where": "python3 scripts/check-operating-secrets.py\n# 비밀값이 섞인 커밋 → CI 실패",
+    "also": "찾은 값은 로그에 찍지 않고 가려서 알려요.",
+    "say": "커밋에 비밀값이 섞이면 CI가 실패하고, 값은 가려서 알려 줍니다."
+  },
+  "caveat": "우리 에이전트도 맥의 파일에는 넓게 접근해요. 막은 건 열쇠 값과 되돌릴 수 없는 일 정도예요.",
+  "caveatSay": "저희 에이전트도 파일에는 넓게 접근하고, 막은 건 열쇠와 되돌릴 수 없는 일 정도입니다.",
+  "sources": [
+    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+  ]
+}
