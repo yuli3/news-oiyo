@@ -5028,6 +5028,35 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#techpick-deep-sea-free-3d@2026-12-28T18:56:15+09:00"
    },
    "source": "마케팅팀 · 무료 크레딧 작품 기안 (세운 12-28 「소셜미디어 컨텐츠도 시험삼아」, 카드 「테크픽 유튜브+인스타에 올리기」). 소재 /mnt/project-files/free-credit-proposal-2026-12-28/social-test/README.md"
+  },
+  {
+   "slug": "quote-date-same",
+   "hook": "질문",
+   "title": "AI 회사 대표 셋이 찍은 해, 2026~2030",
+   "text": "AI 회사 대표 세 사람이 서로 다른 자리에서 비슷한 해를 찍었습니다.",
+   "tags": "#AI #AGI #샘올트먼 #다리오아모데이 #데미스허사비스 #그사람말무슨뜻이에요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "quote-explainer",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/quote-date-same.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/quote-date-same.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "AI 회사 대표 셋이 찍은 해, 2026~2030 #shorts",
+    "description": "AI 회사 대표 세 사람이 서로 다른 자리에서 비슷한 해를 찍었습니다.\n샘 올트먼(OpenAI)은 2025년 6월 블로그에 \"2026년엔 새로운 통찰을 찾아내는 시스템이, 2027년엔 실제 세상에서 일하는 로봇이 나올 수 있다\"고 썼습니다. 다리오 아모데이(Anthropic)는 2026년 2월 인터뷰에서 데이터센터 안 \"천재들의 나라\"에 1~2년 안에 닿을 것 같다고 했고, 데미스 허사비스(Google DeepMind)는 2026년 5월 I/O 무대를 \"우리는 특이점의 기슭에 서 있다\"는 말로 맺었습니다(Axios는 그가 사람 수준 AI를 2030년 무렵으로 본다고 보도).\n세 사람의 날짜는 2026~2030년 사이로 모입니다. 다만 셋 다 AI를 만들어 파는 회사의 대표입니다. AI 연구자 2,778명 설문에서는 '모든 일에서 사람을 넘을 확률 50%'가 2047년이었습니다. 2027년 말에 이 표를 다시 맞춰 보겠습니다.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=quote-explainer&utm_content=date-same\n\n원문(영어)\n- 샘 올트먼, The Gentle Singularity (2025.6.10) https://blog.samaltman.com/the-gentle-singularity\n- 다리오 아모데이, Dwarkesh Patel 인터뷰 (2026.2.13) https://www.dwarkesh.com/p/dario-amodei-2\n- 데미스 허사비스, Google I/O 2026 (Semafor 2026.5.20) https://www.semafor.com/article/05/20/2026/google-exec-demis-hassabis-predicts-were-at-the-foothills-of-the-singularity\n- Axios 보도 (2026.5.26) https://axios.com/2026/05/26/deepmind-ceo-demis-hassabis\n- Grace 외, Thousands of AI Authors on the Future of AI (2024, CC BY 4.0) https://arxiv.org/abs/2401.02843\n\n사진 (위키미디어 공용)\n- \"Sam Altman speaking at TED\" by Steve Jurvetson, CC BY 2.0, via Wikimedia Commons\n- \"Sam Altman November 2022\" by Village Global, CC BY 2.0, via Wikimedia Commons\n- \"Meeting with Masayoshi Son and Sam Altman (February 3, 2025)\" by 首相官邸ホームページ / Office of the Prime Minister of Japan Official Website, CC BY 4.0, via Wikimedia Commons\n- \"Dario Amodei at TechCrunch Disrupt 2023 01\" by TechCrunch, CC BY 2.0, via Wikimedia Commons\n- \"Dario Amodei at TechCrunch Disrupt 2023 02 (cropped)\" by TechCrunch, CC BY 2.0, via Wikimedia Commons\n- \"Dario Amodei at TechCrunch Disrupt 2023 06\" by TechCrunch, CC BY 2.0, via Wikimedia Commons\n- \"Demis Hassabis at the 2024 Nobel Lectures 2\" by Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons\n- \"Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 5 (cropped)\" by John Sears, CC BY-SA 4.0, via Wikimedia Commons\n- \"Demis Hassabis in 2025 by Christopher Michel\" by Cmichel67, CC BY-SA 4.0, via Wikimedia Commons\n\n영상: 미 상원 법사위원회 청문회 공식 녹화 (2023.5.16, 2023.7.25), 미 연방정부 저작물(퍼블릭 도메인) https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence , https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-principles-for-regulation\n번역·정리·그래프는 OIYO가 했습니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI), 효과음은 Mixkit 녹음입니다.\n\n#AI #AGI #샘올트먼 #다리오아모데이 #데미스허사비스 #그사람말무슨뜻이에요",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-31"
+   },
+   "time": "12:00",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ie-date-same@2026-12-28T18:37:49+09:00"
+   },
+   "source": "마케팅팀 · 그 사람 말, 무슨 뜻이에요? ① 날짜표 실제 자료판 (세운 12-28 「이 방식이 마음에 들어요. 앞으로도 계속.」). 소재 기록 /mnt/project-files/influencer-explainer-2026-12-27/remake/ (photos.md, footage.md)"
   }
  ]
 }
