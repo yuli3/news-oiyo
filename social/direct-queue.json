@@ -4761,6 +4761,33 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#cheom-fill-shake"
    },
    "source": "마케팅팀 · 첨성대 3D 쇼츠 시범(세운 12-28 카드 「첨성대 쇼츠 1편 시범」). 기록 /mnt/project-files/cheom-short-2026-12-28"
+  },
+  {
+   "slug": "jipsa-newyear-2027",
+   "title": "7은 어디 갔지? 새해 케이크 범인 | 집사 공감툰",
+   "hook": "웃음",
+   "text": "2026년 마지막 밤, 7은 어디 갔지?",
+   "tags": "#고양이 #강아지 #집사 #새해 #집사공감툰 #2027",
+   "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-newyear-2027",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-newyear-2027.mp4",
+   "dates": {
+    "youtube": "2026-12-31"
+   },
+   "time": "22:00",
+   "ytChannel": "jipsa",
+   "youtube": {
+    "title": "7은 어디 갔지? 새해 케이크 범인 🎂 | 집사 공감툰 #shorts",
+    "description": "2026년 마지막 밤, 보리가 케이크에 2·0·2를 꽂았는데… 7이 없어요.\n범인은 누구일까요? 새해 복 많이 받으세요!\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-newyear-2027\n\n그림은 Google Gemini로 만든 수채화(AI), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #강아지 #집사 #새해 #집사공감툰 #2027",
+    "categoryId": "15",
+    "containsSyntheticMedia": true
+   },
+   "utm_campaign": "jipsa",
+   "source": "마케팅팀 · 세운 12-28 X 링크(아이디어만)+카드 「만들기」. Gemini 수채화 4장+Flow+Mixkit. 소재 기록 /mnt/project-files/jipsa-newyear-2026-12-28/list.md",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.4,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-newyear-2027@2026-12-28T16:51:28+09:00"
+   }
   }
  ]
 }
