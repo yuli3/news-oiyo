@@ -322,12 +322,12 @@ test("send flag without a mailer exits 2", () => {
   assert.match(result.stderr, /보내지 않았습니다/);
 });
 
-test("new-year launch notice gets its own confirmation copy and topic", async () => {
+test("new-year alert is closed; weekly signup still works", async () => {
   const run = await apply({ topic: "new-year-2027" });
-  assert.equal(run.result.status, 202);
-  assert.equal(run.mailer.sent[0].subject, "[OIYO 신년운세] 출시 알림 수신 확인");
-  assert.ok(run.mailer.sent[0].text.includes("주간 AI·금융 소식은 보내지 않습니다"));
-  assert.deepEqual((await run.store.getByEmail("reader@example.com")).topics, ["new-year-2027"]);
+  assert.equal(run.result.status, 410);
+  assert.equal(run.result.body.error, "topic_closed");
+  assert.equal(run.mailer.sent.length, 0);
+  assert.equal(await run.store.getByEmail("reader@example.com"), null);
 
   const weekly = await apply({ email: "weekly@example.com" });
   assert.equal(weekly.mailer.sent[0].subject, "[OIYO AI·금융] 수신 확인");

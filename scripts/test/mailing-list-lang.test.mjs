@@ -20,18 +20,21 @@ test("English applies only to the new-year alert; anything else stays Korean", (
   assert.equal(normalizeLang(undefined, "new-year-2027"), "ko");
 });
 
-test("English new-year signup gets an English confirmation and keeps lang on the record", async () => {
+test("closed new-year alert takes no new signups and sends no mail", async () => {
   const store = createMemoryStore();
   const out = mailer();
   const result = await subscribe({ store, mailer: out, now: NOW, origin: ORIGIN, limiter: createLimiter(),
     email: "reader@example.com", consent: true, topic: "new-year-2027", lang: "en", ip: "203.0.113.10" });
-  assert.equal(result.status, 202);
-  assert.match(out.sent[0].subject, /Confirm your 2027 New Year report alert/);
-  assert.match(out.sent[0].text, /\/subscribe\/confirm\/\?token=/);
-  assert.match(out.sent[0].text, /Unsubscribe:\n.*\/subscribe\/unsubscribe\/\?token=/);
-  const record = await store.getByEmail("reader@example.com");
-  assert.deepEqual(record.topics, ["new-year-2027"]);
-  assert.equal(record.lang, "en");
+  assert.equal(result.status, 410);
+  assert.equal(result.body.error, "topic_closed");
+  assert.equal(out.sent.length, 0);
+  assert.equal(await store.getByEmail("reader@example.com"), null);
+});
+
+test("English confirmation copy for the new-year alert still renders for old records", () => {
+  const mail = buildConfirmMail({ origin: ORIGIN, confirmToken: "a".repeat(43), unsubToken: "b".repeat(43), topic: "new-year-2027", lang: "en" });
+  assert.match(mail.subject, /Confirm your 2027 New Year report alert/);
+  assert.match(mail.text, /Unsubscribe:\n.*\/subscribe\/unsubscribe\/\?token=/);
 });
 
 test("weekly signup ignores lang=en", () => {
