@@ -19,7 +19,7 @@ test("start redirects to Instagram login with a stored state", async () => {
 test("callback exchanges the code and stores only allowed accounts", async () => {
     const e = env(); e.IG_CONNECT.m.set("state:s1", "1"); e.IG_CONNECT.m.set("state:s2", "1");
     const calls: string[] = [];
-    const f = (user: string) => async (u: string) => { calls.push(String(u)); return String(u).includes("oauth/access_token") ? ok({ access_token: "long" }) : String(u).includes("assigned_instagram_accounts") ? ok({ data: [{ id: "178", username: user }] }) : ok({ client_business_id: "biz" }); };
+    const f = (user: string) => async (u: string | URL | Request) => { calls.push(String(u)); return String(u).includes("oauth/access_token") ? ok({ access_token: "long" }) : String(u).includes("assigned_instagram_accounts") ? ok({ data: [{ id: "178", username: user }] }) : ok({ client_business_id: "biz" }); };
     const r = await handle(new Request("https://x.dev/callback?code=abc%23_&state=s1"), e, f("checkfirst.82"));
     assert.equal(r.status, 200);
     assert.deepEqual((({ token, user_id, client_business_id }) => ({ token, user_id, client_business_id }))(JSON.parse(e.IG_CONNECT.m.get("token:checkfirst.82")!)), { token: "long", user_id: "178", client_business_id: "biz" });
