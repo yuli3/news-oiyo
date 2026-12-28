@@ -9,7 +9,7 @@
 4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
 
 ## 항목
-`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), times{youtube,instagram}(플랫폼마다 시각이 다를 때), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun), utm_campaign`.
+`slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), times{youtube,instagram}(플랫폼마다 시각이 다를 때), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun|checkfirst), images(인스타 카드 뉴스: 공개 JPEG 1~10장, 2장 이상이면 캐러셀 · video 대신), utm_campaign`.
 `youtube{title,description,longform,containsSyntheticMedia}` / `instagram{caption}`로 문구를 통째로 바꿀 수 있다. 롱폼은 `thumbnail`(공개 이미지 주소, 1280×720 jpg·png, 2MB 이하)을 적으면 맞춤 섬네일도 넣는다. 이미 올라간 영상에도 된다. 테스트 `tests/social-direct.test.ts`가 같은 채널·같은 날 겹침을 막는다.
 
 ## 비밀값 (Settings → Secrets → Actions)
@@ -20,6 +20,7 @@
 | `YT_GIUN_REFRESH_TOKEN` | 오늘의 기운 OIYO UC_TQYo5AkOXnzH1Kh5HAsbg | 같음, 「오늘의 기운 OIYO」 |
 | `IG_OIYO_TOKEN`·`IG_OIYO_ID` | oiyo_net 릴스 | Meta 개발자 앱(유형 비즈니스) → Instagram API with Instagram Login → 계정 추가 → 장기 토큰(60일, 아래 갱신) · IG 사용자 ID |
 | `IG_GIUN_TOKEN`·`IG_GIUN_ID` | oneul.giun | 같음 |
+| `IG_CHECKFIRST_TOKEN`·`IG_CHECKFIRST_ID` | checkfirst.82 「꼭 챙기세요」 카드 뉴스 | 같음 (앱 OIYO Publisher → 역할에서 Instagram 테스터로 먼저 초대·수락) |
 
 토큰 채널 이름·ID가 대기열 `accounts`와 다르면 멈춘다(엉뚱한 채널 방지). 비밀값이 없는 계정은 로그만 남기고 건너뛴다.
 인스타 장기 토큰은 60일 만료 → 50일마다 `GET graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token` (Hermes 월 1회 작업에 둔다).
