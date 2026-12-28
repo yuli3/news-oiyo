@@ -46,6 +46,12 @@
     "big": "25%",
     "bigLabel": "총급여의 이만큼을 넘게 쓴 돈부터",
     "src": "조세특례제한법 제126조의2"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 92.7,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-card-deadline@2026-12-28T14:48:05+09:00"
    }
   },
   {
@@ -130,6 +136,12 @@
     "big": "D-1",
     "bigLabel": "금융사 입금 마감 시각을 먼저 확인",
     "src": "소득세법 제59조의3"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.7,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-irp-deadline@2026-12-28T14:48:05+09:00"
    }
   },
   {
@@ -259,6 +271,12 @@
     "big": "1장",
     "bigLabel": "전 회사 원천징수영수증",
     "src": "소득세법 제138조 · 정책브리핑"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.7,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-job-change@2026-12-28T14:48:05+09:00"
    }
   },
   {
@@ -524,6 +542,12 @@
     "big": "170만 원",
     "bigLabel": "최대로 줄어드는 세금",
     "src": "조세특례제한법 제95조의2"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.0,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-rent-credit@2026-12-28T14:48:05+09:00"
    }
   },
   {
@@ -748,6 +772,12 @@
     "big": "150만 원",
     "bigLabel": "넘으면 이 공제가 통째로 빠져요",
     "src": "소득세법 제50조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.3,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-dependent-500@2026-12-28T14:48:06+09:00"
    }
   },
   {
