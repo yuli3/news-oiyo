@@ -4999,6 +4999,35 @@
     "score": 87.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-dog-tilt@2026-12-28T17:21:21+09:00"
    }
+  },
+  {
+   "slug": "techpick-deep-sea-free-3d",
+   "hook": "반전",
+   "title": "이 심해 생물들, 전부 공짜로 만들었어요",
+   "text": "무료 크레딧만으로 심해 3D 모델 7개를 만들었어요.",
+   "tags": "#3D #무료AI #Meshy #심해 #테크픽",
+   "url": "https://www.meshy.ai/?utm_source=instagram&utm_medium=shorts&utm_campaign=techpick&utm_content=techpick-deep-sea-free-3d",
+   "utm_campaign": "techpick",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/techpick-deep-sea-free-3d.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/techpick-deep-sea-free-3d.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "이 심해 생물들, 전부 공짜로 만들었어요 #shorts",
+    "description": "무료 크레딧만으로 심해 3D 모델 7개를 만들었어요.\n① 글 한 줄 → 그림 (3크레딧)\n② 그림 → 3D (10크레딧)\n③ 1분 뒤 완성. 모델 하나에 20~23크레딧이 들었어요.\n\n만드는 곳(Meshy 공식): https://www.meshy.ai/?utm_source=youtube&utm_medium=shorts&utm_campaign=techpick&utm_content=techpick-deep-sea-free-3d\n\n3D 모델: Meshy (CC BY 4.0). 모델은 Meshy 무료판 AI가 만들었고, 장면은 three.js로 렌더했어요. 음악은 Google Flow Music(AI), 효과음은 Mixkit 녹음이에요.\n\n#3D #무료AI #Meshy #심해 #테크픽",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-02-11",
+    "instagram": "2027-02-16"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#techpick-deep-sea-free-3d@2026-12-28T18:56:15+09:00"
+   },
+   "source": "마케팅팀 · 무료 크레딧 작품 기안 (세운 12-28 「소셜미디어 컨텐츠도 시험삼아」, 카드 「테크픽 유튜브+인스타에 올리기」). 소재 /mnt/project-files/free-credit-proposal-2026-12-28/social-test/README.md"
   }
  ]
 }
