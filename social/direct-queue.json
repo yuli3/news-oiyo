@@ -4726,6 +4726,41 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#hf-muse-prompts-100"
    },
    "source": "마케팅팀 · HyperFrames 쇼츠(세운 12-27 주제 정정, 12-28 「멈춰있던 작업들 재개」; 채널은 코디네이터 추천 테크픽). 기록 /mnt/project-files/hf-shorts-2026-12-27/notes.md"
+  },
+  {
+   "slug": "cheom-fill-shake",
+   "title": "속을 채운 첨성대, 정말 지진에 강할까?",
+   "text": "첨성대 아래쪽 절반은 속이 잡석으로 꽉 차 있어요. 이게 지진을 버틴 비결일까요? 실제 크기 모형으로 빈 탑과 채운 탑을 10번씩 흔들어 봤더니, 크게 무너진 횟수는 2번 대 2번으로 같았어요. 다만 무게중심이 0.9m 낮아져 통째로 넘어뜨리기는 1.3배 어려워졌어요. 우리가 만든 단순한 모형 실험이고, 실제 첨성대를 잰 결과는 아니에요.",
+   "tags": "#첨성대 #신라 #경주 #지진 #문화유산 #3D #과학실험 #오이요",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ancient_3d",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/cheom-fill-shake.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/cheom-fill-shake.mp4",
+   "ytChannel": "oiyo",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "속을 채운 첨성대, 정말 지진에 강할까? #shorts",
+    "description": "첨성대 아래쪽 절반은 속이 잡석으로 꽉 차 있어요. 이게 지진을 버틴 비결일까요? 실제 크기 모형으로 빈 탑과 채운 탑을 10번씩 흔들어 봤더니, 크게 무너진 횟수는 2번 대 2번으로 같았어요. 다만 무게중심이 0.9m 낮아져 통째로 넘어뜨리기는 1.3배 어려워졌어요. 우리가 만든 단순한 모형 실험이고, 실제 첨성대를 잰 결과는 아니에요.\n자료: 한국민족문화대백과사전 「첨성대」 https://encykorea.aks.ac.kr/Article/E0002925\n오이요 더 보기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ancient_3d&utm_content=cheom_fill_shake\n3D 모형은 Claude 3D Builds로 만들고 물리 계산으로 흔들었어요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music, 효과음 Mixkit·Kenney\n#첨성대 #신라 #경주 #지진 #문화유산 #3D #과학실험 #오이요",
+    "categoryId": "27",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "첨성대 아래쪽 절반은 속이 잡석으로 꽉 차 있어요. 이게 지진을 버틴 비결일까요? 실제 크기 모형으로 빈 탑과 채운 탑을 10번씩 흔들어 봤더니, 크게 무너진 횟수는 2번 대 2번으로 같았어요. 다만 무게중심이 0.9m 낮아져 통째로 넘어뜨리기는 1.3배 어려워졌어요. 우리가 만든 단순한 모형 실험이고, 실제 첨성대를 잰 결과는 아니에요.\n자료: 한국민족문화대백과사전 「첨성대」 https://encykorea.aks.ac.kr/Article/E0002925\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=ancient_3d&utm_content=cheom_fill_shake\n3D 모형은 Claude 3D Builds로 만들고 물리 계산으로 흔들었어요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music, 효과음 Mixkit·Kenney\n#첨성대 #신라 #경주 #지진 #문화유산 #3D #과학실험 #오이요"
+   },
+   "dates": {
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-07"
+   },
+   "times": {
+    "youtube": "19:00",
+    "instagram": "17:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#cheom-fill-shake"
+   },
+   "source": "마케팅팀 · 첨성대 3D 쇼츠 시범(세운 12-28 카드 「첨성대 쇼츠 1편 시범」). 기록 /mnt/project-files/cheom-short-2026-12-28"
   }
  ]
 }
