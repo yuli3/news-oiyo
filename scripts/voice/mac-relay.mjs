@@ -55,7 +55,9 @@ function loadRelay() {
 
 function toM4a(src, dst) {
   mkdirSync(dirname(dst), { recursive: true });
-  run("ffmpeg", ["-v", "error", "-y", "-i", src, "-c:a", "aac", "-b:a", "96k", dst]);
+  // 맥 ffmpeg 9.1_1(12-26)의 내장 aac 인코더가 끝나지 않고 멈춘다 → 애플 인코더(aac_at)를 쓴다.
+  // SIGTERM 도 듣지 않으므로 2분이 넘으면 SIGKILL 로 끊는다(12-27·12-29 경제 속보가 목소리 없이 나감).
+  run("ffmpeg", ["-nostdin", "-v", "error", "-y", "-i", src, "-c:a", "aac_at", "-b:a", "96k", dst], { timeout: 120_000, killSignal: "SIGKILL" });
 }
 
 function made() { return { made: new Date().toISOString(), engine: "qwen3-tts-customvoice" }; }
