@@ -689,6 +689,156 @@
     "round": 2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-eitc-2027@2026-12-26T12:24:55+09:00"
    }
+  },
+  {
+   "slug": "th-startup-2027-total",
+   "dates": {
+    "threads": "2027-01-06"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "창업지원",
+   "utm_campaign": "threads_money",
+   "text": "2027년 정부 창업지원 예산은 4조 6,943억 원이에요. 올해보다 35.5% 늘어 통합공고를 시작한 2016년 이후 가장 커요.\n\n실제로 새로 모집하는 돈은 3조 7,544억 원(80%)이에요. 나머지 약 9,400억 원(20%)은 이미 뽑힌 기업의 계속 지원, 시설 운영비, 별도 공고가 없는 사업 몫이에요.\n\n112개 기관, 521개 사업이에요. 세부 공고는 부처·지자체 누리집에 차례로 올라와요.",
+   "reply": "근거: 중소벤처기업부 보도자료 「2027년 창업지원 4조 6,943억 원, 역대 최대 규모」(2026.12.23) https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073559\n공고 찾기: K-Startup https://www.k-startup.go.kr\n문의 중기부 창업정책과 044-204-7623",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-startup-2027-total.png",
+   "alt": "2027년 창업지원 예산 표. 전체 4조 6,943억 원(112개 기관, 521개 사업), 새로 모집하는 돈 3조 7,544억 원(80%), 융자·보증 1조 8,255억 원, 사업화 1조 5,292억 원. 올해보다 35.5% 늘어남.",
+   "card": {
+    "kicker": "2027년 창업지원",
+    "title": "역대 가장 커요",
+    "rows": [
+     [
+      "전체",
+      "112개 기관 · 521개 사업",
+      "4조 6,943억"
+     ],
+     [
+      "새로 모집",
+      "전체의 80%",
+      "3조 7,544억"
+     ],
+     [
+      "융자·보증",
+      "갚아야 하는 돈",
+      "1조 8,255억"
+     ],
+     [
+      "사업화",
+      "창업 자금·코칭",
+      "1조 5,292억"
+     ]
+    ],
+    "big": "+35.5%",
+    "bigLabel": "올해보다",
+    "src": "중소벤처기업부 보도자료(2026.12.23)"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 86.1,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-startup-2027-total@2026-12-28T13:38:44+09:00"
+   }
+  },
+  {
+   "slug": "th-startup-everyone",
+   "dates": {
+    "threads": "2027-01-07"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "창업지원",
+   "utm_campaign": "threads_money",
+   "text": "창업 아이디어만 있으면 신청할 수 있는 「모두의 창업 프로젝트」가 2027년 연 2회, 2만 명을 뽑아요. 예산은 4,411억 원이에요.\n\n창업 코칭부터 사업화 자금까지 단계별로 지원해요. 사업화 예산 전체도 1조 5,292억 원으로 87.6% 늘었어요.\n\n창업도시 조성(1,700억 원), 창업중심대학(1,082억 원)도 있어요. 공고는 K-Startup에 차례로 올라와요.",
+   "reply": "근거: 중소벤처기업부 보도자료 「2027년 창업지원 4조 6,943억 원, 역대 최대 규모」(2026.12.23) https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073559\n공고 찾기: K-Startup https://www.k-startup.go.kr\n문의 중기부 창업정책과 044-204-7623",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-startup-everyone.png",
+   "alt": "2027년 창업지원 표. 모두의 창업 프로젝트 연 2회 2만 명 4,411억 원, 사업화 예산 전체 1조 5,292억 원(87.6% 늘어남), 창업도시 조성 1,700억 원, 창업중심대학 1,082억 원.",
+   "card": {
+    "kicker": "2027년 창업지원",
+    "title": "모두의 창업",
+    "rows": [
+     [
+      "2만 명",
+      "모두의 창업 · 연 2회",
+      "4,411억"
+     ],
+     [
+      "87.6%↑",
+      "사업화 예산 전체",
+      "1조 5,292억"
+     ],
+     [
+      "지역",
+      "창업도시 조성",
+      "1,700억"
+     ],
+     [
+      "대학",
+      "창업중심대학",
+      "1,082억"
+     ]
+    ],
+    "big": "2만 명",
+    "bigLabel": "연 2회 모집",
+    "src": "중소벤처기업부 보도자료(2026.12.23)"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.7,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-startup-everyone@2026-12-28T13:38:44+09:00"
+   }
+  },
+  {
+   "slug": "th-startup-rechallenge",
+   "dates": {
+    "threads": "2027-01-08"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "창업지원",
+   "utm_campaign": "threads_money",
+   "text": "문을 닫고 다시 창업하는 분을 위한 사업 2개가 2027년 새로 생겨요. 재도전성공학교 595억 원, 재도전응원프로젝트 334억 원이에요.\n\n재도전성공패키지(469억 원)도 커지고, 재창업 융자는 1,200억 원으로 200억 원 늘어요.\n\n재도전성공학교는 실패 원인 분석, 사업모델 다시 짜기, 시장 검증을 도와요. 모집 일정은 K-Startup 공고에서 확인하세요.",
+   "reply": "근거: 중소벤처기업부 보도자료 「2027년 창업지원 4조 6,943억 원, 역대 최대 규모」(2026.12.23) https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073559\n공고 찾기: K-Startup https://www.k-startup.go.kr\n문의 중기부 창업정책과 044-204-7623",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-startup-rechallenge.png",
+   "alt": "2027년 재도전 창업 지원 표. 새로 생기는 재도전성공학교 595억 원과 재도전응원프로젝트 334억 원, 커지는 재도전성공패키지 469억 원, 200억 원 늘어난 재창업 융자 1,200억 원.",
+   "card": {
+    "kicker": "2027년 재도전",
+    "title": "다시 창업하는 분께",
+    "rows": [
+     [
+      "새로",
+      "재도전성공학교",
+      "595억"
+     ],
+     [
+      "새로",
+      "재도전응원프로젝트",
+      "334억"
+     ],
+     [
+      "커짐",
+      "재도전성공패키지",
+      "469억"
+     ],
+     [
+      "200억↑",
+      "재창업 융자",
+      "1,200억"
+     ]
+    ],
+    "big": "새로 2개",
+    "bigLabel": "2027년 재도전 사업",
+    "src": "중소벤처기업부 보도자료(2026.12.23)"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "round": 3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-startup-rechallenge@2026-12-28T13:38:44+09:00"
+   }
   }
  ]
 }
