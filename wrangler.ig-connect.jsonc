@@ -1,0 +1,12 @@
+{
+  // 인스타 계정 연결 링크. 배포: npx wrangler deploy -c wrangler.ig-connect.jsonc
+  // 비밀값: META_APP_SECRET (wrangler secret put META_APP_SECRET -c wrangler.ig-connect.jsonc)
+  "name": "news-ig-connect",
+  "main": "workers/ig-connect.mjs",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "vars": { "META_APP_ID": "1953758135613119", "CONFIG_ID": "2258793515017582", "ALLOWED": "checkfirst.82,oiyo_net,oneul.giun" },
+  "kv_namespaces": [{ "binding": "IG_CONNECT", "id": "3928d10dba534f0a9f0c73bc243ec3f5" }]
+}
