@@ -414,18 +414,21 @@ async function postReel(item, state, { base, id, tok }) {
   console.log(`게시 ${k} → media ${p.id}`);
 }
 
+// 인스타 로그인 토큰(IGAA…)은 graph.instagram.com, 연결 링크(통합 로그인)로 받은 비즈니스 시스템 사용자 토큰은 graph.facebook.com.
+export const igBase = (tok) => env.IG_GRAPH_BASE || (String(tok).startsWith("IG") ? "https://graph.instagram.com/v23.0" : "https://graph.facebook.com/v23.0");
+
 // 계정마다 한 편. 한 편이 실패하면 같은 계정의 다음 편으로 넘어가고(고장 난 편이 뒤를 막지 않게), 끝에 실행을 실패로 남긴다(다음 실행이 다시 시도).
 export async function instagram(queue, state, { dry }) {
   state.instagram ||= {};
   logHeld(queue, state, "instagram");
-  const base = env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0", failed = [], done = new Set();
+  const failed = [], done = new Set();
   for (const item of allDueInstagram(queue, state)) {
     if (done.has(item.igAccount || "oiyo")) continue;
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
     const tok = acct && env[`${acct.prefix}_TOKEN`], id = acct && env[`${acct.prefix}_ID`];
     if (dry) { console.log(`[dry] ${key(item, "instagram")} ${item.images ? `카드 ${item.images.length}장` : item.reelVideo || item.video}\n${instagramCaption(item)}`); done.add(item.igAccount || "oiyo"); continue; }
     if (!tok || !id) { console.log(`${acct?.prefix || item.igAccount} 인스타 비밀값이 없어 건너뜁니다.`); continue; }
-    try { await postReel(item, state, { base, id, tok }); done.add(item.igAccount || "oiyo"); }
+    try { await postReel(item, state, { base: igBase(tok), id, tok }); done.add(item.igAccount || "oiyo"); }
     catch (e) { console.log(`인스타 실패 ${key(item, "instagram")}: ${e.message}`); failed.push(item.slug); }
   }
   if (failed.length) throw new Error(`인스타 ${failed.length}편 실패: ${failed.join(", ")}`);

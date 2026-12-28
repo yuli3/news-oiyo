@@ -1,10 +1,10 @@
 // 인스타 계정 연결 링크 (2026-12-28). 세운 님이 맥 앞에 없어도 휴대폰에서 링크를 열고 「허용」만 누르면
-// 그 계정의 장기 토큰(60일)이 KV에 잠깐 저장된다. 맥 작업이 KV에서 꺼내 GitHub 비밀값(IG_<P>_TOKEN·_ID)에 넣고 지운다.
-// 공식 흐름: Instagram API with Instagram Login (Business Login)
-//   https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/business-login
-// 비밀값: IG_APP_ID(인스타 앱 ID), IG_APP_SECRET(인스타 앱 시크릿). 변수: ALLOWED(쉼표로 구분한 허용 계정).
-const SCOPES = "instagram_business_basic,instagram_business_content_publish";
-const GRAPH = "https://graph.instagram.com";
+// 그 계정의 토큰이 KV에 잠깐 저장된다. 맥 작업이 KV에서 꺼내 GitHub 비밀값(IG_<P>_TOKEN·_ID)에 넣고 지운다.
+// 공식 흐름: 통합 로그인을 포함한 Instagram API (비즈니스용 Facebook 로그인 기반, 2026-10 문서)
+//   https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/get-started
+// 받는 토큰은 비즈니스 통합 시스템 사용자 토큰(graph.facebook.com 용). 만료는 앱 구성(config_id)이 정한다.
+// 비밀값: META_APP_SECRET. 변수: META_APP_ID, CONFIG_ID, ALLOWED(쉼표로 구분한 허용 계정).
+const GRAPH = "https://graph.facebook.com/v23.0";
 
 const page = (title, body, status = 200) => new Response(
   `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -29,10 +29,10 @@ export async function handle(req, env, fetcher = fetch) {
   if (url.pathname === "/" || url.pathname === "/start") {
     const state = crypto.randomUUID();
     await env.IG_CONNECT.put(`state:${state}`, "1", { expirationTtl: 900 });
-    const auth = new URL("https://www.instagram.com/oauth/authorize");
+    const auth = new URL("https://www.facebook.com/dialog/oauth");
     auth.search = new URLSearchParams({
-      enable_fb_login: "0", force_reauth: "true", client_id: env.IG_APP_ID,
-      redirect_uri: redirectUri, response_type: "code", scope: SCOPES, state,
+      client_id: env.META_APP_ID, config_id: env.CONFIG_ID, redirect_uri: redirectUri,
+      response_type: "code", override_default_response_type: "true", prompt: "login", state,
     }).toString();
     return Response.redirect(auth.toString(), 302);
   }
@@ -45,20 +45,22 @@ export async function handle(req, env, fetcher = fetch) {
     await env.IG_CONNECT.delete(`state:${state}`);
     const code = (q.get("code") || "").replace(/#_$/, "");
     try {
-      const short = await json(await fetcher("https://api.instagram.com/oauth/access_token", {
-        method: "POST",
-        body: new URLSearchParams({ client_id: env.IG_APP_ID, client_secret: env.IG_APP_SECRET, grant_type: "authorization_code", redirect_uri: redirectUri, code }),
-      }), "짧은 토큰");
-      const long = await json(await fetcher(`${GRAPH}/access_token?${new URLSearchParams({ grant_type: "ig_exchange_token", client_secret: env.IG_APP_SECRET, access_token: short.access_token })}`), "장기 토큰");
-      const me = await json(await fetcher(`${GRAPH}/v23.0/me?${new URLSearchParams({ fields: "user_id,username", access_token: long.access_token })}`), "계정 확인");
-      const username = String(me.username || "").toLowerCase();
-      if (!allowed.includes(username)) return page("이 계정은 연결 대상이 아니에요", `<p>@${esc(username)} 계정으로 로그인하셨어요. 연결할 계정으로 바꿔 다시 열어 주세요.</p>`, 403);
-      const now = Date.now();
-      await env.IG_CONNECT.put(`token:${username}`, JSON.stringify({
-        username, user_id: String(me.user_id), token: long.access_token,
-        expires_at: new Date(now + (Number(long.expires_in) || 5184000) * 1000).toISOString(), saved_at: new Date(now).toISOString(),
-      }), { expirationTtl: 7 * 86400 });
-      return page("연결됐어요", `<p><b>@${esc(username)}</b> 계정이 연결됐어요. 이 창은 닫으셔도 돼요.</p>`);
+      const tok = await json(await fetcher(`${GRAPH}/oauth/access_token?${new URLSearchParams({ client_id: env.META_APP_ID, client_secret: env.META_APP_SECRET, redirect_uri: redirectUri, code })}`), "토큰");
+      const q = (o) => new URLSearchParams({ ...o, access_token: tok.access_token });
+      const me = await json(await fetcher(`${GRAPH}/me?${q({ fields: "client_business_id" })}`), "비즈니스 확인");
+      const accts = (await json(await fetcher(`${GRAPH}/me/assigned_instagram_accounts?${q({ fields: "id,username" })}`), "계정 확인")).data || [];
+      const now = Date.now(), saved = [], skipped = [];
+      for (const a of accts) {
+        const username = String(a.username || "").toLowerCase();
+        if (!allowed.includes(username)) { skipped.push(username); continue; }
+        await env.IG_CONNECT.put(`token:${username}`, JSON.stringify({
+          username, user_id: String(a.id), token: tok.access_token, client_business_id: me.client_business_id || null,
+          expires_at: tok.expires_in ? new Date(now + Number(tok.expires_in) * 1000).toISOString() : null, saved_at: new Date(now).toISOString(),
+        }), { expirationTtl: 7 * 86400 });
+        saved.push(username);
+      }
+      if (!saved.length) return page("연결할 계정이 없어요", `<p>${skipped.length ? `공유된 계정(@${skipped.map(esc).join(", @")})이 연결 대상이 아니에요.` : "인스타 계정이 공유되지 않았어요."} 처음 링크를 다시 열고 연결할 계정을 골라 주세요.</p>`, 403);
+      return page("연결됐어요", `<p><b>@${saved.map(esc).join(", @")}</b> 계정이 연결됐어요. 이 창은 닫으셔도 돼요.</p>`);
     } catch (e) {
       return page("연결하지 못했어요", `<p>${esc(e.message)}</p><p>잠시 뒤 처음 링크를 다시 열어 주세요.</p>`, 502);
     }
