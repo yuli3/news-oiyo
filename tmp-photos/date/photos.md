@@ -13,6 +13,8 @@
 | hassabis-1.jpg | 2024 노벨 강연 연단 (무대) | 5851×3901 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Jay Dixit | 2024-12-08 | [Demis Hassabis at the 2024 Nobel Lectures 2.jpg](https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_the_2024_Nobel_Lectures_2.jpg) |
 | hassabis-2.jpg | 2024 노벨 주간 상반신 (얼굴 선명) | 2420×3225 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | John Sears | 2024-12-07 | [Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 5 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_5_(cropped).jpg) |
 | hassabis-3.jpg | 2025 인물 사진, 어두운 배경 | 5464×8192 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Cmichel67 | 2025-07-14 | [Demis Hassabis in 2025 by Christopher Michel.jpg](https://commons.wikimedia.org/wiki/File:Demis_Hassabis_in_2025_by_Christopher_Michel.jpg) |
+| trio-1.jpg | 2023.5.24 영국 총리실 회동: 왼쪽부터 아모데이·허사비스·올트먼, 수낵 총리 (세 사람 한 컷) | 6000×4000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | UK Prime Minister | 2023-05-24 | [The Prime Minister meets with AI developers.jpg](https://commons.wikimedia.org/wiki/File:The_Prime_Minister_meets_with_AI_developers.jpg) |
+| trio-2.jpg | 같은 회동 다른 각도, 세 사람 정면 | 6000×4000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | UK Prime Minister | 2023-05-24 | [The Prime Minister meets with AI developers - 52922227897.jpg](https://commons.wikimedia.org/wiki/File:The_Prime_Minister_meets_with_AI_developers_-_52922227897.jpg) |
 
 ## 표기문 (복사용)
 
@@ -25,6 +27,8 @@
 - hassabis-1.jpg: "Demis Hassabis at the 2024 Nobel Lectures 2" by Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons
 - hassabis-2.jpg: "Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 5 (cropped)" by John Sears, CC BY-SA 4.0, via Wikimedia Commons
 - hassabis-3.jpg: "Demis Hassabis in 2025 by Christopher Michel" by Cmichel67, CC BY-SA 4.0, via Wikimedia Commons
+- trio-1.jpg: "The Prime Minister meets with AI developers" by UK Prime Minister, CC BY 2.0, via Wikimedia Commons
+- trio-2.jpg: "The Prime Minister meets with AI developers - 52922227897" by UK Prime Minister, CC BY 2.0, via Wikimedia Commons
 
 ## 주의
 
