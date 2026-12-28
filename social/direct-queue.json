@@ -4755,6 +4755,11 @@
     "youtube": "19:00",
     "instagram": "17:00"
    },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.6,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#cheom-fill-shake"
+   },
    "source": "마케팅팀 · 첨성대 3D 쇼츠 시범(세운 12-28 카드 「첨성대 쇼츠 1편 시범」). 기록 /mnt/project-files/cheom-short-2026-12-28"
   }
  ]
