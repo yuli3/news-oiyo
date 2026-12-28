@@ -34,6 +34,10 @@ export const TOPICS_EN = {
   },
 };
 
+// 새 신청을 받지 않는 주제. 확인·해지·출시 알림 코드는 남은 기록 때문에 그대로 둔다.
+// new-year-2027: 2026-12-20 세운 결정으로 유료 리포트를 취소하고 열두 달을 무료로 열어 알릴 일이 없어졌다 (2026-12-28 닫음).
+export const CLOSED_TOPICS = new Set(["new-year-2027"]);
+
 export function normalizeLang(value, topic) {
   return value === "en" && Object.hasOwn(TOPICS_EN, topic) ? "en" : "ko";
 }
@@ -135,6 +139,7 @@ export async function subscribe(deps) {
   if (!email) return { status: 400, body: { ok: false, error: "invalid_email" } };
   const topic = normalizeTopic(deps.topic);
   if (!topic) return { status: 400, body: { ok: false, error: "invalid_topic" } };
+  if (CLOSED_TOPICS.has(topic)) return { status: 410, body: { ok: false, error: "topic_closed" } };
   const lang = normalizeLang(deps.lang, topic);
   // 빈 함정 칸은 봇이다. 저장하지 않고 신청된 것처럼 답한다.
   if (deps.trap) return checkInbox();
