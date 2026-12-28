@@ -41,11 +41,13 @@ test("품질 게이트: 2027-01-01부터 합격 기록(85점 이상 pass) 없는
   assert.deepEqual(heldForQuality(q, { youtube: { "none@oiyo": { id: "v" } } }, "youtube").map((i: any) => i.slug), ["low"]);
 });
 
-test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 같은 시각 둘 없음", () => {
+test("대기열: 항목마다 slug·영상·날짜, 계정은 accounts 에 있음, 같은 채널 같은 날 같은 시각 둘 없음", async () => {
+  const { checkImages } = await load();
   const q = JSON.parse(readFileSync(new URL("../social/direct-queue.json", import.meta.url), "utf8"));
   const seen = new Set();
   for (const i of q.items) {
-    assert.ok(i.slug && i.dates && (i.video || i.reelVideo)?.startsWith("https://"), i.slug);
+    assert.ok(i.slug && i.dates && (i.video || i.reelVideo || i.images?.[0])?.startsWith("https://"), i.slug);
+    if (i.images) { checkImages(i.images); assert.ok(!i.dates.youtube, `카드 뉴스는 인스타만 ${i.slug}`); }
     if (i.dates.youtube) assert.ok(i.video?.startsWith("https://"), `유튜브는 video 필요 ${i.slug}`);
     if (i.dates.youtube) assert.ok(q.accounts.youtube[i.ytChannel || "oiyo"], i.slug);
     if (i.dates.instagram) assert.ok(q.accounts.instagram[i.igAccount || "oiyo"], i.slug);
@@ -234,4 +236,28 @@ test("인스타: 고장 난 편은 넘어가고, 이미 게시된 편은 다시 
   assert.equal(state.instagram["good@oiyo"].id, "55");
   assert.deepEqual(Object.keys(state.instagram), ["good@oiyo"]);
   assert.deepEqual(posts, []);
+});
+
+test("인스타 카드 뉴스: images면 사진마다 캐러셀 칸을 만들고 CAROUSEL로 묶어 게시한다", async (t) => {
+  const { instagram, checkImages, instagramCaption } = await load();
+  assert.throws(() => checkImages(["https://e/a.png"]), /JPEG/);
+  assert.throws(() => checkImages(Array(11).fill("https://e/a.jpg")), /1~10/);
+  const card = { ...item, slug: "card", video: undefined, images: ["https://e/1.jpg", "https://e/2.jpg"], igAccount: "cf", dates: { instagram: "2026-12-01" } };
+  assert.match(instagramCaption(card), /utm_medium=carousel/);
+  process.env.C_TOKEN = "t"; process.env.C_ID = "1";
+  const bodies: string[] = [];
+  let n = 0;
+  t.mock.method(globalThis, "fetch", async (url: string, init?: any) => {
+    if (init?.method === "HEAD") return { ok: true, status: 200 };
+    if (init?.method === "POST") { bodies.push(`${url} ${init.body}`); n++; return { json: async () => ({ id: `c${n}` }) }; }
+    if (String(url).includes("status_code")) return { json: async () => ({ status_code: "FINISHED" }) };
+    return { json: async () => ({ data: [] }) };
+  });
+  const state: any = {};
+  await instagram({ accounts: { instagram: { cf: { prefix: "C" } } }, items: [card] }, state, { dry: false });
+  assert.equal(bodies.length, 4);
+  assert.match(bodies[0], /image_url=https%3A%2F%2Fe%2F1\.jpg&is_carousel_item=true/);
+  assert.match(bodies[2], /media_type=CAROUSEL&children=c1%2Cc2&caption=/);
+  assert.match(bodies[3], /media_publish creation_id=c3/);
+  assert.equal(state.instagram["card@cf"].id, "c4");
 });

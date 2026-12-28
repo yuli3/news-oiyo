@@ -13,7 +13,8 @@ import { createRequire } from "node:module";
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
-export function cardHtml(card, { asof, fonts } = {}) {
+// large: 인스타 캐러셀용(폰에서 읽히게 표 글씨 40px 이상, 작은 글씨 30px 이상). section·brand: 머리줄·꼬리 이름.
+export function cardHtml(card, { asof, fonts, large = false, section = "돈·혜택 한 줄", brand = "OIYO" } = {}) {
   // setContent 페이지는 file:// 글꼴을 못 읽어 data: 주소로 넣는다.
   const face = (w, f) => fonts && existsSync(`${fonts}/${f}`) ? `@font-face{font-family:Pretendard;font-weight:${w};src:url(data:font/woff2;base64,${readFileSync(`${fonts}/${f}`).toString("base64")}) format("woff2")}` : "";
   const rows = card.rows.map(([a, b, c]) => `<tr><td class="a">${esc(a)}</td><td class="b">${esc(b)}</td><td class="c${(String(c).match(/[가-힣]/g) || []).length >= 4 ? " long" : ""}">${esc(c)}</td></tr>`).join("");
@@ -45,12 +46,16 @@ td.c.long{font-size:26px;font-weight:600;color:#38423e}
 .big b.s{font-size:92px}
 .big span{flex:1;margin-right:24px}
 .foot{position:absolute;left:106px;right:74px;bottom:44px;border-top:1px solid #cfdcd7;padding-top:22px;display:flex;justify-content:space-between;font-size:22px;color:#6b7570}
+${large ? `.k{font-size:34px}h1{font-size:68px}.meta{margin-top:40px}.meta b{font-size:36px}.meta span{font-size:30px}
+td{padding:46px 0}td.a{font-size:34px;width:170px}td.b{font-size:42px}td.c{font-size:44px}td.c.long{font-size:40px}
+table.dense td{padding:32px 0}table.dense td.a{font-size:34px;width:96px}table.dense td.b{font-size:42px}table.dense td.c{font-size:42px}table.dense td.c.long{font-size:40px}
+.big span{font-size:32px;max-width:420px}.big b{font-size:116px}.big b.s{font-size:88px}.foot{font-size:30px;bottom:40px}` : ""}
 </style></head><body><div class="page">
 <div class="k">${esc(card.kicker)}</div><h1>${esc(card.title)}</h1>
-<div class="meta"><b>돈·혜택 한 줄</b><span>기준일 ${esc(asof)}</span></div>
+<div class="meta"><b>${esc(section)}</b><span>기준일 ${esc(asof)}</span></div>
 <table class="${card.dense ? "dense" : ""}">${rows}</table>
 <div class="big"><span>${esc(card.bigLabel || "")}</span><b class="${String(card.big).length > 6 ? "s" : ""}">${esc(card.big)}</b></div>
-<div class="foot"><span>출처 ${esc(card.src)}</span><span>OIYO</span></div>
+<div class="foot"><span>출처 ${esc(card.src)}</span><span>${esc(brand)}</span></div>
 </div></body></html>`;
 }
 
