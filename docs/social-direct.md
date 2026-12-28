@@ -25,6 +25,9 @@
 토큰 채널 이름·ID가 대기열 `accounts`와 다르면 멈춘다(엉뚱한 채널 방지). 비밀값이 없는 계정은 로그만 남기고 건너뛴다.
 인스타 장기 토큰은 60일 만료 → 50일마다 `GET graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token` (Hermes 월 1회 작업에 둔다).
 
+## 인스타 계정 연결 링크 (2026-12-28)
+맥 앞에 없어도 휴대폰에서 토큰을 만드는 길. Worker `news-ig-connect`(`workers/ig-connect.mjs`, `wrangler.ig-connect.jsonc`)의 `/start`를 열어 연결할 계정으로 로그인하고 「허용」 → 장기 토큰이 KV `news-ig-connect`의 `token:<계정>`에 7일 동안 남는다. 맥 작업이 꺼내 `IG_<P>_TOKEN`·`IG_<P>_ID`에 넣고 KV 키를 지운다. 허용 계정은 `ALLOWED` 변수. 앱 OIYO Publisher의 Instagram 비즈니스 로그인 설정에 리디렉션 URI `<Worker 주소>/callback`이 있어야 한다. 비밀값 `IG_APP_ID`·`IG_APP_SECRET`(인스타 앱 ID·시크릿)은 Worker에만 둔다.
+
 ## 손으로
 Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬 확인: `node scripts/social-direct.mjs youtube --dry-run --max 40 --state /tmp/s.json`.
 
