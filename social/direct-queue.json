@@ -4788,6 +4788,34 @@
     "score": 90.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-newyear-2027@2026-12-28T16:51:28+09:00"
    }
+  },
+  {
+   "slug": "ai-first-crystal",
+   "hook": "숫자",
+   "title": "AI가 찾은 새 결정 38만 개, 화학자들은 왜 반박했을까",
+   "text": "구글 딥마인드의 AI가 새로운 결정 38만 개를 찾았다고 발표했어요.",
+   "tags": "#AI #신소재 #결정 #딥마인드 #AI가처음찾았다",
+   "url": "https://oiyo.net/ko/",
+   "utm_campaign": "ai-first",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-crystal.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-first-crystal.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "AI가 찾은 새 결정 38만 개, 화학자들은 왜 반박했을까 #shorts",
+    "description": "구글 딥마인드의 AI가 새로운 결정 38만 개를 찾았다고 발표했어요. 그전까지 계산으로 알던 안정한 결정은 약 4만 개였어요.\n결정은 원자가 규칙적으로 쌓인 고체예요. 배터리도, 반도체도, 태양전지도 여기서 시작돼요. 지놈(GNoME)은 원자 사이의 연결을 그물처럼 읽는 AI예요. 후보를 고르고 계산으로 확인해 다시 배우기를 여섯 번 되풀이하자, 처음엔 10개 중 1개도 못 맞히던 예측이 나중엔 10개 중 8개 넘게 맞혔어요. 다른 연구실들이 따로 만들어 둔 결정 736개도 AI의 예측과 같았어요.\n하지만 두 화학자는 공개 목록 앞쪽 250개를 살펴보고, 눈에 띄게 새로운 것은 없었다고 했어요. 실제로는 원자가 뒤섞이는 자리를 가지런하다고 본 경우가 많았고, 쓰기 어려운 방사성 원소가 든 것도 있었어요.\n논쟁 중: 38만 개가 진짜 재료가 되려면, 누군가 직접 만들어 써 봐야 해요.\n\n더 많은 이야기: https://oiyo.net/ko/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai-first&utm_content=ai-first-crystal\n\n원 논문: Merchant 외 (2023), Nature 624, 80–85 https://doi.org/10.1038/s41586-023-06735-9\n반론: Cheetham·Seshadri (2024), Chemistry of Materials 36(8) https://pmc.ncbi.nlm.nih.gov/articles/PMC11044265/\n화면은 코드로 그린 재현 그림이고, 실제 결정 사진이 아닙니다. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었습니다. 효과음은 Mixkit 녹음입니다.\n\n#AI #신소재 #결정 #딥마인드 #AI가처음찾았다",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-02-10"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-crystal@2026-12-28T17:07:14+09:00"
+   },
+   "source": "마케팅팀 · AI가 처음 찾았다 10편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/crystal-list.md"
   }
  ]
 }
