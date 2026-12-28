@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun. 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun|checkfirst. 인스타 카드 뉴스는 video 대신 images(공개 JPEG 1~10장). 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -31,6 +31,10 @@
    "giun": {
     "prefix": "IG_GIUN",
     "handle": "oneul.giun"
+   },
+   "checkfirst": {
+    "prefix": "IG_CHECKFIRST",
+    "handle": "checkfirst.82"
    }
   }
  },
@@ -4610,6 +4614,48 @@
     "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep1"
    },
    "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ, 12-26 세운 카드 「실사풍 AI 드라마로 1화」. 제작 맥 _data/social-oiyo/regression-maknae/ep1/, 사본 /mnt/project-files/regression-maknae-2026-12-26/ep1/"
+  },
+  {
+   "slug": "kkok-weekly-w01",
+   "title": "1월에 놓치면 손해 5가지 · 꼭 챙기세요 1호",
+   "text": "부모님 기초연금, 늦게 신청하면 그 앞 달 몫은 돌려받지 못해요.",
+   "tags": "#꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_weekly",
+   "images": [
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-00.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-01.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-02.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-03.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-04.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-05.jpg",
+    "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok/w01-06.jpg"
+   ],
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-03"
+   },
+   "times": {
+    "instagram": "20:00"
+   },
+   "instagram": {
+    "caption": "부모님 기초연금, 늦게 신청하면 그 앞 달 몫은 돌려받지 못해요.\n1월에 놓치면 손해 보는 5가지를 7장에 담았어요.\n\n1. 최저시급 10,700원 — 1월 1일부터. 알바·수습도 시급이 이보다 적으면 확인\n2. 프리랜서 3.3% → 2.2% — 1월 1일 이후 받는 돈부터(의료·보험모집·방문판매·음료배달은 3.3% 그대로, 5월에 정산)\n3. 연말정산 — 1/15(금) 간소화 열림 예정, 자료 제공 동의는 1/19부터\n4. 부모님 만 65세(소득 하위 70%) — 기초연금은 생일 달 전달 1일부터 신청할 수 있고, 신청한 달부터 나와요\n5. 2027년 1월생부터 — 아이맞이지원금 첫째 1,000만 원(7월부터 나눠 지급 계획, 지급 방법은 시행 지침 확인)\n\n「예정」은 공식 발표 전이라 날짜가 바뀔 수 있어요. 출처는 그림마다 아래에 적었어요.\n계산기·신청 날짜는 프로필 링크(tools.oiyo.net)에서 열어 보세요.\n\n마지막 장 체크리스트를 저장해 두고, 부모님·친구에게도 보내 주세요 📌\n\n#꼭챙기세요 #2027바뀌는것 #최저시급 #연말정산 #기초연금 #정부지원금"
+   },
+   "alt": [
+    "1월에 이거 놓치면 손해 다섯 가지: 내 시급, 프리랜서 떼는 돈, 연말정산 1월 날짜, 부모님 기초연금, 1월생 아기 지원금",
+    "th-2027-min-wage",
+    "th-freelance-2-2",
+    "th-yes-jan-dates",
+    "th-basic-pension-apply",
+    "th-baby-welcome",
+    "1월 체크리스트 다섯 칸"
+   ],
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "round": 3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-weekly-w01@2026-12-28T11:05:10+09:00"
+   }
   },
   {
    "slug": "hf-tools5-free-video-tools",

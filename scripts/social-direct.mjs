@@ -64,8 +64,9 @@ export function youtubeMeta(item) {
 }
 
 export function instagramCaption(item) {
-  if (item.instagram?.caption) return utmLinks(item.instagram.caption, "instagram", "reels", item.utm_campaign, item.slug);
-  const link = withUtm(linkOf(item), "instagram", "reels", item.utm_campaign, item.slug).replace(/^https:\/\//, "");
+  const medium = item.images?.length ? "carousel" : "reels";
+  if (item.instagram?.caption) return utmLinks(item.instagram.caption, "instagram", medium, item.utm_campaign, item.slug);
+  const link = withUtm(linkOf(item), "instagram", medium, item.utm_campaign, item.slug).replace(/^https:\/\//, "");
   return [item.text, `👉 프로필 링크 → ${link}`, `${item.tags || ""} #OIYO`.trim()].join("\n\n").slice(0, 2200);
 }
 
@@ -354,6 +355,40 @@ async function youtube(queue, state, { dry, max }) {
   }
 }
 
+// 카드 뉴스: images(공개 JPEG 주소, 2~10장)면 캐러셀, 1장이면 사진 한 장. 인스타 API는 사진을 JPEG만 받는다.
+export function checkImages(images) {
+  if (!Array.isArray(images) || images.length < 1 || images.length > 10) throw new Error(`images는 1~10장 (${images?.length})`);
+  for (const u of images) if (!/^https:\/\/.+\.jpe?g$/i.test(u)) throw new Error(`images는 https JPEG 주소만: ${u}`);
+}
+
+async function imageContainer(images, caption, { base, id, q }) {
+  checkImages(images);
+  for (const u of images) { const h = await fetch(u, { method: "HEAD" }); if (!h.ok) throw new Error(`사진 주소 ${h.status} ${u}`); }
+  const post = async (o) => (await fetch(`${base}/${id}/media`, { method: "POST", body: q(o) })).json();
+  if (images.length === 1) {
+    const one = await post({ image_url: images[0], caption });
+    if (!one.id) throw new Error(`사진 컨테이너 실패 ${JSON.stringify(one).slice(0, 300)}`);
+    return one;
+  }
+  const children = [];
+  for (const u of images) {
+    const ch = await post({ image_url: u, is_carousel_item: "true" });
+    if (!ch.id) throw new Error(`캐러셀 사진 실패 ${u} ${JSON.stringify(ch).slice(0, 300)}`);
+    children.push(ch.id);
+  }
+  const c = await post({ media_type: "CAROUSEL", children: children.join(","), caption });
+  if (!c.id) throw new Error(`캐러셀 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
+  return c;
+}
+
+async function reelContainer(video, caption, { base, id, q }) {
+  const head = await fetch(video, { method: "HEAD" });
+  if (!head.ok) throw new Error(`영상 주소 ${head.status}`);
+  const c = await (await fetch(`${base}/${id}/media`, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption, share_to_feed: "true" }) })).json();
+  if (!c.id) throw new Error(`릴스 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
+  return c;
+}
+
 async function postReel(item, state, { base, id, tok }) {
   const k = key(item, "instagram"), video = item.reelVideo || item.video, caption = instagramCaption(item);
   const q = (o) => new URLSearchParams({ ...o, access_token: tok });
@@ -365,17 +400,14 @@ async function postReel(item, state, { base, id, tok }) {
     console.log(`이미 게시됨 ${k} → media ${posted.id} (기록만 채움)`);
     return;
   }
-  const head = await fetch(video, { method: "HEAD" });
-  if (!head.ok) throw new Error(`영상 주소 ${head.status}`);
-  const c = await (await fetch(`${base}/${id}/media`, { method: "POST", body: q({ media_type: "REELS", video_url: video, caption, share_to_feed: "true" }) })).json();
-  if (!c.id) throw new Error(`릴스 컨테이너 실패 ${JSON.stringify(c).slice(0, 300)}`);
+  const c = item.images?.length ? await imageContainer(item.images, caption, { base, id, q }) : await reelContainer(video, caption, { base, id, q });
   let status = "";
-  for (let n = 0; n < 40 && status !== "FINISHED"; n++) {
-    await new Promise((r) => setTimeout(r, 15000));
+  for (let n = 0; n < 41 && status !== "FINISHED"; n++) {
+    if (n) await new Promise((r) => setTimeout(r, 15000));
     status = (await (await fetch(`${base}/${c.id}?${q({ fields: "status_code" })}`)).json()).status_code;
-    if (status === "ERROR" || status === "EXPIRED") throw new Error(`릴스 처리 ${status}`);
+    if (status === "ERROR" || status === "EXPIRED") throw new Error(`게시물 처리 ${status}`);
   }
-  if (status !== "FINISHED") throw new Error("릴스 처리 10분 초과");
+  if (status !== "FINISHED") throw new Error("게시물 처리 10분 초과");
   const p = await (await fetch(`${base}/${id}/media_publish`, { method: "POST", body: q({ creation_id: c.id }) })).json();
   if (!p.id) throw new Error(`릴스 게시 실패 ${JSON.stringify(p).slice(0, 300)}`);
   state.instagram[k] = { id: p.id, at: new Date().toISOString() };
@@ -391,7 +423,7 @@ export async function instagram(queue, state, { dry }) {
     if (done.has(item.igAccount || "oiyo")) continue;
     const acct = queue.accounts.instagram[item.igAccount || "oiyo"];
     const tok = acct && env[`${acct.prefix}_TOKEN`], id = acct && env[`${acct.prefix}_ID`];
-    if (dry) { console.log(`[dry] ${key(item, "instagram")} ${item.reelVideo || item.video}\n${instagramCaption(item)}`); done.add(item.igAccount || "oiyo"); continue; }
+    if (dry) { console.log(`[dry] ${key(item, "instagram")} ${item.images ? `카드 ${item.images.length}장` : item.reelVideo || item.video}\n${instagramCaption(item)}`); done.add(item.igAccount || "oiyo"); continue; }
     if (!tok || !id) { console.log(`${acct?.prefix || item.igAccount} 인스타 비밀값이 없어 건너뜁니다.`); continue; }
     try { await postReel(item, state, { base, id, tok }); done.add(item.igAccount || "oiyo"); }
     catch (e) { console.log(`인스타 실패 ${key(item, "instagram")}: ${e.message}`); failed.push(item.slug); }
