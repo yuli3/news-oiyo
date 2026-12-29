@@ -1,7 +1,7 @@
 {
  "id": "ai",
  "title": "인공지능",
- "checked": "2026-12-22",
+ "checked": "2026-12-29",
  "eras": [
   {
    "id": "foundations",
@@ -1358,6 +1358,31 @@
     "빌 추측",
     "Beals conjecture"
    ]
+  },
+  {
+   "id": "millennium-problems-ai-claims",
+   "year": 2026,
+   "month": 12,
+   "title": "AI 해법이 나온 밀레니엄 난제 3개, '검증 중'으로",
+   "kind": "paper",
+   "status": "active",
+   "who": "클레이 수학연구소 (OpenAI, 앤트로픽 레번트 알푀게)",
+   "where": "미국",
+   "summary": "클레이 수학연구소가 AI를 써서 풀었다는 주장이 나온 리만 가설(알푀게·Claude, 2026년 11월), BSD 추측(OpenAI, 12월), 나비에-스토크스 방정식(OpenAI, 9월)을 미해결 목록에서 빼고 '진행 중인 문제'로 옮겼습니다.",
+   "blocker": "클레이는 셋 다 아직 풀렸다고 인정하지 않았습니다. 상금 심사는 학술지 게재 뒤 2년이 지나고 수학계의 폭넓은 인정을 받아야 시작됩니다.",
+   "source": {
+    "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+    "venue": "AI타임스 (클레이 연구소 23일 성명 보도)"
+   },
+   "match": [
+    "밀레니엄 난제",
+    "BSD 추측",
+    "리만 가설",
+    "Riemann hypothesis",
+    "Navier-Stokes",
+    "나비에-스토크스"
+   ]
   }
  ],
  "links": [
@@ -1824,6 +1849,11 @@
   {
    "from": "o1",
    "to": "beals-conjecture-ai-proof",
+   "type": "requires"
+  },
+  {
+   "from": "o1",
+   "to": "millennium-problems-ai-claims",
    "type": "requires"
   }
  ]

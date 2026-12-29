@@ -1,6 +1,6 @@
 {
  "about": "지식 시간선 새 점 후보. scripts/timeline-inbox.mjs가 매일 뉴스에서 덧붙인다. status: pending(검토 전) | added(eventId) | rejected.",
- "scannedThrough": "2026-12-25",
+ "scannedThrough": "2026-12-29",
  "candidates": [
   {
    "newsId": "trend-e6f1391d505a634b",
@@ -339,6 +339,56 @@
    "url": "https://openai.com/index/animating-worlds",
    "reason": "연구소·회사 발표 (openai.com)",
    "status": "rejected"
+  },
+  {
+   "newsId": "trend-c62852255b5e04b1",
+   "date": "2026-12-27",
+   "title": "환자가 거듭 반박하자 안전한 의료 권고를 거둔 LLM 13종",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "reason": "연구 원문 (science.org)",
+   "status": "rejected"
+  },
+  {
+   "newsId": "trend-a9634fc954155b52",
+   "date": "2026-12-27",
+   "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+   "reason": "연구 결과 보도",
+   "status": "added",
+   "eventId": "millennium-problems-ai-claims"
+  },
+  {
+   "newsId": "trend-061b4951a97eb3b8",
+   "date": "2026-12-28",
+   "title": "구글 딥마인드, 제미나이에 암호 해독 방지 안전장치 도입",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "reason": "연구 원문 (deepmind.google)",
+   "status": "rejected"
+  },
+  {
+   "newsId": "trend-7cf8d9333621b079",
+   "date": "2026-12-28",
+   "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+   "reason": "연구 결과 보도",
+   "status": "rejected"
+  },
+  {
+   "newsId": "trend-8d71a46daeedeb8a",
+   "date": "2026-12-29",
+   "title": "리만 가설의 Lean 형식화로 만든 증명 학습 데이터셋 Riemann-8K",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "reason": "연구 원문 (arxiv.org)",
+   "status": "rejected"
+  },
+  {
+   "newsId": "trend-b6e7450b187f4e38",
+   "date": "2026-12-29",
+   "title": "오픈AI, 밀레니엄 난제 'BSD 추측' 완전 증명 주장...검증 진행 중",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218912",
+   "reason": "연구 결과 보도",
+   "status": "added",
+   "eventId": "millennium-problems-ai-claims"
   }
  ]
 }
