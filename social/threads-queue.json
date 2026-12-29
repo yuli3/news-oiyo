@@ -286,7 +286,7 @@
    "topic": "월급",
    "utm_campaign": "threads_money",
    "text": "1월 월급부터 국민연금이 4.75%에서 5%로 올라요. 월급 300만 원이면 매달 7,500원 더 빠져요.\n\n1월 월급명세서에서 바뀌는 줄:\n· 국민연금 4.75% → 5% (확정)\n· 장기요양보험 조금 오름 (확정, 300만 원이면 월 820원)\n· 건강보험 3.595% 그대로\n· 고용보험 0.9% → 1%는 정부 발표만 있고, 아직 시행령이 나오지 않았어요\n\n월급 300만 원이면 4대보험 공제가 264,520원에서 272,840원으로 8,320원 늘어요(소득세 빼고).\n\n국민연금은 회사도 같은 만큼 더 내고, 나중에 받을 연금에 쌓여요.",
-   "reply": "내 월급으로 계산: https://tools.oiyo.net/ko/salary-calculator/\n근거: 국민연금법 부칙(법률 제20903호) 제4조 https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347&efYd=20261020 · 노인장기요양보험법 시행령 제4조(대통령령 제37003호) https://www.law.go.kr/법령/노인장기요양보험법시행령\n국민연금은 신고된 기준소득월액으로 매겨서 실제 월급과 조금 다를 수 있어요.",
+   "reply": "내 월급으로 계산: https://tools.oiyo.net/ko/salary-calculator/\n근거: 국민연금법 부칙(법률 제20903호) 제4조 https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347&efYd=20261020 · 노인장기요양보험법 시행령 제4조(대통령령 제37003호) https://www.law.go.kr/법령/노인장기요양보험법시행령/(37003,20261229)\n국민연금은 신고된 기준소득월액으로 매겨서 실제 월급과 조금 다를 수 있어요.",
    "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-jan-payslip-2027.png",
    "alt": "1월 월급명세서 표. 월급 300만 원 기준 국민연금 142,500원에서 150,000원(+7,500원), 장기요양 14,170원에서 14,990원(+820원), 건강보험 107,850원 그대로. 한 달에 8,320원 더 빠짐. 고용보험 1%는 시행령 공포 전.",
    "card": {
@@ -316,7 +316,13 @@
     ],
     "big": "+8,320원",
     "bigLabel": "한 달에 더 빠지는 돈 (소득세 빼고)",
-    "src": "국민연금법 부칙 제4조 · 장기요양보험법 시행령 제4조"
+    "src": "국민연금법 부칙 제4조 · 노인장기요양보험법 시행령 제4조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 94.0,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-jan-payslip-2027@2026-12-29T11:27:35+09:00"
    }
   },
   {
