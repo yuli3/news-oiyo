@@ -354,7 +354,8 @@
    "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
    "reason": "연구 결과 보도",
-   "status": "added"
+   "status": "added",
+   "eventId": "millennium-problems-ai-claims"
   },
   {
    "newsId": "trend-061b4951a97eb3b8",
@@ -386,7 +387,8 @@
    "title": "오픈AI, 밀레니엄 난제 'BSD 추측' 완전 증명 주장...검증 진행 중",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218912",
    "reason": "연구 결과 보도",
-   "status": "added"
+   "status": "added",
+   "eventId": "millennium-problems-ai-claims"
   }
  ]
 }
