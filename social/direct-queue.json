@@ -1,5 +1,5 @@
 {
- "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun|checkfirst. 인스타 카드 뉴스는 video 대신 images(공개 JPEG 1~10장). 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
+ "note": "소셜 직접 배포 대기열 (2026-12-16~). 제작 스레드가 항목을 넣고(영상은 공개 raw 주소), scripts/social-direct.mjs 가 올린다. dates = 그날 19:00 KST(time, 플랫폼마다 다르면 times{youtube,instagram}). ytChannel: oiyo(기본)|jipsa|giun|tech, igAccount: oiyo(기본)|giun|checkfirst|jipsa. 인스타 카드 뉴스는 video 대신 images(공개 JPEG 1~10장). 올린 기록은 social-direct-log 브랜치 state.json. 규칙 원본: company-brain projects/social/publishing-runbook.md 2026-12-21 CHOSEUN: 유튜브·인스타는 Buffer를 쓰지 않고 이 대기열로만 올린다(Buffer는 X 전용). 이미 올린 유튜브도 dates 를 고치면 예약 시각이 옮겨진다.",
  "accounts": {
   "youtube": {
    "oiyo": {
@@ -35,6 +35,10 @@
    "checkfirst": {
     "prefix": "IG_CHECKFIRST",
     "handle": "checkfirst.82"
+   },
+   "jipsa": {
+    "prefix": "IG_JIPSA",
+    "handle": "jipsa_toon"
    }
   }
  },
@@ -841,8 +845,8 @@
    "url": "https://oiyo.net/ko/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/donghwa-last-letter-2026.mp4",
    "dates": {
-    "youtube": "2027-01-01",
-    "instagram": "2027-01-01"
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
    },
    "youtube": {
     "title": "올해의 마지막 편지, 받는 사람은 '올해의 나' #새해 #shorts",
@@ -859,6 +863,10 @@
     "verdict": "pass",
     "score": 88.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#donghwa-last-letter-2026"
+   },
+   "times": {
+    "youtube": "20:00",
+    "instagram": "20:00"
    }
   },
   {
@@ -1951,7 +1959,7 @@
    },
    "dates": {
     "youtube": "2027-01-06",
-    "instagram": "2027-01-12"
+    "instagram": "2027-01-03"
    },
    "source": "마케팅팀 · 직군별 AI 쇼츠 1편 엑셀 (2026-12-22 세운 요청, 12-25 「예제는 배포」)",
    "quality": {
@@ -1979,13 +1987,16 @@
    },
    "dates": {
     "youtube": "2027-01-09",
-    "instagram": "2027-01-15"
+    "instagram": "2027-01-12"
    },
    "source": "마케팅팀 · 직군별 AI 쇼츠 2편 (2026-12-25 세운 「시리즈별로 제작」)",
    "quality": {
     "verdict": "pass",
     "score": 86.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-accounting"
+   },
+   "times": {
+    "instagram": "12:00"
    }
   },
   {
@@ -2007,13 +2018,16 @@
    },
    "dates": {
     "youtube": "2027-01-12",
-    "instagram": "2027-01-18"
+    "instagram": "2027-01-13"
    },
    "source": "마케팅팀 · 직군별 AI 쇼츠 3편 (2026-12-25 세운 「시리즈별로 제작」)",
    "quality": {
     "verdict": "pass",
     "score": 86.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-marketing"
+   },
+   "times": {
+    "instagram": "21:00"
    }
   },
   {
@@ -2035,13 +2049,16 @@
    },
    "dates": {
     "youtube": "2027-01-14",
-    "instagram": "2027-01-21"
+    "instagram": "2027-01-14"
    },
    "source": "마케팅팀 · 직군별 AI 쇼츠 4편 (2026-12-25 세운 「시리즈별로 제작」)",
    "quality": {
     "verdict": "pass",
     "score": 85.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#office-role-management"
+   },
+   "times": {
+    "instagram": "21:00"
    }
   },
   {
@@ -2060,12 +2077,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-08",
-    "instagram": "2027-01-08"
+    "youtube": "2026-12-30",
+    "instagram": "2026-12-30"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "12:00",
+    "instagram": "12:00"
    },
    "source": "12-25 세운 「오늘의 기운 컨텐츠 하나 더」 → 새 시리즈 기운 처방 1편. 소재 /mnt/project-files/giun-cheobang-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -2094,12 +2111,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-10",
-    "instagram": "2027-01-10"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "12:00",
+    "instagram": "12:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/chinese-zodiac/monkey/",
@@ -2128,12 +2145,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-11",
-    "instagram": "2027-01-11"
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -2162,12 +2179,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-13"
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "12:00",
+    "instagram": "12:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」(주 4편 카드) · company-brain series-plan-2027Q1.json 같은 slug. 소재 /mnt/project-files/giun-0110-0113-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -2394,14 +2411,15 @@
    },
    "times": {
     "youtube": "20:00",
-    "instagram": "19:00"
+    "instagram": "12:00"
    },
    "source": "「꼭 챙기세요」 S1. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s1/",
    "quality": {
     "verdict": "pass",
     "score": 89.7,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s1-youth-future-savings"
-   }
+   },
+   "igAccount": "checkfirst"
   },
   {
    "slug": "jipsa-water-watercolor",
@@ -2411,7 +2429,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-watercolor",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-water-watercolor.mp4",
    "dates": {
-    "youtube": "2027-01-03"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -2427,6 +2446,10 @@
     "verdict": "pass",
     "score": 88.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-water-watercolor"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-water-watercolor\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n그림은 AI(Gemini)로 그린 수채화 일러스트, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰"
    }
   },
   {
@@ -2437,7 +2460,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-water-real",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-water-real.mp4",
    "dates": {
-    "youtube": "2027-01-06"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -2453,6 +2477,10 @@
     "verdict": "pass",
     "score": 85.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-water-real"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "새벽 4시 얼굴 밟기 알람, 놀아 달라는 줄 알았는데\n보리가 원한 건 새 물이었어요.\n고양이는 신선하고 깨끗한 물을 좋아해요. 물그릇은 매일 새로 채워 주세요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-water-real\n\n참고: Cats Protection https://www.cats.org.uk/cats-blog/8-tips-get-your-cat-to-drink-more-water · VCA Animal Hospitals https://vcahospitals.com/resources/preventive-cat/nutrition/tips-to-encourage-cats-to-drink-more-water\n※ 정보는 참고용이에요. 물을 갑자기 너무 적게·많이 마시면 동물병원에 문의하세요.\n영상은 AI(Gemini Veo)로 만든 실사풍 영상, 목소리는 AI(Qwen3-TTS), 음악은 Google Flow Music(AI)로 만든 AI 창작이에요. 효과음은 Mixkit 녹음(Mixkit 무료 라이선스)·Freesound 녹음(CC0)과 영상 생성 소리(물·할짝)예요.\n\n#고양이 #집사 #고양이물 #집사공감툰"
    }
   },
   {
@@ -2474,18 +2502,19 @@
    },
    "dates": {
     "youtube": "2027-01-02",
-    "instagram": "2027-01-04"
+    "instagram": "2026-12-31"
    },
    "times": {
     "youtube": "20:00",
-    "instagram": "19:00"
+    "instagram": "12:00"
    },
    "source": "「꼭 챙기세요」 S2. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s2/",
    "quality": {
     "verdict": "pass",
     "score": 86.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s2-baby-welcome-grant"
-   }
+   },
+   "igAccount": "checkfirst"
   },
   {
    "slug": "kkok-s3-moving-day-14-30-0",
@@ -2506,18 +2535,19 @@
    },
    "dates": {
     "youtube": "2026-12-30",
-    "instagram": "2027-01-08"
+    "instagram": "2027-01-01"
    },
    "times": {
     "youtube": "20:00",
-    "instagram": "19:00"
+    "instagram": "12:00"
    },
    "source": "「꼭 챙기세요」 S3. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s3/",
    "quality": {
     "verdict": "pass",
     "score": 86.7,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s3-moving-day-14-30-0"
-   }
+   },
+   "igAccount": "checkfirst"
   },
   {
    "slug": "gi-q-04",
@@ -2535,12 +2565,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-07",
-    "instagram": "2027-01-07"
+    "youtube": "2026-12-30",
+    "instagram": "2026-12-30"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -2569,12 +2599,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-09",
-    "instagram": "2027-01-09"
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-07"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "12:00",
+    "instagram": "12:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/chinese-zodiac/rooster/",
@@ -2603,8 +2633,8 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-12",
-    "instagram": "2027-01-12"
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-07"
    },
    "times": {
     "youtube": "18:30",
@@ -2637,12 +2667,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-14",
-    "instagram": "2027-01-14"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-08"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "12:00",
+    "instagram": "12:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0107-0114-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/chinese-zodiac/pig/",
@@ -2671,12 +2701,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-15",
-    "instagram": "2027-01-15"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-03"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-25 세운 「컨텐츠 확대」 + 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0115-2026-12-25/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -2773,19 +2803,20 @@
     "caption": "올해 연말정산, 바뀐 공제 셋 · 1월 15일 간소화 전에\n\n👉 프로필 링크 → tools.oiyo.net/ko/year-end-settlement-preview-2026/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s4&utm_content=kkok-s4-year-end-tax-2026\n1월 일정 D-day와 환급·월세·의료비 계산기를 한곳에 모았어요.\n\n확정 (2026년 귀속부터)\n· 9세 미만 또는 초등 2학년 이하 자녀의 예능학원·체육시설 수강료(주 1회 이상, 월 단위)도 교육비 세액공제 15%. 학교 교육비와 합쳐 1명 연 300만 원 (소득세법 제59조의4)\n· 신용카드 등 소득공제 기본한도: 총급여 7천만 원 이하 자녀 1명 350만·2명 이상 400만 원, 7천만 원 초과 275만·300만 원 (조세특례제한법 제126조의2)\n· 사는 시·군·구가 다른 무주택 맞벌이 부부는 각자 월세액 세액공제(신청자 총급여 8천만 원 이하), 한도는 부부 합산 연 1천만 원. 무주택 세대·주택 규모 같은 기존 요건은 그대로 (조세특례제한법 제95조의2)\n\n일정\n· 1월 15일 간소화 서비스 개통 (예정, 국세청 발표)\n· 회사가 일괄제공을 쓰면 1월 19일까지 홈택스·손택스에서 동의 (회사 명단 등록은 1월 14일까지)\n· 빠뜨린 공제는 5월 31일까지 종합소득세 신고로 추가\n· 문의 국세청 상담센터 126 · 홈택스 https://www.hometax.go.kr\n기준일 2026-12-25.\n\n출처:\n국세청 보도자료 「연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요」 (2026-12-16) https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780\n정책브리핑 (2026-12-16) https://www.korea.kr/news/policyNewsView.do?newsId=148978036\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요. 세무 상담이 아닌 일반 정보예요)\n\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었고, 효과음은 Mixkit·Kenney 무료 효과음이에요.\n\n#연말정산 #13월의월급 #간소화서비스 #월세공제 #꼭챙기세요"
    },
    "dates": {
-    "youtube": "2027-01-11",
-    "instagram": "2027-01-13"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-02"
    },
    "times": {
     "youtube": "20:00",
-    "instagram": "19:00"
+    "instagram": "12:00"
    },
    "source": "「꼭 챙기세요」 S4. 재료 /mnt/project-files/public-benefits-2026-12-25/shorts/s4/",
    "quality": {
     "verdict": "pass",
     "score": 85.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s4-year-end-tax-2026"
-   }
+   },
+   "igAccount": "checkfirst"
   },
   {
    "slug": "code-zoom-forest-to-atom",
@@ -2808,7 +2839,7 @@
    },
    "dates": {
     "youtube": "2027-01-04",
-    "instagram": "2027-01-14"
+    "instagram": "2027-01-08"
    },
    "quality": {
     "verdict": "pass",
@@ -2838,7 +2869,7 @@
    },
    "dates": {
     "youtube": "2027-01-07",
-    "instagram": "2027-01-16"
+    "instagram": "2027-01-12"
    },
    "quality": {
     "verdict": "pass",
@@ -2868,14 +2899,17 @@
    },
    "dates": {
     "youtube": "2027-01-09",
-    "instagram": "2027-01-17"
+    "instagram": "2027-01-13"
    },
    "quality": {
     "verdict": "pass",
     "score": 89.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-ocean"
    },
-   "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+   "source": "12-26 세운 카드 「코드 줌 쇼츠 시리즈로 3편 더」 (thread 마케팅팀 · 최신 기술로 트렌드 영상 따라하기). 그림 code-drawn-science, 음악 flow-lyria, 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/",
+   "times": {
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "code-zoom-city",
@@ -2898,7 +2932,7 @@
    },
    "dates": {
     "youtube": "2027-01-11",
-    "instagram": "2027-01-20"
+    "instagram": "2027-01-14"
    },
    "quality": {
     "verdict": "pass",
@@ -2928,14 +2962,17 @@
    },
    "dates": {
     "youtube": "2027-01-13",
-    "instagram": "2027-01-22"
+    "instagram": "2027-01-15"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#code-zoom-pencil"
    },
-   "source": "12-26 세운 카드 「박자 맞추기」. 그림 code-drawn-science, 음악 flow-lyria(One Minute Tool), 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/"
+   "source": "12-26 세운 카드 「박자 맞추기」. 그림 code-drawn-science, 음악 flow-lyria(One Minute Tool), 효과음 mixkit. 원본 /mnt/project-files/trend-tech-test-2026-12-26/",
+   "times": {
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "kkok-s6-quit-job-dates",
@@ -2956,7 +2993,7 @@
    },
    "dates": {
     "youtube": "2027-01-06",
-    "instagram": "2027-01-15"
+    "instagram": "2026-12-30"
    },
    "times": {
     "youtube": "20:00",
@@ -2967,7 +3004,8 @@
     "verdict": "pass",
     "score": 85.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s6-quit-job-dates (company-brain PR #632)"
-   }
+   },
+   "igAccount": "checkfirst"
   },
   {
    "slug": "how-it-works-pin-tumbler",
@@ -2990,7 +3028,7 @@
    },
    "dates": {
     "youtube": "2027-01-08",
-    "instagram": "2027-01-23"
+    "instagram": "2027-01-15"
    },
    "quality": {
     "verdict": "pass",
@@ -3018,11 +3056,12 @@
     "caption": "연봉을 600만 원 올려 이직하면 월급은 얼마나 늘까요? 세금과 4대 보험을 떼면 한 달에 약 39만 원이에요. (4,000만 원 → 4,600만 원, 1인 가구, 2026년 요율)\n포기하는 성과급과 길어진 출퇴근까지 넣어 보세요. 내 연봉으로 바로 계산돼요: https://tools.oiyo.net/ko/job-switch-roi-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-job\n공식 자료: 국세청 홈택스 근로소득 간이세액표 https://www.hometax.go.kr/ · 4대 사회보험료 계산 https://www.4insure.or.kr/\n계산 결과는 추정이에요. 부양가족과 비과세 항목에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#이직 #연봉 #실수령액 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-08",
-    "instagram": "2027-01-12"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-01"
    },
    "times": {
-    "instagram": "12:00"
+    "instagram": "19:00",
+    "youtube": "12:00"
    },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
@@ -3050,11 +3089,12 @@
     "caption": "4년 다닌 회사를 그만두면 1년 뒤 통장에 약 45만 원이 남아요. 회사가 권해서 나왔다면 실업급여가 더해져 약 1,270만 원이에요.\n(월급 350만 원, 모아 둔 돈 1,000만 원, 한 달 생활비 180만 원) 내 숫자로 계산해 보세요: https://tools.oiyo.net/ko/quit-year-runway-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-quit\n공식 자료: 실업급여 고용24 https://www.work24.go.kr/ · 건강보험 임의계속가입 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#퇴사 #실업급여 #퇴직금 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-10",
-    "instagram": "2027-01-17"
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-12"
    },
    "times": {
-    "instagram": "12:00"
+    "instagram": "21:00",
+    "youtube": "12:00"
    },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
@@ -3082,11 +3122,12 @@
     "caption": "부업으로 한 달에 100만 원을 벌면 5월에 세금 약 139만 원을 더 내요. 받을 때 뗀 3.3%는 미리 낸 세금이라 월급과 합쳐 다시 계산하기 때문이에요.\n(연봉 4,500만 원, 1인 가구, 경비 10%) 내 부업은 한 시간에 얼마인지 계산해 보세요: https://tools.oiyo.net/ko/side-hustle-roi-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-side\n공식 자료: 종합소득세 신고 국세청 홈택스 https://www.hometax.go.kr/ · 건강보험료 국민건강보험공단 https://www.nhis.or.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#부업 #종합소득세 #3.3프로 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-13",
-    "instagram": "2027-01-14"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-04"
    },
    "times": {
-    "instagram": "12:00"
+    "instagram": "19:00",
+    "youtube": "19:00"
    },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
@@ -3114,11 +3155,12 @@
     "caption": "3,300만 원짜리 차, 2년만 탈 거면 장기렌트가 304만 원 덜 들고 7년을 타면 사는 쪽이 307만 원 덜 들어요. 5년째에 뒤집혀요.\n(1,600cc급, 대출 없이 살 때, 장기렌트 월 55만 원, 되팔 값은 5년 뒤 절반) 받은 견적을 넣어 보세요: https://tools.oiyo.net/ko/car-buy-vs-rent-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-car\n공식 자료: 취득세·자동차세 위택스 https://www.wetax.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#장기렌트 #자동차 #취득세 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-16",
-    "instagram": "2027-01-18"
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-13"
    },
    "times": {
-    "instagram": "12:00"
+    "instagram": "19:00",
+    "youtube": "12:00"
    },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
@@ -3146,11 +3188,12 @@
     "caption": "회사를 그만두고 대학원에 가면 본전까지 39년, 다니면서 가면 8년 반이에요. (연봉 4,500만 원, 학비 2,000만 원, 졸업하고 연봉이 500만 원 오를 확률 70%)\n학비보다 2년 동안 끊긴 월급이 훨씬 크기 때문이에요. 내 숫자로 바꿔서 계산해 보세요: https://tools.oiyo.net/ko/study-payback-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=life-roi-study\n공식 자료: 교육비 세액공제 국세청 홈택스 https://www.hometax.go.kr/ · 국민내일배움카드 고용24 https://www.work24.go.kr/\n계산 결과는 추정이고 조건에 따라 달라져요.\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만들었어요. 영상과 효과음은 Mixkit 무료 자료예요.\n#대학원 #직장인대학원 #자격증 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-01-19"
+    "youtube": "2027-01-10",
+    "instagram": "2027-01-14"
    },
    "times": {
-    "instagram": "12:00"
+    "instagram": "12:00",
+    "youtube": "19:00"
    },
    "source": "마케팅팀 · 인생 손익 쇼츠 (2026-12-26). 소재 기록 /mnt/project-files/life-roi-2026-12-26/shorts/",
    "quality": {
@@ -3261,14 +3304,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-20"
+    "youtube": "2027-01-03"
    },
    "quality": {
     "verdict": "pass",
     "score": 91.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-halicin"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 5편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/halicin-list.md",
+   "times": {
+    "youtube": "12:00"
+   }
   },
   {
    "slug": "tool-trial-animate-lightning",
@@ -3291,15 +3337,19 @@
     "caption": "번개는 순간 최대 3만 ℃까지 달궈요. 구름 속 얼음 알갱이가 부딪쳐 전기가 갈라지고, 그 전기가 땅으로 내리꽂히는 순간이에요.\n번쩍한 뒤 6~7초 뒤에 천둥이 들리면 약 2 km 떨어진 곳이에요.\n공식 자료: 기상청 「손에 잡히는 예보기술」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=animate-lightning\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#번개 #천둥 #과학 #날씨 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-15",
-    "instagram": "2027-01-24"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-15"
    },
    "quality": {
     "verdict": "pass",
     "score": 86.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-lightning"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-jobswitch",
@@ -3323,14 +3373,17 @@
    },
    "dates": {
     "youtube": "2027-01-14",
-    "instagram": "2027-01-25"
+    "instagram": "2027-01-16"
    },
    "quality": {
     "verdict": "pass",
     "score": 87.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-jobswitch"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「전부 시험진행」·「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/v2-notes.md",
+   "times": {
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "jipsa-cat-name",
@@ -3341,7 +3394,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-name",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-name.mp4",
    "dates": {
-    "youtube": "2027-01-08"
+    "youtube": "2026-12-30",
+    "instagram": "2027-01-03"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3357,6 +3411,14 @@
     "verdict": "pass",
     "score": 89.9,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-name"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "불러도 안 오는 고양이, 못 들은 게 아닐 수 있어요.\n도쿄대 연구진이 고양이 77마리에게 녹음한 목소리를 들려줬어요. 길이가 같은 단어 네 개를 먼저 틀고, 마지막에 그 고양이 이름을 불렀죠. 단어에 시큰둥해진 고양이들도 자기 이름에는 반응이 다시 커졌고, 처음 듣는 사람 목소리여도 그랬어요. 대답은 대부분 귀와 고개를 움직이는 정도였어요.\n다만 고양이 카페에 사는 고양이들은 자기 이름과 함께 사는 고양이 이름을 구별하지 못했어요. 이름의 뜻까지 안다는 이야기는 아니에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-name\n\n원 논문: Saito 외 (2019), Scientific Reports 9, 5394 https://doi.org/10.1038/s41598-019-40616-4\n연구팀 발표(도쿄대): https://www.u-tokyo.ac.jp/focus/en/press/z0508_00040.html\n화면은 실제 실험 장면이 아니라 Mixkit의 무료 실사 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이이름 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3378,14 +3440,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-16"
+    "youtube": "2027-01-01"
    },
    "quality": {
     "verdict": "pass",
     "score": 91.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-finger"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 4편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/finger-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 4편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/finger-list.md",
+   "times": {
+    "youtube": "21:00"
+   }
   },
   {
    "slug": "gi-color-wood",
@@ -3403,8 +3468,8 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-16",
-    "instagram": "2027-01-16"
+    "youtube": "2026-12-30",
+    "instagram": "2026-12-30"
    },
    "times": {
     "youtube": "18:30",
@@ -3437,12 +3502,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-01-17"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0116-0118-2026-12-26/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -3471,12 +3536,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-18",
-    "instagram": "2027-01-18"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0116-0118-2026-12-26/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -3498,7 +3563,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-free-food",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-free-food.mp4",
    "dates": {
-    "youtube": "2027-01-10"
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-04"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3514,6 +3580,14 @@
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-free-food"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "공짜 밥과 일해서 먹는 밥이 나란히 있으면, 고양이는 공짜 밥을 골라요.\n쥐나 비둘기, 돼지 같은 여러 동물은 공짜 먹이가 옆에 있어도 일부러 애써서 꺼내 먹곤 해요. 미국 연구진은 고양이도 그럴 거라고 예상하고, 집고양이 17마리에게 그냥 담긴 사료와 발로 꺼내 먹는 퍼즐 사료를 함께 줬어요. 퍼즐에서 더 많이 먹은 고양이는 한 마리도 없었고, 활동량이 많은 고양이도 다르지 않았어요.\n다만 17마리만 본 작은 연구이고, 대부분은 퍼즐 사료도 조금은 먹었어요. 퍼즐 장난감이 쓸모없다는 뜻은 아니에요. 힘을 아끼는 사냥꾼이라 그렇다는 말은 연구진의 추측이에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-free-food\n\n원 논문: Delgado, Han, Bain (2022), Animal Cognition 25, 95-102 https://doi.org/10.1007/s10071-021-01530-3\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8904335/\n화면은 실제 실험 장면이 아니라 Pexels와 Mixkit의 무료 실사 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이사료 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3525,7 +3599,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-where",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-where.mp4",
    "dates": {
-    "youtube": "2027-01-12"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-04"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3541,6 +3616,14 @@
     "verdict": "pass",
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-where"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "20:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "방금 문밖에서 부르던 집사가 갑자기 방 안에서 부르면, 고양이는 알아챌까요?\n일본 교토대 연구진은 고양이 50마리를 방에 한 마리씩 두고, 문밖 스피커로 집사가 이름을 부르는 소리를 다섯 번 들려줬어요. 곧바로 반대쪽 스피커에서 집사 목소리가 나오자 고양이가 가장 크게 놀랐어요. 낯선 사람 목소리로 바꾸면 그만큼 놀라지 않았고요. 연구진은 고양이가 안 보이는 집사의 위치를 머릿속에 그려 둔다는 뜻으로 풀이했어요.\n다만 놀란 정도는 사람 8명이 영상을 보고 매긴 점수이고, 친한 고양이의 야옹 소리로는 같은 결과가 나오지 않았어요. 새 자리에서 소리가 나서 놀랐는지, 원래 자리에 없어서 놀랐는지도 이 실험만으로는 알 수 없어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-where\n\n원 논문: Takagi 외 (2021), PLOS ONE 16(11) e0257611 https://doi.org/10.1371/journal.pone.0257611\n논문 전체 읽기: https://pmc.ncbi.nlm.nih.gov/articles/PMC8580247/\n고양이 장면은 실제 실험 장면이 아니라 Pexels의 무료 실사 영상이에요. 방 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3564,15 +3647,19 @@
     "caption": "2027년 최저시급은 10,700원(올해보다 380원, 3.7%↑). 주 40시간, 월 209시간 기준이면 월 2,236,300원이에요. Claude에 OIYO 도구를 연결해 바로 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 시급으로 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=minwage_2027\n공식 자료: 최저임금위원회 연도별 최저임금 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시, 2027.1.1 시행)\n※ 209시간 월 환산은 예시이며 모든 근로자의 월급이 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#최저임금 #2027최저임금 #최저시급 #월급 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-01-17",
-    "instagram": "2027-01-26"
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
    },
    "quality": {
     "verdict": "pass",
     "score": 89.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-minwage2027"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "17:00"
+   }
   },
   {
    "slug": "tool-trial-animate-rainbow",
@@ -3595,15 +3682,19 @@
     "caption": "무지개는 해를 등졌을 때, 내 그림자 머리 쪽에서 42° 떨어진 물방울들이 보내는 빛이에요. 그 물방울들을 모두 이으면 동그란 원! 빨강은 바깥, 보라는 안쪽이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=rainbow_42\n자료: 사이언스올 과학백과사전 「무지개」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=181031\n물방울 속 빛줄기 각도는 보이도록 크게 그렸어요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「A Watercolor Morning」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#무지개 #과학 #과학상식 #빛의굴절 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-18",
-    "instagram": "2027-01-27"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-16"
    },
    "quality": {
     "verdict": "pass",
     "score": 89.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-rainbow"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-b.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "dash-shorts-ep1",
@@ -3627,15 +3718,19 @@
     "caption": "AI한테 \"대시보드 그려 줘\"만 하면 파란 막대와 원 그래프가 나와요. 위에서 아래로 질문 순서(목표 → 언제 바뀌었나·돈 흐름 → 손님 몰리는 때 → 이번 주 할 일)를 알려 주면 화면이 달라져요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep1\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #소상공인 #ChatGPT #Claude #업무자동화"
    },
    "dates": {
-    "youtube": "2027-01-19",
-    "instagram": "2027-01-28"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-16"
    },
    "quality": {
     "verdict": "pass",
     "score": 89.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep1"
    },
-   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "dash-shorts-ep2",
@@ -3659,15 +3754,19 @@
     "caption": "목표선 막대 · 작년 겹친 막대 · 순위 변화 선 · 흐름도 · 증감 계단 · 색칠 표. 그리고 강조 색은 하나만. 그래프마다 \"그래서 할 일\" 한 줄까지 넣은 만들기 문장을 무료로 드려요.\n만들기 문장 무료로 복사하기: https://tools.oiyo.net/ko/ai-company-blueprint/?utm_source=instagram&utm_medium=reels&utm_campaign=dash-shorts&utm_content=ep2\n목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit (Mixkit Sound Effects Free License), Kenney (CC0)\n방법 참고: 레인 「AI 대시보드 설계」 https://www.youtube.com/watch?v=iLTf-UtoJ-w (화면·프롬프트는 쓰지 않았어요)\n영상 속 숫자는 모두 예시예요.\n#AI대시보드 #데이터시각화 #소상공인 #ChatGPT #Claude"
    },
    "dates": {
-    "youtube": "2027-01-21",
-    "instagram": "2027-01-29"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-17"
    },
    "quality": {
     "verdict": "pass",
     "score": 88.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#dash-ep2"
    },
-   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md"
+   "source": "마케팅팀 · 던진 영상 9개 스레드, 세운 12-26 카드 「둘 다」(도구 고치고 쇼츠). 소재 기록 /mnt/project-files/dash-shorts-2026-12-26/list.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "jipsa-cat-square",
@@ -3678,7 +3777,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-square",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-square.mp4",
    "dates": {
-    "youtube": "2027-01-16"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-05"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3694,6 +3794,14 @@
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-square"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "바닥에 네모만 붙여 놔도 고양이는 들어가 앉을까요? 선이 없는 '가짜 네모'라면요?\n연구진이 고양이 집사들에게 집에서 해 달라고 부탁한 실험이에요. 진짜 네모, 모서리 네 개만으로 없는 네모가 보이는 그림(카니자 네모), 네모로 안 보이는 그림을 바닥에 붙이고 고양이가 어디에 앉는지 봤어요. 고른 고양이 9마리가 모두 16번 가운데 진짜 네모에 8번, 가짜 네모에 7번, 네모로 안 보이는 그림에 1번 앉았어요.\n다만 아주 작은 실험이에요. 500마리 넘게 신청했지만 여섯 번을 끝까지 해낸 건 30마리, 그중 하나라도 고른 건 9마리였어요. 고양이 눈에도 정말 없는 네모가 보이는지는 더 큰 실험이 필요해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-square\n\n원 논문: Smith 외 (2021), Applied Animal Behaviour Science 240, 105338 https://doi.org/10.1016/j.applanim.2021.105338\n영국심리학회 요약(영어): https://www.bps.org.uk/research-digest/cats-sit-squares\n고양이와 사람 장면은 실제 실험이 아니라 Pexels의 무료 실사 영상이에요. 네모 그림은 실험을 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이행동 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3705,7 +3813,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-side",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-side.mp4",
    "dates": {
-    "youtube": "2027-01-18"
+    "youtube": "2027-01-03",
+    "instagram": "2027-01-05"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3721,6 +3830,14 @@
     "verdict": "pass",
     "score": 90.6,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-side"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "20:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "우리 집 고양이는 어느 쪽으로 누워 자나요?\n연구진이 유튜브에서 고양이가 옆으로 누워 자는 영상 408개를 모아 세어 봤어요. 온몸이 보이고 10초 넘게 자는 영상만 골랐고, 좌우를 뒤집거나 고친 영상은 뺐어요. 왼쪽을 깔고 자는 영상이 266개, 오른쪽이 142개였어요. 셋 중 둘이 왼쪽이에요.\n연구진의 짐작은 이래요. 왼쪽을 깔고 자다 눈을 뜨면 왼쪽 시야로 주변이 보이고, 그 모습은 위험을 알아채는 일을 맡은 오른쪽 뇌로 가요.\n다만 아직은 짐작이에요. 정말 더 빨리 알아채는지는 재 보지 않았고, 영상 속 고양이의 성별이나 임신 여부도 알 수 없었어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-side\n\n원 논문: Isparta 외 (2025), Current Biology 35(12), R597 https://doi.org/10.1016/j.cub.2025.04.043\n보훔 루르대학교 발표(영어): https://news.rub.de/english/press-releases/2025-06-24-biopsychology-cats-prefer-sleep-their-left-side\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 숫자와 뇌 그림은 쉽게 옮긴 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이잠 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3742,14 +3859,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-22"
+    "youtube": "2027-01-04"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.7,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-kepler"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 6편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/kepler-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 6편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/kepler-list.md",
+   "times": {
+    "youtube": "12:00"
+   }
   },
   {
    "slug": "tool-trial-animate-aurora",
@@ -3772,15 +3892,19 @@
     "caption": "태양에서 날아온 입자가 지구 자기장을 따라 극지방으로 내려와 하늘 높은 곳(약 100~320km)의 산소·질소와 부딪히면 빛이 나요. 가장 흔한 초록빛과 붉은빛은 산소 원자, 맨 아래 보랏빛은 질소 분자가 내는 빛이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=aurora_green\n자료: 한국천문연구원 https://www.kasi.re.kr/kor/publication/post/newsMaterial/30045 · 우주항공청 우주사전 「오로라」 https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000013/view.do?bbsId=BBSMSTR_000000000013&nttId=B000000000575Nw8nM1\n자기력선과 지구는 모양만 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#오로라 #과학 #과학상식 #우주 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-23",
-    "instagram": "2027-01-30"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-17"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-aurora"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-annual-leave",
@@ -3803,15 +3927,19 @@
     "caption": "1년간 80% 이상 출근하면 연차 15일. 첫해에는 한 달 개근마다 1일씩 최대 11일, 3년째부터는 2년마다 1일씩 늘어 최대 25일이에요. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 연차 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=annual_leave\n공식 자료: 근로기준법 제60조(연차 유급휴가) https://www.law.go.kr/법령/근로기준법/제60조\n※ 출근율·입사일에 따라 달라질 수 있어요. 정확한 날짜는 계산기에서 확인하세요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Pocket Calculator」 · 효과음: Mixkit\n#연차 #연차계산 #근로기준법 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-01-24",
-    "instagram": "2027-01-31"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-17"
    },
    "quality": {
     "verdict": "pass",
     "score": 89.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-annual-leave"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-c.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "ai-first-petase",
@@ -3832,14 +3960,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-25"
+    "youtube": "2027-01-05"
    },
    "quality": {
     "verdict": "pass",
     "score": 91.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-petase"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 7편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/petase-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 7편 (세운 12-26 카드). 소재 기록 /mnt/project-files/ai-first-2026-12-26/petase-list.md",
+   "times": {
+    "youtube": "21:00"
+   }
   },
   {
    "slug": "ai-first-alphadev",
@@ -3860,14 +3991,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-28"
+    "youtube": "2027-01-07"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-alphadev"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 8편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/alphadev-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 8편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/alphadev-list.md",
+   "times": {
+    "youtube": "12:00"
+   }
   },
   {
    "slug": "jipsa-cat-return",
@@ -3878,7 +4012,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-return",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-return.mp4",
    "dates": {
-    "youtube": "2027-01-20"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-06"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -3894,6 +4029,14 @@
     "verdict": "pass",
     "score": 90.6,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-return"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "집사가 잠깐 나갔다 들어오면, 우리 고양이는 어떻게 하나요?\n미국 오리건 주립대 연구진이 새끼 고양이 79마리로 실험했어요. 낯선 방에서 집사와 2분, 혼자 2분을 보낸 뒤 집사가 돌아왔을 때 고양이가 어떻게 하는지 봤어요. 돌아온 집사를 반기고 몸을 비빈 다음 다시 놀러 가는 고양이는 안정 애착, 무릎에서 떨어지지 않거나 피해서 숨는 고양이는 불안정 애착으로 나눴어요. 분류된 70마리 중 64%가 안정 애착이었고, 사람 아기(약 65%)와 거의 같았어요. 다 큰 고양이 38마리도 66%로 비슷했어요.\n다만 2015년 영국 연구(고양이 18마리)에서는 고양이가 집사를 든든한 기댈 곳으로 삼는 모습을 찾지 못했어요. 그 연구진도 쓴 검사가 고양이에게 맞는 방법이 아닐 수 있다고 적었어요. 실험 방법이 달라서 아직 답이 하나로 모이지 않았어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-return\n\n원 논문: Vitale·Behnke·Udell (2019), Current Biology 29(18), R864 https://doi.org/10.1016/j.cub.2019.08.036\n오리건 주립대 발표(영어): https://www.eurekalert.org/news-releases/762627\n다른 결과: Potter·Mills (2015), PLOS ONE https://pmc.ncbi.nlm.nih.gov/articles/PMC4558093/\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 방과 숫자는 쉽게 옮긴 그림이에요(집사는 말 모양으로 표시). 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이애착 #집사공감툰 #반려동물"
    }
   },
   {
@@ -3917,15 +4060,19 @@
     "caption": "물 분자가 얼 때 서로 손을 잡는 모양이 육각형이라, 눈 결정도 여섯 갈래로 자라요. 같은 육각형이라도 온도와 습도에 따라 판 모양, 나뭇가지 모양처럼 달라져요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=snowflake_hex\n자료: KISTI 과학향기 「눈의 결정은 언제나 육각형?」 http://scent.ndsl.kr/site/main/archive/430 · 사이언스올 과학백과사전 「얼음」(한국과학창의재단) https://www.scienceall.com/brd/board/390/L/menu/317?brdType=R&bbsSn=38708 · 기상청 겨울예보 가이던스 https://www.kma.go.kr/down/e-learning/hands/hands_40.pdf\n분자와 결정은 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#눈송이 #눈결정 #과학 #과학상식 #겨울 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-26",
-    "instagram": "2027-02-02"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-18"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.6,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-snowflake"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-severance",
@@ -3948,15 +4095,19 @@
     "caption": "1년 이상 일하면 1년에 30일분 이상의 평균임금이 퇴직금이에요. 월 300만 원(기본급 250만 + 연장수당 50만)을 1년 받았다면 약 293만 원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 퇴직금 계산하기: https://tools.oiyo.net/ko/severance-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=severance_1y\n공식 자료: 근로자퇴직급여 보장법 제8조 https://www.law.go.kr/법령/근로자퇴직급여보장법/제8조 · 근로기준법 제2조(평균임금) https://www.law.go.kr/법령/근로기준법/제2조\n※ 평균임금 기준 단순 예시예요. 연차수당 등은 빠져 있고, 통상임금이 평균임금보다 크면 통상임금으로 계산해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Little Parade」 · 효과음: Mixkit\n#퇴직금 #퇴직금계산 #평균임금 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-01-27",
-    "instagram": "2027-02-04"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-18"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-severance"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-d.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "gi-gunghap-01",
@@ -3974,12 +4125,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-19",
-    "instagram": "2027-01-19"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-01"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -4008,12 +4159,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-22",
-    "instagram": "2027-01-22"
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-07"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -4042,12 +4193,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-25",
-    "instagram": "2027-01-25"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "09:00",
+    "instagram": "09:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」·「계속」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0119-0125-2026-12-27/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -4081,15 +4232,19 @@
     "caption": "빛은 거의 바로 오지만 소리는 1초에 약 340m밖에 못 가요. 그래서 번쩍인 뒤 천둥까지 걸린 초를 세면 거리를 짐작할 수 있어요. 3초면 약 1km!\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=thunder_3s\n자료: 사이언스타임즈(한국과학창의재단) 「번개와 천둥 발생하는 이유」 https://www.sciencetimes.co.kr/news/%EB%B2%88%EA%B0%9C%EC%99%80-%EC%B2%9C%EB%91%A5-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/ · 기상청 손에 잡히는 예보기술 「뇌전」 https://www.kma.go.kr/down/e-learning/hands/hands_38.pdf\n「3초 ≈ 약 1km」는 소리 속도(초속 약 330~340m)로 셈한 어림값이에요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cozy Jazz Cat」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#천둥 #번개 #과학 #과학상식 #소리의속도 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-02-05"
+    "youtube": "2027-01-07",
+    "instagram": "2027-01-18"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.9,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-thunder"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-weekly-holiday",
@@ -4112,15 +4267,19 @@
     "caption": "1주 소정근로일을 개근하고, 4주 평균 주 15시간 이상 일하면 유급휴일 하루치가 주휴수당이에요. 2027년 최저시급 10,700원으로 주 40시간이면 85,600원. Claude에 OIYO 도구를 연결해 물어보고, 계산기로 같은 숫자를 확인했어요.\n내 주휴수당 계산하기: https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=weekly_holiday\n공식 자료: 근로기준법 제55조 https://www.law.go.kr/법령/근로기준법/제55조 · 시행령 제30조 https://www.law.go.kr/법령/근로기준법%20시행령/제30조 · 제18조 https://www.law.go.kr/법령/근로기준법/제18조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do (고용노동부 2026.8.5 고시)\n※ 주 40시간·주 5일 기준 예시예요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Sunny Living Room」 · 효과음: Mixkit\n#주휴수당 #최저임금 #2027최저임금 #알바 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-01-30",
-    "instagram": "2027-02-06"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-19"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-weekly-holiday"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-e.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "tool-trial-animate-sky",
@@ -4143,15 +4302,19 @@
     "caption": "햇빛이 공기 분자에 부딪히면 파장이 짧은 파란빛이 더 많이 흩어져 하늘이 파랗게 보여요. 해가 질 때는 빛이 지나는 공기층이 길어져 파란빛은 도중에 다 흩어지고, 붉은빛이 남아 노을이 돼요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=sky_sunset\n자료: 사이언스타임즈(한국과학창의재단) 「'푸른' 하늘과 '흰' 구름의 비밀」 https://www.sciencetimes.co.kr/?p=86248\n빛과 공기 분자는 보이도록 크게, 단순하게 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#하늘 #노을 #과학 #과학상식 #빛의산란 #오이요"
    },
    "dates": {
-    "youtube": "2027-01-31",
-    "instagram": "2027-02-07"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-19"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-sky"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-f.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-f.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "ai-first-blackhole",
@@ -4172,14 +4335,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-02-01"
+    "youtube": "2027-01-09"
    },
    "quality": {
     "verdict": "pass",
     "score": 91.1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-blackhole"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 9편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/blackhole-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 9편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/blackhole-list.md",
+   "times": {
+    "youtube": "12:00"
+   }
   },
   {
    "slug": "jipsa-cat-purr",
@@ -4190,7 +4356,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-purr",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-purr.mp4",
    "dates": {
-    "youtube": "2027-01-22"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-07"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -4206,6 +4373,13 @@
     "verdict": "pass",
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-purr"
+   },
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "아침마다 밥 달라고 골골거리는 고양이, 그 소리는 평소 골골송과 달라요.\n영국 서식스 대학 연구진이 고양이 10마리의 골골송을 녹음했어요. 밥을 조를 때와 그냥 쉴 때로 나눠, 사람 50명에게 같은 크기로 들려줬어요. 사람들은 밥 달라는 골골송을 더 급하고 덜 편하게 느꼈어요. 고양이를 키운 적 없는 사람도 그랬어요.\n소리를 쪼개 보니, 아주 낮은 골골(1초에 약 27번 떨림) 속에 높은 소리(220~520Hz, 평균 380Hz)가 숨어 있었어요. 야옹이나 울음에 가까운 높이이고, 사람 아기 울음(300~600Hz)과도 비슷해요. 이 높은 소리만 지우자, 사람들은 같은 골골송을 덜 급하게 느꼈어요. 고양이는 골골 속에 작은 울음을 섞어, 집사가 못 들은 척하기 어렵게 만드는 셈이에요.\n다만 녹음한 고양이는 10마리뿐이고, 모든 고양이가 밥때 골골거리는 건 아니에요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-purr\n\n원 논문: McComb·Taylor·Wilson·Charlton (2009), Current Biology 19(13), R507 https://doi.org/10.1016/j.cub.2009.05.033\n고양이 장면은 연구에 쓴 영상이 아니라 Pexels의 무료 실사 영상이에요. 소리 그림은 쉽게 옮긴 코드 그림이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음(골골·야옹 소리 포함)은 Mixkit 녹음이에요.\n\n#고양이 #집사 #골골송 #집사공감툰 #반려동물"
    }
   },
   {
@@ -4229,15 +4403,19 @@
     "caption": "달은 스스로 빛나지 않고 햇빛을 반사해요. 달이 지구 둘레를 도는 동안 해와 달의 각도가 바뀌어, 우리에게 보이는 밝은 쪽의 넓이가 달라져요. 한 바퀴는 약 29.5일이에요. 지구 그림자가 달을 가리는 건 월식이에요.\n더 많은 과학·생활 원본 자료: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=moon_phase\n자료: 한국천문연구원 「달의 위상」 https://www.kasi.re.kr/kor/publication/post/photoGallery/4378 · 천문우주지식정보 「지구의 위성 달」 https://astro.kasi.re.kr/learning/pageView/5143\n해·지구·달의 크기와 거리는 보이도록 줄여 그린 도해예요.\n그림은 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Nap Time」 · 효과음: Mixkit (Mixkit Sound Effects Free License)\n#달 #달의위상 #과학 #과학상식 #우주 #오이요"
    },
    "dates": {
-    "youtube": "2027-02-02",
-    "instagram": "2027-02-08"
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-20"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.8,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-moon"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-overtime",
@@ -4260,15 +4438,19 @@
     "caption": "하루 8시간이나 주 40시간을 넘겨 일하면 연장근로, 밤 10시~아침 6시는 야간근로라 통상임금의 50%를 더 받아요. 2027년 최저시급 10,700원이면 연장 1시간에 16,050원. 다만 상시 5명 미만 사업장은 가산이 없어요.\n내 야근 수당 계산하기: https://tools.oiyo.net/ko/overtime-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=overtime_15x\n공식 자료: 근로기준법 제56조 https://www.law.go.kr/법령/근로기준법/제56조 · 제50조 https://www.law.go.kr/법령/근로기준법/제50조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 최저임금위원회 결정현황 https://minimumwage.go.kr/minWage/policy/decisionMain.do\n※ 최저시급 기준 예시예요. 휴일 8시간을 넘는 시간은 100% 가산이에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#야근수당 #연장근로수당 #근로기준법 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-02-03",
-    "instagram": "2027-02-09"
+    "youtube": "2027-01-10",
+    "instagram": "2027-01-20"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-overtime"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-g.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "gi-jeolgi-daehan",
@@ -4320,12 +4502,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-21",
-    "instagram": "2027-01-21"
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」·12-27 「자율 진행」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0120-0123-2026-12-27/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -4354,12 +4536,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-23",
-    "instagram": "2027-01-23"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-02"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "09:00",
+    "instagram": "09:00"
    },
    "source": "12-26 세운 「컨텐츠 계속 생성」·12-27 「자율 진행」 + 12-25 카드 「매일 1편 (주 7편)」 · company-brain projects/social/plans/giun-daily-2027Q1.md 같은 slug. 소재 /mnt/project-files/giun-0120-0123-2026-12-27/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -4393,15 +4575,19 @@
     "caption": "옷과 몸이 스치면 마찰로 전기가 생겨요. 습도가 60% 넘는 여름엔 이 전기가 공기 속 물기를 타고 빠져나가지만, 습도 30% 아래인 겨울엔 몸에 쌓였다가 금속 문고리에서 한 점으로 확 흘러 따끔해요. 문고리는 손끝 대신 손바닥 전체로 잡고, 실내 습도를 높여 보세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=static_winter\n자료: 사이언스타임즈(한국과학창의재단) 「정전기…겨울이면 찾아오는 불청객」 https://www.sciencetimes.co.kr/news/정전기-겨울이면-찾아오는-불청객/ · KISTI 과학향기 「문 열 때 정전기 막는 방법」 https://scent.kisti.re.kr/site/main/archive/article/문-열-때-정전기-막는-방법-사람의-몸에서-산소가-가장-많이-필요한-곳은/\n※ 그림 속 「+」 개수는 상징이에요(실제 전하량이 아님).\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Storm Build」 · 효과음: Mixkit\n#정전기 #겨울 #습도 #과학 #생활과학 #오이요"
    },
    "dates": {
-    "youtube": "2027-02-04",
-    "instagram": "2027-02-10"
+    "youtube": "2027-01-10",
+    "instagram": "2027-01-20"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-static"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-leave-cash",
@@ -4424,15 +4610,19 @@
     "caption": "연차는 1년 안에 쓰지 않으면 사라지지만, 못 쓴 날은 미사용 연차수당으로 받을 수 있어요. 계산은 하루 통상임금 × 남은 일수. 시급 12,000원·하루 8시간이면 하루 96,000원, 5일이면 480,000원이에요. 단, 회사가 서면으로 사용을 촉진했다면 수당이 없을 수 있고, 상시 5명 미만 사업장은 연차 규정이 적용되지 않아요.\n내 연차 수당 계산하기: https://tools.oiyo.net/ko/annual-leave-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=leave_cash\n공식 자료: 근로기준법 제60조 https://www.law.go.kr/법령/근로기준법/제60조 · 제61조 https://www.law.go.kr/법령/근로기준법/제61조 · 제11조 https://www.law.go.kr/법령/근로기준법/제11조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원·남은 5일 기준 예시예요. 사용 촉진을 제대로 했는지에 따라 달라질 수 있어요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Watercolor Morning」 · 효과음: Mixkit\n#연차수당 #미사용연차 #근로기준법 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-02-05",
-    "instagram": "2027-02-11"
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-21"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-leave-cash"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-h.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "animal-explainer-q-penguin-pebble",
@@ -4482,15 +4672,19 @@
     "caption": "우리 숨에는 따뜻한 수증기가 가득 들어 있어요. 그런데 차가운 공기는 수증기를 많이 품지 못해서, 숨 속 수증기가 식어 아주 작은 물방울로 맺혀요(응결). 이 물방울들이 빛을 흩어서 하얀 김으로 보여요. 여름엔 공기가 따뜻해 맺힌 물방울이 바로 증발해 버려요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=breath_winter\n자료: 기상청 초급예보관 교재 「대기물리」 https://www.kma.go.kr/down/e-learning/beginning/beginning_03.pdf · 국립대구기상과학관 https://science.kma.go.kr/daegu/_subpage/kor/board/education.php?viewMode=view&idx=2038 · KISTI 과학향기 https://scent.kisti.re.kr/site/main/archive/article/안경-김-서림을-원천-차단하는-코팅-기술-개발\n※ 수증기 양은 장소·날씨에 따라 달라요. 그림 속 물방울 개수·크기는 상징이에요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Lantern Night」 · 효과음: Mixkit\n#입김 #겨울 #응결 #과학 #생활과학 #오이요"
    },
    "dates": {
-    "youtube": "2027-02-06",
-    "instagram": "2027-02-12"
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-21"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-breath"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-dismissal-notice",
@@ -4513,15 +4707,19 @@
     "caption": "회사는 해고하려면 적어도 30일 전에 알려야 하고, 그러지 않았다면 30일분 이상의 통상임금을 줘야 해요. 시급 12,000원·하루 8시간이면 하루 96,000원, 30일이면 2,880,000원. 다만 일한 기간이 3개월 미만이거나, 천재·사변 등으로 사업을 계속할 수 없거나, 고의로 큰 손해를 끼친 경우는 예외예요. 상시 5명 미만 사업장도 똑같이 적용돼요.\n내 해고예고수당 계산하기: https://tools.oiyo.net/ko/dismissal-notice-pay-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=dismissal_30days\n공식 자료: 근로기준법 제26조 https://www.law.go.kr/법령/근로기준법/제26조 · 시행령 별표1 https://www.law.go.kr/법령별표서식/(근로기준법%20시행령,1)\n※ 시급 12,000원 기준 예시예요. 해고예고수당을 받아도 해고가 정당해지는 것은 아니에요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「One Minute Tool」 · 효과음: Mixkit\n#해고예고수당 #해고 #근로기준법 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-02-07",
-    "instagram": "2027-02-13"
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-21"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-dismissal-notice"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-i.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "tool-trial-animate-pipe",
@@ -4544,15 +4742,19 @@
     "caption": "물은 얼면 다른 물질과 달리 부피가 커져요. 얼음 속 물 분자들이 수소결합으로 육각형 틀을 이루면서 빈 공간이 생기기 때문이에요. 꽉 막힌 수도관 안에서 얼음이 커지면 관이 못 견디고 터져요. 영하 10도 밑 추위가 이어지면 계량기 통은 헌 옷으로 채우고, 수도꼭지를 조금 틀어 두세요. 언 관은 미지근한 물로 천천히 녹이고, 50도 넘는 뜨거운 물은 피하세요.\n오이요 더 보기: https://oiyo.net/ko/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=pipe_freeze\n자료: 한국화학연구원 「생활화학 질문 30」 Q26 https://chemielove.krict.re.kr/resources/images/book/book_lifechemie_q26.pdf · 사이언스타임즈 https://www.sciencetimes.co.kr/news/물은-왜-생명의-근원이-되었을까/ · 서울시 https://mediahub.seoul.go.kr/archives/2003221 · 기상청 한파 행동요령 https://www.weather.go.kr/w/hazard/coldwave/safety-guide.do\n※ 그림 속 분자·얼음 모양은 단순화한 도해예요.\n그림은 Animate로 코드로 그린 도해예요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Paw Steps」 · 효과음: Mixkit\n#수도관동파 #동파예방 #겨울 #과학 #생활과학 #오이요"
    },
    "dates": {
-    "youtube": "2027-02-08",
-    "instagram": "2027-02-14"
+    "youtube": "2027-01-12",
+    "instagram": "2027-01-22"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-animate-pipe"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md",
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   }
   },
   {
    "slug": "tool-trial-desktop-kit-voluntary-quit",
@@ -4575,15 +4777,19 @@
     "caption": "원칙은 스스로 그만두면 실업급여를 못 받아요(고용보험법 제58조). 하지만 시행규칙 별표2에 정당한 이직 사유가 정해져 있어요. 그만두기 전 1년 안에 임금체불이 2개월 이상이었거나, 직장 내 괴롭힘을 당해 그만둔 경우가 그 예예요. 단, 이직 전 18개월 동안 피보험 단위기간이 180일 이상이어야 해요.\n내 경우 점검하기: https://tools.oiyo.net/ko/voluntary-quit-unemployment-checker/?utm_source=instagram&utm_medium=reels&utm_campaign=tool_trial&utm_content=voluntary_quit\n공식 자료: 고용보험법 제58조 https://www.law.go.kr/법령/고용보험법/제58조 · 제40조 https://www.law.go.kr/법령/고용보험법/제40조 · 시행규칙 별표2 https://www.law.go.kr/법령별표서식/(고용보험법%20시행규칙,2)\n※ 정당한 사유는 이 밖에도 더 있어요. 최종 판단은 고용센터에서 해요.\n화면 속 데스크톱은 녹화가 아니라 코드로 다시 그린 장면이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music으로 만든 OIYO 자체 곡 「Cat Butler」 · 효과음: Mixkit\n#실업급여 #자진퇴사 #고용보험 #직장인 #Claude #오이요"
    },
    "dates": {
-    "youtube": "2027-02-09",
-    "instagram": "2027-02-15"
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-22"
    },
    "quality": {
     "verdict": "pass",
     "score": 90.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#tool-trial-desktop-kit-voluntary-quit"
    },
-   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md"
+   "source": "마케팅팀 · Animate·Desktop Kit로 쇼츠 만들기 (세운 12-26 「컨텐츠 계속 생성」·「계속」). 기록 /mnt/project-files/tool-trials-2026-12-26/notes-j.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "19:00"
+   }
   },
   {
    "slug": "regression-maknae-ep1",
@@ -4693,7 +4899,7 @@
    ],
    "igAccount": "checkfirst",
    "dates": {
-    "instagram": "2027-01-03"
+    "instagram": "2026-12-30"
    },
    "times": {
     "instagram": "20:00"
@@ -4735,7 +4941,7 @@
    ],
    "igAccount": "checkfirst",
    "dates": {
-    "instagram": "2027-01-06"
+    "instagram": "2026-12-31"
    },
    "times": {
     "instagram": "20:00"
@@ -4874,7 +5080,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-newyear-2027",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-newyear-2027.mp4",
    "dates": {
-    "youtube": "2026-12-31"
+    "youtube": "2026-12-31",
+    "instagram": "2026-12-31"
    },
    "time": "22:00",
    "ytChannel": "jipsa",
@@ -4890,6 +5097,13 @@
     "verdict": "pass",
     "score": 90.4,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-newyear-2027@2026-12-28T16:51:28+09:00"
+   },
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "21:00"
+   },
+   "instagram": {
+    "caption": "2026년 마지막 밤, 보리가 케이크에 2·0·2를 꽂았는데… 7이 없어요.\n범인은 누구일까요? 새해 복 많이 받으세요!\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-newyear-2027\n\n그림은 Google Gemini로 만든 수채화(AI), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음은 Mixkit 녹음이에요.\n\n#고양이 #강아지 #집사 #새해 #집사공감툰 #2027"
    }
   },
   {
@@ -4911,14 +5125,17 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-02-10"
+    "youtube": "2027-01-13"
    },
    "quality": {
     "verdict": "pass",
     "score": 88.2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-first-crystal@2026-12-28T17:07:14+09:00"
    },
-   "source": "마케팅팀 · AI가 처음 찾았다 10편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/crystal-list.md"
+   "source": "마케팅팀 · AI가 처음 찾았다 10편 (세운 12-26 「컨텐츠 계속 생성」). 소재 기록 /mnt/project-files/ai-first-2026-12-26/crystal-list.md",
+   "times": {
+    "youtube": "21:00"
+   }
   },
   {
    "slug": "gi-cheobang-06",
@@ -4936,8 +5153,8 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-26",
-    "instagram": "2027-01-26"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-08"
    },
    "times": {
     "youtube": "18:30",
@@ -4970,12 +5187,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-29",
-    "instagram": "2027-01-29"
+    "youtube": "2027-01-08",
+    "instagram": "2027-01-08"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "세운 12-28 16:23 「둘다 실사풍으로 몇번 도전해봅시다」. Mixkit 무료 실제 촬영 영상. 소재 /mnt/project-files/realistic-6-2026-12-28/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -5004,12 +5221,12 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-24",
-    "instagram": "2027-01-24"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-06"
    },
    "times": {
-    "youtube": "18:30",
-    "instagram": "18:30"
+    "youtube": "21:00",
+    "instagram": "21:00"
    },
    "source": "세운 12-28 16:23 「둘다 실사풍으로 몇번 도전해봅시다」. Mixkit 무료 실제 촬영 영상. 소재 /mnt/project-files/realistic-6-2026-12-28/list.md",
    "url": "https://oiyo.net/ko/elemental-remedy/",
@@ -5031,7 +5248,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-blink",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-blink.mp4",
    "dates": {
-    "youtube": "2027-01-24"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-07"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -5047,6 +5265,14 @@
     "verdict": "pass",
     "score": 88.9,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-blink@2026-12-28T17:21:14+09:00"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "20:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "고양이를 보면서 눈을 천천히 감았다 떠 보세요.\n영국 서식스 대학과 포츠머스 대학 연구진이 처음 만난 고양이 18마리에게 해 봤어요. 낯선 사람이 눈을 천천히 감았다 뜨자, 고양이도 눈을 가늘게 뜨는 일이 많아졌고, 내민 손 쪽으로 조금 더 다가왔어요(무표정으로 있을 때와 비교).\n방법: 웃을 때처럼 눈을 가늘게 뜨고, 2초쯤 감았다가, 천천히 뜨기.\n다만 고양이가 정말 반가워서 그러는지는 아직 더 알아봐야 해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-blink\n\n원 논문: Humphrey 외 (2020), Scientific Reports 10, 16503 https://doi.org/10.1038/s41598-020-73426-0\n고양이 장면은 연구에 쓴 영상이 아니라 Mixkit의 무료 실제 촬영 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음(고양이 소리 포함)은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이눈인사 #집사공감툰 #반려동물"
    }
   },
   {
@@ -5058,7 +5284,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-face",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-face.mp4",
    "dates": {
-    "youtube": "2027-01-26"
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-08"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -5074,6 +5301,13 @@
     "verdict": "pass",
     "score": 88.1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-cat-face@2026-12-28T17:21:18+09:00"
+   },
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "고양이 표정은 몇 가지나 될까요?\n연구진이 미국 로스앤젤레스의 고양이 카페에서, 다 자란 고양이 약 50마리가 서로 어울리는 모습을 194분 찍었어요. 하나하나 세어 보니 표정이 276가지. 사이좋을 때 쓰는 표정이 45%, 날카로울 때 쓰는 표정이 37%, 나머지 18%는 어느 쪽인지 정하지 못했어요.\n고양이 카페 한 곳에서 본 결과라, 다른 고양이들은 다를 수 있어요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-cat-face\n\n원 논문: Scott & Florkiewicz (2023), Behavioural Processes https://doi.org/10.1016/j.beproc.2023.104959\n고양이 장면은 연구에 쓴 영상이 아니라 Mixkit의 무료 실제 촬영 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음(고양이 소리 포함)은 Mixkit 녹음이에요.\n\n#고양이 #집사 #고양이표정 #집사공감툰 #반려동물"
    }
   },
   {
@@ -5085,7 +5319,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-dog-tilt",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-dog-tilt.mp4",
    "dates": {
-    "youtube": "2027-01-28"
+    "youtube": "2027-01-06",
+    "instagram": "2027-01-08"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -5101,6 +5336,14 @@
     "verdict": "pass",
     "score": 87.5,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#jipsa-dog-tilt@2026-12-28T17:21:21+09:00"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "20:00"
+   },
+   "igAccount": "jipsa",
+   "instagram": {
+    "caption": "이름을 부르면 갸웃하는 강아지, 왜 그럴까요?\n헝가리 연구진이 강아지 40마리에게 장난감 이름을 말하고 가져오라고 했어요. 보통 강아지 33마리는 100번에 2번만 갸웃했는데, 장난감 이름을 잘 외우는 강아지 7마리는 100번에 43번 갸웃했어요. 들은 말을 떠올리느라 집중하는 모습일지도 몰라요.\n다만 이름을 잘 외우는 강아지는 7마리뿐이었고, 왜 갸웃하는지는 더 알아봐야 해요.\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=instagram&utm_medium=reels&utm_campaign=jipsa&utm_content=jipsa-dog-tilt\n\n원 논문: Sommese 외 (2021), Animal Cognition 25(3), 701-705 https://doi.org/10.1007/s10071-021-01571-8\n강아지 장면은 연구에 쓴 영상이 아니라 Mixkit의 무료 실제 촬영 영상이에요. 목소리는 AI 합성 음성(Qwen3-TTS), 음악은 Google Flow Music(AI)으로 만들었어요. 효과음(강아지 소리 포함)은 Mixkit 녹음이에요.\n\n#강아지 #댕댕이 #강아지갸웃 #집사공감툰 #반려동물"
    }
   },
   {
@@ -5122,15 +5365,19 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-02-11",
-    "instagram": "2027-02-16"
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-22"
    },
    "quality": {
     "verdict": "pass",
     "score": 87.3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#techpick-deep-sea-free-3d@2026-12-28T18:56:15+09:00"
    },
-   "source": "마케팅팀 · 무료 크레딧 작품 기안 (세운 12-28 「소셜미디어 컨텐츠도 시험삼아」, 카드 「테크픽 유튜브+인스타에 올리기」). 소재 /mnt/project-files/free-credit-proposal-2026-12-28/social-test/README.md"
+   "source": "마케팅팀 · 무료 크레딧 작품 기안 (세운 12-28 「소셜미디어 컨텐츠도 시험삼아」, 카드 「테크픽 유튜브+인스타에 올리기」). 소재 /mnt/project-files/free-credit-proposal-2026-12-28/social-test/README.md",
+   "times": {
+    "youtube": "12:00",
+    "instagram": "21:00"
+   }
   },
   {
    "slug": "quote-date-same",
