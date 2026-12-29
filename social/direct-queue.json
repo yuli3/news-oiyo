@@ -5495,6 +5495,28 @@
     "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep4"
    },
    "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ. 제작 맥 _data/social-oiyo/regression-maknae/ep4/, 채점 1회차 (brain #828)"
+  },
+  {
+   "slug": "seodang-merong-short",
+   "title": "훈장님 몰래 졸 수 있을까? 서당 메롱",
+   "text": "훈장님 몰래 졸 수 있을까? 직접 해 볼 수 있어요: 서당 몰래 졸기(무료 게임)",
+   "tags": "#서당 #훈장님 #인디게임 #오이요",
+   "url": "https://game.oiyo.net/ko/seodang-nap/",
+   "utm_campaign": "seodang-merong",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/seodang-merong-short.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/seodang-merong-short.mp4",
+   "dates": {
+    "instagram": "2027-01-23"
+   },
+   "times": {
+    "instagram": "21:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 85.2,
+    "ref": "맥 _outbox/seodang-merong-short-2026-12-29/scores/gate-codex-judge-r3.json"
+   },
+   "source": "유튜브는 하찮은 극장(토큰 없음)이라 스튜디오에서 손으로 예약. 그림은 세운 카드 「이 작품만 좋음」(brain #846). 원본 sha256 50a23590"
   }
  ]
 }
