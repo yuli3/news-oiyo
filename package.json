@@ -37,7 +37,11 @@
     "topics:week": "node scripts/topic-index.mjs",
     "cards:render": "node scripts/render-cardnews.mjs",
     "test:cardnews": "node --test scripts/test/cardnews.test.mjs",
-    "test": "node --test tests/*.test.ts"
+    "test": "node --test tests/*.test.ts",
+    "social:render": "node scripts/render-social.mjs",
+    "test:social-render": "node --test scripts/test/social-render.test.mjs",
+    "test:social-frames": "node --test scripts/test/social-render-frames.test.mjs",
+    "test:social-video": "node --test scripts/test/social-video-export.test.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

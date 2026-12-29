@@ -1,0 +1,51 @@
+{
+  "card": {
+    "kicker": "한눈에 보기",
+    "title": "이번 주 챙길 일",
+    "rows": [
+      [
+        "오늘",
+        "신청 기간",
+        "확인해요"
+      ],
+      [
+        "내일",
+        "준비할 것",
+        "서류"
+      ]
+    ],
+    "bigLabel": "미리 확인해요",
+    "big": "3가지",
+    "src": "안내문"
+  },
+  "options": {
+    "asof": "2026.12.29"
+  },
+  "src": {
+    "issue": {
+      "items": [
+        {
+          "id": "sample",
+          "title": "직접 만든 생활 도구",
+          "category": "tool",
+          "creator": {
+            "name": "샘플",
+            "handle": "@sample",
+            "platform": "GitHub"
+          },
+          "how": "필요한 기능을 직접 만들었어요.",
+          "url": "https://example.com/tool",
+          "date": "2026-12-28",
+          "kr": true
+        }
+      ]
+    },
+    "kicker": "OIYO · AI 위클리",
+    "badge": "12월 21~27일",
+    "head": "AI로 만든 놀라운 것",
+    "intro": "<div class=sub>이번 주</div><div class=big>AI로 만든<br>놀라운 것<br>1선</div>",
+    "outroHead": "만든 사람과 원문 링크<br>전체 1선은 여기에",
+    "outroBig": "매주 수요일<br>AI 위클리",
+    "outroUrl": "news.oiyo.net/ai/wow"
+  }
+}
