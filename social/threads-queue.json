@@ -55,6 +55,46 @@
    }
   },
   {
+   "slug": "th-end-of-era-ai",
+   "dates": {
+    "threads": "2026-12-29"
+   },
+   "times": {
+    "threads": "20:10"
+   },
+   "topic": "AI",
+   "utm_campaign": "threads_ai",
+   "text": "애플 개발자로 이름난 스티븐 트로튼-스미스가 12월 24일 블로그에 \"우리가 알던 소프트웨어는 끝났다\"고 썼어요.\n\n그가 꼽은 세 가지:\n· 이제 무엇이든 AI로 금방 따라 만들 수 있다\n· 앱의 주 고객은 사람보다 AI 에이전트가 된다\n· 끝까지 남는 건 안목, 이야기, 팬\n\n혼자 회사를 꾸리는 저희도 같은 걸 느껴요. 그래서 세금·월급 계산기를 화면으로만 두지 않고, Claude 같은 AI가 바로 불러 쓰는 주소(MCP)로도 열어 뒀어요.\n\n여러분 일에서 끝까지 남는 건 뭘까요?",
+   "reply": "원문: Steven Troughton-Smith 「End Of An Era」(High Caffeine Content, 2026.12.24) https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\nAI에 붙이는 OIYO 계산기(무료, 가입 없음): https://api.oiyo.net/docs\n사람이 쓰는 계산기: https://tools.oiyo.net/ko/",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-end-of-era-ai.png",
+   "alt": "스티븐 트로튼-스미스의 글 「End Of An Era」(2026년 12월 24일) 요점 표. 무엇이든 AI로 금방 따라 만들 수 있다, 앱의 주 고객은 사람보다 AI 에이전트, 끝까지 남는 것은 안목·이야기·팬.",
+   "card": {
+    "kicker": "End Of An Era · 2026.12.24",
+    "title": "\"우리가 알던 소프트웨어는 끝났다\"",
+    "rows": [
+     [
+      "따라 하기",
+      "무엇이든 AI로 금방 따라 만든다",
+      "막을 수 없음"
+     ],
+     [
+      "고객",
+      "사람보다 AI 에이전트",
+      "화면 없이"
+     ],
+     [
+      "남는 것",
+      "안목 · 이야기 · 팬",
+      "창작"
+     ]
+    ],
+    "big": "안목·이야기·팬",
+    "bigLabel": "끝까지 남는 것",
+    "src": "Steven Troughton-Smith, 「End Of An Era」(2026.12.24)",
+    "section": "AI 한 줄"
+   }
+  },
+  {
    "slug": "th-2027-min-wage",
    "dates": {
     "threads": "2026-12-30"
