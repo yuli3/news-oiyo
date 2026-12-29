@@ -13,6 +13,7 @@ import { createRequire } from "node:module";
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
+// 항목 card.section 이 있으면 머리줄 이름을 바꾼다(기본 「돈·혜택 한 줄」).
 // large: 인스타 캐러셀용(폰에서 읽히게 표 글씨 40px 이상, 작은 글씨 30px 이상). section·brand: 머리줄·꼬리 이름.
 export function cardHtml(card, { asof, fonts, large = false, section = "돈·혜택 한 줄", brand = "OIYO" } = {}) {
   // setContent 페이지는 file:// 글꼴을 못 읽어 data: 주소로 넣는다.
@@ -70,7 +71,7 @@ async function main() {
   let n = 0;
   for (const item of queue.items) {
     if (!item.card || (only && item.slug !== only)) continue;
-    await page.setContent(cardHtml(item.card, { asof, fonts }), { waitUntil: "networkidle" });
+    await page.setContent(cardHtml(item.card, { asof, fonts, ...(item.card.section ? { section: item.card.section } : {}) }), { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: `${out}/${item.slug}.png` });
     console.log(`${out}/${item.slug}.png`);
