@@ -21,6 +21,7 @@
 | `IG_OIYO_TOKEN`·`IG_OIYO_ID` | oiyo_net 릴스 | Meta 개발자 앱(유형 비즈니스) → Instagram API with Instagram Login → 계정 추가 → 장기 토큰(60일, 아래 갱신) · IG 사용자 ID |
 | `IG_GIUN_TOKEN`·`IG_GIUN_ID` | oneul.giun | 같음 |
 | `IG_CHECKFIRST_TOKEN`·`IG_CHECKFIRST_ID` | checkfirst.82 「꼭 챙기세요」 카드 뉴스 | 같음 (앱 OIYO Publisher → 역할에서 Instagram 테스터로 먼저 초대·수락) |
+| `IG_JIPSA_TOKEN`·`IG_JIPSA_ID` | jipsa_toon 「집사 공감툰」 | 같음 (12-29 대기열에 추가, 비밀값이 들어올 때까지 건너뜀) |
 
 토큰 채널 이름·ID가 대기열 `accounts`와 다르면 멈춘다(엉뚱한 채널 방지). 비밀값이 없는 계정은 로그만 남기고 건너뛴다.
 인스타 장기 토큰은 60일 만료 → 50일마다 `GET graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token` (Hermes 월 1회 작업에 둔다).
