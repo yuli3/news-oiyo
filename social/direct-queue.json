@@ -5218,6 +5218,36 @@
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ie-date-long@2026-12-28T21:48:44+09:00"
    },
    "source": "마케팅팀 · 그 사람 말, 무슨 뜻이에요? ① 날짜표 롱폼 실제 자료판 (세운 12-28 「이 방식이 마음에 들어요. 앞으로도 계속.」). 소재 기록 /mnt/project-files/influencer-explainer-2026-12-27/remake/ (photos.md, photos2.md, footage.md)"
+  },
+  {
+   "slug": "regression-maknae-ep4",
+   "title": "집주인은 몰라도 돼요 — 회귀한 막내는 환급을 포기하지 않는다 4화",
+   "text": "「공제 받으면 월세 올린다?」 지난 생엔 고개를 숙였지만, 이번 생엔 서류 세 장이면 충분했다. 「회귀한 막내는 환급을 포기하지 않는다」 4화.\n내 월세 세액공제 계산하기: 월세 세액공제 계산기(무료, 추정)",
+   "tags": "#회귀한막내 #연말정산 #월세세액공제 #회귀물 #직장인 #웹드라마 #오이요",
+   "url": "https://tools.oiyo.net/ko/monthly-rent-tax-credit-calculator/",
+   "utm_campaign": "regression_maknae",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep4.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep4.mp4",
+   "youtube": {
+    "title": "월세 공제 받으면 집주인이 안다고요? 회귀한 막내 4화 #shorts",
+    "description": "「공제 받으면 월세 올린다?」 지난 생엔 고개를 숙였던 막내가, 이번 생엔 서류 세 장을 꺼냈어요.\n\n회귀한 막내는 환급을 포기하지 않는다 · 4화\n매주 화·금 공개 (10화)\n\n내 월세 세액공제 계산하기(무료): https://tools.oiyo.net/ko/monthly-rent-tax-credit-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=regression_maknae&utm_content=ep4\n월세 세액공제는 집주인 동의 없이 임대차 계약서·월세 이체 내역·전입신고(주민등록등본)만 있으면 받아요. 무주택 세대주이고 총급여 8,000만 원 이하면 대상, 5,500만 원 이하는 17%, 넘으면 15%, 월세 연 1,000만 원까지. 월세 50만 원이면 1년 600만 원의 17%인 102만 원. 근거: 조세특례제한법 제95조의2 https://www.law.go.kr/법령/조세특례제한법/제95조의2\n\n등장인물·회사는 모두 지어낸 이야기예요. 영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요.\n\n#회귀한막내 #연말정산 #월세세액공제 #회귀물 #직장인 #shorts",
+    "categoryId": "24",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-16",
+    "instagram": "2027-01-16"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "22:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.0,
+    "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep4"
+   },
+   "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ. 제작 맥 _data/social-oiyo/regression-maknae/ep4/, 채점 1회차 (brain #828)"
   }
  ]
 }
