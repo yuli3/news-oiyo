@@ -50,13 +50,10 @@ jobs:
             case "${{ github.event.schedule }}" in "17 0-14 * * *") T=instagram ;; "40 22 * * *") T=stats ;; "40 11 * * *") T=threads ;; *) T=youtube ;; esac
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
+      # 기록을 못 읽으면 여기서 멈춘다. 빈 기록으로 이어 가면 이미 나간 글을 다시 올리고, 저장 단계가 옛 기록을 지운다.
       - name: Load state (social-direct-log branch)
-        run: |
-          mkdir -p "$RUNNER_TEMP/log"
-          if git fetch --depth=1 origin social-direct-log 2>/dev/null; then
-            git --work-tree="$RUNNER_TEMP/log" checkout FETCH_HEAD -- . 2>/dev/null || true
-          fi
-          [ -f "$RUNNER_TEMP/log/state.json" ] || echo '{}' > "$RUNNER_TEMP/log/state.json"
+        id: load
+        run: bash scripts/load-social-state.sh "$RUNNER_TEMP/log"
       - name: Publish
         if: steps.t.outputs.target != 'playlists'
         env:
@@ -78,7 +75,7 @@ jobs:
         run: node scripts/social-direct.mjs "${{ steps.t.outputs.target }}" --queue ${{ steps.t.outputs.target == 'threads' && 'social/threads-queue.json' || 'social/direct-queue.json' }} --state "$RUNNER_TEMP/log/state.json" --stats-dir "$RUNNER_TEMP/log/stats" ${{ inputs.dry_run && '--dry-run' || '' }}
       # 유튜브·스레드 실행도 밀린 인스타 편을 함께 올린다(인스타만의 실행이 늦거나 빠져도 따라잡게).
       - name: Instagram catch-up
-        if: ${{ !cancelled() && !inputs.dry_run && contains(fromJSON('["youtube","threads"]'), steps.t.outputs.target) }}
+        if: ${{ !cancelled() && steps.load.outcome == 'success' && !inputs.dry_run && contains(fromJSON('["youtube","threads"]'), steps.t.outputs.target) }}
         env:
           IG_OIYO_TOKEN: ${{ secrets.IG_OIYO_TOKEN }}
           IG_OIYO_ID: ${{ secrets.IG_OIYO_ID }}
@@ -90,7 +87,7 @@ jobs:
         run: node scripts/social-direct.mjs instagram --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json"
       # 올린 영상을 시리즈별 재생목록에 넣는다(social/playlists.json). 막혀도 업로드 결과는 그대로 저장한다.
       - name: Playlists
-        if: ${{ !cancelled() && contains(fromJSON('["youtube","all","playlists"]'), steps.t.outputs.target) }}
+        if: ${{ !cancelled() && steps.load.outcome == 'success' && contains(fromJSON('["youtube","all","playlists"]'), steps.t.outputs.target) }}
         continue-on-error: ${{ steps.t.outputs.target != 'playlists' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -103,7 +100,7 @@ jobs:
           YT_STORY_REFRESH_TOKEN: ${{ secrets.YT_STORY_REFRESH_TOKEN }}
         run: node scripts/youtube-playlists.mjs --state "$RUNNER_TEMP/log/state.json" ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save state
-        if: ${{ always() && !inputs.dry_run && !contains(fromJSON('["check","playlists"]'), steps.t.outputs.target) }}
+        if: ${{ always() && steps.load.outcome == 'success' && !inputs.dry_run && !contains(fromJSON('["check","playlists"]'), steps.t.outputs.target) }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/log"
@@ -113,11 +110,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -qm "social direct: ${{ steps.t.outputs.target }} $(date -u +%FT%TZ)" || exit 0
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" social-direct-log
+          for n in 1 2 3 4; do
+            git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" social-direct-log && break
+            [ "$n" -lt 4 ] || { echo "::error::게시 기록을 저장하지 못했습니다"; cat state.json; exit 1; }
+            sleep $((n * 5))
+          done
           cat state.json
       # 2시간 넘게 밀린 인스타 편이 있으면 이슈 하나를 열고(이미 있으면 그대로), 다 올라가면 닫는다.
       - name: Overdue alert
-        if: ${{ always() && !inputs.dry_run }}
+        if: ${{ always() && steps.load.outcome == 'success' && !inputs.dry_run }}
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -131,4 +132,22 @@ jobs:
             [ -n "$OPEN" ] || gh issue create --title "$TITLE" --body "$LIST"$'\n\n'"실행 기록: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"$'\n'"다음 실행이 스스로 다시 올립니다. 모두 올라가면 이 이슈는 저절로 닫힙니다."
           elif [ -n "$OPEN" ]; then
             gh issue close "$OPEN" --comment "밀린 편이 모두 올라갔습니다."
+          fi
+      # 자동으로 못 내린 유튜브 옛 예약(토큰 권한 없음 등)이 있으면 이슈를 열고, 다 내려가면 닫는다. 안 내리면 옛 판과 새 판이 함께 공개된다.
+      - name: Old YouTube booking alert
+        if: ${{ always() && steps.load.outcome == 'success' && !inputs.dry_run && contains(fromJSON('["youtube","all"]'), steps.t.outputs.target) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TITLE="유튜브 옛 예약을 스튜디오에서 내려야 해요"
+          LIST="$(node scripts/social-direct.mjs stuck --queue social/direct-queue.json --state "$RUNNER_TEMP/log/state.json")"
+          OPEN="$(gh issue list --state open --author "app/github-actions" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$LIST" ]; then
+            BODY="$LIST"$'\n\n'"유튜브 스튜디오에서 위 영상을 비공개로 바꾸면 다음 실행이 확인하고 이 이슈를 닫습니다."$'\n'"실행 기록: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "$BODY"
+            if [ -n "$OPEN" ]; then gh issue edit "$OPEN" --body "$BODY"; else gh issue create --title "$TITLE" --body "$BODY"; fi
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "옛 예약이 모두 내려갔습니다."
           fi

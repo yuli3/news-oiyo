@@ -1,6 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, writeFileSync, mkdtempSync } from "node:fs";
+import { execFileSync, spawnSync } from "node:child_process";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
 
 const load = () => import("../scripts/social-direct.mjs");
 const item = { slug: "x", title: "제목", text: "본문", tags: "#a #b", video: "https://e/v.mp4", dates: { youtube: "2027-01-05", instagram: "2027-01-05" }, quality: { verdict: "pass", score: 90 } };
@@ -260,4 +263,107 @@ test("인스타 카드 뉴스: images면 사진마다 캐러셀 칸을 만들고
   assert.match(bodies[2], /media_type=CAROUSEL&children=c1%2Cc2&caption=/);
   assert.match(bodies[3], /media_publish creation_id=c3/);
   assert.equal(state.instagram["card@cf"].id, "c4");
+});
+
+const thQueue = { accounts: { threads: { oiyo: { prefix: "TT" } } }, items: [] as any[] };
+const thItem = (o = {}) => ({ slug: "th-x", text: "본문 한 줄", dates: { threads: kst(-1).date }, times: { threads: kst(-1).time }, quality: { verdict: "pass", score: 90 }, ...o });
+function kst(hours: number) {
+  const d = new Date(Date.now() + hours * 3600e3 + 9 * 3600e3).toISOString();
+  return { date: d.slice(0, 10), time: d.slice(11, 16) };
+}
+const res = (body: any, status = 200) => ({ ok: status < 400, status, headers: { get: () => "https://upload" }, json: async () => body, text: async () => JSON.stringify(body), arrayBuffer: async () => new ArrayBuffer(4) });
+
+test("스레드: 주소 조회가 끊겨도 게시 기록이 남아 다음 실행이 같은 글을 다시 올리지 않는다", async (t) => {
+  t.mock.method(console, "log", () => {}); // 한글 로그가 섞이면 node 시험 실행기가 결과를 못 읽을 때가 있다
+  const { threads } = await load();
+  Object.assign(process.env, { TT_TOKEN: "t", TT_ID: "1", TH_FIRST_WAIT_MS: "0" });
+  let published = 0;
+  t.mock.method(globalThis, "fetch", async (url: string, init?: any) => {
+    if (String(url).endsWith("/threads_publish")) { published++; return res({ id: "900" }); }
+    if (init?.method === "POST") return res({ id: "c1" });
+    if (String(url).includes("status")) return res({ status: "FINISHED" });
+    if (String(url).includes("/1/threads?")) return res({ data: [] });
+    throw new Error("socket hang up");
+  });
+  const state: any = {}, queue = { ...thQueue, items: [thItem()] };
+  await threads(queue, state, { dry: false });
+  assert.equal(state.threads["th-x@oiyo"].id, "900");
+  await threads(queue, state, { dry: false });
+  assert.equal(published, 1);
+});
+
+test("스레드: 기록이 없어도 같은 글이 이미 있으면 올리지 않고, 최근 글을 못 읽으면 멈춘다", async (t) => {
+  t.mock.method(console, "log", () => {});
+  const { threads } = await load();
+  Object.assign(process.env, { TT_TOKEN: "t", TT_ID: "1", TH_FIRST_WAIT_MS: "0" });
+  const posts: string[] = [];
+  let recent: any = { data: [{ id: "77", text: "본문  한 줄\n", permalink: "https://th/77", timestamp: "2026-12-29T11:10:00+0000" }] };
+  t.mock.method(globalThis, "fetch", async (url: string, init?: any) => { if (init?.method === "POST") posts.push(url); return res(recent, recent.error ? 500 : 200); });
+  const state: any = {}, queue = { ...thQueue, items: [thItem()] };
+  await threads(queue, state, { dry: false });
+  assert.equal(state.threads["th-x@oiyo"].id, "77");
+  recent = { error: { message: "down" } };
+  await assert.rejects(threads(queue, {}, { dry: false }), /올리지 않음/);
+  assert.deepEqual(posts, []);
+});
+
+test("유튜브: 새 판은 옛 예약을 푼 다음에만 올리고, 못 풀면 올리지 않고 알림 목록에 남긴다", async (t) => {
+  t.mock.method(console, "log", () => {});
+  const { youtube, stuckYoutube } = await load();
+  Object.assign(process.env, { YT_CLIENT_ID: "a", YT_CLIENT_SECRET: "b", TY_REFRESH_TOKEN: "c" });
+  const day = kst(72).date, publishAt = new Date(`${day}T20:00:00+09:00`).toISOString();
+  const queue = { accounts: { youtube: { oiyo: { prefix: "TY", channelId: "UC" } } }, items: [{ ...item, slug: "swap", rev: 2, dates: { youtube: day }, times: { youtube: "20:00" }, quality: { verdict: "pass", score: 90 } }] };
+  const run = async (putStatus: number, cur: any) => {
+    const calls: string[] = [], state: any = { youtube: { "swap@oiyo": { id: "OLD", url: "https://youtu.be/OLD", publishAt } } };
+    const m = t.mock.method(globalThis, "fetch", async (url: string, init?: any) => {
+      const u = String(url);
+      if (u.includes("oauth2")) return res({ access_token: "x" });
+      if (u.includes("/channels?")) return res({ items: [{ id: "UC", snippet: { title: "OIYO" } }] });
+      if (u.includes("/videos?part=status&id=OLD")) return res({ items: cur ? [{ status: cur }] : [] });
+      if (u.includes("/videos?part=status")) { calls.push("withdraw"); return res({}, putStatus); }
+      if (u === "https://upload") { calls.push("upload"); return res({ id: "NEW", status: { privacyStatus: "private" } }); }
+      return res({});
+    });
+    await youtube(queue, state, { dry: false, max: 3 });
+    m.mock.restore();
+    return { calls, state, stuck: stuckYoutube(queue, state).map((o: any) => o.key) };
+  };
+  const booked = { privacyStatus: "private", publishAt };
+  const ok = await run(200, booked);
+  assert.deepEqual(ok.calls, ["withdraw", "upload"]);
+  assert.equal(ok.state.youtube["swap@oiyo"].id, "NEW");
+  assert.ok(ok.state.youtube["swap#rev1@oiyo"].withdrawnAt);
+  assert.deepEqual(ok.stuck, []);
+  const denied = await run(403, booked);
+  assert.deepEqual(denied.calls, ["withdraw"]);
+  assert.equal(denied.state.youtube["swap@oiyo"].id, "OLD");
+  assert.deepEqual(denied.stuck, ["swap@oiyo"]);
+  // 스튜디오에서 손으로 내린 뒤: 권한이 없어도 새 판을 올린다
+  assert.deepEqual((await run(403, { privacyStatus: "private" })).calls, ["upload"]);
+  // 이미 공개된 편은 바꾸지 않는다
+  assert.deepEqual((await run(200, { privacyStatus: "public" })).calls, []);
+});
+
+test("게시 기록: 못 받거나 깨졌거나 비어 있으면 실패로 멈추고, 있으면 그대로 푼다", () => {
+  const dir = mkdtempSync(join(tmpdir(), "state-")), script = join(process.cwd(), "scripts/load-social-state.sh");
+  const git = (cwd: string, ...a: string[]) => execFileSync("git", ["-c", "user.name=t", "-c", "user.email=t@t", ...a], { cwd, stdio: "pipe" });
+  const origin = join(dir, "origin"), work = join(dir, "work"), out = join(dir, "out");
+  execFileSync("git", ["init", "-q", "-b", "social-direct-log", origin]);
+  execFileSync("git", ["init", "-q", work]);
+  git(work, "remote", "add", "origin", origin);
+  const run = () => spawnSync("bash", [script, out], { cwd: work, encoding: "utf8", env: { ...process.env, RETRY_SECONDS: "0" } });
+  const save = (text: string) => { writeFileSync(join(origin, "state.json"), text); git(origin, "add", "-A"); git(origin, "commit", "-qm", "s"); };
+  assert.notEqual(run().status, 0); // 브랜치 없음
+  for (const bad of ["{", "{}"]) { save(bad); assert.notEqual(run().status, 0, bad); }
+  const good = '{"youtube":{"a@oiyo":{"id":"1"}},"instagram":{"b@oiyo":{"id":"2"}}}';
+  save(good);
+  assert.equal(run().status, 0);
+  assert.equal(readFileSync(join(out, "state.json"), "utf8"), good);
+  // 기록 파일 없이 스크립트를 바로 불러도 올리지 않는다
+  const r = spawnSync("node", ["scripts/social-direct.mjs", "threads", "--state", join(dir, "none.json")], { encoding: "utf8" });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /게시 기록이 없어/);
+  // 워크플로: 기록을 읽은 실행만 올리고 저장한다
+  const yml = readFileSync(".github/workflows/social-direct.yml", "utf8");
+  for (const m of yml.matchAll(/^ {8}if: (.*(?:always|cancelled)\(\).*)$/gm)) assert.match(m[1], /steps\.load\.outcome == 'success'/);
 });

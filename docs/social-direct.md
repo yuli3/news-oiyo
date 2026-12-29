@@ -6,7 +6,7 @@
 1. 제작 스레드: 영상을 공개 주소(GitHub raw 등)에 올리고 `social/direct-queue.json`에 항목 추가 → 맥 로컬 파일은 바로 지워도 된다.
 2. 유튜브: `social-direct.yml`이 대기열이 바뀔 때·매일 10:10 KST에 아직 안 올린 항목을 올리고 `publishAt`(그날 19:00 KST)을 건다. 유튜브가 그 시각에 공개. 하루 최대 3편(할당량 1편 1,600, 경제 속보·테크픽과 10,000 공유).
 3. 인스타: API에 예약이 없다. 맥 Hermes가 매일 09:01·12:01·18:31·19:00·20:01·21:01 KST에 `gh workflow run social-direct.yml -R yuli3/news-oiyo -f target=instagram` → 그 시각이 지난 항목을 계정마다 하나 게시(영상은 `video_url` 공개 주소). GitHub cron은 6~7시간씩 늦어 대비용으로만 쓴다(매시간).
-4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다.
+4. 기록: `social-direct-log` 브랜치 `state.json`. 있는 항목은 다시 올리지 않는다. 기록을 못 읽으면(내려받기 실패·깨진 JSON·브랜치 없음) 아무것도 올리지 않고 멈추며 옛 기록도 덮어쓰지 않는다(`scripts/load-social-state.sh`).
 
 ## 항목
 `slug, title, text, tags, url(없으면 oiyo.net/ko/<slug>/), video(유튜브·기본), reelVideo(인스타 우선), dates{youtube,instagram}, time(기본 19:00), times{youtube,instagram}(플랫폼마다 시각이 다를 때), ytChannel(oiyo|jipsa|giun), igAccount(oiyo|giun|checkfirst), images(인스타 카드 뉴스: 공개 JPEG 1~10장, 2장 이상이면 캐러셀 · video 대신), utm_campaign`.
@@ -55,7 +55,7 @@ Actions → Social direct publish → Run workflow (`target`, `dry_run`). 로컬
 
 ## 예약해 둔 유튜브 영상을 새 파일로 바꾸기 (rev)
 
-대기열 항목에 `"rev": 2`(다음엔 3)를 넣으면, 옛 영상이 아직 공개 전일 때 새 파일을 같은 날짜로 다시 올린다. 옛 판은 상태 파일에 `<slug>#rev1@<채널>`로 남고, 다음 실행이 예약을 풀어 비공개로 내린다. OIYO 말고 다른 채널은 토큰 권한이 없어 403이 나므로 **배포 담당이 스튜디오에서 옛 판을 비공개로 내려야 한다**. 안 내리면 두 편이 같이 공개된다.
+대기열 항목에 `"rev": 2`(다음엔 3)를 넣으면, 옛 영상이 아직 공개 전일 때 **옛 예약을 먼저 풀어 비공개로 내리고** 같은 날짜로 새 파일을 올린다. 옛 판은 상태 파일에 `<slug>#rev1@<채널>`로 남는다. OIYO 말고 다른 채널은 토큰 권한이 없어 자동으로 못 내린다. 그러면 새 판을 올리지 않고 GitHub 이슈 「유튜브 옛 예약을 스튜디오에서 내려야 해요」를 연다. **배포 담당이 스튜디오에서 옛 판을 비공개로 바꾸면** 다음 유튜브 실행이 확인하고 새 판을 올린다. 그대로 두면 옛 판 하나만 공개된다.
 
 ### 연습 편 (2026-12-25~)
 

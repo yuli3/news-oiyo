@@ -150,6 +150,13 @@ export function orphanedYoutube(queue, state, now = new Date()) {
     .map(([k, s]) => ({ key: k, channel: k.split("@")[1] || "oiyo", s }));
 }
 
+// 자동으로 못 내린 옛 예약과, 그 때문에 새 판을 못 올린 편. 워크플로가 이 목록으로 이슈를 연다(스튜디오에서 비공개로 바꿔야 함).
+export function stuckYoutube(queue, state, now = new Date()) {
+  const held = queue.items.filter((i) => i.dates?.youtube && !qualityBlocked(i, "youtube") && needsReupload(i, state.youtube?.[key(i, "youtube")], now))
+    .map((i) => ({ key: key(i, "youtube"), channel: i.ytChannel || "oiyo", s: state.youtube[key(i, "youtube")] }));
+  return [...orphanedYoutube(queue, state, now), ...held].sort((a, b) => a.s.publishAt.localeCompare(b.s.publishAt));
+}
+
 // 맞춤 섬네일(item.thumbnail)이 있는데 아직 안 넣은 업로드. 이미 올라간 영상에도 나중에 넣을 수 있다.
 export function pendingThumbnails(queue, state) {
   return queue.items.filter((i) => {
@@ -192,7 +199,7 @@ export const overdueInstagram = (queue, state, now = new Date()) =>
 export function findPosted(caption, media) {
   const norm = (t) => (t || "").normalize("NFC").replace(/\s+/g, "");
   const want = norm(caption);
-  return want ? media.find((m) => norm(m.caption) === want) : undefined;
+  return want ? media.find((m) => norm(m.caption ?? m.text) === want) : undefined;
 }
 
 async function ytToken(prefix) {
@@ -230,7 +237,25 @@ function logHeld(queue, state, platform) {
   if (held.length) console.log(`품질 게이트 보류 ${platform} ${held.length}건(합격 기록 quality 없음): ${held.map((i) => `${i.slug}(${i.dates[platform]})`).join(", ")}`);
 }
 
-async function youtube(queue, state, { dry, max }) {
+// 아직 공개 전인 옛 영상의 예약을 풀어 비공개로 둔다. 스튜디오에서 이미 내렸거나 지웠으면 그대로 성공.
+// 돌려주는 값: ok(이제 예약이 없음) 또는 why(못 내린 까닭). 못 내렸으면 기록은 그대로 두어 다음 실행이 다시 본다.
+async function withdrawYoutube(id, access) {
+  const H = { Authorization: `Bearer ${access}` };
+  const cur = await getJson(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, H);
+  if (cur.error || !Array.isArray(cur.items)) return { ok: false, why: `상태 확인 실패 ${cur.error || ""}`.trim() };
+  const st = cur.items[0]?.status;
+  if (!st) return { ok: true, how: "이미 지워짐" };
+  if (st.privacyStatus !== "private") return { ok: false, why: `이미 ${st.privacyStatus} 상태`, live: true };
+  if (!st.publishAt) return { ok: true, how: "이미 비공개" };
+  const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
+    headers: { ...H, "Content-Type": "application/json; charset=UTF-8" },
+    body: JSON.stringify({ id, status: { privacyStatus: "private", selfDeclaredMadeForKids: false } }) });
+  if (!r.ok) return { ok: false, why: `${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}` };
+  return { ok: true, how: "예약 취소" };
+}
+const markWithdrawn = (s) => Object.assign(s, { withdrawnAt: new Date().toISOString(), publishAt: null, privacy: "private" });
+
+export async function youtube(queue, state, { dry, max }) {
   state.youtube ||= {};
   logHeld(queue, state, "youtube");
   const tokens = {};
@@ -276,14 +301,10 @@ async function youtube(queue, state, { dry, max }) {
     const acct = queue.accounts.youtube[o.channel];
     const access = acct && await channelToken(acct, tokens);
     if (!access) continue;
-    const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT",
-      headers: { Authorization: `Bearer ${access}`, "Content-Type": "application/json; charset=UTF-8" },
-      body: JSON.stringify({ id: o.s.id, status: { privacyStatus: "private", selfDeclaredMadeForKids: false } }) });
-    if (!r.ok) { console.log(`비공개로 내리기 실패(건너뜀) ${o.key} ${r.status} ${(await r.text()).replace(/\s+/g, " ").slice(0, 160)}`); continue; }
-    console.log(`비공개로 내림 ${o.key} ${o.s.url} (큐에 없어 ${o.s.publishAt} 공개 취소)`);
-    o.s.withdrawnAt = new Date().toISOString();
-    o.s.publishAt = null;
-    o.s.privacy = "private";
+    const w = await withdrawYoutube(o.s.id, access);
+    if (!w.ok) { console.log(`비공개로 내리기 실패(건너뜀) ${o.key} ${w.why}`); continue; }
+    console.log(`비공개로 내림(${w.how}) ${o.key} ${o.s.url} (큐에 없어 ${o.s.publishAt} 공개 취소)`);
+    markWithdrawn(o.s);
   }
   const limited = new Set(); // 하루 업로드 한도에 걸린 채널: 이번 실행에서는 그 채널만 멈추고 다른 채널은 계속한다.
   for (const item of pendingYoutube(queue, state)) {
@@ -307,6 +328,18 @@ async function youtube(queue, state, { dry, max }) {
     const vid = await fetch(item.video);
     if (!vid.ok) { console.log(`건너뜀 ${item.slug}: 영상 주소 ${vid.status} (${item.video})`); continue; }
     const body = Buffer.from(await vid.arrayBuffer());
+    // 새 판이면 옛 판의 예약부터 푼다. 못 풀면 새 판을 올리지 않는다(두 판이 함께 공개되는 것보다 옛 판 하나가 낫다).
+    const old = state.youtube[key(item, "youtube")];
+    if (old) {
+      const w = await withdrawYoutube(old.id, access);
+      if (!w.ok) {
+        console.log(`새 판 보류 ${key(item, "youtube")}: 옛 판 ${old.url} 예약을 못 풀었음(${w.why}). ${w.live ? "이미 공개돼 바꾸지 않음" : "스튜디오에서 옛 판을 비공개로 바꾸면 다음 실행이 새 판을 올림"}`);
+        continue;
+      }
+      state.youtube[replacedKey(item, old)] = markWithdrawn(old);
+      delete state.youtube[key(item, "youtube")]; // 업로드가 실패해도 다음 실행이 새 판을 올린다
+      console.log(`옛 판 내림(${w.how}) ${key(item, "youtube")} ${old.url}`);
+    }
     const auth = { Authorization: `Bearer ${access}` };
     const init = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", { method: "POST",
       headers: { ...auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(body.length) },
@@ -325,14 +358,8 @@ async function youtube(queue, state, { dry, max }) {
     const put = await fetch(location, { method: "PUT", headers: { ...auth, "Content-Type": "video/mp4", "Content-Length": String(body.length) }, body });
     const v = await put.json();
     if (!put.ok || !v.id) throw new Error(`업로드 실패 ${put.status} ${JSON.stringify(v).slice(0, 300)}`);
-    const old = state.youtube[key(item, "youtube")];
     state.youtube[key(item, "youtube")] = { id: v.id, url: `https://youtu.be/${v.id}`, privacy: v.status?.privacyStatus, publishAt: res.status.publishAt || null, uploadedAt: new Date().toISOString(),
       ...(item.rev ? { rev: item.rev } : {}), ...(item.metaRev ? { metaRev: item.metaRev } : {}) };
-    // 옛 판은 큐에 없는 항목으로 남겨, 다음 실행의 orphanedYoutube 가 예약을 풀고 비공개로 내리게 한다.
-    if (old) {
-      state.youtube[replacedKey(item, old)] = old;
-      console.log(`새 판으로 바꿈 ${key(item, "youtube")}: 옛 판 ${old.url} 은 비공개로 내려야 함(토큰 권한이 없으면 스튜디오에서)`);
-    }
     console.log(`올림 ${key(item, "youtube")} → https://youtu.be/${v.id} (${res.status.publishAt ? `공개 예약 ${item.dates.youtube} ${timeOf(item, "youtube")} KST` : "바로 공개"})`);
     done++;
   }
@@ -515,7 +542,14 @@ async function thCreateAndPublish(id, tok, params) {
   return p.id;
 }
 
-async function threads(queue, state, { dry }) {
+// 최근 글을 읽는다. 못 읽으면 멈춘다(중복을 막으려고 올리지 않음).
+async function thRecent(id, tok) {
+  const r = await getJson(`${thBase()}/${id}/threads?${new URLSearchParams({ fields: "id,text,permalink,timestamp", limit: "50", access_token: tok })}`);
+  if (!Array.isArray(r.data)) throw new Error(`스레드 최근 글 확인 실패(중복을 막으려고 올리지 않음) ${JSON.stringify(r.error || r).slice(0, 200)}`);
+  return r.data;
+}
+
+export async function threads(queue, state, { dry }) {
   state.threads ||= {};
   logHeld(queue, state, "threads");
   const { due, stale } = dueThreads(queue, state);
@@ -529,14 +563,21 @@ async function threads(queue, state, { dry }) {
     const p = threadsPost(item);
     if (dry) { console.log(`[dry] ${thKey(item)} ${p.image ? "IMAGE" : "TEXT"} ${threadsLength(p.text)}자${p.link ? ` 링크 ${p.link}` : ""}${p.reply ? " +댓글" : ""}\n${p.text}`); continue; }
     if (!tok || !id) { console.log(`${acct?.prefix || item.thAccount} 스레드 비밀값이 없어 건너뜁니다.`); continue; }
+    const posted = findPosted(p.text, await thRecent(id, tok));
+    if (posted) {
+      state.threads[thKey(item)] = { id: posted.id, permalink: posted.permalink || null, at: new Date(posted.timestamp).toISOString() };
+      console.log(`이미 게시됨 ${thKey(item)} → ${posted.permalink || posted.id} (기록만 채움${p.reply ? ", 댓글이 달렸는지는 직접 확인" : ""})`);
+      continue;
+    }
     if (p.image) { const h = await fetch(p.image, { method: "HEAD" }); if (!h.ok) { console.log(`건너뜀 ${item.slug}: 그림 주소 ${h.status}`); continue; } }
     const params = p.image ? { media_type: "IMAGE", image_url: p.image, alt_text: p.alt, text: p.text } : { media_type: "TEXT", text: p.text, ...(p.link ? { link_attachment: p.link } : {}) };
     if (p.topic) params.topic_tag = p.topic;
     const mediaId = await thCreateAndPublish(id, tok, params);
-    const permalink = (await (await fetch(`${thBase()}/${mediaId}?${new URLSearchParams({ fields: "permalink", access_token: tok })}`)).json()).permalink || null;
-    const rec = { id: mediaId, permalink, at: new Date().toISOString() };
-    state.threads[thKey(item)] = rec; // 댓글이 실패해도 본글은 두 번 올리지 않는다
-    console.log(`게시 ${thKey(item)} → ${permalink || mediaId}`);
+    const rec = { id: mediaId, permalink: null, at: new Date().toISOString() };
+    state.threads[thKey(item)] = rec; // 게시되자마자 적는다: 주소 조회나 댓글이 실패해도 본글은 두 번 올리지 않는다
+    try { rec.permalink = (await getJson(`${thBase()}/${mediaId}?${new URLSearchParams({ fields: "permalink", access_token: tok })}`)).permalink || null; }
+    catch (e) { console.log(`  주소 조회 실패(글은 게시됨): ${e.message}`); }
+    console.log(`게시 ${thKey(item)} → ${rec.permalink || mediaId}`);
     if (p.reply) {
       try { rec.replyId = await thCreateAndPublish(id, tok, { media_type: "TEXT", text: p.reply, reply_to_id: mediaId }); console.log(`  댓글 ${rec.replyId}`); }
       catch (e) { console.log(`  댓글 실패(본글은 게시됨): ${e.message}`); }
@@ -581,6 +622,10 @@ async function check(queue, state) {
     const ch = (await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${access}` } })).json()).items?.[0];
     const want = acct.channelId || acct.titles;
     console.log(`${name}: ${ch?.snippet?.title} (${ch?.id}) 기대 ${want} → ${ch && (acct.channelId ? ch.id === acct.channelId : acct.titles.split("|").includes(ch.snippet.title)) ? "맞음" : "다름"}`);
+    for (const o of stuckYoutube(queue, state).filter((x) => x.channel === name)) {
+      const st = (await getJson(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${o.s.id}`, { Authorization: `Bearer ${access}` })).items?.[0]?.status;
+      console.log(`  옛 예약 ${o.key} ${o.s.url}: ${st ? `${st.privacyStatus}${st.publishAt ? ` · ${st.publishAt} 공개 예약 남음` : " · 예약 없음"}` : "영상 없음 또는 못 읽음"}`);
+    }
   }
   for (const [name, acct] of Object.entries(queue.accounts.threads || {})) {
     const tok = env[`${acct.prefix}_TOKEN`], id = env[`${acct.prefix}_ID`];
@@ -588,6 +633,9 @@ async function check(queue, state) {
     const me = await getJson(`${thBase()}/${id}?${new URLSearchParams({ fields: "username", access_token: tok })}`);
     const lim = await getJson(`${thBase()}/${id}/threads_publishing_limit?${new URLSearchParams({ fields: "quota_usage,config", access_token: tok })}`);
     console.log(`스레드 ${name}: ${me.username ? `@${me.username}${me.username === acct.handle ? " 맞음" : ` 기대 @${acct.handle}과 다름`}` : `안 됨 (${me.error})`} · 24시간 게시 ${lim.data?.[0]?.quota_usage ?? "?"}/${lim.data?.[0]?.config?.quota_total ?? 250}`);
+    const recent = await thRecent(id, tok).catch((e) => ({ error: e.message }));
+    const known = existsSync("social/threads-queue.json") ? JSON.parse(readFileSync("social/threads-queue.json", "utf8")).items.filter((i) => (i.thAccount || "oiyo") === name && state.threads?.[thKey(i)]) : [];
+    console.log(`스레드 ${name} 최근 글: ${recent.error || `${recent.length}개 읽힘 · 올린 글 ${known.length}개 중 ${known.filter((i) => findPosted(threadsPost(i).text, recent)?.id === state.threads[thKey(i)].id).length}개를 같은 글로 알아봄`}`);
   }
   // 인스타: 토큰이 어느 그래프 주소에서 통하는지(인스타 로그인 토큰 / 비즈니스용 Facebook 로그인 토큰) 확인한다.
   const hosts = [env.IG_GRAPH_BASE, "https://graph.instagram.com/v23.0", "https://graph.facebook.com/v23.0"].filter(Boolean);
@@ -682,6 +730,8 @@ async function main() {
   if (target === "threads-refresh") return await threadsRefresh(arg("--out", "")); // 대기열·상태 파일을 건드리지 않는다
   const queuePath = arg("--queue", target === "threads" ? "social/threads-queue.json" : "social/direct-queue.json"), statePath = arg("--state", "state.json");
   const queue = JSON.parse(readFileSync(queuePath, "utf8"));
+  // 기록이 없는데 올리면 이미 나간 글이 모두 다시 나간다. 미리보기만 빈 기록을 허용한다.
+  if (!existsSync(statePath) && !process.argv.includes("--dry-run") && ["youtube", "instagram", "threads", "all"].includes(target)) throw new Error(`게시 기록이 없어 올리지 않습니다: ${statePath}`);
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
   const opts = { dry: process.argv.includes("--dry-run"), max: Number(arg("--max", "3")) };
   try {
@@ -691,11 +741,12 @@ async function main() {
     }
     if (target === "threads") return await threads(queue, state, opts);
     if (target === "overdue") return overdueInstagram(queue, state).forEach((i) => console.log(`- ${key(i, "instagram")} · 예정 ${i.dates.instagram} ${timeOf(i, "instagram")} KST`));
+    if (target === "stuck") return stuckYoutube(queue, state).forEach((o) => console.log(`- ${o.key} · ${o.s.url} · ${kstNow(new Date(o.s.publishAt)).date} ${kstNow(new Date(o.s.publishAt)).time} KST 공개 예약`));
     if (target === "stats") return await stats(queue, arg("--stats-dir", ""));
     if (target === "youtube" || target === "all") await youtube(queue, state, opts);
     if (target === "instagram" || target === "all") await instagram(queue, state, opts);
   } finally {
-    if (!opts.dry && target !== "overdue") writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n"); // 중간에 실패해도 올린 것까지는 남긴다
+    if (!opts.dry && !["overdue", "stuck"].includes(target)) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n"); // 중간에 실패해도 올린 것까지는 남긴다
   }
 }
 
