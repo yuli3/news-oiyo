@@ -4,7 +4,7 @@ title: "Three.js로 만드는 클레이 애니메이션"
 sourceUrl: https://github.com/fournarin/claymation
 summary: "fournarin의 claymation은 three.js에서 쓰는 클레이 스톱모션 키트로, 장면을 설명하면 코딩 에이전트가 조각하고 조명하고 초당 12개 포즈로 애니메이션해 영상을 만들어요. 저장소는 테스트 실행에서 장면 하나에 에이전트가 3분에서 21분 걸렸고 모든 실행을 실패 사례까지 공개했다고 밝혔어요."
 translationStatus: partial
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, gemini-3.5-flash-lite 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 

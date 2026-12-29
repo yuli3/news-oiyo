@@ -6,7 +6,7 @@ sourceUrl: https://github.com/servo/servo
 summary: "Servo는 Rust 언어로 작성된 프로토타입 웹 브라우저 엔진이에요. Servo는 애플리케이션에 웹 기술을 내장하기 위한 가볍고 고성능의 대안을 개발자에게 제공하려는 목표를 밝혔어요."
 translationStatus: full
 sourceShort: true
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, @cf/openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 

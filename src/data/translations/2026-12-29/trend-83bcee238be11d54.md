@@ -4,7 +4,7 @@ title: "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 �
 sourceUrl: https://www.hankyung.com/article/202612286683i
 summary: "도널드 트럼프 미국 대통령이 쿠바를 공습했다고 밝힌 뒤 5분 만에 미국 나스닥100지수 선물 낙폭이 1%를 넘었어요. 비트코인 가격은 4만8000달러 선이 무너졌고 원·달러 환율은 1340원 선을 뚫었어요."
 translationStatus: partial
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, @cf/openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 

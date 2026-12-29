@@ -5,11 +5,13 @@ sourceUrl: https://arxiv.org/abs/2612.32252
 summary: "2026년 11월 Levent Alpöge가 Claude와 함께 만든 리만 가설 증명을 공개했고, 관련 라이브러리는 1,700만 줄이 넘는 Lean으로 구성됐어요. 연구팀은 이 증명 과정의 중간 정리와 미완성 증명을 학습 문제로 바꿔 네 개의 교사 모델 해법을 Lean에서 원 명제와 대조해 검증했고, 그 결과 4,139개 정리에서 뽑은 8,058개 시범을 담은 Riemann-8K를 만들었어요."
 translationStatus: full
 sourceShort: true
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, z-ai/glm-5.3-flash 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 
 ### 데이터셋 구성
+
+- Lai Wei 등 연구팀은 2026년 11월 공개된 리만 가설 증명(Levent Alpöge가 Claude와 함께 만든 것)의 Lean 라이브러리에서 검증된 학습 데이터셋 Riemann-8K를 만들었다고 밝혔어요.
 
 - 연구팀은 리만 가설 증명 라이브러리에서 선택한 단계까지 증명을 재생해 증명 목표와 그 증명에 쓸 수 있는 사실을 복원하고, 이를 바탕으로 중간 정리와 미완성 증명을 학습 문제로 만들었어요.
 - 네 개의 교사 모델이 해법을 제안했고, 연구팀은 이를 Lean에서 원래 명제와 대조해 검증했어요.

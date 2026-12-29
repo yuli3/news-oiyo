@@ -4,9 +4,13 @@ title: "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 
 sourceUrl: https://www.aitimes.com/news/articleView.html?idxno=218909
 summary: "중국 개발자들이 자사 소프트웨어와 AI 모델을 앤트로픽이 사용하지 못하도록 '클로드 금지' 라이선스를 도입했어요. 전 세계 깃허브 공개 저장소 1만7455개가 '클로드 금지' 라이선스를 채택했고, 중국의 대형 기술 기업과 스타트업이 참여했어요."
 translationStatus: full
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
+
+### '클로드 금지' 라이선스 1만7천여 곳
+
+- 28일 기준 앤트로픽을 이용 권한에서 뺀 'MIT+No Claude(MITNC-1.0)' 라이선스를 단 공개 깃허브 저장소는 1만7455개(소유자 4310명)에 이르렀고, 중국 기업과 플랫폼도 잇따라 동참했어요.
 
 ### 앤트로픽의 연구 제한 발표
 

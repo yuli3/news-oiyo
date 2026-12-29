@@ -4,7 +4,7 @@ title: "Show GN: upcast - 에이전트용 유튜브, 틱톡 영상 업로드 cli
 sourceUrl: https://upcast.enviest.com/
 summary: "Enviest가 만든 upcast는 명령줄에서 완성된 영상 파일을 자신의 유튜브 채널에 올리고 같은 영상을 틱톡에도 게시할 수 있는 작은 CLI 도구예요. upcast publish 한 명령으로 완성된 영상을 유튜브 채널과 틱톡 계정에 각각 선택한 설정과 확인 아래 게시할 수 있어요."
 translationStatus: full
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 

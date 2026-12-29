@@ -5,7 +5,7 @@ sourceUrl: https://www.hankyung.com/article/202612287019i
 summary: "28일(현지시간) 오전 9시50분 기준 뉴욕증시에서 S&P500지수가 전 거래일보다 0.6% 하락했어요."
 translationStatus: partial
 sourceShort: true
-translatedBy: "Hermes (openai/gpt-oss-120b 작성, nous:upstage/solar-mini-4-5:free 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-29
 ---
 
@@ -27,5 +27,6 @@ translatedAt: 2026-12-29
 
 - 미국이 중국에 대한 인공지능(AI) 반도체 수출 규제를 강화하면서 반도체주가 하락했어요.
 - 중국의 보복 가능성에 대한 우려로 희토류 관련주가 급등했어요.
+- 미국의 쿠바 공습과 군사작전이 커질 수 있다는 우려도 매도세를 키웠어요.
 
 이 글은 정보 제공용이며 투자 권유가 아니에요. 투자 판단과 책임은 본인에게 있어요. 수치는 지연·종가 기준이며 정확성을 보장하지 않아요.
