@@ -4616,6 +4616,66 @@
    "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ, 12-26 세운 카드 「실사풍 AI 드라마로 1화」. 제작 맥 _data/social-oiyo/regression-maknae/ep1/, 사본 /mnt/project-files/regression-maknae-2026-12-26/ep1/"
   },
   {
+   "slug": "regression-maknae-ep2",
+   "title": "80%의 유혹 — 회귀한 막내는 환급을 포기하지 않는다 2화",
+   "text": "「80%로 하면 월급 늘어~」 팀장의 꿀팁, 지난 생에 66만 원을 토해낸 막내의 선택은? 「회귀한 막내는 환급을 포기하지 않는다」 2화.\n내 연말정산 미리 계산하기: 연말정산 계산기(무료, 추정)",
+   "tags": "#회귀한막내 #연말정산 #회귀물 #직장인 #웹드라마 #오이요",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-calculator/",
+   "utm_campaign": "regression_maknae",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep2.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep2.mp4",
+   "youtube": {
+    "title": "80%로 하면 월급 늘어난다고요? 회귀한 막내 2화 #shorts",
+    "description": "「80%로 하면 월급 늘어~ 나만 아는 꿀팁이야.」 지난 생의 막내는 이 말에 넘어갔어요.\n\n회귀한 막내는 환급을 포기하지 않는다 · 2화\n매주 화·금 공개 (10화)\n\n내 연말정산 미리 계산하기(무료): https://tools.oiyo.net/ko/year-end-settlement-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=regression_maknae&utm_content=ep2\n매달 떼는 세금 비율(80·100·120%)은 근로자가 고를 수 있어요. 적게 떼면 그만큼 연말정산 때 더 내요. 근거: 소득세법 시행령 제194조 https://www.law.go.kr/법령/소득세법%20시행령/제194조\n\n등장인물·회사는 모두 지어낸 이야기예요. 영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요.\n\n#회귀한막내 #연말정산 #회귀물 #직장인 #웹드라마 #shorts",
+    "categoryId": "24",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "22:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 86.7,
+    "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep2"
+   },
+   "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ. 제작 맥 _data/social-oiyo/regression-maknae/ep2/, 채점 2회차"
+  },
+  {
+   "slug": "regression-maknae-ep3",
+   "title": "25%를 넘긴 날 — 회귀한 막내는 환급을 포기하지 않는다 3화",
+   "text": "카드값이 총급여의 25%를 넘는 순간, 막내는 신용카드를 서랍에 넣었다. 「회귀한 막내는 환급을 포기하지 않는다」 3화.\n내 연말정산 미리 계산하기: 연말정산 계산기(무료, 추정)",
+   "tags": "#회귀한막내 #연말정산 #회귀물 #직장인 #웹드라마 #오이요",
+   "url": "https://tools.oiyo.net/ko/year-end-settlement-calculator/",
+   "utm_campaign": "regression_maknae",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep3.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/regression-maknae-ep3.mp4",
+   "youtube": {
+    "title": "카드는 신용카드가 혜택이라고요? 회귀한 막내 3화 #shorts",
+    "description": "총급여 3,600만 원의 25%인 900만 원을 넘긴 날, 막내는 신용카드를 서랍에 넣었어요.\n\n회귀한 막내는 환급을 포기하지 않는다 · 3화\n매주 화·금 공개 (10화)\n\n내 연말정산 미리 계산하기(무료): https://tools.oiyo.net/ko/year-end-settlement-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=regression_maknae&utm_content=ep3\n카드 소득공제는 총급여의 25%를 넘게 쓴 금액부터 받아요. 넘긴 뒤에는 체크카드·현금영수증 30%, 신용카드 15%. 근거: 조세특례제한법 제126조의2 https://www.law.go.kr/법령/조세특례제한법/제126조의2\n\n등장인물·회사는 모두 지어낸 이야기예요. 영상은 Gemini(Veo), 음악은 Gemini(Lyria), 목소리는 AI 음성(Qwen3-TTS)으로 만든 AI 창작이에요.\n\n#회귀한막내 #연말정산 #카드소득공제 #회귀물 #직장인 #shorts",
+    "categoryId": "24",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-13"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "22:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.3,
+    "ref": "projects/ops-dashboard/registry/quality-scores.jsonl#regression-maknae-ep3"
+   },
+   "source": "시즌1 기안서 claude.ai/artifact/P3JzMRjXSrbhyYaNM6uheZ. 제작 맥 _data/social-oiyo/regression-maknae/ep3/, 채점 2회차"
+  },
+  {
    "slug": "kkok-weekly-w01",
    "title": "1월에 놓치면 손해 5가지 · 꼭 챙기세요 1호",
    "text": "1월에 놓치면 손해 보는 5가지예요. 최저시급 10,700원, 회사가 일괄제공이면 연말정산 동의는 1/19(화)까지.",
