@@ -5778,6 +5778,33 @@
     "round": 1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s7-job-seeking-65@2026-12-30T15:33:40+09:00"
    }
+  },
+  {
+   "slug": "kkok-s8-tomorrow-savings",
+   "title": "일하는 청년 저축에 정부가 더해 줘요 · 2027 청년내일저축계좌 3만 5천 명 확대 확정",
+   "hook": "질문",
+   "text": "2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 정부 확정 예산(825조 원, 국회 통과) 반영\n· 청년내일저축계좌 3만 5천 명 확대 확정(공고 후 신청)\n· 대상: 일하는 저소득 청년 (본인 저축에 정부가 더해 줌 · 매칭액은 2027 공고 확인)\n· 신청·문의: 복지로(bokjiro.go.kr) · 보건복지상담센터 129\n기준일 2026-12-25. 세부 소득·근로 요건과 매칭액은 2027년 모집 공고 원문에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음·배경 영상은 Mixkit 무료 라이선스예요.",
+   "tags": "#청년내일저축계좌 #청년저축 #2027청년혜택 #정부지원금 #복지로 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_s8",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s8-tomorrow-savings.mp4",
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-07"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "일하는 청년 저축에 정부가 더해 줘요 · 2027 청년내일저축계좌 3만 5천 명 확대 확정\n\n👉 프로필 링크 → https://tools.oiyo.net/ko/kkok-2027-youth/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s8&utm_content=kkok-s8-tomorrow-savings\n2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 확정 예산(825조 원) 청년내일저축계좌 3만 5천 명 확대 확정\n· 대상: 일하는 저소득 청년 (본인 저축 + 정부 지원금 · 매칭액은 2027 공고 확인)\n· 신청·문의: 복지로(bokjiro.go.kr) · 보건복지상담센터 129\n기준일 2026-12-25. 세부 자격과 신청 일정은 2027년 모집 공고에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음·배경 영상은 Mixkit 무료 라이선스예요.\n\n#청년내일저축계좌 #청년저축 #2027청년혜택 #정부지원금 #복지로 #꼭챙기세요"
+   },
+   "source": "「꼭 챙기세요」 S8 (기존 군 복무 청년월세 12-30 포기·교체) · 맥 _outbox/kkok-s8-tomorrow-savings-2026-12-30/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.0,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s8-tomorrow-savings@2026-12-30T19:15:38+09:00"
+   }
   }
  ]
 }
