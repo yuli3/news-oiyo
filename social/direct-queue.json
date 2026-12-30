@@ -5805,6 +5805,70 @@
     "round": 1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s8-tomorrow-savings@2026-12-30T19:15:38+09:00"
    }
+  },
+  {
+   "slug": "kkok-s9-livelihood-split",
+   "title": "부모님과 따로 사는 20대 생계급여, 내 몫만 따로 받는 제도 신설",
+   "hook": "질문",
+   "text": "2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 정부 확정 예산(825조 원, 국회 통과) 반영\n· 부모와 따로 사는 20대 저소득 청년 약 4,335명 대상, 생계급여 본인 몫 별도 지급 신설\n· 2027 기준 중위소득 1인 월 273만 6,042원 · 생계급여 기준 중위소득 32% (세부 요건은 공고 확인)\n· 신청·문의: 주민센터(행정복지센터 · 110 · gov.kr) · 복지로(bokjiro.go.kr) · 보건복지상담센터 129\n기준일 2026-12-25. 세부 가구·소득 요건과 시행 일정은 2027년 보건복지부 공고 원문에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090 · 이투데이 복지부 2027 예산 153조 확정 https://www.etoday.co.kr/news/view/2656357\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음·배경 영상은 Mixkit 무료 라이선스예요.",
+   "tags": "#청년생계급여 #20대생계급여 #2027청년혜택 #기준중위소득 #복지로 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_s9",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s9-livelihood-split.mp4",
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-10"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "부모님과 따로 사는 20대 생계급여, 내 몫만 따로 받는 제도 신설\n\n👉 프로필 링크 → https://tools.oiyo.net/ko/kkok-2027-youth/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s9&utm_content=kkok-s9-livelihood-split\n2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 확정 예산(825조 원) 반영 · 부모와 따로 사는 20대 저소득 청년 약 4,335명 대상\n· 생계급여 본인 몫 별도 지급 신설 (2027 1인 기준 중위소득 월 273만 6,042원 · 생계급여 32%)\n· 신청·문의: 주민센터(110 · gov.kr) · 복지로(bokjiro.go.kr) · 보건복지상담센터 129\n기준일 2026-12-25. 세부 가구·소득 요건과 신청 일정은 2027년 공고 원문에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090 · 이투데이 https://www.etoday.co.kr/news/view/2656357\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\n목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음·배경 영상은 Mixkit 무료 라이선스예요.\n\n#청년생계급여 #20대생계급여 #2027청년혜택 #기준중위소득 #복지로 #꼭챙기세요"
+   },
+   "source": "「꼭 챙기세요」 S9 (따로 사는 20대 생계급여 별도 지급 신설) · 맥 _outbox/kkok-s9-livelihood-split-2026-12-30/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.1,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s9-livelihood-split@2026-12-30T19:44:48+09:00"
+   }
+  },
+  {
+   "slug": "sim-spacetime-forge-short",
+   "title": "중력은 끌어당기는 힘이 아니다? 휘어진 시공간 3D 격자",
+   "hook": "질문",
+   "text": "중력은 지구가 줄로 잡아당기는 힘이 아니라 휘어진 시공간의 기하학이에요.",
+   "tags": "#중력 #일반상대성이론 #중력파 #LIGO #시뮬레이터 #오이요",
+   "url": "https://game.oiyo.net/ko/spacetime-forge/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/sim/sim-spacetime-forge-short.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/sim/sim-spacetime-forge-short.mp4",
+   "ytChannel": "oiyo",
+   "igAccount": "oiyo",
+   "utm_campaign": "sim_studio",
+   "dates": {
+    "youtube": "2027-01-19",
+    "instagram": "2027-01-26"
+   },
+   "times": {
+    "youtube": "19:00",
+    "instagram": "19:00"
+   },
+   "youtube": {
+    "title": "중력은 끌어당기는 힘이 아니다? 휘어진 시공간 3D 격자 #shorts",
+    "description": "중력은 지구가 줄로 잡아당기는 힘이 아니라 휘어진 시공간의 기하학이에요.\n\n직접 시공간 휘어 보기(무료 3D 웹 시뮬레이터): https://game.oiyo.net/ko/spacetime-forge/?utm_source=youtube&utm_medium=shorts&utm_campaign=sim_studio&utm_content=sim-spacetime-forge-short\n\n아인슈타인(1915) 일반상대성이론에 따르면 무거운 천체가 놓이면 주변 3D 시공간 격자가 깊은 우물처럼 움푹 휘어져요.\n· 행성과 위성은 줄에 묶여 끌려가는 게 아니라 휘어진 시공간 곡면(측지선)을 따라 공전해요.\n· 무거운 천체 둘이 서로 돌면 시공간 자체가 물결처럼 퍼져 나가는 중력파(Gravitational Waves)가 생겨요.\n· 2015년 LIGO가 최초 포착한 중력파(GW150914)를 실시간 3D 격자에서 직접 만들어 볼 수 있어요.\n\n원 논문·공식 근거:\n· Einstein, A. (1915), Die Feldgleichungen der Gravitation (일반상대성이론 장방정식)\n· Abbott et al. / LIGO Scientific Collaboration (2016), Phys. Rev. Lett. 116, 061102 (DOI: 10.1103/PhysRevLett.116.061102)\n\n화면은 OIYO 시공간 포지(Spacetime Forge) WebGL 2 시뮬레이터 실제 조작 녹화예요. 목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음은 Mixkit 무료 효과음이에요.\n\n#중력 #일반상대성이론 #중력파 #LIGO #시뮬레이터 #오이요 #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "중력은 지구가 줄로 잡아당기는 힘이 아니라 휘어진 시공간의 기하학이에요.\n\n아인슈타인(1915) 일반상대성이론처럼 무거운 천체는 주변 3D 시공간을 움푹 휘게 만들고, 행성은 그 곡면(측지선)을 따라 공전해요. 무거운 쌍성이 돌면 시공간 자체가 출렁이는 중력파가 퍼져 나가요.\n\n직접 시공간 휘어 보기(무료 3D 시뮬레이터): https://game.oiyo.net/ko/spacetime-forge/?utm_source=instagram&utm_medium=reels&utm_campaign=sim_studio&utm_content=sim-spacetime-forge-short\n\n원 논문 근거: Einstein(1915) 일반상대성이론 · LIGO GW150914 (2016, PRL 116, 061102, DOI 10.1103/PhysRevLett.116.061102)\n실제 OIYO WebGL 2 시뮬레이터 녹화 · AI 음성(Qwen3-TTS) · Google Flow Music · Mixkit 효과음으로 만들었어요.\n\n#중력 #일반상대성이론 #중력파 #LIGO #시뮬레이터 #오이요"
+   },
+   "source": "OIYO 시뮬레이터 스튜디오 실사 9:16 쇼츠 #4 (game.oiyo.net/ko/spacetime-forge/) · 맥 _outbox/sim-spacetime-forge-2026-12-30/",
+   "quality": {
+    "verdict": "pass",
+    "score": 90.8,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#sim-spacetime-forge-short@2026-12-30T20:01:46+09:00"
+   }
   }
  ]
 }
