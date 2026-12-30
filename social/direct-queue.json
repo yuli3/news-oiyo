@@ -5618,6 +5618,43 @@
     "instagram": "17:00"
    },
    "source": "주간 AI로 만든 놀라운 것 루틴 12-30 (news #368, 쇼츠 run 52655188882)"
+  },
+  {
+   "slug": "sim-phantom-jam-short",
+   "title": "사고도 없는데 고속도로는 왜 막힐까? 자율주행차 5%의 기적",
+   "hook": "질문",
+   "text": "사고도 없는데 고속도로가 갑자기 막히는 유령 정체, 자율주행차 단 5%로 풀 수 있을까요?",
+   "tags": "#유령정체 #자율주행 #고속도로 #시뮬레이터 #물리학 #오이요",
+   "url": "https://game.oiyo.net/ko/phantom-jam/",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/sim/sim-phantom-jam-short.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/sim/sim-phantom-jam-short.mp4",
+   "ytChannel": "oiyo",
+   "igAccount": "oiyo",
+   "utm_campaign": "sim_studio",
+   "dates": {
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-23"
+   },
+   "times": {
+    "youtube": "19:00",
+    "instagram": "19:00"
+   },
+   "youtube": {
+    "title": "사고도 없는데 고속도로는 왜 막힐까? 자율주행차 5%의 기적 #shorts",
+    "description": "사고도 없는데 고속도로가 갑자기 막힌 적 있으시죠? 앞차 한 대가 브레이크를 단 1초만 밟아도 벌어지는 유령 정체(Phantom Traffic Jam)예요.\n\n직접 브레이크 밟고 자율주행차 넣어 보기(무료 웹 시뮬레이터): https://game.oiyo.net/ko/phantom-jam/?utm_source=youtube&utm_medium=shorts&utm_campaign=sim_studio&utm_content=sim-phantom-jam-short\n\n2008년 일본 스기야마 연구진이 230m 원형 도로에 차 22대를 돌렸을 때, 아무 병목이 없어도 사람의 약 0.6초 반응 지연이 연쇄 증폭되며 뒤로 퍼지는 정체파가 생겼어요.\n2018년 스턴 연구진 실차 실험에서는 전체의 약 5%만 자율주행 제어 차량으로 앞차 간격을 완충해도 정체파가 소멸하고 연료 소비가 최대 약 40% 가까이 줄었어요.\n\n원 논문:\n· Sugiyama et al. (2008), New Journal of Physics https://doi.org/10.1088/1367-2630/10/3/033001\n· Stern et al. (2018), Transportation Research Part C https://doi.org/10.1016/j.trc.2018.02.005\n\n화면은 OIYO 유령 정체 WebGL 2 시뮬레이터 실제 플레이 녹화예요. 목소리는 AI 합성 음성(Qwen3-TTS Sohee), 음악은 Google Flow Music(AI), 효과음은 Mixkit 무료 효과음이에요.\n\n#유령정체 #자율주행 #고속도로 #시뮬레이터 #물리학 #오이요 #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "사고도 없는데 고속도로가 갑자기 막히는 이유, 앞차 한 대가 브레이크를 단 1초만 밟아도 벌어지는 유령 정체예요.\n\n2008년 스기야마 원형 도로 실험(230m·22대)에서 확인된 정체파는, 2018년 스턴 실차 실험에서 전체의 약 5% 자율주행차가 앞차 간격을 일정하게 완충하는 것만으로 소멸했고 연료 소비도 최대 약 40% 가까이 줄었어요.\n\n직접 브레이크 밟고 자율주행차 넣어 보기(무료): https://game.oiyo.net/ko/phantom-jam/?utm_source=instagram&utm_medium=reels&utm_campaign=sim_studio&utm_content=sim-phantom-jam-short\n\n원 논문: Sugiyama et al. (2008) https://doi.org/10.1088/1367-2630/10/3/033001 · Stern et al. (2018) https://doi.org/10.1016/j.trc.2018.02.005\n실제 OIYO WebGL 2 시뮬레이터 녹화 · AI 음성(Qwen3-TTS) · Google Flow Music · Mixkit 효과음으로 만들었어요.\n\n#유령정체 #자율주행 #고속도로 #시뮬레이터 #물리학 #오이요"
+   },
+   "source": "OIYO 시뮬레이터 스튜디오 실사 9:16 쇼츠 #1 (game.oiyo.net/ko/phantom-jam/) · 맥 _outbox/sim-phantom-jam-2026-12-30/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.3,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#sim-phantom-jam-short@2026-12-30T11:22:38+09:00"
+   }
   }
  ]
 }
