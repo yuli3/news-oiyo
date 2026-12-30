@@ -28,7 +28,7 @@ git add src/data/news.json && git commit -m "sync $(date +%F)" && git push
 
 ## 아침 브리핑·주간 정리 (2026-12-30, 세운)
 
-`/brief/` = 프로덕트 헌트 데일리·위클리를 본뜬 매일 아침 브리핑(오늘 3줄·주요 이야기·짧은 소식·숫자 하나·새로 나온 것)과 일요일 주간 정리(5대 소식). 자료 `src/data/briefing/{daily,weekly}/`, 검사 `scripts/lib/briefing.mjs`(빌드가 막음: 원문 없는 주요 이야기, 언론 주소를 원문으로 적은 것, 채우지 않은 TODO·guess). 출처는 원문·보도·토론 세 층. 보도 피드 The Decoder·Fortune·NYT·WSJ를 수집기가 받는다. 매일·매주 절차: **[docs/briefing.md](docs/briefing.md)**.
+`/brief/` = 프로덕트 헌트 데일리·위클리를 본뜬 매일 아침 브리핑(오늘 3줄·주요 이야기·짧은 소식·숫자 하나·새로 나온 것)과 일요일 주간 정리(5대 소식). 주간 정리는 `npm run brief:mail`로 주간 메일 검토 초안이 된다(세운 12-30). 자료 `src/data/briefing/{daily,weekly}/`, 검사 `scripts/lib/briefing.mjs`(빌드가 막음: 원문 없는 주요 이야기, 언론 주소를 원문으로 적은 것, 채우지 않은 TODO·guess). 출처는 원문·보도·토론 세 층. 보도 피드 The Decoder·Fortune·NYT·WSJ를 수집기가 받는다. 매일·매주 절차: **[docs/briefing.md](docs/briefing.md)**.
 
 ## AI 지식 시간선 (2026-12-22, 세운)
 
