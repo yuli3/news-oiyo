@@ -5439,6 +5439,7 @@
   },
   {
    "slug": "quote-date-long",
+   "rev": 2,
    "hook": "질문",
    "title": "AI 회사 대표들이 말한 '그날', 한 장 날짜표로 맞춰 보기",
    "text": "사람만큼 똑똑한 AI는 언제 올까요? AI 회사 대표 세 사람과, 정반대로 말하는 한 사람의 말을 원문 그대로 꺼내 한 장짜리 날짜표에 붙였습니다.",
@@ -5457,7 +5458,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2026-12-29"
+    "youtube": "2026-12-31"
    },
    "quality": {
     "verdict": "pass",
