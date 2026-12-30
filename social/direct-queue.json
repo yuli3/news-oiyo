@@ -5714,6 +5714,70 @@
     "round": 3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#sim-event-horizon-short@2026-12-30T13:16:25+09:00"
    }
+  },
+  {
+   "slug": "ai-paint-mackerel-2027",
+   "title": "물감을 부었더니 고등어가 인사해요",
+   "text": "물감을 부었더니 고등어가 나왔어요 🐟\n\n꼬리부터 쌓이더니 보온병까지 챙겼네요. 완성된 그림 한 장을 「마지막 장면」으로 정하고, 쌓이는 순서를 AI에게 하나씩 적어 줬어요.\n\n연출 참고: Threads jh_aicafe 님\n영상과 음악은 AI로 만들었어요.",
+   "tags": "#AI영상 #AI애니메이션 #물감 #고등어 #Gemini",
+   "url": "https://oiyo.net/",
+   "utm_campaign": "tech",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/paint-mack-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/paint-mack-01.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "물감을 부었더니 고등어가 인사해요 #shorts",
+    "description": "물감 한 덩이가 꼬리부터 쌓이더니, 보온병까지 챙긴 고등어가 됐어요.\n\n이렇게 만들었어요\n1. Gemini로 완성된 모습 그림 한 장 (화실에 선 고등어)\n2. 그 그림을 '마지막 장면'으로 정하고 10초 영상 요청\n3. 쌓이는 순서 적기: 꼬리 → 줄무늬 등과 배 → 지느러미와 보온병 → 얼굴\n4. 보온병이 생기는 순간만 가까이 찍어 달라고 하기\n\n이 고등어는 저희가 만든 캐릭터예요. 움직이는 스티커: https://line.me/S/sticker/39110484\n기법 참고: Threads jh_aicafe 님 (threads.com/@jh_aicafe/post/Dhe5vxvmR9H)\n👉 AI로 만든 도구·영상 더 보기: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=tech&utm_content=ai-paint-mackerel\n영상은 Gemini, 음악은 Google Flow Music으로 만든 AI 콘텐츠예요. 효과음은 Mixkit.\n\n#AI영상 #AI애니메이션 #물감 #고등어 #Gemini",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-03"
+   },
+   "times": {
+    "youtube": "17:00",
+    "instagram": "17:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 86.0,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-paint-mackerel-2027@2026-12-30T14:43:36+09:00"
+   },
+   "source": "세운 12-29 16:34 카드 「둘 다」 물감 쇼츠 시험 2편 (마케팅팀 홈). 소재 기록 /mnt/project-files/paint-shorts-2026-12-30/list.md"
+  },
+  {
+   "slug": "ai-paint-somi-2027",
+   "title": "물감을 부었더니 소미가 됐어요",
+   "text": "물감을 부었더니 소미가 나왔어요 🎨\n\n장화, 치마, 카디건, 장갑, 털모자까지 차곡차곡. 완성된 그림 한 장을 「마지막 장면」으로 정하고, 쌓이는 순서를 AI에게 하나씩 적어 줬어요.\n\n연출 참고: Threads jh_aicafe 님\n영상과 음악은 AI로 만들었어요.",
+   "tags": "#AI영상 #AI애니메이션 #물감 #Gemini",
+   "url": "https://oiyo.net/",
+   "utm_campaign": "tech",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/paint-somi-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/paint-somi-01.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "youtube": {
+    "title": "물감을 부었더니 소미가 됐어요 #shorts",
+    "description": "물감 한 덩이가 장화부터 털모자까지 차곡차곡 쌓여 털모자 공주 소미가 됩니다.\n\n이렇게 만들었어요\n1. Gemini로 완성된 모습 그림 한 장 (빈 화실에 선 전신)\n2. 그 그림을 '마지막 장면'으로 정하고, 빈 바닥에서 시작하는 10초 영상 요청\n3. 쌓이는 순서를 하나씩 적기: 장화 → 치마 → 카디건 → 장갑 → 얼굴 → 털모자\n4. 얼굴이 아직 없는 구간은 잘라내고, 손 클로즈업에 노래 드롭 맞추기\n\n📌 핵심 지시문\n\"This image shows how the video ENDS. Start on the empty floor. Thick oil paint stacks itself upward; the growing edge stays a thick, wet ridge while everything below it settles into the finished character.\"\n\n기법 참고: Threads jh_aicafe 님 (threads.com/@jh_aicafe/post/Dhe5vxvmR9H)\n👉 AI로 만든 도구·영상 더 보기: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=tech&utm_content=ai-paint-somi\n영상·음악은 AI(Gemini)로 만들었어요. 효과음은 Mixkit.\n\n#AI영상 #AI애니메이션 #물감 #Gemini",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "dates": {
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "youtube": "17:00",
+    "instagram": "17:00"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-paint-somi-2027@2026-12-30T14:43:34+09:00"
+   },
+   "source": "세운 12-29 16:34 카드 「둘 다」 물감 쇼츠 시험 2편 (마케팅팀 홈). 소재 기록 /mnt/project-files/paint-shorts-2026-12-30/list.md"
   }
  ]
 }
