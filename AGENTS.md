@@ -26,6 +26,10 @@ git add src/data/news.json && git commit -m "sync $(date +%F)" && git push
 
 `/expert-review/` = 공개 순위표·공식 가격표·리뷰어 실사용 기록으로 쓰는 성능·가격 리뷰. **모든 편에 가격 비교표 필수**(빌드가 막음). 형식·규칙: **[docs/expert-review-series.md](docs/expert-review-series.md)**.
 
+## 아침 브리핑·주간 정리 (2026-12-30, 세운)
+
+`/brief/` = 프로덕트 헌트 데일리·위클리를 본뜬 매일 아침 브리핑(오늘 3줄·주요 이야기·짧은 소식·숫자 하나·새로 나온 것)과 일요일 주간 정리(5대 소식). 자료 `src/data/briefing/{daily,weekly}/`, 검사 `scripts/lib/briefing.mjs`(빌드가 막음: 원문 없는 주요 이야기, 언론 주소를 원문으로 적은 것, 채우지 않은 TODO·guess). 출처는 원문·보도·토론 세 층. 보도 피드 The Decoder·Fortune·NYT·WSJ를 수집기가 받는다. 매일·매주 절차: **[docs/briefing.md](docs/briefing.md)**.
+
 ## AI 지식 시간선 (2026-12-22, 세운)
 
 `/ai/timeline/` = AI를 만든 발견을 1차 원문과 함께 점으로, 선행 관계를 선으로 이은 시간선. 정본 자료 `src/data/knowledge-timeline/ai.json`, 계산·검사 `scripts/lib/knowledge-timeline.mjs`(빌드가 `validate`로 막음: 원문 없는 점, 거꾸로 된 선행, 막힌 이유 없는 미해결 점).

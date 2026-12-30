@@ -107,6 +107,50 @@
       ]
     },
     {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "homepage": "https://the-decoder.com",
+      "type": "secondary",
+      "aliases": [
+        "The Decoder",
+        "Decoder"
+      ]
+    },
+    {
+      "id": "fortune",
+      "name": "Fortune",
+      "homepage": "https://fortune.com",
+      "type": "secondary",
+      "aliases": [
+        "Fortune"
+      ],
+      "paywall": true
+    },
+    {
+      "id": "nyt-tech",
+      "name": "The New York Times",
+      "homepage": "https://www.nytimes.com/section/technology",
+      "type": "secondary",
+      "aliases": [
+        "NYT",
+        "New York Times",
+        "The New York Times"
+      ],
+      "paywall": true
+    },
+    {
+      "id": "wsj-tech",
+      "name": "The Wall Street Journal",
+      "homepage": "https://www.wsj.com/tech",
+      "type": "secondary",
+      "aliases": [
+        "WSJ",
+        "Wall Street Journal",
+        "The Wall Street Journal"
+      ],
+      "paywall": true
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "homepage": "https://github.com",

@@ -16,6 +16,9 @@ export const FINANCE_SOURCES = new Set([
   "federal-reserve", "sec", "coindesk", "cnbc-finance", "yahoo-finance",
 ]);
 
+// 2차 보도 매체 피드(2026-12-30 세운: 브리핑의 1차·2차 출처). 매체 기사라 1차 원문으로 치지 않는다.
+export const PRESS_SOURCES = new Set(["the-decoder", "fortune", "nyt-tech", "wsj-tech"]);
+
 // 이 소스의 피드는 그 자체가 AI 범위다. 제목에 AI 가 없는 공식 발표도 남긴다.
 const AI_SOURCES = new Set([
   "openai-news",
@@ -26,6 +29,8 @@ const AI_SOURCES = new Set([
   "Karpathy",
   "aitimes",
   "AI타임스",
+  "the-decoder",
+  "TheDecoder",
   "reddit",
   "Reddit",
 ]);

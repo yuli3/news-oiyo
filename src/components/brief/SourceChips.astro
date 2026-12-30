@@ -1,0 +1,28 @@
+---
+// 브리핑 출처 줄: 원문·보도·토론 층을 글자로 밝힌다(색만으로 구분하지 않는다).
+import { sourceView } from "../../../scripts/lib/briefing.mjs";
+import type { BriefSource } from "../../lib/briefing";
+interface Props { sources: BriefSource[] }
+const { sources } = Astro.props;
+const order = { primary: 0, secondary: 1, community: 2 } as const;
+const views = [...sources].sort((a, b) => order[a.tier] - order[b.tier]).map(sourceView);
+const pressOnly = !sources.some((s) => s.tier === "primary");
+---
+<ul class="chips" aria-label="출처">
+  {pressOnly && <li class="press-only">보도 기준</li>}
+  {views.map((s) => (
+    <li class={`chip ${s.tier}`}>
+      <a href={s.url} rel="noopener nofollow" target="_blank"><b>{s.label}</b> {s.name}{s.paywall && <span class="pay">유료</span>}</a>
+    </li>
+  ))}
+</ul>
+<style>
+  .chips { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip a { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; padding: 2px 10px; border: 1px solid var(--border); border-radius: 999px; font-size: 13px; color: var(--ink); text-decoration: none; background: var(--card); }
+  .chip a:hover { border-color: var(--accent); }
+  .chip b { font-weight: 800; color: var(--muted); }
+  .chip.primary a { border-color: var(--accent); }
+  .chip.primary b { color: var(--accent); }
+  .pay { font-size: 13px; color: var(--muted); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
+  .press-only { display: inline-flex; align-items: center; min-height: 32px; font-size: 13px; color: var(--muted); }
+</style>
