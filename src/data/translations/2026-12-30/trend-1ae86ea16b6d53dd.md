@@ -6,7 +6,7 @@ sourceUrl: https://blog.google/innovation-and-ai/technology/safety-security/unau
 summary: "구글은 2026년 12월 24일과 25일 직원 자격증명 관련 취약점을 악용한 공격으로 별도 클라우드 테스트 환경에서 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본이 유출됐다고 밝혔어요. 구글은 공격자의 테스트 환경 접근을 차단했고 모델 변조나 내부자 관여, 고객·사용자·훈련 데이터 무단 접근 징후는 없다고 말했어요."
 translationStatus: full
 sourceShort: true
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, z-ai/glm-5.3-flash 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 

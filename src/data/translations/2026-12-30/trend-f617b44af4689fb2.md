@@ -5,7 +5,7 @@ sourceUrl: https://www.hankyung.com/article/2026122992601
 summary: "국토교통부는 12월 29일 서소문고가 붕괴 사고 조사 결과와 재발 방지 대책을 발표했어요."
 translationStatus: partial
 sourceShort: true
-translatedBy: "Hermes (gemini-3-flash-preview 작성, nous:upstage/solar-mini-4-5:free 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 
@@ -20,6 +20,5 @@ translatedAt: 2026-12-30
 ### 시공 및 관리 부실 내용
 
 - 시공사는 애초 설계와 달리 상판 철거와 보 사이 연결부를 동시에 절단해 하중 분산 구조를 무너뜨렸어요.
-- 붕괴 12시간 전 보 사이 높이 차이가 35mm까지 벌어져 작업이 중단됐지만 시공사와 감리단은 위험성을 인지하지 못했어요.
-
-이 글은 정보 제공용이며 투자 권유가 아니에요. 투자 판단과 책임은 본인에게 있어요. 수치는 지연·종가 기준이며 정확성을 보장하지 않아요.
+- 시공사는 철거 방식을 바꾸면서 안전성 검토를 하지 않았고, 바뀐 방식을 서울시에 알리지도 않았어요.
+- 붕괴 약 12시간 전 보 사이 높이 차이가 최대 35mm까지 벌어져 작업이 멈췄지만, 시공사와 감리단은 추가 변형이 없다는 이유로 위험하지 않다고 판단했어요.

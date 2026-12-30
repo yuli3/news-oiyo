@@ -4,7 +4,7 @@ title: "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일�
 sourceUrl: https://www.aitimes.com/news/articleView.html?idxno=218953
 summary: "앤트로픽이 클로드 앱에 사용자 기기 정보를 수집하는 비공개 기능을 넣었다가 논란이 되자 시험을 중단하고 수집한 데이터를 삭제 중이에요. 앤트로픽은 계정 대량 생성과 재판매를 막기 위한 시험이었다고 설명했고, 스마트폰 앱에서도 유사한 시험을 진행해 관련 기능을 중단하고 데이터를 삭제 중이에요."
 translationStatus: full
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 

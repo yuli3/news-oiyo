@@ -5,7 +5,7 @@ sourceUrl: https://www.aitimes.com/news/articleView.html?idxno=218984
 summary: "중국 상하이교통대학교와 선전대학교 공동 연구진은 리만 가설 증명 코드를 활용한 AI 학습 데이터셋 '리만-8K'를 공개했어요."
 translationStatus: full
 sourceShort: true
-translatedBy: "Hermes (gemini-3-flash-preview 작성, nous:upstage/solar-mini-4-5:free 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 

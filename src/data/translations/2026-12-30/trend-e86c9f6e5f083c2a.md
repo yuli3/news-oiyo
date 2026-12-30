@@ -5,7 +5,7 @@ titleKo: "구글 AI 개요가 바이두 URL로 보내며 이상한 리다이렉�
 sourceUrl: https://www.mjcachon.com/en/blog/ai-overviews-baidu
 summary: "스페인 마드리드에서 활동하는 SEO 컨설턴트 MJ Cachón이 구글 AI 개요에서 바이두 백과(Baidu Baike) 페이지로 넘어간 뒤 광고 설치 페이지로 강제 리다이렉트되는 현상을 확인했다고 밝혔어요. Cachón은 바이두 백과 내용이 진짜이고 탐색 가능하지만 첫 방문 때 광고로 강제 이동하며, 기기별로 다른 광고가 나타났다고 설명했어요."
 translationStatus: partial
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, openai/gpt-oss-120b 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 

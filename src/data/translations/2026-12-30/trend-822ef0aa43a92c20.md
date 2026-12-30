@@ -6,12 +6,14 @@ sourceUrl: https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229
 summary: "연방준비제도이사회와 연방예금보험공사가 2027년 적용되는 커뮤니티 재투자법의 소규모 은행과 중간 규모 소규모 은행 자산규모 기준을 발표했어요. 2026년 11월까지의 소비자물가지수(CPI-W)가 3.49% 오르면서 기준이 조정됐고, 새 기준은 2027년 1월 1일부터 12월 31일까지 적용돼요."
 translationStatus: full
 sourceShort: true
-translatedBy: "Hermes (nous:upstage/solar-mini-4-5:free 작성, gemini-4-hydrogen 확인)"
+translatedBy: "Hermes 작성 + Claude 확인"
 translatedAt: 2026-12-30
 ---
 
 ### 기준 조정 내용
 
+- 미국 연방준비제도이사회(Fed)와 연방예금보험공사(FDIC)가 12월 29일 2027년에 적용할 커뮤니티 재투자법(CRA)의 '소규모 은행'과 '중간 규모 소규모 은행' 자산 기준을 발표했어요.
+- 2026년 11월까지 1년간 CPI-W가 3.49% 올라 기준도 그만큼 높아졌어요.
 - 소규모 은행은 직전 두 역년 중 12월 31일 기준으로 자산이 17억 700만 달러 미만인 기관이에요.
 - 중간 규모 소규모 은행은 직전 두 역년 모두 12월 31일 기준 자산이 4억 2,600만 달러 이상이고, 그중 한 해라도 12월 31일 기준 자산이 17억 700만 달러 미만인 기관이에요.
 
