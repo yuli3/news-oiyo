@@ -1,0 +1,31 @@
+{
+  "week": "2026-W53",
+  "url": "https://news.oiyo.net/ai/wow/2026-W53/",
+  "youtube": {
+    "title": "이번 주 AI로 만든 놀라운 것 7선 (12월 21~27일) #shorts",
+    "description": "12월 21~27일 사람들이 AI로 처음 해 본 일 7가지. 영상 속 화면은 OIYO가 직접 만든 글자 카드이고, 원작자의 영상·이미지는 쓰지 않았어요. 원문은 아래 링크에서 보세요.\n\n1. 58년 전 아폴로 8호 사진에서 중국 핵실험 섬광을 찾아냈어요\n   만든 사람: nitarshan(X) · PetaPixel\n   원문: https://x.com/nitarshan/status/2135440252584055211\n2. 6년 걸린 취미 루비 컴파일러, GPT-6에게 러스트로 통째로 다시 짜게 했어요\n   만든 사람: Tim Morgan(Blog) · Hacker News\n   원문: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2\n3. 제주 개발자가 Codex와 40년 된 애플 //e 확장 카드를 살려 냈어요\n   만든 사람: Iolo(Blog) · GeekNews\n   원문: https://iolo.kr/posts/2026-12-24-hello-from-codex\n4. 수학 교수가 클로드와 양자 위상수학 한 분야를 7,700만 줄 증명 코드로 옮겼어요\n   만든 사람: David Jordan (에든버러대)(Blog) · AI타임스 (앤트로픽 공식 블로그 소개)\n   원문: https://www.aitimes.com/news/articleView.html?idxno=218885\n5. \"이거 어떻게 돌아가?\" 한 줄이면 돌려 보는 3D 수업을 만들어 주는 스킬\n   만든 사람: aaryan1524(HN) · Hacker News Show HN\n   원문: https://aaryan1524.github.io/Visualize\n6. 개인 개발자가 AI 스튜디오로 만든 한국어 게임·AI 앱 80개를 한곳에\n   만든 사람: djai(GeekNews) · GeekNews Show GN\n   원문: https://djai32521.github.io/\n7. 말로 시키면 화면을 보고 대신 클릭하는 맥 비서를 러스트 32MB 하나로\n   만든 사람: manurueda(HN) · Hacker News Show HN\n   원문: https://github.com/manurueda/dardo\n\n전체 8선과 자세한 설명: https://news.oiyo.net/ai/wow/2026-W53/\n조회수·비용·시간은 게시자 주장이에요.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#AI #클로드코드 #바이브코딩 #AI활용",
+    "tags": [
+      "AI",
+      "클로드코드",
+      "바이브코딩",
+      "AI활용",
+      "Claude Code"
+    ],
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "이번 주 AI로 만든 놀라운 것 7선 (12월 21~27일)\n\n1. 58년 전 아폴로 8호 사진에서 중국 핵실험 섬광을 찾아냈어요 — nitarshan(X)\n2. 6년 걸린 취미 루비 컴파일러, GPT-6에게 러스트로 통째로 다시 짜게 했어요 — Tim Morgan(Blog)\n3. 제주 개발자가 Codex와 40년 된 애플 //e 확장 카드를 살려 냈어요 — Iolo(Blog)\n4. 수학 교수가 클로드와 양자 위상수학 한 분야를 7,700만 줄 증명 코드로 옮겼어요 — David Jordan (에든버러대)(Blog)\n5. \"이거 어떻게 돌아가?\" 한 줄이면 돌려 보는 3D 수업을 만들어 주는 스킬 — aaryan1524(HN)\n6. 개인 개발자가 AI 스튜디오로 만든 한국어 게임·AI 앱 80개를 한곳에 — djai(GeekNews)\n7. 말로 시키면 화면을 보고 대신 클릭하는 맥 비서를 러스트 32MB 하나로 — manurueda(HN)\n\n원문 링크 전부: news.oiyo.net/ai/wow/2026-W53\n#AI #클로드코드 #바이브코딩 #AI활용 #개발자"
+  },
+  "x": {
+    "text": "이번 주 AI로 만든 놀라운 것 8선 (12월 21~27일)\n\n· 58년 전 아폴로 8호 사진에서 중국 핵실험 섬광을 찾아냈어요 (@nitarshan)\n· 6년 걸린 취미 루비 컴파일러, GPT-6에게 러스트로 통째로 다시 짜게 했어요 (Tim Morgan(Blog))\n\n만든 사람·원문 링크 전부 👇\nhttps://news.oiyo.net/ai/wow/2026-W53/"
+  },
+  "length": 57.7,
+  "video": "2026-W53.mp4",
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "0b959a9b59ef6455"
+  },
+  "videoUrl": "https://raw.githubusercontent.com/yuli3/news-oiyo/ai-wow-shorts/2026-W53.mp4"
+}
