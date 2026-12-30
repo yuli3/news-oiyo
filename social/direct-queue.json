@@ -234,34 +234,56 @@
   },
   {
    "slug": "one-minute-tool-minwage2027",
-   "title": "2027 최저시급 10,700원, 주휴수당 붙이면 한 달 얼마? (오이요 1분 도구 #11)",
-   "text": "1월 1일부터 최저시급이 10,700원으로 올라요. 주휴수당까지 붙이면 한 달에 얼마일까? 내 시급으로 1분이면 확인해요. 1월 첫 월급명세서, 시급부터 맞는지 봐요.\n\n주휴수당 계산기(가입 없이 무료)",
+   "title": "주 20시간 알바인데 24시간치? 2027 시급 10,700원과 주휴수당 (오이요 1분 도구 #11)",
+   "text": "주 20시간 알바인데 24시간치를 받아요. 2027년 시급 10,700원이면 한 주 256,800원(세전)이에요.\n\n주 15시간 이상, 약속한 날 개근이면 주휴수당이 붙어요. 내 시간으로 계산해 보세요.",
    "tags": "#최저시급 #2027최저임금 #주휴수당 #알바 #오이요",
    "url": "https://tools.oiyo.net/ko/weekly-holiday-pay-calculator/",
-   "video": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/minwage2027.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/tools-oiyo/main/scripts/shorts/one-minute-tool/minwage2027.mp4",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/minwage-jugyu-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/minwage-jugyu-2027.mp4",
    "utm_campaign": "cal_2027_jan",
    "dates": {
     "youtube": "2026-12-31",
     "instagram": "2026-12-31"
    },
-   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남)"
+   "source": "12-16 달력 따라 미리 만들기 (tools #314 머지 뒤 raw 주소 살아남) · 12-30 새 판(실사풍 3D, 세운 12-30 요청)",
+   "rev": 2,
+   "youtube": {
+    "title": "주 20시간 알바인데 24시간치? 2027 시급 10,700원과 주휴수당 (오이요 1분 도구 #11)",
+    "description": "주 20시간(하루 4시간, 닷새) 일하면 쉬는 날 4시간치가 더 붙어요. 이걸 주휴수당이라고 해요.\n\n· 2027년 최저시급 10,700원 (2026년 10,320원보다 380원 오름)\n· 20시간 214,000원 + 주휴수당 42,800원 = 한 주 256,800원 (세전)\n· 조건: 일하기로 정한 시간이 주 15시간 이상이고, 일하기로 한 날을 모두 나왔을 때\n\n내 근무시간으로 계산하기 (무료, 가입 없음)\nhttps://tools.oiyo.net/ko/weekly-holiday-pay-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=one-minute-tool&utm_content=minwage-jugyu-2027\n\n근거\n· 근로기준법 제18조·제55조 https://www.law.go.kr/법령/근로기준법\n· 최저임금위원회 https://minimumwage.go.kr/minWage/policy/decisionMain.do\n\n하루 8시간·주 5일을 기준으로 비례해서 계산한 예시예요. 근무 형태에 따라 달라질 수 있어요.\n#최저시급 #주휴수당 #알바",
+    "categoryId": "27"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.0,
+    "ref": "company-brain #880"
+   }
   },
   {
    "slug": "tojeong-2027",
-   "title": "2027 정미년, 토정비결로 보는 올해 신수",
-   "text": "음력·양력 생일 하나로 2027년 토정비결 괘를 뽑고, 한 해의 바탕·사람과 일·맺는 법을 읽어요. 괘가 나온 계산도 그대로 보여 줘요. 재미로 보는 새해 풀이예요.",
+   "title": "2027 토정비결, 암산으로 뽑는 법 (나머지가 몇인가요?)",
+   "text": "세는 나이에 14를 더하고 8로 나눈 나머지가 올해의 첫 괘예요. 1990년생은 4, 깊게 파야 얻는 해예요. 내 나머지는 몇인가요? 재미로 보는 새해 풀이예요.",
    "tags": "#토정비결 #2027 #정미년 #신년운세",
    "url": "https://oiyo.net/ko/tojeong-2027/",
-   "video": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/tojeong-2027.mp4",
-   "reelVideo": "https://raw.githubusercontent.com/yuli3/oiyo-astro/main/public/videos/season/tojeong-2027.mp4",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tojeong-stones-2027.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/tojeong-stones-2027.mp4",
    "dates": {
     "youtube": "2027-01-01",
     "instagram": "2027-01-01"
    },
-   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남) · 12-21 운세라 오늘의 기운 채널로 옮김(CHOSEUN 규칙: 운세는 오늘의 기운에만)",
+   "source": "12-16 달력 따라 미리 만들기 (oiyo-astro #181 머지 뒤 raw 주소 살아남) · 12-21 운세라 오늘의 기운 채널로 옮김(CHOSEUN 규칙: 운세는 오늘의 기운에만) · 12-30 새 판(실사풍 3D, 세운 12-30 요청)",
    "ytChannel": "giun",
-   "igAccount": "giun"
+   "igAccount": "giun",
+   "rev": 2,
+   "youtube": {
+    "title": "2027 토정비결, 암산으로 뽑는 법 (나머지가 몇인가요?)",
+    "description": "토정비결의 첫 괘는 나눗셈으로 나와요.\n\n1. 세는 나이를 구해요: 2027 − 태어난 해 + 1\n2. 14를 더해요 (14는 2027 정미년의 수)\n3. 8로 나눈 나머지가 올해의 첫 괘예요. 나누어떨어지면 8로 봐요\n\n예) 1990년생: 38 + 14 = 52, 52 ÷ 8의 나머지는 4\n\n1 천천히 풀리는 해 / 2 기준 하나로 고르는 해 / 3 움직이면 나아가는 해 / 4 깊게 파야 얻는 해\n5 흐린 게 또렷해지는 해 / 6 꾸준함이 이기는 해 / 7 안을 정돈하는 해 / 8 멀리 내다보는 해\n\n생일까지 넣어 144가지 중 내 괘 뽑기 (무료, 가입 없음)\nhttps://oiyo.net/ko/tojeong-2027/?utm_source=youtube&utm_medium=shorts&utm_campaign=tojeong-2027&utm_content=tojeong-stones-2027\n\n셈법 참고: 한국민족문화대백과 「토정비결」 https://encykorea.aks.ac.kr/Article/E0059207\n재미로 보는 새해 풍속이에요. 풀이 글은 오이요가 새로 썼고, 앞일을 알려 주는 것은 아니에요.\n#토정비결 #2027년운세 #정미년",
+    "categoryId": "24"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 87.4,
+    "ref": "company-brain #881"
+   }
   },
   {
    "slug": "night-sky-1426",
