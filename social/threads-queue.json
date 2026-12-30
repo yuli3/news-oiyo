@@ -1210,6 +1210,141 @@
     "round": 3,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-startup-rechallenge@2026-12-28T13:38:44+09:00"
    }
+  },
+  {
+   "slug": "th-vat-jan25-2027",
+   "dates": {
+    "threads": "2027-01-09"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "부가세",
+   "utm_campaign": "threads_money",
+   "text": "작년 매출이 4,800만 원 미만이어도, 1월 25일(월)까지 부가가치세 신고는 꼭 하셔야 해요.\n\n일반과세자(2026년 7~12월분)와 간이과세자(2026년 1~12월분) 모두 확정신고 마감일은 1월 25일(월)이에요.\n\n간이과세 기준은 직전 연도 공급대가(부가세 포함 매출) 1억 400만 원 미만이에요(부동산임대업 등은 4,800만 원). 매출이 4,800만 원 미만인 간이과세자는 낼 세금은 면제되지만, 신고 자체는 기한 안에 마쳐야 해요.",
+   "reply": "일반·간이 비교: https://tools.oiyo.net/ko/general-vs-simplified-vat-calculator/\n근거: 부가가치세법 제49·61·67·69조 https://www.law.go.kr/법령/부가가치세법\n신고: 홈택스 https://www.hometax.go.kr · 문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-vat-jan25-2027.png",
+   "alt": "부가가치세 확정신고 표. 일반과세자 2기와 간이과세자 1년분 마감일 1월 25일 월요일, 간이과세 기준 직전 연도 공급대가 1억 400만 원 미만, 4,800만 원 미만 간이과세자는 납부 면제이지만 신고는 필수.",
+   "card": {
+    "kicker": "개인·법인 사업자 1월 마감",
+    "title": "부가가치세 확정신고",
+    "rows": [
+     [
+      "마감일",
+      "일반 2기 · 간이 1년분",
+      "1/25(월)"
+     ],
+     [
+      "간이 기준",
+      "직전 연도 공급대가",
+      "1억 400만 미만"
+     ],
+     [
+      "납부 면제",
+      "간이 4,800만 원 미만",
+      "신고는 필수"
+     ]
+    ],
+    "big": "1월 25일",
+    "bigLabel": "매출 없어도 무실적 신고까지",
+    "src": "부가가치세법 제49·61·67·69조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.9,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-vat-jan25-2027@2026-12-30T09:36:41+09:00"
+   }
+  },
+  {
+   "slug": "th-car-tax-jan-2027",
+   "dates": {
+    "threads": "2027-01-10"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "자동차세",
+   "utm_campaign": "threads_money",
+   "text": "1월 자동차세 연납을 신청하면 1년 치 자동차세를 약 4.58% 아낄 수 있어요. 2027년 1월 31일이 일요일이라 마감은 2월 1일(월)까지예요.\n\n1월 16일부터 2월 1일까지 1년 치를 미리 내면, 1월분을 뺀 2~12월분 세액에 법정 공제율 5%가 적용돼요.\n\n주의할 점: 평소 자동차세를 자동이체해 두셨어도 연납은 자동이체가 안 돼요. 위택스·서울 이택스에서 직접 결제해야 할인받고, 안 내면 6·12월 정기분으로 돌아가요.",
+   "reply": "자동차세 연납 계산: https://tools.oiyo.net/ko/auto-tax-calculator/\n근거: 지방세법 제128조 https://www.law.go.kr/법령/지방세법/제128조\n신청·납부: 위택스 https://www.wetax.go.kr · 서울시 이택스 https://etax.seoul.go.kr · 문의 110",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-car-tax-jan-2027.png",
+   "alt": "2027년 1월 자동차세 연납 표. 기간 1월 16일부터 2월 1일 월요일까지(1월 31일 일요일로 연장), 2~12월분 5% 공제 적용으로 연 약 4.58% 할인, 자동이체 불가로 위택스·이택스 직접 납부 필요.",
+   "card": {
+    "kicker": "내 차가 있다면 1월에",
+    "title": "자동차세 1월 연납",
+    "rows": [
+     [
+      "기간",
+      "1/31 일요일 → 연장",
+      "1/16~2/1(월)"
+     ],
+     [
+      "공제율",
+      "2~12월분 5% 적용",
+      "연 약 4.58%"
+     ],
+     [
+      "주의",
+      "정기분과 다름",
+      "자동이체 불가"
+     ]
+    ],
+    "big": "약 4.58%",
+    "bigLabel": "위택스·이택스에서 직접 납부",
+    "src": "지방세법 제128조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 95.0,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-car-tax-jan-2027@2026-12-30T09:36:41+09:00"
+   }
+  },
+  {
+   "slug": "th-yes-med-edu-2026",
+   "dates": {
+    "threads": "2027-01-11"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "연말정산",
+   "utm_campaign": "threads_money",
+   "text": "1월 15일 연말정산 간소화가 열리면 병원비 15%·초등 저학년 학원비 15%, 이 두 줄을 먼저 확인하세요.\n\n① 의료비: 실손보험으로 돌려받은 돈은 꼭 빼야 해요. 뺀 금액이 총급여의 3%를 넘어야 15% 세액공제(난임 30%)를 받아요. 안 빼면 추징될 수 있어요.\n\n② 예체능 학원비: 2026년 귀속부터 만 9세 미만·초등 2학년 이하 자녀의 예능학원·체육시설(주 1회+·월 단위)도 15% 공제(연 300만 원 합산 한도)돼요. 간소화에 안 뜨면 학원에서 납입증명서를 받으세요.",
+   "reply": "의료비 공제 계산: https://tools.oiyo.net/ko/medical-expense-tax-credit-calculator/\n근거: 소득세법 제59조의4 https://www.law.go.kr/법령/소득세법/제59조의4\n간소화: 홈택스 https://www.hometax.go.kr · 문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-yes-med-edu-2026.png",
+   "alt": "연말정산 의료비와 학원비 공제 표. 의료비는 실손보험금 차감 후 총급여 3% 초과분 15%(난임 30%), 2026년 귀속부터 만 9세 미만 또는 초등 2학년 이하 예능학원·체육시설 15%(연 300만 원 합산 한도), 간소화 누락 시 학원 납입증명서 발급.",
+   "card": {
+    "kicker": "1월 15일 간소화 전 체크",
+    "title": "의료비·학원비 두 줄",
+    "rows": [
+     [
+      "의료비",
+      "실손 제외 총급여 3% 초과",
+      "15%·난임 30%"
+     ],
+     [
+      "예체능",
+      "만 9세 미만·초2 이하",
+      "15%·연 300만"
+     ],
+     [
+      "증빙",
+      "간소화에 빠진 학원비",
+      "납입증명서"
+     ]
+    ],
+    "big": "15%",
+    "bigLabel": "실손 미차감 추징 · 학원비 직접 제출",
+    "src": "소득세법 제59조의4"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 93.6,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-med-edu-2026@2026-12-30T09:36:41+09:00"
+   }
   }
  ]
 }
