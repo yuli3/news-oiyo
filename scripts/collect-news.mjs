@@ -33,7 +33,7 @@ import {
   UA as FETCH_UA,
 } from "./lib/fetch-article.mjs";
 import { politeGet, sleep } from "./lib/polite-fetch.mjs";
-import { FINANCE_SCOPE, FINANCE_SOURCES } from "./lib/story-scope.mjs";
+import { FINANCE_SCOPE, FINANCE_SOURCES, PRESS_SOURCES } from "./lib/story-scope.mjs";
 import { createRawArchive } from "./lib/raw-news-archive.mjs";
 import { addMentions, mentionOf } from "./lib/mentions.mjs";
 
@@ -102,6 +102,7 @@ const DETAIL_SEED_SOURCES = new Set([
   "aitimes",
   "zdnet-kr",
   "techcrunch",
+  ...PRESS_SOURCES,
   ...FINANCE_SOURCES,
   "geeknews",
   "github",
@@ -147,7 +148,7 @@ function applyCuratorFallback(item, reason) {
  * 원문 페이지를 못 읽을 때(Cloudflare challenge 403) detailOrigin=primary, excerptSource=feed 로 쓴다.
  * challenge 를 우회하지 않는다 — 발행처가 공개한 피드만 쓴다.
  */
-const FIRST_PARTY_FEEDS = new Set(["openai-news", "deepmind-blog", "karpathy-blog", "google-developers", "nvidia-developer", "aitimes", "zdnet-kr", "techcrunch", ...FINANCE_SOURCES]);
+const FIRST_PARTY_FEEDS = new Set(["openai-news", "deepmind-blog", "karpathy-blog", "google-developers", "nvidia-developer", "aitimes", "zdnet-kr", "techcrunch", ...PRESS_SOURCES, ...FINANCE_SOURCES]);
 
 function applyFeedFallback(item, reason) {
   const text = cleanText(item.feedExcerpt ?? (FIRST_PARTY_FEEDS.has(item.src) ? item.summary : "") ?? "", 4_000);
@@ -506,6 +507,17 @@ const FINANCE_FEEDS = [
   ["cnbc-finance", "https://www.cnbc.com/id/10000664/device/rss/rss.html", { limit: 4, maxAgeHours: 36 }],
 ];
 
+// WHY 2026-12-30 세운: 프로덕트 헌트 데일리·위클리처럼 브리핑을 만들려면 1차 원문(회사·기관 발표) 옆에
+// 2차 보도(WSJ·TechCrunch·The Decoder·Fortune·NYT)가 같이 있어야 한다. 네 매체의 공식 RSS를 받는다.
+// 일반 기사가 많아 AI·금융 키워드 필터를 그대로 거치고(The Decoder 는 AI 전문지라 AI_SOURCES), 매체당 몇 건만 받는다.
+// WSJ·NYT·Fortune 은 유료벽이 있어 레지스트리 paywall:true — 본문 번역 없이 피드 설명으로 짧은 요약만 쓴다(docs/briefing.md).
+const PRESS_FEEDS = [
+  ["the-decoder", "https://the-decoder.com/feed/", { limit: 5, maxAgeHours: 36 }],
+  ["fortune", "https://fortune.com/feed/", { limit: 4, maxAgeHours: 36 }],
+  ["nyt-tech", "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", { limit: 4, maxAgeHours: 36 }],
+  ["wsj-tech", "https://feeds.a.dj.com/rss/RSSWSJD.xml", { limit: 4, maxAgeHours: 36 }],
+];
+
 // GitHub Trending — 공개 페이지를 읽는다. API 가 없는 목록이고, 레지스트리에
 // 이미 `github` 소스가 있는데도 실제 수집기가 없어 한 건도 들어오지 않았다
 // (2026-09-19 D 감사). 저장소 설명이 곧 "제목 아래 한 줄"이 된다.
@@ -571,7 +583,8 @@ function select(items) {
 
 const SRC_TAG = { "hacker-news": "HN", lobsters: "lobsters", geeknews: "GeekNews", reddit: "Reddit",
   "openai-news": "OpenAI", "deepmind-blog": "DeepMind", "karpathy-blog": "Karpathy", "google-developers": "GoogleDev", "nvidia-developer": "NVIDIADev", github: "GitHub",
-  aitimes: "AI타임스", "zdnet-kr": "ZDNet", techcrunch: "TechCrunch", "hankyung-finance": "Hankyung", "hankyung-realestate": "HankyungRE",
+  aitimes: "AI타임스", "zdnet-kr": "ZDNet", techcrunch: "TechCrunch",
+  "the-decoder": "TheDecoder", fortune: "Fortune", "nyt-tech": "NYT", "wsj-tech": "WSJ", "hankyung-finance": "Hankyung", "hankyung-realestate": "HankyungRE",
   "mk-economy": "MK", bok: "BOK", moef: "MOEF", "federal-reserve": "Fed", sec: "SEC", coindesk: "CoinDesk",
   "cnbc-finance": "CNBC" };
 // 대괄호로 시작하는 제목([Megathread] 등)이 마크다운 링크를 깨뜨린다.
@@ -642,6 +655,7 @@ async function main() {
     ["zdnet-kr", () => rssFeed("zdnet-kr", "https://feeds.feedburner.com/zdkorea")],
     // WHY 2026-11-21: 레지스트리에만 있고 수집기가 없어 08-29 뒤로 비었다. AI 분류 공식 RSS 로 다시 받는다.
     ["techcrunch", () => rssFeed("techcrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", { limit: 6, maxAgeHours: 48 })],
+    ...PRESS_FEEDS.map(([src, url, opts]) => [src, () => rssFeed(src, url, opts)]),
     ...FINANCE_FEEDS.map(([src, url, opts]) => [src, () => rssFeed(src, url, opts)]),
   ];
   if (RAW_ONLY) {

@@ -1,0 +1,126 @@
+---
+// 아침 브리핑 한 호 (2026-12-30 세운: 프로덕트 헌트 데일리처럼). 데이터 src/data/briefing/daily/<date>.json.
+// 순서: 헤드라인 → 오늘 3줄 → 주요 이야기 1편(원문 필수) → 짧은 소식 → 숫자 하나 → 새로 나온 것.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SourceChips from "../../components/brief/SourceChips.astro";
+import { dailyBriefs, weeklyBriefs, storyHref, isInternal, type DailyBrief } from "../../lib/briefing";
+import { dateLabel, weekRange, host } from "../../../scripts/lib/briefing.mjs";
+
+export function getStaticPaths() {
+  return dailyBriefs.map((issue) => ({ params: { date: issue.date }, props: { issue } }));
+}
+const { issue } = Astro.props as { issue: DailyBrief };
+const idx = dailyBriefs.findIndex((d) => d.date === issue.date);
+const newer = dailyBriefs[idx - 1];
+const older = dailyBriefs[idx + 1];
+const week = weeklyBriefs.find((w) => { const r = weekRange(w.end); return issue.date >= r.from && issue.date <= r.to; });
+const canonical = `https://news.oiyo.net/brief/${issue.date}/`;
+const title = `${issue.headline} — 아침 브리핑 ${dateLabel(issue.date)}`;
+const description = issue.today.join(" ");
+const leadHref = storyHref(issue.lead);
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  headline: issue.headline,
+  datePublished: issue.date,
+  inLanguage: "ko",
+  url: canonical,
+  description,
+  isBasedOn: issue.lead.sources.filter((s) => s.tier === "primary").map((s) => s.url),
+  publisher: { "@type": "Organization", name: "OIYO News", url: "https://news.oiyo.net/" },
+};
+---
+<BaseLayout title={title} description={description} canonical={canonical} crumbs={[{ label: "브리핑", href: "/brief/" }, { label: dateLabel(issue.date) }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <p class="kicker">아침 브리핑 · {dateLabel(issue.date)}</p>
+  <h1>{issue.headline}</h1>
+
+  <section class="today" aria-labelledby="today-h">
+    <h2 id="today-h">오늘 3줄</h2>
+    <ol>{issue.today.map((t) => <li>{t}</li>)}</ol>
+  </section>
+
+  <section class="lead" aria-labelledby="lead-h">
+    <p class="label">주요 이야기</p>
+    <h2 id="lead-h"><a href={leadHref} {...(isInternal(leadHref) ? {} : { rel: "noopener nofollow", target: "_blank" })}>{issue.lead.title}</a></h2>
+    {issue.lead.body.map((p) => <p>{p}</p>)}
+    <p class="why"><b>왜 중요해요</b> {issue.lead.why}</p>
+    <SourceChips sources={issue.lead.sources} />
+  </section>
+
+  <section aria-labelledby="quick-h">
+    <h2 id="quick-h">짧은 소식</h2>
+    <ul class="quick">
+      {issue.quick.map((q) => {
+        const href = storyHref(q);
+        return (
+          <li>
+            <h3><a href={href} {...(isInternal(href) ? {} : { rel: "noopener nofollow", target: "_blank" })}>{q.title}</a></h3>
+            <p>{q.line}</p>
+            <SourceChips sources={q.sources} />
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  {issue.number && (
+    <section class="number" aria-labelledby="num-h">
+      <h2 id="num-h">숫자 하나</h2>
+      <p class="value">{issue.number.value}</p>
+      <p>{issue.number.label}</p>
+      <SourceChips sources={[issue.number.source]} />
+    </section>
+  )}
+
+  {issue.launches && issue.launches.length > 0 && (
+    <section aria-labelledby="launch-h">
+      <h2 id="launch-h">새로 나온 것</h2>
+      <ul class="launches">
+        {issue.launches.map((l) => (
+          <li><a href={l.url} rel="noopener nofollow" target="_blank"><strong>{l.name}</strong><span>{l.line}</span><em>{l.via ?? host(l.url)}</em></a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <aside class="legend">
+    <p><b>원문</b>은 발표한 당사자(회사·기관·연구자)의 글, <b>보도</b>는 언론 기사, <b>토론</b>은 Hacker News·GeekNews 같은 커뮤니티 글이에요. 원문 없이 기사만 있는 소식에는 「보도 기준」을 붙여요.</p>
+    <p><a href="/archive/">그날 모은 뉴스 전체 보기</a> · <a href="/brief/rss.xml">브리핑 RSS</a> · <a href="/subscribe/">주 1회 소식 메일 받기</a></p>
+  </aside>
+
+  <nav class="issues" aria-label="다른 날">
+    {older ? <a href={`/brief/${older.date}/`}>← {dateLabel(older.date)}</a> : <span />}
+    {week ? <a href={`/brief/week/${week.end}/`}>이번 주 정리</a> : <a href="/brief/">모든 브리핑</a>}
+    {newer ? <a href={`/brief/${newer.date}/`}>{dateLabel(newer.date)} →</a> : <span />}
+  </nav>
+
+  <style>
+    .kicker { color: var(--muted); font-size: 13px; margin: 0; }
+    section { margin: 22px 0; }
+    section h2 { font-size: 18px; margin: 0 0 8px; }
+    .today { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: var(--card); }
+    .today ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; line-height: 1.6; }
+    .lead .label { font-size: 13px; font-weight: 800; color: var(--accent); margin: 0 0 4px; }
+    .lead h2 { font-size: 21px; line-height: 1.4; }
+    .lead h2 a, .quick h3 a { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+    .lead h2 a:hover, .quick h3 a:hover { text-decoration: underline; }
+    .lead p { line-height: 1.7; }
+    .why { border-left: 3px solid var(--accent); padding-left: 10px; }
+    .why b { margin-right: 6px; }
+    .quick { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+    .quick li { border-top: 1px solid var(--border); padding-top: 12px; }
+    .quick h3 { font-size: 16px; line-height: 1.45; margin: 0 0 4px; }
+    .quick p { margin: 0; line-height: 1.6; font-size: 15px; }
+    .number .value { font-size: 34px; font-weight: 850; letter-spacing: -.02em; margin: 0; color: var(--accent); }
+    .number p { margin: 2px 0; }
+    .launches { list-style: none; padding: 0; display: grid; gap: 8px; }
+    .launches a { display: flex; flex-direction: column; gap: 2px; min-height: 44px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
+    .launches a:hover { border-color: var(--accent); }
+    .launches span { font-size: 14px; }
+    .launches em { font-style: normal; font-size: 13px; color: var(--muted); }
+    .legend { font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 12px; }
+    .issues { display: flex; justify-content: space-between; gap: 8px; margin: 16px 0 8px; }
+    .issues a { display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
+</BaseLayout>
