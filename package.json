@@ -31,6 +31,7 @@
     "test:topic-index": "node --test scripts/test/topic-index.test.mjs",
     "mailing-list:digest": "node scripts/render-mailing-digest.mjs",
     "brief:draft": "node scripts/briefing-draft.mjs",
+    "brief:mail": "node scripts/briefing-mail.mjs",
     "mailing-list:launch-notice": "node scripts/send-launch-notice.mjs",
     "translations:pending": "node scripts/translations-pending.mjs",
     "translations:check": "node scripts/check-translations.mjs",

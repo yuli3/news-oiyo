@@ -58,3 +58,33 @@ test("주소로 층을 짐작하고, 모르는 주소는 확인 표시(guess)를
   assert.ok(validateDaily({ ...dailies[0].issue, quick: [{ title: "a", line: "b", sources: [{ tier: "primary", name: "x", url: "https://openai.com/x", guess: true }] }] }).some((e) => e.includes("guess")));
   assert.equal(weekLabel("2026-12-27"), "12.21~12.27");
 });
+
+test("주간 정리는 주간 메일 검토 초안이 되고, 검토 전에는 발송 조건을 못 채운다", async () => {
+  const { weeklyToMailDraft, mailIdFor } = await import("../scripts/lib/briefing-mail.mjs");
+  const { readReviewedDraft } = await import("../scripts/lib/mailing-draft.mjs");
+  const { buildReviewedDraftMail } = await import("../functions/lib/digest.mjs");
+  const issue = weeklies[0].issue;
+  const md = weeklyToMailDraft(issue, { today: "2026-12-30" });
+  const { id } = mailIdFor(issue.end);
+  assert.match(md, new RegExp(`^---\\nid: ${id}\\n`));
+  // 검토 전: 보내지 못한다.
+  const unchecked = readReviewedDraft(md);
+  assert.ok(unchecked.problems.some((p: string) => p.includes("review_status")));
+  assert.ok(unchecked.problems.some((p: string) => p.includes("reviewer")));
+  // 검토를 채우면 발송 메일이 된다: 5대 소식의 원문 링크가 모두 들어가고 UTM 이 붙는다.
+  const reviewed = md.replace("reviewer:\n", "reviewer: codex\n").replace("review_status: needs-review", "review_status: checked-2026-12-30");
+  const parsed = readReviewedDraft(reviewed);
+  assert.deepEqual(parsed.problems, []);
+  assert.ok(!parsed.draft.body.includes("검토 체크리스트"));
+  const mail = buildReviewedDraftMail(parsed.draft);
+  assert.ok(mail.subject.startsWith("(광고) OIYO 주간 정리"));
+  for (const t of issue.top) {
+    const primary = t.sources.find((s: { tier: string }) => s.tier === "primary");
+    assert.ok(mail.text.includes(new URL(primary.url).host), `원문 빠짐 ${primary.url}`);
+  }
+  assert.match(mail.text, new RegExp(`brief/week/${issue.end}/\\?utm_source=newsletter&utm_medium=email&utm_campaign=${id}`));
+  // 검사를 통과하지 못한 호는 초안으로 만들지 않는다.
+  const bad = structuredClone(issue);
+  bad.top = bad.top.slice(0, 4);
+  assert.throws(() => weeklyToMailDraft(bad));
+});

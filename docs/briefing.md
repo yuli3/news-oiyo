@@ -47,4 +47,8 @@
 
 ## 메일
 
-주 1회 소식 메일(`/subscribe/`, `functions/lib/digest.mjs`)은 아직 시험 모드다(`docs/mailing-live-checklist.md`, 발송 도메인·키는 세운 단계). 켜지면 주간 정리 호를 검토 초안(`--draft`)의 본문으로 쓴다.
+주 1회 소식 메일(`/subscribe/`, Resend 발송)은 운영 중이다. 2026-12-30 세운 카드 「주간 정리를 주간 메일로」: 일요일 주간 정리 호가 그 주 메일 본문이 된다.
+
+1. 주간 정리 JSON을 합친 뒤 `npm run brief:mail -- --week-end <일요일> --out <company-brain>/drafts/mailing/` → `mailing-<월요일>.md` (review_status `needs-review`, reviewer 빈칸).
+2. 다른 눈(owner와 다른 담당)이 링크·숫자를 다시 보고 `reviewer`와 `review_status: checked-<날짜>`를 채운다.
+3. 발송은 예전 그대로 `npm run mailing-list:digest -- --draft=<초안> --confirm=<id> --send`. 검토 전 초안은 발송기가 거부한다. UTM·(광고)·수신 거부·바닥글은 발송기가 붙인다.
