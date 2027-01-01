@@ -1,4 +1,6 @@
 ---
+import OiyoPublicLinks from "../components/OiyoPublicLinks.astro";
+import "../styles/public-brand.css";
 import ManualAds from "../components/ManualAds.astro";
 import SearchPalette from "../components/SearchPalette.astro";
 import VisitMarks from "../components/VisitMarks.astro";
@@ -195,7 +197,7 @@ const family = [
     <a class="skip-link" href="#main-content">본문 바로가기</a>
     <!-- 2026-12-21 OIYO 결: 머리글 56px 한 줄, 누르는 곳 44×44px, 글자 최소 13px(oiyo.net·tools와 같은 규칙). 2026-09-28 2-11: 헤더 높이 64px·푸터 약관 링크·© 표기를 다른 네 사이트와 맞춘다. news 는 GA4 를 쓰는데 개인정보 처리방침 링크가 없었다. -->
     <!-- 2026-10-15: existing visual system, two topic desks. First viewport must explain purpose and offer AI/finance choices; no timed transition or speed claim. -->
-    <header data-site-header class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><button type="button" class="text-scale-btn" data-text-scale-toggle aria-pressed="false" aria-label="큰 글씨 켜기" title="큰 글씨 켜기/끄기">가+</button><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
+    <header data-site-header data-oiyo-chrome class="site-header"><div class="header-inner"><a class="brand" href="/">OIYO <i class="brand-dot" aria-hidden="true"></i><span>news</span></a><span class="lang-note" lang="ko" aria-label="이 사이트는 한국어로 제공됩니다"><span aria-hidden="true">🇰🇷</span> 한국어</span><nav class="primary-nav" aria-label="주요 탐색" style="margin-left:0">{sections.slice(1, 6).map((s) => <a href={s.href} aria-current={isCurrent(s.href) ? "page" : undefined}>{s.live && <i class="live-dot" aria-hidden="true"></i>}{s.label}</a>)}<a href="/account/" data-account-link>로그인</a></nav>{!subscriptionPage && <><VisitMarks recent={recentStamps} /><button type="button" class="text-scale-btn" data-text-scale-toggle aria-pressed="false" aria-label="큰 글씨 켜기" title="큰 글씨 켜기/끄기">가+</button><SearchPalette /></>}<button class="menu-btn" id="menu-open" aria-label="메뉴 열기" aria-controls="site-drawer" aria-expanded="false"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
 <!-- 2026-11-30 모바일 스마트 헤더: 아래로 스크롤하면 숨고, 위로 올리면 다시 보인다. 375px 화면에서 65px(8%)를 돌려준다. -->
 <style is:inline>
 @media (max-width: 767px){[data-site-header]{transition:transform .22s ease-out}html[data-hdr-hidden] [data-site-header]{transform:translateY(-100%)}}
@@ -273,11 +275,12 @@ document.addEventListener('focusin',function(e){if(e.target&&e.target.closest&&e
       <ManualAds noindex={adsOff} />
       {showMailCta && <aside class="mail-cta" aria-label="뉴스 메일 구독"><div><strong>세계 AI 거장들의 생각, 매주 가장 빠르게 받아 보세요</strong><span>지난 7일의 AI 핵심을 한국어로 골라 매주 한 통에 담아 보내요. 무료예요.</span></div><a class="mail-cta-btn" href="/subscribe/">무료로 매주 받아 보기</a></aside>}
     </main>
-    <footer class="site-footer"><div class="footer-inner">
+    <footer data-oiyo-chrome class="site-footer"><div class="footer-inner">
       <div class="footer-group"><strong>News</strong><a href="/">뉴스 홈</a><a href="/brief/">아침 브리핑·주간 정리</a><a href="/subscribe/">뉴스 메일 무료 구독</a><a href="/ai/">AI 뉴스·모델·도구</a><a href="/finance/">금융 뉴스·시장 브리핑</a><a href="/archive/">날짜별</a><a href="/lectures/">대학 공개 강의</a><a href="/saved/">저장한 뉴스</a></div>
-      <div class="footer-group"><strong>안내</strong><span>날짜별 토론 댓글은 GitHub 로그인(giscus)으로 남겨요</span><span>출처 기반 AI·금융 큐레이션</span><span>개인화된 투자 권유가 아니에요</span><a href="https://paypal.me/chosean" target="_blank" rel="noopener noreferrer">OIYO 후원</a><a href="https://ko-fi.com/tqqq3" target="_blank" rel="noopener noreferrer">Ko-fi</a><a href="https://blog.oiyo.net/ko/privacy/">개인정보 처리방침</a><a href="https://blog.oiyo.net/ko/terms/">이용약관</a><span>© {new Date().getFullYear()} Oiyo Tech · <a href="https://blog.oiyo.net/ko/license/">라이선스</a></span></div>
+      <div class="footer-group"><strong>안내</strong><span>날짜별 토론 댓글은 GitHub 로그인(giscus)으로 남겨요</span><span>출처 기반 AI·금융 큐레이션</span><span>개인화된 투자 권유가 아니에요</span><a href="https://paypal.me/chosean" target="_blank" rel="noopener noreferrer">OIYO 후원</a><a href="https://ko-fi.com/tqqq3" target="_blank" rel="noopener noreferrer">Ko-fi</a><a href="https://blog.oiyo.net/ko/privacy/">개인정보 처리방침</a><a href="https://blog.oiyo.net/ko/terms/">이용약관</a><span>© {new Date().getFullYear()} OIYO · <a href="https://blog.oiyo.net/ko/license/">라이선스</a></span></div>
       <div class="footer-group"><strong>OIYO 패밀리</strong>{family.map(([label,tag,href]) => <a href={`${href}?utm_source=news&utm_medium=footer&utm_campaign=family_nav`}><b>{label}</b><span>{tag}</span></a>)}</div>
-    </div></footer>
+    </div><OiyoPublicLinks locale={"ko"} />
+    </footer>
     <!-- 의견 새: 쪽마다 좋아요·아쉬워요·한마디 (세운 12-29, api-oiyo feedback/, company-brain projects/ops-dashboard/feedback-loop.md) -->
     <script is:inline src="https://feedback.oiyo.net/widget.js" defer></script>
   </body>
