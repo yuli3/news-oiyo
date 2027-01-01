@@ -1,0 +1,52 @@
+{
+  "made": "2026-12-15T23:05:40.072Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-16",
+  "key": "dbe4a3f9a01caace",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 10.64,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 10.66,
+      "speed": 1.05,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 3.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 3건입니다.",
+    "미국 노동통계국. 11월 최종수요 PPI 0.1% 하락, 상품 1.4%↓, 서비스 0.5%↑.",
+    "미국 증권거래위원회. 미증권거래위원회, CFTC, FINRA, NFA와 검증 정상회담 개최.",
+    "미국 연준 연설. 보우먼, 서문 발언.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

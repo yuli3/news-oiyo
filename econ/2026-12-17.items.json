@@ -1,0 +1,43 @@
+[
+  {
+    "id": "w1sjclxc",
+    "title": "Index-linked Treasury Stock",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-16T14:30:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "rates",
+      "stocks"
+    ],
+    "impact": "high",
+    "titleKo": "인덱스 연동 국채"
+  },
+  {
+    "id": "w102wgdd",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "source": "fed-speeches",
+    "sourceName": "Fed 연설",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "region": "US",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "Bowman, 미국 경제의 교차 흐름과 통화정책 전망"
+  },
+  {
+    "id": "w155o7c3",
+    "title": "Announcement of the publication of the Governor's interview transcript",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-16T10:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "지사 인터뷰 원고 공개를 발표"
+  }
+]

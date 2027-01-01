@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-31T11:05:56.311Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-31",
+  "key": "06ad29c82acd8759",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 4.96,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 3.6,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 4.56,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 8.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "국가데이터처. 2026년 12월 및 연간 소비자물가동향.",
+    "재정경제부. 물가관계차관회의 개최.",
+    "미국 연준. 미국 FOMC 의사록 공개.",
+    "국가데이터처. 2026년 11월 산업활동동향.",
+    "재정경제부. 2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

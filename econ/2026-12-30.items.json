@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w12nbf06",
+    "title": "최근 경기순환기의 기준순환일 설정",
+    "url": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448737",
+    "source": "mods",
+    "sourceName": "국가데이터처(통계청) 보도",
+    "publishedAt": "2026-12-29T21:16:00.000Z",
+    "region": "KR",
+    "tags": [],
+    "impact": "normal"
+  },
+  {
+    "id": "wbkwxpo",
+    "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080398",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-29T15:11:09.000Z",
+    "region": "KR",
+    "tags": [],
+    "impact": "normal"
+  },
+  {
+    "id": "wv5fh71",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "source": "federal-reserve",
+    "sourceName": "Federal Reserve",
+    "publishedAt": "2026-12-29T19:00:00.000Z",
+    "region": "US",
+    "tags": [
+      "policy"
+    ],
+    "impact": "normal",
+    "titleKo": "감독기관들, 지역재투자법 규정에 따른 연간 자산 규모 기준 발표"
+  },
+  {
+    "id": "w19tomx1",
+    "title": "Minutes of the Standards Advisory Panel - November 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-29T09:52:26.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "표준자문위원회 회의록 - 2026년 11월"
+  }
+]

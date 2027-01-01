@@ -1,0 +1,60 @@
+{
+  "made": "2026-12-24T23:05:45.319Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-25",
+  "key": "80bf17b654de44d3",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 5.44,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 10.9,
+      "spoken": 2.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 49.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 4건입니다.",
+    "재정경제부. 2027년 1월 개인투자용 국채 발행계획 발표.",
+    "일본은행의 새 발표입니다.",
+    "일본은행의 새 발표입니다.",
+    "유럽중앙은행의 새 발표입니다.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

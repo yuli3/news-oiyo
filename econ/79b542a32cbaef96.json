@@ -1,0 +1,60 @@
+{
+  "made": "2027-01-01T23:05:48.463Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2027-01-02",
+  "key": "79b542a32cbaef96",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 4.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 4.32,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 3.52,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 10.9,
+      "spoken": 3.52,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 49.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 4건입니다.",
+    "재정경제부. '26.12월 소비자물가 동향.",
+    "재정경제부. '26.11월 국세수입 동향.",
+    "미국 에너지정보청. 석유 공급 월보.",
+    "미국 에너지정보청. 천연가스 월보.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

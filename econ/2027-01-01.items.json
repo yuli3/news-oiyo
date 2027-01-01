@@ -1,0 +1,54 @@
+[
+  {
+    "id": "wf4rf3v",
+    "title": "'26.12월 소비자물가 동향",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-31T11:02:42.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w1en41al",
+    "title": "'26.11월 국세수입 동향",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-31T11:00:00.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w72io4n",
+    "title": "2026년 12월 및 연간 소비자물가동향",
+    "url": "https://mods.go.kr/board.es?mid=a10301040200&act=view&bid=213&list_no=448762",
+    "source": "mods",
+    "sourceName": "국가데이터처(통계청) 보도",
+    "publishedAt": "2026-12-30T22:31:00.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "wvq88sn",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "source": "federal-reserve",
+    "sourceName": "Federal Reserve",
+    "publishedAt": "2026-12-30T19:00:00.000Z",
+    "region": "US",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high"
+  }
+]

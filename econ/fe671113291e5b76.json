@@ -1,0 +1,52 @@
+{
+  "made": "2026-12-22T23:05:36.274Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-23",
+  "key": "fe671113291e5b76",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 4.56,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 4.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 6,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 3건입니다.",
+    "재정경제부. 채권 발행기관 협의체 제5차 회의 개최.",
+    "재정경제부. 「2027년 경제정책방향」 발표.",
+    "영란은행. 영란은행 성명: 페르시아 인터내셔널 뱅크 Plc.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "w13ezsyz",
+    "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+    "source": "boj",
+    "sourceName": "BOJ 일본은행",
+    "publishedAt": "2026-12-25T08:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high",
+    "titleKo": "일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월)"
+  },
+  {
+    "id": "w1a9z0x2",
+    "title": "2027년 1월 개인투자용 국채 발행계획 발표",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-24T10:00:00.000Z",
+    "region": "KR",
+    "tags": [
+      "rates"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "wositqz",
+    "title": "Liquidity Indicators in the JGB Markets (November)",
+    "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+    "source": "boj",
+    "sourceName": "BOJ 일본은행",
+    "publishedAt": "2026-12-25T07:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "일본국채(JGB) 시장 유동성 지표(11월)"
+  },
+  {
+    "id": "w1ct36u4",
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "source": "ecb",
+    "sourceName": "ECB 유럽중앙은행",
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰"
+  }
+]

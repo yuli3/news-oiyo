@@ -1,0 +1,68 @@
+{
+  "made": "2026-12-18T23:05:45.622Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-19",
+  "key": "f5a640aa929869ae",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 1.92,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 9.4,
+      "spoken": 5.68,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 13.35,
+      "room": 9.4,
+      "spoken": 9.04,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 23.35,
+      "room": 9.4,
+      "spoken": 4,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 33.35,
+      "room": 9.4,
+      "spoken": 8.24,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 43.35,
+      "room": 9.4,
+      "spoken": 8.4,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 5건입니다.",
+    "유럽중앙은행. ECB 이사회가 내린 결정(금리 결정 외).",
+    "미국 증권거래위원회. 미 증권거래위원회 Regulation NMS 규칙 611·610(e)폐지.",
+    "미국 연준 연설. 보우먼, 개회사.",
+    "미국 증권거래위원회. SEC, 통계 발표, IPO·후속 공모 모금액 상승.",
+    "미국 경제분석국. 미국 국제 거래 및 투자 포지션, 3rd Quarter 2026.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

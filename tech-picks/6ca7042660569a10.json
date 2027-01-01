@@ -1,0 +1,76 @@
+{
+  "made": "2026-12-20T23:06:38.129Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "tech-picks",
+  "id": "2026-12-16-unstructured",
+  "key": "6ca7042660569a10",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.3,
+      "room": 3,
+      "spoken": 2.95,
+      "speed": 1.2,
+      "cut": false
+    },
+    {
+      "start": 3.8,
+      "room": 6,
+      "spoken": 6,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 10.3,
+      "room": 6.5,
+      "spoken": 6.32,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 17.3,
+      "room": 6.5,
+      "spoken": 6.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 24.3,
+      "room": 6.5,
+      "spoken": 5.84,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 31.3,
+      "room": 6,
+      "spoken": 1.6,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.8,
+      "room": 5.5,
+      "spoken": 5.5,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 43.8,
+      "room": 3.5,
+      "spoken": 3.42,
+      "speed": 1.03,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "PDF·워드를 AI 가 읽을 조각으로.",
+    "언스트럭처드, 깃허브 별 1.6만 개. 피디에프와 워드 문서를 AI에 넣기 좋은 조각으로 나눠 주는 라이브러리입니다.",
+    "1. 파티션 함수에 파일 경로를 주면 문서가 요소 목록으로 돌아옵니다.",
+    "2. 기본 설치로 텍스트와 이메일을 읽고, 워드나 피피티는 골라서 더합니다.",
+    "3. 설치가 번거로우면 도커 이미지를 받아 바로 써 볼 수 있습니다.",
+    "핍 한 줄로 설치합니다.",
+    "솔직히 말하면, 피디에프는 시스템 프로그램을 따로 깔아야 하고, 표가 많은 문서는 결과를 직접 확인하세요.",
+    "링크는 설명란. AI 음성입니다."
+  ]
+}

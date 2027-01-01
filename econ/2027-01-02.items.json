@@ -1,0 +1,52 @@
+[
+  {
+    "id": "wf4rf3v",
+    "title": "'26.12월 소비자물가 동향",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-31T11:02:42.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "w1en41al",
+    "title": "'26.11월 국세수입 동향",
+    "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407",
+    "source": "moef",
+    "sourceName": "재정경제부",
+    "publishedAt": "2026-12-31T11:00:00.000Z",
+    "region": "KR",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high"
+  },
+  {
+    "id": "woq49mh",
+    "title": "Petroleum Supply Monthly",
+    "url": "https://www.eia.gov/petroleum/supply/monthly/",
+    "source": "eia",
+    "sourceName": "EIA 에너지정보청",
+    "publishedAt": "2026-12-31T05:00:00.000Z",
+    "region": "US",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "석유 공급 월보"
+  },
+  {
+    "id": "w99bahi",
+    "title": "Natural Gas Monthly",
+    "url": "https://www.eia.gov/naturalgas/monthly/",
+    "source": "eia",
+    "sourceName": "EIA 에너지정보청",
+    "publishedAt": "2026-12-31T05:00:00.000Z",
+    "region": "US",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "천연가스 월보"
+  }
+]

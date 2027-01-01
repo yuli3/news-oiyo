@@ -1,0 +1,43 @@
+[
+  {
+    "id": "wt10ch7",
+    "title": "Personal Income and Outlays, November 2026",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "source": "bea",
+    "sourceName": "BEA 경제분석국",
+    "publishedAt": "2026-12-23T13:30:00.000Z",
+    "region": "US",
+    "tags": [
+      "macro"
+    ],
+    "impact": "high",
+    "titleKo": "개인 소득 및 지출, 2026년 11월"
+  },
+  {
+    "id": "wl0c4br",
+    "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+    "source": "bea",
+    "sourceName": "BEA 경제분석국",
+    "publishedAt": "2026-12-23T13:30:00.000Z",
+    "region": "US",
+    "tags": [
+      "macro",
+      "earnings"
+    ],
+    "impact": "high",
+    "titleKo": "GDP(세 번째 추정), 산업, 기업 이익, 주 GDP, 주 개인 소득, 2026년 3분기"
+  },
+  {
+    "id": "w6c4waz",
+    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+    "source": "boe",
+    "sourceName": "BoE 영란은행",
+    "publishedAt": "2026-12-23T14:00:00.000Z",
+    "region": "GLOBAL",
+    "tags": [],
+    "impact": "normal",
+    "titleKo": "22 October 2026에 개최된 이사회 회의록"
+  }
+]

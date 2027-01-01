@@ -1,0 +1,60 @@
+{
+  "made": "2026-12-31T23:05:55.414Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2027-01-01",
+  "key": "f065bf7dbf6b71ff",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 4.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 4.32,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 4.96,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 10.9,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 49.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 4건입니다.",
+    "재정경제부. '26.12월 소비자물가 동향.",
+    "재정경제부. '26.11월 국세수입 동향.",
+    "국가데이터처. 2026년 12월 및 연간 소비자물가동향.",
+    "미국 연준. 미국 FOMC 의사록 공개.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

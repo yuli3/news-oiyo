@@ -1,0 +1,60 @@
+{
+  "made": "2026-12-29T00:06:07.031Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "econ",
+  "id": "2026-12-29",
+  "key": "b083de0c77b4ef96",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2.08,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 3.35,
+      "room": 10.9,
+      "spoken": 5.04,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 14.85,
+      "room": 10.9,
+      "spoken": 6,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 26.35,
+      "room": 10.9,
+      "spoken": 4.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 37.85,
+      "room": 10.9,
+      "spoken": 5.44,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 49.35,
+      "room": 4.5,
+      "spoken": 4.08,
+      "speed": 1,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "경제 공식 발표 4건입니다.",
+    "재정경제부. [보도참고] 외환당국-국민연금 외환스왑.",
+    "국가데이터처. 한국데이터원 설립 본격화, 관계기관 실무협력 착수.",
+    "재정경제부. \"알차게 배우고 마음껏 누볐습니다\".",
+    "한국은행. [보도자료] 2027년 통화신용정책 운영방향.",
+    "원문은 설명란에 있습니다. AI 음성입니다."
+  ]
+}

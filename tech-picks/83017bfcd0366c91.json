@@ -1,0 +1,84 @@
+{
+  "made": "2026-12-22T23:06:02.992Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "tech-picks",
+  "id": "2026-12-23-lauren-tan-bad-loop",
+  "key": "83017bfcd0366c91",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.3,
+      "room": 3,
+      "spoken": 2.92,
+      "speed": 1.03,
+      "cut": false
+    },
+    {
+      "start": 3.8,
+      "room": 6,
+      "spoken": 6,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 10.3,
+      "room": 6.5,
+      "spoken": 5.76,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 17.3,
+      "room": 6.5,
+      "spoken": 6.32,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 24.3,
+      "room": 6.5,
+      "spoken": 6.38,
+      "speed": 1.08,
+      "cut": false
+    },
+    {
+      "start": 31.3,
+      "room": 6.5,
+      "spoken": 6.37,
+      "speed": 1.09,
+      "cut": false
+    },
+    {
+      "start": 38.3,
+      "room": 6,
+      "spoken": 4.4,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 44.8,
+      "room": 5.5,
+      "spoken": 5.41,
+      "speed": 1.19,
+      "cut": false
+    },
+    {
+      "start": 50.8,
+      "room": 3.5,
+      "spoken": 3.43,
+      "speed": 1.28,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "AI 규칙, 글로 쓰지 말고 검사로.",
+    "로렌 탄, 맷 파머와의 대담에서. 규칙을 글로 쓰지 말고 검사로 옮기라는 조언입니다. 저희도 실제로 해 봤습니다.",
+    "1. 엉성한 결과를 사람이 고치는 흐름을 자동화하면, 고칠 것만 늘어납니다.",
+    "2. 규칙 글은 대화마다 토큰을 먹으니, 린트와 테스트로 옮기라는 겁니다.",
+    "3. 저희는 커밋 전 린트를 걸었고, 한 번도 안 돌던 테스트 53개를 찾았습니다.",
+    "4. 규칙 문서의 문장 몇 개는 CI 검사로 옮기고, 문서에서는 지웠습니다.",
+    "이제 규칙 파일이 80줄을 넘으면 CI가 실패합니다.",
+    "솔직히 말하면, 검사로 옮길 수 있는 규칙은 일부이고, 판단은 여전히 사람 몫입니다.",
+    "원본 대담 링크는 설명란. AI 음성입니다."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "made": "2026-12-15T12:05:17.290Z",
+  "engine": "qwen3-tts-customvoice",
+  "kind": "ai-wow",
+  "id": "2026-W50",
+  "key": "66c36ea8eba6cb82",
+  "voice": "Sohee",
+  "segments": [
+    {
+      "start": 0.35,
+      "room": 2.4,
+      "spoken": 2.4,
+      "speed": 1.45,
+      "cut": true
+    },
+    {
+      "start": 3.35,
+      "room": 6.5,
+      "spoken": 4.96,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 10.45,
+      "room": 6.5,
+      "spoken": 6.16,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 17.55,
+      "room": 6.5,
+      "spoken": 6.37,
+      "speed": 1.34,
+      "cut": false
+    },
+    {
+      "start": 24.65,
+      "room": 6.5,
+      "spoken": 6,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 31.75,
+      "room": 6.5,
+      "spoken": 6.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 38.85,
+      "room": 6.5,
+      "spoken": 6.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 45.95,
+      "room": 6.5,
+      "spoken": 6.48,
+      "speed": 1,
+      "cut": false
+    },
+    {
+      "start": 53.05,
+      "room": 3.9,
+      "spoken": 3.83,
+      "speed": 1.36,
+      "cut": false
+    }
+  ],
+  "lines": [
+    "이번 주 AI로 만든 놀라운 것 7가지입니다.",
+    "1번. 개조 안 한 코모도어 64에서 도는 1인칭 3D 게임.",
+    "2번. AI가 짠 프로그램으로 언어 모델의 첫 가중치를 만들었어요.",
+    "3번. AI와 다시 쓴 MP3 인코더, 낮은 음질 구간에서 LAME를 앞질렀다는 주장.",
+    "4번. 클로드 코드가 일을 끝내면 거실 조명이 초록색으로 깜빡여요.",
+    "5번. AI 둘이 평범한 글 속에 몰래 체스 수를 숨겨 주고받는 실험.",
+    "6번. 위인 이름은 그대로, 고객 이름만 가리는 한국어 개인정보 필터.",
+    "7번. 코딩 에이전트가 쓴 PR 설명 슬랙 글을 미리보며 다듬는 앱.",
+    "만든 사람과 원문 링크는 설명란에 있습니다. AI 음성입니다."
+  ]
+}
