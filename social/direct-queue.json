@@ -5896,6 +5896,43 @@
     "round": 2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s10-hpv-free@2027-01-02T10:01:30+09:00"
    }
+  },
+  {
+   "slug": "ai-news-rusting-devs",
+   "title": "AI에 코딩 맡긴 개발자, 정말 실력이 녹슬고 있을까?",
+   "hook": "질문",
+   "text": "프롬프트 몇 줄로 앱과 게임을 만드는 시대지만, 정작 코드 원리를 모른 채 넘기는 일이 늘고 있어요.\n원문 저자(johncodes.com, 2026-12-29)는 1년 동안 AI 에이전트에 기대다 보니 직접 짜던 Go와 Rust 실력이 줄었다고 고백했어요.\n(※ 전체 업계 통계가 아닌 원문 저자 개인 경험·견해 인용)\n\n도구는 AI에게, 이해와 검증은 내 손에.",
+   "tags": "#AI코딩 #개발자 #ClaudeCode #Codex #OIYOAI #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "ai_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-news-rusting-devs.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-news-rusting-devs.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "dates": {
+    "youtube": "2027-01-14",
+    "instagram": "2027-01-23"
+   },
+   "times": {
+    "youtube": "21:00",
+    "instagram": "12:00"
+   },
+   "youtube": {
+    "title": "AI에 코딩 맡긴 개발자, 정말 실력이 녹슬고 있을까? #shorts",
+    "description": "프롬프트 몇 줄로 앱과 게임을 만드는 시대지만, 정작 코드 원리를 모른 채 넘기는 일이 늘고 있어요.\n\nOIYO AI 검증 뉴스 보기: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai_news&utm_content=ai-news-rusting-devs\n원문 출처: johncodes.com (2026-12-29) https://johncodes.com/archive/2026/12-29-im-angry\n\n※ 이 영상은 원문 저자의 개인 경험·견해를 인용한 해설이며, 전체 업계 통계가 아닙니다.\nAI 생성 이미지(nano-banana-3) · AI 합성 음성(Qwen3-TTS Sohee) · Google Flow Music(AI) · Mixkit 무료 효과음으로 만들었어요.\n\n#AI코딩 #개발자 #ClaudeCode #Codex #OIYOAI #오이요 #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "AI에 코딩 맡긴 개발자, 정말 실력이 녹슬고 있을까?\n\n원문 저자(johncodes.com, 2026-12-29)는 1년간 AI 에이전트에 기대다 보니 직접 짜던 Go·Rust 실력이 줄었다고 고백했어요.\n(※ 전체 업계 통계가 아닌 원문 저자의 개인 경험·견해 인용)\n\nAI 검증 뉴스 더 보기: https://news.oiyo.net/?utm_source=instagram&utm_medium=reels&utm_campaign=ai_news&utm_content=ai-news-rusting-devs\nAI 생성 이미지 · AI 음성(Qwen3-TTS Sohee) · Google Flow Music · Mixkit 효과음으로 만들었어요.\n\n#AI코딩 #개발자 #ClaudeCode #Codex #OIYOAI #오이요"
+   },
+   "source": "OIYO AI P0 긴급 검증 뉴스 · projects/news-drafts/2026-12-31-verified/trend-56090cea8004d81f.md · 맥 _outbox/ai-news-rusting-devs-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.2,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-news-rusting-devs@2027-01-02T11:59:19+09:00"
+   }
   }
  ]
 }
