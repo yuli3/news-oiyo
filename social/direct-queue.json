@@ -6054,6 +6054,182 @@
     "round": 2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s11-retire-housing-check@2027-01-02T13:44:10+09:00"
    }
+  },
+  {
+   "slug": "ai-cyber-crisis-20270102",
+   "title": "미국 5개 주 사이버 비상사태 · 글로벌 AI 해킹 10배 급증 · 앤트로픽 보안 최우선 선언",
+   "hook": "속보",
+   "text": "미국 5개 주가 20일 만에 사이버 비상사태를 선포하고 정부·기관 약 80곳이 피해를 입었어요.\n이탈리아 4분기 공격은 전년 대비 10배+, 일본도 12월 2배+ 급증. 프랑스 총리는 AI로 사이버 공격이 산업화됐다고 경고했고, 앤트로픽 CEO는 해커 침입을 막아내며 1월부터 보안을 최우선 과제로 선언했어요.\nOS·앱 최신 업데이트와 2단계 인증부터 오늘 점검하세요.",
+   "tags": "#사이버보안 #AI해킹 #미국비상사태 #앤트로픽 #OIYOAI #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "ai_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-cyber-crisis-20270102.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-cyber-crisis-20270102.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "dates": {
+    "youtube": "2027-01-05",
+    "instagram": "2027-01-05"
+   },
+   "times": {
+    "youtube": "17:00",
+    "instagram": "17:00"
+   },
+   "youtube": {
+    "title": "미국 5개 주 사이버 비상사태 · 글로벌 AI 해킹 급증 3가지 #shorts",
+    "description": "1. 미국 5개 주(버지니아 포함) 20일 만에 비상사태, 약 80곳 피해\n2. 이탈리아 10배+ · 일본 2배+ 공격 급증, 프랑스 총리 'AI 공격 산업화' 경고\n3. 앤트로픽 CEO 해커 방어 확인 및 1월 보안 최우선 과제화\n\nOIYO AI 검증 뉴스: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai_news&utm_content=ai-cyber-crisis-20270102\n출처: AI타임스 · THE DECODER 보도 종합 (2027-01-01~02)\n※ 정보 제공용입니다. AI 음성·배경음악을 사용했습니다.\n\n#사이버보안 #AI해킹 #앤트로픽 #OIYOAI #오이요 #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "미국 5개 주가 20일 만에 사이버 비상사태를 선포했어요.\n• 미국 정부·기관 약 80곳 피해\n• 이탈리아 10배+ · 일본 2배+ 급증\n• 앤트로픽 CEO 해커 방어 및 보안 최우선 선언\n\n오늘 1분: OS·브라우저 업데이트 & 2단계 인증 점검!\n원문 요약: https://news.oiyo.net/?utm_source=instagram&utm_medium=reels&utm_campaign=ai_news&utm_content=ai-cyber-crisis-20270102\n※ AI 음성·배경음악 사용.\n\n#사이버보안 #AI해킹 #OIYOAI #오이요"
+   },
+   "source": "OIYO AI 긴급 보안 브리핑 · 0크레딧 공장 배치2 · 맥 _outbox/ai-cyber-crisis-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.9,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-cyber-crisis-20270102@2027-01-02T14:11:00+09:00"
+   }
+  },
+  {
+   "slug": "kkok-s12-yearend-tax-gold",
+   "title": "꼭 챙기세요 12편: 1월 15일 연말정산 간소화 직전, 환급액 가르는 카드·월세 숫자 3개",
+   "hook": "마감",
+   "text": "1월 15일 연말정산 간소화 오픈 전에 환급액 가르는 숫자 3가지!\n1) 카드 소득공제: 총급여 25% 초과분부터 신용 15%, 체크·현금 30%, 전통시장·대중교통 40%\n2) 월세 세액공제 확대: 무주택 세대주 총급여 8,000만 원 이하, 연 1,000만 원 한도\n3) 공제율: 총급여 5,500만 원 이하 17%(최대 170만), 초과~8,000만 원 15%(최대 150만)\n프로필 링크 오이요 계산기에서 1분 만에 확인해 보세요.",
+   "tags": "#연말정산 #신용카드공제 #월세세액공제 #1월15일 #꼭챙기세요 #오이요",
+   "url": "https://tools.oiyo.net/",
+   "utm_campaign": "kkok_benefit",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s12-yearend-tax-gold.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s12-yearend-tax-gold.mp4",
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "1월 15일 연말정산 간소화 열리기 전, 환급액 가르는 숫자 3가지만 꼭 챙기세요!\n\n1) 카드 공제: 총급여 25% 초과분부터 신용 15% vs 체크·현금 30% vs 교통·시장 40%\n2) 월세 공제 한도: 무주택 총급여 8,000만 원 이하 · 연 1,000만 원\n3) 월세 세액공제율: 15~17% (최대 170만 원 세금 절감)\n\n내 카드·월세 예상 환급액 1분 계산: https://tools.oiyo.net/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_benefit&utm_content=kkok-s12-yearend-tax-gold\n※ 정보 제공용(개인별 요건 상이) · AI 음성·배경음악 사용.\n\n#연말정산 #월세세액공제 #신용카드공제 #꼭챙기세요 #오이요"
+   },
+   "source": "꼭 챙기세요 12편 · W2 보강 · 0크레딧 공장 배치2 · 맥 _outbox/kkok-s12-yearend-tax-gold-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.2,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s12-yearend-tax-gold@2027-01-02T14:11:05+09:00"
+   }
+  },
+  {
+   "slug": "giun-2027-w2-reset-01",
+   "title": "작심삼일이 흔들릴 때? 새해 2주차 오행 기운 리셋 3가지 | 오늘의 기운 #shorts",
+   "hook": "질문",
+   "text": "새해 둘째 주, 작심삼일이 흔들릴 때 기운을 되살리는 3가지 처방이에요.\n• 화(火) 과다: 조급할 땐 일정 2개 지우고 오늘 끝낼 1가지만 남기기\n• 수(水) 부족: 생각이 막힐 땐 따뜻한 물 한 잔 + 10분 산책\n• 목(木) 약함: 미루고 싶을 땐 딱 5분만 시작하기\n오늘 고른 기운 하나를 댓글로 남겨 보세요.",
+   "tags": "#오늘의기운 #오행 #새해리셋 #작심삼일 #일상루틴 #오이요",
+   "url": "https://oiyo.net/",
+   "utm_campaign": "giun_w2",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-01.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-01.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "dates": {
+    "youtube": "2027-01-09",
+    "instagram": "2027-01-09"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "youtube": {
+    "title": "작심삼일이 흔들릴 때, 새해 2주차 기운 리셋 3가지 | 오늘의 기운 #shorts",
+    "description": "새해 둘째 주, 흔들리는 리듬을 부드럽게 다시 세우는 3가지 처방!\n1) 화(火) 과다: 오늘 할 일 1개만 남기기\n2) 수(水) 부족: 따뜻한 물 한 잔과 10분 산책\n3) 목(木) 약함: 딱 5분만 시작하기\n\n오늘의 기운 더 보기: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_w2&utm_content=giun-2027-w2-reset-01\n※ 일상 응원 콘텐츠 · AI 음성·배경음악 사용.\n\n#오늘의기운 #오행 #새해루틴 #오이요 #shorts",
+    "categoryId": "22",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "작심삼일이 흔들릴 때, 오늘 나에게 필요한 기운 하나만 골라보세요.\n• 화(火) 과다 → 오늘 할 일 1개만 남기기\n• 수(水) 부족 → 따뜻한 물 + 10분 산책\n• 목(木) 약함 → 딱 5분만 시작하기\n\n댓글로 오늘 고른 기운 하나를 남겨 보세요!\n※ AI 음성·배경음악 사용.\n\n#오늘의기운 #오행 #새해루틴 #오이요"
+   },
+   "source": "오늘의 기운 W2 주3회 보강 1/3 · calm 오디오 프로파일 · 맥 _outbox/giun-2027-w2-reset-01-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.95,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giun-2027-w2-reset-01@2027-01-02T14:11:10+09:00"
+   }
+  },
+  {
+   "slug": "giun-2027-w2-reset-02",
+   "title": "매달 새는 돈과 막힌 기운? 3분 정돈으로 연 12만 원+ 지키는 법 | 오늘의 기운 #shorts",
+   "hook": "질문",
+   "text": "1월 둘째 주, 지갑·책상·인간관계의 기운을 정돈하는 1-3-1 3분 루틴이에요.\n1) 지갑: 월 1만 원 안 쓰는 자동결제 1개 해지 → 연 12만 원 확보\n2) 책상: 안 쓰는 물건 3개 1분 만에 비우기\n3) 관계: 고마운 1명에게 짧은 안부 문자 먼저 보내기\n오늘 실천할 한 가지를 댓글로 골라보세요.",
+   "tags": "#오늘의기운 #정돈루틴 #지갑기운 #인간관계 #미니멀 #오이요",
+   "url": "https://oiyo.net/",
+   "utm_campaign": "giun_w2",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-02.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-02.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "dates": {
+    "youtube": "2027-01-11",
+    "instagram": "2027-01-11"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "youtube": {
+    "title": "매달 새는 돈과 막힌 기운? 3분 정돈으로 연 12만 원+ | 오늘의 기운 #shorts",
+    "description": "운은 오늘 비워낸 작은 틈으로 조용히 들어옵니다.\n1) 새는 지갑 막기: 월 1만 원 미사용 구독 1개 해지(연 12만 원)\n2) 책상 비우기: 안 쓰는 물건 3개 치우기\n3) 관계 열기: 고마운 1분께 짧은 안부 먼저 보내기\n\n오늘의 기운: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_w2&utm_content=giun-2027-w2-reset-02\n※ 일상 응원 콘텐츠 · AI 음성·배경음악 사용.\n\n#오늘의기운 #정돈루틴 #지갑기운 #오이요 #shorts",
+    "categoryId": "22",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "매달 새는 돈과 막힌 기운, 딱 3분 정돈으로 바꿔보세요!\n1) 지갑: 안 쓰는 자동결제 1개 해지 (연 12만 원+)\n2) 책상: 안 쓰는 물건 3개 비우기\n3) 관계: 고마운 1명에게 안부 문자\n\n지갑·책상·관계 중 오늘 실천할 하나를 댓글로 골라보세요!\n※ AI 음성·배경음악 사용.\n\n#오늘의기운 #정돈루틴 #새해정리 #오이요"
+   },
+   "source": "오늘의 기운 W2 주3회 보강 2/3 · calm 오디오 프로파일 · 맥 _outbox/giun-2027-w2-reset-02-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.15,
+    "round": 3,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giun-2027-w2-reset-02@2027-01-02T14:11:15+09:00"
+   }
+  },
+  {
+   "slug": "giun-2027-w2-reset-03",
+   "title": "아침마다 몸이 무겁다면? 겨울 기운 살리는 3단 회복 루틴 | 오늘의 기운 #shorts",
+   "hook": "질문",
+   "text": "1월 둘째 주 가장 추운 시기, 몸과 마음의 겨울 기운을 살리는 3단 회복 루틴이에요.\n1) 아침 5분: 커튼 열고 겨울 햇빛 쬐기\n2) 저녁 10분: 목·발목 따뜻하게 온기 채우기\n3) 밤 3줄: 걱정 3줄 메모장에 적고 머리 비우기\n저장해 두고 오늘 밤 바로 실천해 보세요.",
+   "tags": "#오늘의기운 #겨울루틴 #수면습관 #회복 #일상응원 #오이요",
+   "url": "https://oiyo.net/",
+   "utm_campaign": "giun_w2",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-03.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/giun-2027-w2-reset-03.mp4",
+   "ytChannel": "giun",
+   "igAccount": "giun",
+   "dates": {
+    "youtube": "2027-01-13",
+    "instagram": "2027-01-13"
+   },
+   "times": {
+    "youtube": "18:30",
+    "instagram": "18:30"
+   },
+   "youtube": {
+    "title": "아침마다 몸이 무겁다면? 겨울 기운 살리는 3단 회복 루틴 | 오늘의 기운 #shorts",
+    "description": "겨울은 억지로 달리기보다 봄을 준비하며 뿌리를 다지는 계절이에요.\n1) 아침 5분: 커튼 열고 겨울 햇빛 쬐기\n2) 저녁 10분: 목·발목 따뜻하게 보온\n3) 밤 3줄: 걱정 메모 후 깊은 휴식\n\n오늘의 기운: https://oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=giun_w2&utm_content=giun-2027-w2-reset-03\n※ 일상 응원 콘텐츠 · AI 음성·배경음악 사용.\n\n#오늘의기운 #겨울루틴 #회복습관 #오이요 #shorts",
+    "categoryId": "22",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "아침마다 몸이 무겁다면? 하루 18분 겨울 기운 회복 루틴!\n• 아침 5분: 커튼 열고 햇빛 쬐기\n• 저녁 10분: 목·발목 따뜻하게 보온\n• 밤 3줄: 걱정 메모하고 머리 비우기\n\n저장해 두고 오늘 밤 바로 실천해 보세요!\n※ AI 음성·배경음악 사용.\n\n#오늘의기운 #겨울루틴 #일상회복 #오이요"
+   },
+   "source": "오늘의 기운 W2 주3회 보강 3/3 · calm 오디오 프로파일 · 맥 _outbox/giun-2027-w2-reset-03-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.35,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#giun-2027-w2-reset-03@2027-01-02T14:11:20+09:00"
+   }
   }
  ]
 }
