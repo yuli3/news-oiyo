@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// OIYO 결 (company-brain projects/oiyo-ecosystem/design/oiyo-gyeol-design-system.md) 기계 검사.
+// 최소 글자 크기 기계 검사. 색·글꼴 규칙은 scripts/audit-brand-theme.mjs (company-brain design/apple-design-system.md).
 // 세운 2026-12-21 "뉴스에도 전면 적용". 규칙 문장보다 검사로 막는다 (company-brain AGENTS.md 2절).
 // 글자 최소 13px: src 의 font-size 선언이 13px(0.8125rem) 미만이면 실패.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -35,8 +35,8 @@ for (const file of walk(SRC)) {
 }
 
 if (problems.length) {
-  console.error(`FAIL OIYO 결: 13px 미만 글씨 ${problems.length}곳 (규격 1절 "글자 최소 13px")`);
+  console.error(`FAIL 최소 글자 크기: 13px 미만 글씨 ${problems.length}곳 ("글자 최소 13px")`);
   for (const p of problems.slice(0, 40)) console.error("  " + p);
   process.exit(1);
 }
-console.log("PASS OIYO 결: 13px 미만 font-size 선언 0곳");
+console.log("PASS 최소 글자 크기: 13px 미만 font-size 선언 0곳");
