@@ -5958,6 +5958,102 @@
     "containsSyntheticMedia": true
    },
    "source": "OIYO 경제 속보 오늘의 금융 3선 병합 · 0크레딧 HTML/CSS 코드 렌더 + Wikimedia Commons CC BY-SA 3.0 연준 청사 사진 · 맥 _outbox/fin-daily-digest-2027-01-02/"
+  },
+  {
+   "slug": "ai-daily-digest-20270102",
+   "title": "오늘의 AI 3선: 4명이 만든 2.66조 River-1 · OpenAI 135억$ 손실 보도 · 주 3일 근무 논쟁",
+   "hook": "속보",
+   "text": "오늘 꼭 볼 AI 핵심 3가지를 40초 안에 정리했어요.\n1) River-1-Base: 4명 연구진이 60일·약 100억 원으로 2.66조 파라미터 오픈 모델 공개(활성 528억, 100만 토큰)\n2) OpenAI vs Anthropic: OpenAI 분기 영업손실 135억 달러 보도(비상장 언론 추정, Anthropic 누적 5.67억 달러의 약 24배)\n3) 주 3일 근무 논쟁 vs 아마존 3만 명 감원·2,000억 달러+ 설비투자",
+   "tags": "#AI뉴스 #River1 #OpenAI #Anthropic #주3일근무 #OIYOAI #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "ai_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-daily-digest-20270102.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/ai-daily-digest-20270102.mp4",
+   "ytChannel": "tech",
+   "igAccount": "oiyo",
+   "dates": {
+    "youtube": "2027-01-04",
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "youtube": "12:00",
+    "instagram": "17:00"
+   },
+   "youtube": {
+    "title": "4명이 만든 2.66조 AI · OpenAI 135억 달러 적자 보도 | 오늘의 AI 3선 #shorts",
+    "description": "오늘의 AI 핵심 3가지를 40초 안에 정리했어요.\n1. River-1-Base: 연구진 4명, 60일, 2.66조 파라미터 오픈 모델\n2. OpenAI 분기 135억 달러 영업손실 보도 (비상장 추정치)\n3. 베조스 주 3일 근무 전망 vs 아마존 3만 명 감원·2,000억$+ 설비투자\n\nOIYO AI 검증 뉴스: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=ai_news&utm_content=ai-daily-digest-20270102\n출처: AI타임스 · River AI · 24/7 Wall St · Fortune (2027-01-01~02)\n※ 정보 제공용입니다. AI 음성·배경음악을 사용했습니다.\n\n#AI뉴스 #River1 #OpenAI #Anthropic #OIYOAI #오이요 #shorts",
+    "categoryId": "28",
+    "containsSyntheticMedia": true
+   },
+   "instagram": {
+    "caption": "오늘 꼭 볼 AI 핵심 3가지 (40초 요약)\n\n1) River-1-Base: 4명이 60일 만에 2.66조 파라미터 오픈 모델 공개\n2) OpenAI 분기 135억 달러 적자 보도 (비상장 추정, Anthropic 누적의 약 24배)\n3) 베조스 주 3일 근무 전망 vs 아마존 3만 명 감원·2,000억 달러+ 설비투자\n\n원문 요약: https://news.oiyo.net/?utm_source=instagram&utm_medium=reels&utm_campaign=ai_news&utm_content=ai-daily-digest-20270102\n※ AI 음성·배경음악을 사용했습니다.\n\n#AI뉴스 #River1 #OpenAI #OIYOAI #오이요"
+   },
+   "source": "OIYO AI 오늘의 AI 3선 · 0크레딧 코드 렌더 공장 배치 · 맥 _outbox/ai-daily-digest-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 87.4,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-daily-digest-20270102@2027-01-02T13:44:00+09:00"
+   }
+  },
+  {
+   "slug": "econ-fx-export-digest-20270102",
+   "title": "오늘의 한국 경제 3선: 수출 1조 달러 세계 4강 · 환율 1,200원대 전망 · 테슬라 170만 원 인상",
+   "hook": "속보",
+   "text": "오늘 꼭 챙길 한국 경제 3가지를 40초 안에 정리했어요.\n1) 한국 수출 사상 첫 1조 달러 돌파(1조 1,931억 달러, +68.2%), 반도체 5,342억 달러(+208%), 무역흑자 4,048억 달러(종전 최대의 4배+)\n2) 원·달러 환율: 전문가·기관 12곳 중 약 40% 하반기 1,200원대 진입 전망 (약세 시 1,400~1,500원 우려 병존)\n3) 테슬라 모델Y 고가 트림 최대 +170만 원 인상, 전기차 보조금 100% 기준 5,000만 원 미만·최대 세제 혜택 376만 원(-33.9%)\n※ 정보 제공용이며 투자 권유가 아닙니다.",
+   "tags": "#한국수출 #환율전망 #테슬라 #전기차보조금 #경제속보 #OIYO경제 #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "econ_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/econ-fx-export-digest-20270102.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/econ-fx-export-digest-20270102.mp4",
+   "ytChannel": "oiyo",
+   "dates": {
+    "youtube": "2027-01-04"
+   },
+   "times": {
+    "youtube": "17:00"
+   },
+   "youtube": {
+    "title": "수출 1조 달러 세계 4강 · 환율 1,200원 · 테슬라 +170만 원 | 한국 경제 3선 #shorts",
+    "description": "오늘의 한국 경제 핵심 3가지를 40초 안에 정리했어요.\n1. 연간 수출 1조 1,931억 달러(+68.2%) 세계 4강 · 무역흑자 4,048억 달러\n2. 전문가 12곳 중 약 40% 하반기 1,200원대 전망 (1,400~1,500원 우려 병존)\n3. 테슬라 모델Y 최대 +170만 원 인상 · 전기차 최대 세제 혜택 376만 원(-33.9%)\n\nOIYO 뉴스: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=econ-fx-export-digest-20270102\nOIYO 자동차 취등록세 계산기: https://tools.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=econ-fx-export-digest-20270102\n출처: 매일경제 보도 종합 (2027-01-02)\n※ 정보 제공용이며 투자 권유가 아닙니다. AI 음성·배경음악을 사용했습니다.\n\n#한국수출 #환율 #테슬라 #전기차보조금 #OIYO경제 #오이요 #shorts",
+    "categoryId": "25",
+    "containsSyntheticMedia": true
+   },
+   "source": "OIYO 경제 속보 오늘의 한국 경제 3선 · 0크레딧 코드 렌더 공장 배치 · 맥 _outbox/econ-fx-export-digest-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.9,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#econ-fx-export-digest-20270102@2027-01-02T13:44:05+09:00"
+   }
+  },
+  {
+   "slug": "kkok-s11-retire-housing-check",
+   "title": "꼭 챙기세요 11편: 부부 노후 월 310만 원 돌파 · 서울 집값 5주↓ · 오피스텔 서울만 +2.07%",
+   "hook": "숫자",
+   "text": "새해 첫 주 꼭 챙겨둘 노후·주거 핵심 숫자 3가지!\n1) 국민연금연구원 11차 조사: 부부 노후 적정 생활비 월 309만 9천 원(첫 300만 돌파), 개인 202만 1천 원 / 최소 생활비 부부 230만 5천 원·개인 144만 5천 원(+6.2%)\n2) 서울 아파트값 5주 연속 하락(-0.08%), 전셋값 98주 상승 종료(보합 전환)\n3) 국세청 2027 오피스텔 기준시가: 전국 평균 -0.47% 4년 연속 하락 vs 서울 나홀로 +2.07%",
+   "tags": "#노후생활비 #국민연금 #서울집값 #오피스텔 #꼭챙기세요 #오이요",
+   "url": "https://tools.oiyo.net/",
+   "utm_campaign": "kkok_benefit",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s11-retire-housing-check.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s11-retire-housing-check.mp4",
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-04"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "부부 노후 적정 생활비가 사상 처음 월 300만 원을 넘었어요! (309만 9천 원)\n\n1) 노후 생활비 (국민연금연구원 11차 조사)\n• 부부: 적정 309.9만 / 최소 230.5만 원\n• 개인: 적정 202.1만 / 최소 144.5만 원\n2) 서울 아파트: 매매 5주 연속 하락 · 전세 98주 상승 멈춤\n3) 2027 오피스텔 기준시가: 전국 -0.47% vs 서울 +2.07%\n\n내 국민연금·오피스텔 세금 1분 계산: https://tools.oiyo.net/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_benefit&utm_content=kkok-s11-retire-housing-check\n출처: 국민연금연구원 · 한국부동산원 · 국세청 (2027-01-01)\n※ 정보 제공용입니다. AI 음성·배경음악을 사용했습니다.\n\n#노후생활비 #국민연금 #서울집값 #오피스텔 #꼭챙기세요 #오이요"
+   },
+   "source": "꼭 챙기세요 S11 · 0크레딧 코드 렌더 공장 배치 · 맥 _outbox/kkok-s11-retire-housing-check-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 86.1,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s11-retire-housing-check@2027-01-02T13:44:10+09:00"
+   }
   }
  ]
 }
