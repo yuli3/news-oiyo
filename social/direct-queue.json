@@ -1437,7 +1437,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-zoomies-night-r2.mp4",
    "dates": {
-    "youtube": "2027-01-01"
+    "youtube": "2027-01-01",
+    "instagram": "2027-01-11"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1451,7 +1452,15 @@
     "score": 87.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-cat-zoomies-night"
    },
-   "rev": 2
+   "rev": 2,
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "20:00"
+   },
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-cat-zoomies-night-r2.mp4",
+   "instagram": {
+    "caption": "밤 10시 우다다, 왜 그 시간일까? | 집사 공감툰\n\n고양이는 해 질 녘·새벽에 바빠요\n고양이는 원래 어스름한 저녁과 새벽에 가장 활발해요. 낮에 쌓인 힘을 밤에 몰아서 쓰기도 해요.\n자기 전에 사냥 놀이를 하고 밥을 주면, 밤 우다다가 줄어드는 경우가 많아요. 놀고 난 끈은 꼭 치워 두세요.\n\n참고: International Cat Care 고양이 놀이·행동 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#고양이 #우다다 #고양이행동 #집사\n\n#고양이 #우다다 #고양이행동 #집사 #집사공감툰 #반려동물 #웹툰"
+   }
   },
   {
    "slug": "pet-dog-walk-stop",
@@ -1509,7 +1518,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-back-sleep-r2.mp4",
    "dates": {
-    "youtube": "2026-12-31"
+    "youtube": "2026-12-31",
+    "instagram": "2027-01-13"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1523,7 +1533,15 @@
     "score": 87.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-back-sleep"
    },
-   "rev": 2
+   "rev": 2,
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "20:00"
+   },
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-back-sleep-r2.mp4",
+   "instagram": {
+    "caption": "잘 때 등을 딱 붙이고 자는 강아지 | 집사 공감툰\n\n등을 맡긴다는 건 믿는다는 뜻\n잘 때 등을 붙이는 건 따뜻함과 안심을 찾는 행동이에요. 무리 지어 사는 개들도 서로 붙어서 자요.\n잘 때는 가장 약한 순간이라, 등을 내준 상대를 믿고 있다고 볼 수 있어요.\n\n참고: 미국켄넬클럽(AKC) 강아지 잠자는 자세 자료\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #강아지잠 #반려견 #견주\n\n#강아지 #강아지잠 #반려견 #견주 #집사공감툰 #반려동물 #웹툰"
+   }
   },
   {
    "slug": "pet-dog-grass",
@@ -1533,7 +1551,8 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-grass-r2.mp4",
    "dates": {
-    "youtube": "2027-01-02"
+    "youtube": "2027-01-02",
+    "instagram": "2027-01-15"
    },
    "time": "20:00",
    "ytChannel": "jipsa",
@@ -1547,7 +1566,15 @@
     "score": 87.0,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#pet-dog-grass"
    },
-   "rev": 2
+   "rev": 2,
+   "igAccount": "jipsa",
+   "times": {
+    "instagram": "20:00"
+   },
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/pet-dog-grass-r2.mp4",
+   "instagram": {
+    "caption": "산책길에 풀 뜯는 강아지, 괜찮을까? | 집사 공감툰\n\n풀 뜯기, 대부분은 흔한 행동\n반려견 보호자 설문에서 풀을 먹는 개는 흔했고, 먹기 전에 아파 보인 경우는 적었어요.\n다만 제초제·농약 뿌린 풀은 피하고, 자주 토하거나 기운이 없으면 동물병원에 연락하세요.\n\n참고: Sueda 외 (2008), Applied Animal Behaviour Science · AKC\n\n우리 아이 사람 나이 계산: https://tools.oiyo.net/ko/pet-age-calculator/\n※ 정보는 참고용이에요. 건강이 걱정되면 동물병원에 문의하세요.\n그림: AI(Gemini)로 그린 수채화 일러스트\n\n#강아지 #풀먹는강아지 #강아지산책 #견주\n\n#강아지 #풀먹는강아지 #강아지산책 #견주 #집사공감툰 #반려동물 #웹툰"
+   }
   },
   {
    "slug": "gi-tti-rat-2027",
@@ -4378,7 +4405,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-purr",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-purr.mp4",
    "dates": {
-    "youtube": "2027-01-04",
+    "youtube": "2027-01-10",
     "instagram": "2027-01-07"
    },
    "time": "20:00",
@@ -5306,7 +5333,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-cat-face",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-cat-face.mp4",
    "dates": {
-    "youtube": "2027-01-05",
+    "youtube": "2027-01-12",
     "instagram": "2027-01-08"
    },
    "time": "20:00",
@@ -5341,7 +5368,7 @@
    "url": "https://tools.oiyo.net/ko/pet-age-calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=jipsa&utm_content=jipsa-dog-tilt",
    "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/jipsa/jipsa-dog-tilt.mp4",
    "dates": {
-    "youtube": "2027-01-06",
+    "youtube": "2027-01-14",
     "instagram": "2027-01-08"
    },
    "time": "20:00",
