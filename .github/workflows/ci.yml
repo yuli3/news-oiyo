@@ -46,9 +46,13 @@ jobs:
       - name: shadcn lint (blocking on new violations)
         run: npm run lint:shadcn
 
-      # OIYO 결 (2026-12-21): 글자 최소 13px. company-brain design/oiyo-gyeol-design-system.md
-      - name: OIYO 결 audit
+      # 글자 최소 13px. company-brain design/apple-design-system.md
+      - name: 최소 글자 크기 audit
         run: npm run audit:gyeol
+
+      # 2027-01-02: 모든 사이트 같은 테마. 옛 색·글꼴이 다시 들어오면 실패
+      - name: OIYO theme audit
+        run: npm run audit:theme
 
       - name: Type Check
         run: npm run type-check
