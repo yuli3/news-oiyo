@@ -1527,6 +1527,187 @@
     "round": 1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-health-dependent-2027@2027-01-02T14:48:50+09:00"
    }
+  },
+  {
+   "slug": "th-seol-holiday-pay-2027",
+   "dates": {
+    "threads": "2027-01-24"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "직장인",
+   "utm_campaign": "threads_money",
+   "text": "2027년 설 연휴는 2월 6일(토)부터 9일(화)까지 나흘이에요. 설날이 일요일이라 2월 9일(화)이 대체공휴일이 돼요.\n\n상시 5인 이상 사업장이라면 대체공휴일도 유급휴일이에요. 연휴에 출근하면 8시간까지는 통상임금의 1.5배, 8시간을 넘기면 2배 휴일근로수당을 받아요.\n\n단, 회사와 근로자대표가 서면 합의로 휴일대체를 했다면 다른 날 쉬는 대신 가산수당이 붙지 않을 수 있으니 미리 확인해 보세요.",
+   "reply": "생활·근로 계산기 모음: https://tools.oiyo.net/ko/\n근거: 근로기준법 제55조·제56조 https://www.law.go.kr/법령/근로기준법/제56조\n문의 고용노동부 1350",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-seol-holiday-pay-2027.png",
+   "alt": "2027 설 연휴 휴일근로수당 표. 설 연휴 2월 6일~9일(대체공휴일 포함 4일), 5인 이상 사업장 출근 시 8시간 이내 1.5배, 8시간 초과 2.0배.",
+   "card": {
+    "kicker": "2027 설 연휴 · 2/6~2/9",
+    "title": "대체공휴일 출근 수당 기준",
+    "rows": [
+     [
+      "연휴 기간",
+      "설날(2/7) + 대체공휴일",
+      "4일 (2/6~9)"
+     ],
+     [
+      "8시간 이내",
+      "5인 이상 사업장 휴일근로",
+      "1.5배"
+     ],
+     [
+      "8시간 초과",
+      "초과 근무 시간 가산수당",
+      "2.0배"
+     ]
+    ],
+    "big": "1.5~2배",
+    "bigLabel": "5인 이상 사업장 연휴 출근 가산",
+    "src": "근로기준법 제55조·제56조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.6,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-seol-holiday-pay-2027@2027-01-02T15:38:33+09:00"
+   }
+  },
+  {
+   "slug": "th-seol-gift-tax-2027",
+   "dates": {
+    "threads": "2027-01-26"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "세금",
+   "utm_campaign": "threads_money",
+   "text": "설날 세뱃돈은 사회통념상 적정한 용돈이라면 증여세가 비과세예요.\n\n다만 세뱃돈을 모아 자녀 명의 주식·펀드 계좌에 장기 투자하면 세법상 증여로 볼 수 있어요.\n\n부모가 자녀에게 줄 때 10년 합산 미성년 자녀는 2,000만 원, 성인 자녀는 5,000만 원까지 비과세예요. 비과세 한도 안이라도 홈택스에 신고해 두면 나중에 수익이 커졌을 때 자금 출처 입증이 깔끔해요.",
+   "reply": "증여세 비과세 한도 계산: https://tools.oiyo.net/ko/gift-tax-calculator/\n근거: 상속세 및 증여세법 제46조·제53조\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-seol-gift-tax-2027.png",
+   "alt": "세뱃돈 증여세 기준 표. 사회통념상 용돈 비과세, 주식·펀드 투자 시 10년 합산 미성년 자녀 2,000만 원, 성인 자녀 5,000만 원 비과세 한도.",
+   "card": {
+    "kicker": "설날 세뱃돈 · 증여 기준",
+    "title": "세뱃돈 투자 비과세 한도",
+    "rows": [
+     [
+      "일반 용돈",
+      "사회통념상 축하금·용돈",
+      "비과세"
+     ],
+     [
+      "미성년 자녀",
+      "10년 합산 증여재산공제",
+      "2,000만 원"
+     ],
+     [
+      "성인 자녀",
+      "10년 합산 증여재산공제",
+      "5,000만 원"
+     ]
+    ],
+    "big": "2,000만",
+    "bigLabel": "미성년 자녀 10년 비과세 한도",
+    "src": "상속세 및 증여세법 제46조·제53조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.5,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-seol-gift-tax-2027@2027-01-02T15:39:25+09:00"
+   }
+  },
+  {
+   "slug": "th-yearend-missing-3-2027",
+   "dates": {
+    "threads": "2027-01-28"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "연말정산",
+   "utm_campaign": "threads_money",
+   "text": "연말정산 서류 제출 마감 직전, 간소화 PDF에만 의존하면 빠지기 쉬운 3가지예요.\n\n· 중소기업 취업 청년 소득세 90% 감면(연 200만 원) — 회사에 감면신청서 직접 제출\n· 안경·렌즈(연 50만 원)·초등 저학년 예체능 학원비 — 누락 시 납입증명서 첨부\n· 월세 세액공제(연 1,000만 원 한도) — 집주인 동의 없이 계약서·이체내역 제출\n\n제출 버튼 누르기 전 딱 1분만 다시 확인해 보세요.",
+   "reply": "내 연말정산 환급액 미리보기: https://tools.oiyo.net/ko/year-end-settlement-preview-2026/\n근거: 조특법 제30·95조의2 · 소득세법 제59조의4\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-yearend-missing-3-2027.png",
+   "alt": "연말정산 간소화 자동 미반영 3가지 표. 중소기업 청년 90% 감면 신청서, 안경·초등 예체능 학원비 영수증, 월세 세액공제 계약서·이체내역.",
+   "card": {
+    "kicker": "제출 마감 직전 체크",
+    "title": "간소화에 안 뜨는 공제 3가지",
+    "rows": [
+     [
+      "청년 감면",
+      "중소기업 90%(연 200만)",
+      "신청서 제출"
+     ],
+     [
+      "영수증 누락",
+      "안경·초등 예체능 학원비",
+      "증명서 첨부"
+     ],
+     [
+      "월세 공제",
+      "집주인 동의 없이 서류 3종",
+      "연 1,000만"
+     ]
+    ],
+    "big": "3가지",
+    "bigLabel": "간소화 PDF 외 직접 챙길 서류",
+    "src": "조특법 제30·95조의2 · 소득세법 제59조의4"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.7,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yearend-missing-3-2027@2027-01-02T15:38:35+09:00"
+   }
+  },
+  {
+   "slug": "th-ipchun-2027-prep",
+   "dates": {
+    "threads": "2027-01-29"
+   },
+   "times": {
+    "threads": "12:40"
+   },
+   "topic": "절기",
+   "utm_campaign": "threads_saju",
+   "text": "절기상 진짜 새해가 열리는 2월 4일 입춘(立春)까지 엿새 남았어요.\n\n대청소는 부담스럽지만, 입춘 전 딱 7분만 투자해 집 안 공기를 바꿔 보세요.\n· 현관 신발 3켤레만 남기고 신발장에 넣기 (1분)\n· 양쪽 창문 활짝 열어 겨울 공기 맞통풍 환기 (5분)\n· 책상 위 묵은 영수증·끝난 메모 비우기 (1분)\n\n가볍게 비워낸 공간에 기분 좋은 2월이 들어와요. (절기·운세는 재미로 참고하세요)",
+   "reply": "재미로 보는 2027 신년 운세: https://oiyo.net/ko/saju/new-year-2027/",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-ipchun-2027-prep.png",
+   "alt": "2월 4일 입춘 D-6 7분 정리 표. 현관 신발 3켤레만 남기기 1분, 맞통풍 환기 5분, 책상 묵은 영수증 비우기 1분.",
+   "card": {
+    "kicker": "2월 4일 입춘 · D-6",
+    "title": "입춘 전 집 안 7분 정리",
+    "rows": [
+     [
+      "현관 1분",
+      "지금 신는 신발만 남기기",
+      "3켤레"
+     ],
+     [
+      "환기 5분",
+      "겨울 묵은 공기 맞통풍",
+      "5분 환기"
+     ],
+     [
+      "책상 1분",
+      "묵은 영수증·메모 비우기",
+      "시야 정리"
+     ]
+    ],
+    "big": "D-6",
+    "bigLabel": "2027년 2월 4일 입춘까지",
+    "src": "한국천문연구원 2027 24절기 (운세는 재미로)",
+    "section": "오늘의 기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 88.9,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-ipchun-2027-prep@2027-01-02T15:38:37+09:00"
+   }
   }
  ]
 }
