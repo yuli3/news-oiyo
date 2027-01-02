@@ -31,5 +31,6 @@ footer[data-oiyo-chrome] { background: #F5F5F7; }
 [data-oiyo-directory] a { min-height: 44px; display: inline-flex; align-items: center; }
 @media (prefers-reduced-motion: reduce) { [data-oiyo-chrome] * { scroll-behavior: auto; } }
 
-/* News/Show use accent for links, unlike Tailwind accent surfaces. */
-.site-header[data-oiyo-chrome],.site-footer[data-oiyo-chrome] { --accent: #0071E3; }
+/* News/Show use accent for links and muted for secondary text, unlike Tailwind surfaces.
+   Without the muted line, menu and footer text becomes #F5F5F7 on white or #F5F5F7 (2027-01-02). */
+.site-header[data-oiyo-chrome],.site-footer[data-oiyo-chrome] { --accent: #0071E3; --muted: #6E6E73; }
