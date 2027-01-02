@@ -5933,6 +5933,37 @@
     "round": 1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-news-rusting-devs@2027-01-02T11:59:19+09:00"
    }
+  },
+  {
+   "slug": "econ-fed-rate-watch",
+   "title": "연준, 12월에 '빅스텝(+0.50%p)' 검토했다 — 결국 +0.25%p 인상",
+   "hook": "속보",
+   "text": "12월 FOMC 의사록에 따르면 일부 참석자가 0.50%p 빅스텝 인상을 검토할 만하다고 판단했지만, 결국 만장일치 0.25%p 인상으로 연 4.00~4.25%가 됐어요.\n\n물가 2% 복귀 전망은 2028년에서 2029년으로 1년 늦춰졌고, 장기 중립금리 중간값도 3.2%에서 3.4%로 올라 고금리가 더 오래 갈 수 있어요.\n※ 정보 제공용이며 투자 권유가 아닙니다.",
+   "tags": "#미국금리 #FOMC #연준 #경제속보 #OIYO경제 #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "econ_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/econ-fed-rate-watch.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/econ-fed-rate-watch.mp4",
+   "ytChannel": "econ",
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "times": {
+    "youtube": "19:00"
+   },
+   "youtube": {
+    "title": "연준, 12월에 '빅스텝(+0.50%p)' 검토했다 #shorts",
+    "description": "12월 FOMC 의사록 핵심 숫자를 50초로 정리했어요.\n- 검토된 인상폭: +0.50%p (빅스텝)\n- 실제 결정: 만장일치 +0.25%p 인상 (연 4.00~4.25%)\n- 물가 2% 복귀 전망: 2028년 → 2029년\n- 중립금리 중간값: 3.2% → 3.4%\n\nOIYO 경제 속보 보기: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=econ-fed-rate-watch\nOIYO 금융·금리 계산기: https://tools.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=econ-fed-rate-watch\n원문 출처: 한국경제 FOMC 의사록 보도 (2026-12-31)\n\n※ 정보 제공용이며 투자 권유가 아닙니다.\n코드 렌더 데이터 카드(무SVG) · AI 합성 음성(Qwen3-TTS Sohee) · Google Flow Music(AI) · Mixkit 무료 효과음으로 만들었어요.\n\n#미국금리 #FOMC #연준 #경제속보 #OIYO경제 #오이요 #shorts",
+    "categoryId": "25",
+    "containsSyntheticMedia": true
+   },
+   "source": "OIYO 경제 속보 P0 긴급 검증 뉴스 · projects/news-drafts/2026-12-31-verified/trend-ff9bdd82d349bc8e.md · 0크레딧 코드 렌더 카드 · 맥 _outbox/econ-fed-rate-watch-2027-01-02/",
+   "quality": {
+    "verdict": "pass",
+    "score": 88.1,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#econ-fed-rate-watch@2027-01-02T12:25:00+09:00"
+   }
   }
  ]
 }
