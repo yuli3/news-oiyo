@@ -5869,6 +5869,33 @@
     "round": 2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#sim-spacetime-forge-short@2026-12-30T20:01:46+09:00"
    }
+  },
+  {
+   "slug": "kkok-s10-hpv-free",
+   "title": "만 12~26세 모든 여성 HPV 예방접종 무료 확대 확정 · 2027 청년 혜택 10편 완결",
+   "hook": "질문",
+   "text": "2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 정부 확정 예산(825조 원, 국회 통과) 반영\n· 만 12~26세 모든 여성, 지정 의료기관에서 HPV 무료 예방접종(연중)\n· 병원 찾기·문의: 예방접종도우미(nip.kdca.go.kr) · 질병관리청 콜센터 1339 · 보건소\n기준일 2026-12-25. 지원 백신 종류와 연령별 접종 횟수 등 세부 기준은 2027년 질병관리청 공고 원문에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\nAI 생성 이미지, AI 합성 음성(Qwen3-TTS Sohee), Google Flow Music(AI), Mixkit 무료 효과음으로 만들었어요.",
+   "tags": "#HPV예방접종 #무료예방접종 #2027청년혜택 #예방접종도우미 #질병관리청 #꼭챙기세요",
+   "url": "https://tools.oiyo.net/ko/kkok-2027-youth/",
+   "utm_campaign": "kkok_s10",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/kkok-s10-hpv-free.mp4",
+   "igAccount": "checkfirst",
+   "dates": {
+    "instagram": "2027-01-12"
+   },
+   "times": {
+    "instagram": "12:00"
+   },
+   "instagram": {
+    "caption": "만 12~26세 모든 여성 HPV 예방접종 무료 확대 확정 · 2027 청년 혜택 10편 완결\n\n👉 프로필 링크 → https://tools.oiyo.net/ko/kkok-2027-youth/?utm_source=instagram&utm_medium=reels&utm_campaign=kkok_s10&utm_content=kkok-s10-hpv-free\n2027년 청년 혜택 10가지를 내 상황으로 골라 보세요.\n\n· 2027년 확정 예산(825조 원) 반영 · 만 12~26세 모든 여성 HPV 예방접종 연중 무료\n· 지정 의료기관 찾기: 예방접종도우미(nip.kdca.go.kr) · 질병관리청 1339 · 보건소\n기준일 2026-12-25. 지원 백신 종류와 연령별 접종 횟수 등 세부 기준은 2027년 질병관리청 공고 원문에서 확인하세요.\n\n출처: 정책브리핑 2027년 예산 825조 원 확정 (2026-12-03) https://www.korea.kr/news/policyNewsView.do?newsId=148977090\n정부 정책을 쉽게 풀어 주는 OIYO (정부 기관 공식 채널이 아니에요)\n\nAI 생성 이미지, AI 합성 음성(Qwen3-TTS Sohee), Google Flow Music(AI), Mixkit 무료 효과음으로 만들었어요.\n\n#HPV예방접종 #무료예방접종 #2027청년혜택 #예방접종도우미 #질병관리청 #꼭챙기세요"
+   },
+   "source": "「꼭 챙기세요」 S10 (2027 청년 혜택 10편 완결) · 맥 _outbox/kkok-s10-hpv-free-2026-12-30/",
+   "quality": {
+    "verdict": "pass",
+    "score": 89.5,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#kkok-s10-hpv-free@2027-01-02T10:01:30+09:00"
+   }
   }
  ]
 }
