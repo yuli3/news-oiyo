@@ -3242,7 +3242,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-06"
+    "youtube": "2027-01-20"
    },
    "quality": {
     "verdict": "pass",
@@ -3270,7 +3270,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-10"
+    "youtube": "2027-01-24"
    },
    "quality": {
     "verdict": "pass",
@@ -3298,7 +3298,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-12"
+    "youtube": "2027-01-26"
    },
    "quality": {
     "verdict": "pass",
@@ -3326,7 +3326,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-14"
+    "youtube": "2027-01-28"
    },
    "quality": {
     "verdict": "pass",
@@ -3881,7 +3881,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-04"
+    "youtube": "2027-01-18"
    },
    "quality": {
     "verdict": "pass",
@@ -3982,7 +3982,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-05"
+    "youtube": "2027-01-19"
    },
    "quality": {
     "verdict": "pass",
@@ -4013,7 +4013,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-07"
+    "youtube": "2027-01-21"
    },
    "quality": {
     "verdict": "pass",
@@ -4357,7 +4357,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-09"
+    "youtube": "2027-01-23"
    },
    "quality": {
     "verdict": "pass",
@@ -5147,7 +5147,7 @@
     "containsSyntheticMedia": true
    },
    "dates": {
-    "youtube": "2027-01-13"
+    "youtube": "2027-01-27"
    },
    "quality": {
     "verdict": "pass",
@@ -5933,6 +5933,31 @@
     "round": 1,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#ai-news-rusting-devs@2027-01-02T11:59:19+09:00"
    }
+  },
+  {
+   "slug": "fin-daily-digest-20270102",
+   "title": "오늘의 금융 3선: 연준 빅스텝 검토 · 애플+24% vs 엔비디아-28% · SK하이닉스 1.2조 재매수",
+   "hook": "속보",
+   "text": "오늘의 핵심 금융 뉴스 3가지를 40초로 정리했어요.\n1) 미국 연준 12월 의사록: 빅스텝(+0.50%p) 검토 후 만장일치 +0.25%p 인상 (하단 4.00%, 상단 4.25%). 물가 2% 복귀 전망 2029년 지연, 중립금리 중간값 3.4%.\n2) 미국 M7 연말 성적표: 애플 +24% 상승 vs 엔비디아 -28% 급락 (S&P500 +6.14%, 나스닥 +5.38%, 다우 +3.03%).\n3) SK하이닉스 수급 반전: 12/28 개인 1조 4,358억 원 순매도 → 29~30일 1조 2,314억 원(86%) 재매수.\n※ 정보 제공용이며 투자 권유가 아닙니다.",
+   "tags": "#미국금리 #연준 #M7 #SK하이닉스 #경제속보 #OIYO경제 #오이요",
+   "url": "https://news.oiyo.net/",
+   "utm_campaign": "econ_news",
+   "video": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/fin-daily-digest-20270102.mp4",
+   "reelVideo": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/fin-daily-digest-20270102.mp4",
+   "ytChannel": "oiyo",
+   "dates": {
+    "youtube": "2027-01-03"
+   },
+   "times": {
+    "youtube": "17:00"
+   },
+   "youtube": {
+    "title": "연준·M7·SK하이닉스, 오늘의 금융 3선 40초 요약 #shorts",
+    "description": "오늘의 핵심 금융 뉴스 3가지를 40초로 정리했어요.\n1. 미국 연준: +0.50%p 빅스텝 검토 후 만장일치 +0.25%p 인상 (4.00~4.25%), 중립금리 중간값 3.4%\n2. 미국 빅테크 M7: 애플 +24% vs 엔비디아 -28% (S&P500 +6.14%)\n3. SK하이닉스: 개인 1.4조 매도 후 이틀 만에 1.2조(86%) 재매수\n\nOIYO 경제 속보: https://news.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=fin-daily-digest-20270102\nOIYO 금융·금리 계산기: https://tools.oiyo.net/?utm_source=youtube&utm_medium=shorts&utm_campaign=econ_news&utm_content=fin-daily-digest-20270102\n출처: 한국경제 보도 종합 (2026-12-31 ~ 2027-01-01)\n사진 출처: Marriner S. Eccles Federal Reserve Board Building, Wikimedia Commons (CC BY-SA 3.0)\n※ 정보 제공용이며 투자 권유가 아닙니다. AI 음성·배경음악을 사용했습니다.\n\n#미국금리 #연준 #M7 #SK하이닉스 #경제속보 #OIYO경제 #오이요 #shorts",
+    "categoryId": "25",
+    "containsSyntheticMedia": true
+   },
+   "source": "OIYO 경제 속보 오늘의 금융 3선 병합 · 0크레딧 HTML/CSS 코드 렌더 + Wikimedia Commons CC BY-SA 3.0 연준 청사 사진 · 맥 _outbox/fin-daily-digest-2027-01-02/"
   }
  ]
 }
