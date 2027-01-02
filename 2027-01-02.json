@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-02",
+  "youtube": {
+    "title": "'26.12월 소비자물가 동향 | 1월 2일 경제 발표 4건 #Shorts",
+    "description": "1월 2일(토) 경제 공식 발표 4건\n\n• [재정경제부] '26.12월 소비자물가 동향\n  https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427\n• [재정경제부] '26.11월 국세수입 동향\n  https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407\n• [미국 에너지정보청(EIA)] 석유 공급 월보 (Petroleum Supply Monthly)\n  https://www.eia.gov/petroleum/supply/monthly/\n• [미국 에너지정보청(EIA)] 천연가스 월보 (Natural Gas Monthly)\n  https://www.eia.gov/naturalgas/monthly/\n\n실시간 경제 속보: https://news.oiyo.net/finance/live/\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#경제뉴스 #경제속보 #공식발표 #금리 #환율 #Shorts",
+    "categoryId": "25",
+    "isAiGenerated": false,
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "1월 2일 경제 공식 발표 4건 📊\n\n• [재정경제부] '26.12월 소비자물가 동향\n• [재정경제부] '26.11월 국세수입 동향\n• [미국 에너지정보청(EIA)] 석유 공급 월보\n• [미국 에너지정보청(EIA)] 천연가스 월보\n\n👉 실시간 속보: 프로필 링크 → news.oiyo.net/finance/live\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\n#경제뉴스 #경제속보 #공식발표 #OIYO"
+  },
+  "link": "https://news.oiyo.net/finance/live/",
+  "length": 54,
+  "video": "2027-01-02.mp4",
+  "items": [
+    {
+      "org": "재정경제부",
+      "when": "12/31(목) 20:02",
+      "headline": "'26.12월 소비자물가 동향",
+      "original": null,
+      "tags": [
+        "경제지표"
+      ],
+      "flash": false,
+      "host": "mofe.go.kr",
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427"
+    },
+    {
+      "org": "재정경제부",
+      "when": "12/31(목) 20:00",
+      "headline": "'26.11월 국세수입 동향",
+      "original": null,
+      "tags": [
+        "경제지표"
+      ],
+      "flash": false,
+      "host": "mofe.go.kr",
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407"
+    },
+    {
+      "org": "미국 에너지정보청(EIA)",
+      "when": "12/31(목) 14:00",
+      "headline": "석유 공급 월보",
+      "original": "Petroleum Supply Monthly",
+      "tags": [],
+      "flash": false,
+      "host": "eia.gov",
+      "url": "https://www.eia.gov/petroleum/supply/monthly/"
+    },
+    {
+      "org": "미국 에너지정보청(EIA)",
+      "when": "12/31(목) 14:00",
+      "headline": "천연가스 월보",
+      "original": "Natural Gas Monthly",
+      "tags": [],
+      "flash": false,
+      "host": "eia.gov",
+      "url": "https://www.eia.gov/naturalgas/monthly/"
+    }
+  ],
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "79b542a32cbaef96",
+    "lines": [
+      {
+        "text": "경제 공식 발표 사건입니다.",
+        "shown": "경제 공식 발표 4건입니다.",
+        "start": 0.35,
+        "max": 2.4,
+        "room": 2.4,
+        "spoken": 2.08,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "재정경제부. '이십육.십이월 소비자물가 동향.",
+        "shown": "재정경제부. '26.12월 소비자물가 동향.",
+        "start": 3.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 4.48,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "재정경제부. '이십육.십일월 국세수입 동향.",
+        "shown": "재정경제부. '26.11월 국세수입 동향.",
+        "start": 14.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 4.32,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "미국 에너지정보청. 석유 공급 월보.",
+        "shown": "미국 에너지정보청. 석유 공급 월보.",
+        "start": 26.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 3.52,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "미국 에너지정보청. 천연가스 월보.",
+        "shown": "미국 에너지정보청. 천연가스 월보.",
+        "start": 37.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 3.52,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "원문은 설명란에 있습니다. 에이아이 음성입니다.",
+        "shown": "원문은 설명란에 있습니다. AI 음성입니다.",
+        "start": 49.35,
+        "max": 4.5,
+        "room": 4.5,
+        "spoken": 4.08,
+        "speed": 1,
+        "cut": false
+      }
+    ]
+  },
+  "youtubeUpload": {
+    "id": "L4R0iVeiPxQ",
+    "url": "https://youtu.be/L4R0iVeiPxQ",
+    "channelId": "UCjaNOdol7qDNX_Hpxm5TaWg",
+    "privacy": "public",
+    "uploadedAt": "2027-01-01T23:35:36.144Z"
+  }
+}

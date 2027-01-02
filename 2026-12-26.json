@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-26",
+  "youtube": {
+    "title": "일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월) | 12월 26일 경제 발표 4건 #Shorts",
+    "description": "12월 26일(토) 경제 공식 발표 4건\n\n• [일본은행(BOJ)] 일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월) (Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027))\n  https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf\n• [재정경제부] 2027년 1월 개인투자용 국채 발행계획 발표\n  https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349\n• [일본은행(BOJ)] 일본국채(JGB) 시장 유동성 지표(11월) (Liquidity Indicators in the JGB Markets (November))\n  https://www.boj.or.jp/en/paym/bond/ryudo.pdf\n• [유럽중앙은행(ECB)] 이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰 (Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung)\n  https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html\n\n실시간 경제 속보: https://news.oiyo.net/finance/live/\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\nAI 낭독: Qwen3-TTS(합성 음성)\n\n#경제뉴스 #경제속보 #공식발표 #금리 #환율 #Shorts",
+    "categoryId": "25",
+    "isAiGenerated": false,
+    "containsSyntheticMedia": true
+  },
+  "instagram": {
+    "caption": "12월 26일 경제 공식 발표 4건 📊\n\n• [일본은행(BOJ)] 일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월)\n• [재정경제부] 2027년 1월 개인투자용 국채 발행계획 발표\n• [일본은행(BOJ)] 일본국채(JGB) 시장 유동성 지표(11월)\n• [유럽중앙은행(ECB)] 이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰\n\n👉 실시간 속보: 프로필 링크 → news.oiyo.net/finance/live\n\n중앙은행·정부·통계기관이 낸 공식 발표의 제목만 모았습니다. 내용은 각 기관 원문에서 확인하세요. 투자 권유가 아닙니다.\n\n#경제뉴스 #경제속보 #공식발표 #OIYO"
+  },
+  "link": "https://news.oiyo.net/finance/live/",
+  "length": 54,
+  "video": "2026-12-26.mp4",
+  "items": [
+    {
+      "org": "일본은행(BOJ)",
+      "when": "12/25(금) 17:00",
+      "headline": "일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월)",
+      "original": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "tags": [
+        "금리"
+      ],
+      "flash": false,
+      "host": "boj.or.jp",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf"
+    },
+    {
+      "org": "재정경제부",
+      "when": "12/24(목) 19:00",
+      "headline": "2027년 1월 개인투자용 국채 발행계획 발표",
+      "original": null,
+      "tags": [
+        "금리"
+      ],
+      "flash": false,
+      "host": "mofe.go.kr",
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349"
+    },
+    {
+      "org": "일본은행(BOJ)",
+      "when": "12/25(금) 16:00",
+      "headline": "일본국채(JGB) 시장 유동성 지표(11월)",
+      "original": "Liquidity Indicators in the JGB Markets (November)",
+      "tags": [],
+      "flash": false,
+      "host": "boj.or.jp",
+      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf"
+    },
+    {
+      "org": "유럽중앙은행(ECB)",
+      "when": "12/24(목) 16:00",
+      "headline": "이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰",
+      "original": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "tags": [],
+      "flash": false,
+      "host": "ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+    }
+  ],
+  "narration": {
+    "engine": "qwen3-tts-customvoice",
+    "voice": "Sohee",
+    "key": "9b7e9a49cf6e081d",
+    "lines": [
+      {
+        "text": "경제 공식 발표 사건입니다.",
+        "shown": "경제 공식 발표 4건입니다.",
+        "start": 0.35,
+        "max": 2.4,
+        "room": 2.4,
+        "spoken": 2.08,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "일본은행. 일본국채 매입 분기별 일정 경쟁입찰 방식 이천이십칠년 일에서 삼월.",
+        "shown": "일본은행. 일본국채 매입 분기별 일정(경쟁입찰 방식)(2027년 1~3월).",
+        "start": 3.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 8.8,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "재정경제부. 이천이십칠년 일월 개인투자용 국채 발행계획 발표.",
+        "shown": "재정경제부. 2027년 1월 개인투자용 국채 발행계획 발표.",
+        "start": 14.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 5.44,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "일본은행. 일본국채 제이지비 시장 유동성 지표 십일월.",
+        "shown": "일본은행. 일본국채(JGB) 시장 유동성 지표(11월).",
+        "start": 26.35,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 7.36,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "유럽중앙은행. 이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰.",
+        "shown": "유럽중앙은행. 이사벨 슈나벨: 프랑크푸르트 알게이네 Zeitung 인터뷰.",
+        "start": 37.85,
+        "max": 10.9,
+        "room": 10.9,
+        "spoken": 5.52,
+        "speed": 1,
+        "cut": false
+      },
+      {
+        "text": "원문은 설명란에 있습니다. 에이아이 음성입니다.",
+        "shown": "원문은 설명란에 있습니다. AI 음성입니다.",
+        "start": 49.35,
+        "max": 4.5,
+        "room": 4.5,
+        "spoken": 4.08,
+        "speed": 1,
+        "cut": false
+      }
+    ]
+  },
+  "youtubeUpload": {
+    "id": "k4_YawSV-d4",
+    "url": "https://youtu.be/k4_YawSV-d4",
+    "channelId": "UCjaNOdol7qDNX_Hpxm5TaWg",
+    "privacy": "public",
+    "uploadedAt": "2026-12-25T23:32:34.220Z"
+  }
+}
