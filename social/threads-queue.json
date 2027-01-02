@@ -1345,6 +1345,188 @@
     "round": 2,
     "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-yes-med-edu-2026@2026-12-30T09:36:41+09:00"
    }
+  },
+  {
+   "slug": "th-korea-gpu-3072-2027",
+   "dates": {
+    "threads": "2027-01-16"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "AI",
+   "utm_campaign": "threads_ai",
+   "text": "정부 첨단 GPU 3,072장(B300·B200·H200) 지원 공모 마감이 1월 31일이에요.\n\n학계·연구계는 전액 무상이고, 중소기업·스타트업 자부담은 시장가 5~10% 수준으로 낮춰 H200 기준 월 40만 원에서 25만 원으로 줄어들어요.\n\n정부는 올해 총 1만 장까지 GPU 배분을 늘리고, 2027년 정부 R&D 총 39.4조 원 규모 안에서 피지컬·보안 AI도 집중 지원해요.\n\nAI 모델 학습·실증 준비 중인 팀이라면 마감 전 신청 요건을 먼저 확인해 보세요.",
+   "reply": "국내 AI 정책·테크 소식 모음: https://news.oiyo.net/\n공식 신청 포털: AI인프라허브(aiinfrahub.kr)\n출처: 과학기술정보통신부 2027 첨단 GPU 활용 지원사업(2027.01.31 마감)",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-korea-gpu-3072-2027.png",
+   "alt": "정부 첨단 GPU 3,072장 공모 요약 표. B300·B200·H200 3,072장 배분, 중소·스타트업 자부담 시장가 5~10%(H200 월 25만 원), 2027년 정부 R&D 39.4조·GPU 1만 장 확대. 마감 1월 31일.",
+   "card": {
+    "kicker": "1월 31일 마감",
+    "title": "첨단 GPU 3,072장 지원",
+    "rows": [
+     [
+      "지원 물량",
+      "B300·B200·H200 공모",
+      "3,072장"
+     ],
+     [
+      "중소·스타트업",
+      "시장가 5~10% · H200 월",
+      "25만 원"
+     ],
+     [
+      "2027 목표",
+      "정부 R&D 39.4조 · GPU",
+      "1만 장"
+     ]
+    ],
+    "big": "1/31",
+    "bigLabel": "과기정통부 공모 접수 마감",
+    "src": "과학기술정보통신부 2027 AI 컴퓨팅 지원사업",
+    "section": "AI 한 줄"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.6,
+    "round": 2,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-korea-gpu-3072-2027@2027-01-02T14:50:40+09:00"
+   }
+  },
+  {
+   "slug": "th-sme-youth-tax-90-2027",
+   "dates": {
+    "threads": "2027-01-18"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "연말정산",
+   "utm_campaign": "threads_money",
+   "text": "중소기업 취업 청년 소득세 90% 감면은 연말정산 간소화에 자동으로 안 잡혀요.\n\n취업일 기준 만 15~34세(군 복무 최대 6년 차감)라면 5년간 근로소득세의 90%, 연 최대 200만 원까지 줄어들어요.\n\n회사 인사·급여 담당자에게 감면신청서를 직접 내야 적용돼요. 이전 연도를 놓쳤어도 5년 치는 홈택스 경정청구로 돌려받을 수 있어요.",
+   "reply": "내 감면 자격·환급액 계산: https://tools.oiyo.net/ko/sme-youth-income-tax-reduction-calculator/\n근거: 조세특례제한법 제30조 https://www.law.go.kr/법령/조세특례제한법/제30조\n문의 국세청 126",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-sme-youth-tax-90-2027.png",
+   "alt": "중소기업 취업 청년 소득세 감면 요약 표. 취업일 기준 만 15~34세(군 복무 최대 6년 차감), 5년간 소득세 90% 감면, 연 최대 200만 원 한도, 미신청분 5년 경정청구 가능.",
+   "card": {
+    "kicker": "간소화 자동 미반영",
+    "title": "중소기업 청년 소득세 감면",
+    "rows": [
+     [
+      "대상 연령",
+      "만 15~34세(군 최대 +6년)",
+      "5년간"
+     ],
+     [
+      "감면 한도",
+      "근로소득세 90% 감면",
+      "연 200만"
+     ],
+     [
+      "놓쳤다면",
+      "홈택스 과거분 경정청구",
+      "최대 5년"
+     ]
+    ],
+    "big": "90%",
+    "bigLabel": "신청서를 회사에 내야 적용",
+    "src": "조세특례제한법 제30조"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 91.9,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-sme-youth-tax-90-2027@2027-01-02T14:48:40+09:00"
+   }
+  },
+  {
+   "slug": "th-daehan-2027",
+   "dates": {
+    "threads": "2027-01-20"
+   },
+   "times": {
+    "threads": "08:10"
+   },
+   "topic": "절기",
+   "utm_campaign": "threads_saju",
+   "text": "오늘은 24절기 마지막 절기인 대한(大寒)이에요.\n\n예로부터 「대한이 소한 집에 놀러 갔다 얼어 죽었다」고 할 만큼, 이름과 달리 겨울의 끝자락을 알리는 날이기도 해요.\n\n보름 뒤 2월 4일 입춘(立春)이면 절기상 새해 기운이 열려요.\n오늘은 무리해서 속도 내기보다 따뜻한 물 한 잔 챙기고, 2주 뒤 입춘까지 정리할 일 한 가지만 골라 보세요. (절기·운세는 재미로 참고하세요)",
+   "reply": "재미로 보는 2027 신년 운세: https://oiyo.net/ko/saju/new-year-2027/",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-daehan-2027.png",
+   "alt": "2027년 1월 20일 대한 절기 카드. 24절기 24번째 마지막 절기, 보름 뒤 2월 4일 입춘으로 새해 절기 전환, 겨울 막바지 건강·리듬 정비.",
+   "card": {
+    "kicker": "24절기 마지막 · 1월 20일",
+    "title": "오늘 대한, 보름 뒤 입춘",
+    "rows": [
+     [
+      "오늘 절기",
+      "겨울을 닫는 마지막 고비",
+      "대한(大寒)"
+     ],
+     [
+      "다음 절기",
+      "새해 기운이 열리는 날",
+      "2/4 입춘"
+     ],
+     [
+      "오늘 루틴",
+      "무리 줄이고 정리할 일",
+      "딱 1가지"
+     ]
+    ],
+    "big": "D-15",
+    "bigLabel": "절기상 새해 입춘까지 남은 날",
+    "src": "한국천문연구원 2027 24절기 (운세는 재미로)",
+    "section": "오늘의 기운"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 90.4,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-daehan-2027@2027-01-02T14:48:45+09:00"
+   }
+  },
+  {
+   "slug": "th-health-dependent-2027",
+   "dates": {
+    "threads": "2027-01-22"
+   },
+   "times": {
+    "threads": "12:40"
+   },
+   "topic": "건강보험",
+   "utm_campaign": "threads_money",
+   "text": "연말정산·연금·이자 정산 때 부모님 건보 피부양자 기준도 같이 봐 두세요.\n\n다음 셋 중 하나라도 넘기면 피부양자에서 빠져 지역가입자 건보료를 따로 내게 돼요.\n· 합산소득 연 2,000만 원 초과\n· 재산과표 5.4억 초과(소득 1,000만 초과 시) 또는 9억 초과\n· 사업자등록이 있고 사업소득이 1원 이상(미등록 프리랜서는 연 500만 원 초과)\n\n특히 공적연금과 이자·배당 합산이 2,000만 원 선에 걸리는지 미리 확인해 두면 안전해요.",
+   "reply": "피부양자 유지 여부 확인: https://tools.oiyo.net/ko/health-insurance-dependent-checker/\n근거: 국민건강보험법 시행규칙 별표1의2 · 문의 국민건강보험공단 1577-1000",
+   "image": "https://raw.githubusercontent.com/yuli3/news-oiyo/main/social/media/threads/th-health-dependent-2027.png",
+   "alt": "건강보험 피부양자 탈락 3대 기준 표. 합산소득 연 2,000만 원 초과, 재산과표 5.4억 초과(소득 1,000만 초과) 또는 9억 초과, 사업자등록 사업소득 1원 이상(미등록 500만 초과).",
+   "card": {
+    "kicker": "정산 시즌 필수 체크",
+    "title": "피부양자 탈락 기준 3가지",
+    "rows": [
+     [
+      "합산 소득",
+      "연금·이자·배당 등 연간",
+      "2,000만 초과"
+     ],
+     [
+      "재산 과표",
+      "5.4억(소득 1천↑) 또는",
+      "9억 초과"
+     ],
+     [
+      "사업 소득",
+      "등록 1원↑ · 미등록 연",
+      "500만 초과"
+     ]
+    ],
+    "big": "2,000만",
+    "bigLabel": "연 합산소득 기준(초과 시 탈락)",
+    "src": "국민건강보험법 시행규칙 별표1의2"
+   },
+   "quality": {
+    "verdict": "pass",
+    "score": 89.9,
+    "round": 1,
+    "ref": "company-brain projects/ops-dashboard/registry/quality-scores.jsonl#th-health-dependent-2027@2027-01-02T14:48:50+09:00"
+   }
   }
  ]
 }
